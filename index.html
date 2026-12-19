@@ -3,52 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Révisions de philo – Terminale</title>
+<title>Bac Philo – Réviser les 17 notions de terminale</title>
 <meta name="description" content="Cours, fiches et cartes mentales sur les 17 notions de philosophie du bac.">
-<style>
-  :root { --papier: #f3f6f9; --encre: #16233a; --gris: #52607a; --trait: #c5cfdb; --surligneur: #ffe14d; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--papier); color: var(--encre); font: 1.0625rem/1.55 "Segoe UI", system-ui, sans-serif; }
-  .page { max-width: 60rem; margin: 0 auto; padding: clamp(2rem, 7vw, 5rem) 1.25rem 3rem; }
-  h1 { margin: 0 0 1rem; font-size: clamp(2.25rem, 7vw, 4rem); line-height: 1.05; letter-spacing: -.03em; }
-  .intro { max-width: 36rem; margin: 0 0 3.5rem; color: var(--gris); font-size: 1.2rem; }
-  h2 { margin: 0 0 1rem; font-size: 1.25rem; }
-  ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); column-gap: 2rem; }
-  li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .8rem 0; border-top: 1px solid var(--trait); font-size: 1.2rem; font-weight: 600; }
-  li span { color: var(--gris); font-size: .875rem; font-weight: 400; white-space: nowrap; }
-  li .en-cours { padding: 0 .4rem; background: var(--surligneur); color: var(--encre); }
-  footer { margin-top: 4rem; color: var(--gris); font-size: .95rem; }
-</style>
+<script>
+  // Avant l'affichage, pour éviter un flash clair en mode sombre.
+  let theme;
+  try { theme = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="page">
-  <header>
-    <h1>Révisions de philo</h1>
-    <p class="intro">Des cours, des fiches et des cartes mentales pour réussir la dissertation du bac, notion par notion.</p>
-  </header>
-  <main>
+<svg hidden>
+  <symbol id="temple" viewBox="0 0 48 48"><path class="ocre" d="M6 18 24 7l18 11Z"/><path d="M12 22.5v12M20 22.5v12M28 22.5v12M36 22.5v12" stroke-width="3.6"/><path d="M8 37h32M5 42h38"/></symbol>
+</svg>
+
+<aside class="barre">
+  <a class="marque" href="#accueil">
+    <svg class="ico" aria-hidden="true"><use href="#temple"/></svg>
+    <span><strong>Bac Philo</strong><em>Comprendre, réviser, réussir</em></span>
+  </a>
+  <nav aria-label="Menu principal">
+    <a href="#accueil"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 23 24 8l18 15M11 19v21h26V19M20 40V29h8v11"/></svg>Accueil</a>
+    <a href="#notions"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 13c-5-4-11-5-19-5v30c8 0 14 1 19 5 5-4 11-5 19-5V8c-8 0-14 1-19 5ZM24 13v30"/></svg>Les 17 notions</a>
+    <a href="#carte"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6"/><circle cx="9" cy="10" r="4"/><circle cx="39" cy="10" r="4"/><circle cx="9" cy="38" r="4"/><circle cx="39" cy="38" r="4"/><path d="m12 13 7.5 7M36 13l-7.5 7M12 35l7.5-7M36 35l-7.5-7"/></svg>Carte mentale</a>
+    <a href="#outils"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30v38H9ZM16 15h16M16 24h16M16 33h9"/></svg>Outils de révision</a>
+    <a href="#apropos"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 22v12M24 14v.3"/></svg>À propos</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</aside>
+
+<main id="accueil">
+  <section class="hero">
+    <img src="images/penseur.webp" alt="" width="842" height="362">
+    <div class="hero-texte">
+      <form id="recherche" role="search">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="m31 31 11 11"/></svg>
+        <input type="search" aria-label="Rechercher une notion" placeholder="Rechercher une notion" autocomplete="off">
+      </form>
+      <h1>La philosophie,<br>à portée de main</h1>
+      <p>Des ressources complètes et fiables pour réussir ton bac de philo, pas à pas.</p>
+      <a class="bouton" href="#notions">Découvrir les 17 notions</a>
+    </div>
+  </section>
+
+  <section id="notions">
     <h2>Les 17 notions du programme</h2>
-    <ul>
-      <li>L’art <span>À venir</span></li>
-      <li>Le bonheur <span>À venir</span></li>
-      <li>La conscience <span>À venir</span></li>
-      <li>Le devoir <span>À venir</span></li>
-      <li>L’État <span class="en-cours">En préparation</span></li>
-      <li>L’inconscient <span>À venir</span></li>
-      <li>La justice <span>À venir</span></li>
-      <li>Le langage <span>À venir</span></li>
-      <li>La liberté <span>À venir</span></li>
-      <li>La nature <span>À venir</span></li>
-      <li>La raison <span>À venir</span></li>
-      <li>La religion <span>À venir</span></li>
-      <li>La science <span>À venir</span></li>
-      <li>La technique <span>À venir</span></li>
-      <li>Le temps <span>À venir</span></li>
-      <li>Le travail <span>À venir</span></li>
-      <li>La vérité <span>À venir</span></li>
+    <p class="note" id="etat-recherche" role="status">Les cours arrivent un par un. Le premier sera l’État.</p>
+    <ul class="notions">
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="ocre" d="M24 6C13 6 5 14 5 24s8 18 18 18c3 0 4.5-1.8 4.5-4 0-2.7-2-3.7-2-6 0-2 1.7-3.2 3.8-3.2H35c5 0 8.5-3.5 8.5-8.8C43.5 12 35 6 24 6Z"/><circle class="brique" cx="13.5" cy="23" r="2.8"/><circle class="ciel" cx="18.5" cy="14" r="2.8"/><circle class="sauge" cx="28.5" cy="13" r="2.8"/><circle class="lilas" cx="36" cy="19.5" r="2.8"/></svg>L’art</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle class="ocre" cx="24" cy="24" r="11"/><path d="M24 4v4M24 40v4M4 24h4M40 24h4M9.9 9.9l2.8 2.8M35.3 35.3l2.8 2.8M9.9 38.1l2.8-2.8M35.3 12.7l2.8-2.8M18.8 26.5c2.5 4 7.9 4 10.4 0M20 20.5v1M28 20.5v1"/></svg>Le bonheur</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="blanc" d="M4 25c5-9 12-13 20-13s15 4 20 13c-5 9-12 13-20 13S9 34 4 25Z"/><circle class="ciel" cx="24" cy="25" r="7.5"/><circle class="plein" cx="24" cy="25" r="2.2"/><path d="M24 4v3M12.5 6.5l1.3 2.7M35.5 6.5l-1.3 2.7"/></svg>La conscience</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle class="blanc" cx="24" cy="24" r="19"/><path class="brique" d="m34 14-6.5 13.5L20.5 20.5Z"/><path class="ciel" d="m14 34 6.5-13.5 7 7Z"/><path d="M24 5v3.5M24 39.5V43M5 24h3.5M39.5 24H43"/></svg>Le devoir</li>
+      <li class="encours"><svg class="ico" aria-hidden="true"><use href="#temple"/></svg>L’État</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle class="lilas" cx="24" cy="24" r="19"/><path d="M14 15c0 10 2 15 10 15s10-5 10-15M24 12v24M19.5 36h9" stroke-width="3"/></svg>L’inconscient</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v35M15 42h18M9.5 13h29M9.5 13 4 28M9.5 13 15 28M38.5 13 33 28M38.5 13 44 28"/><path class="ocre" d="M3 28h13a6.5 6.5 0 0 1-13 0ZM32 28h13a6.5 6.5 0 0 1-13 0Z"/></svg>La justice</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="ciel" d="M22 17h20a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3h-2v6l-7-6H22a3 3 0 0 1-3-3V20a3 3 0 0 1 3-3Z"/><path class="blanc" d="M6 6h22a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H16l-7 6v-6H6a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3Z"/><path d="M10 12.5h14M10 17.5h8"/></svg>Le langage</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="ciel" d="M3 33c7 1 12-1 16.5-5C15 21 15.5 12 19 5c8 3.5 13 9.5 14.5 17 1.3-2 3-3 5-3 2.3 0 4 1.2 4.7 3.3l2.8 1.2-2.8 1.8C43 35 36 41 27 41c-5.5 0-9-1.2-12-4-4.5.8-8.5-.5-12-4Z"/><path d="M19.5 28c3 2.5 7 3.5 11 2.5M38 23.8v.4"/></svg>La liberté</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="sauge" d="M12 36C4 20 17 7 42 6c1 25-12 38-30 30Z"/><path d="M6 43c5-12 13-20 25-26M18.5 27.5 18 18.5M24.5 22.5l9 1.5M15 32l10 1"/></svg>La nature</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="ocre" d="M17 43v-6h-4a4 4 0 0 1-4-4v-5.5L5 26l4-7.5C10 10 16 5 25 5c10 0 17 7 17 16 0 6-2.5 10-6 13.5V43Z"/><path d="m25.5 13-6.5 11h13Z"/><circle class="blanc" cx="25.5" cy="13" r="2.8"/><circle class="blanc" cx="19" cy="24" r="2.8"/><circle class="blanc" cx="32" cy="24" r="2.8"/></svg>La raison</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="ocre" d="M24 3c5 5.5 6.5 8.5 6.5 11.5a6.5 6.5 0 0 1-13 0C17.5 11.5 19 8.5 24 3Z"/><path d="M24 17v7"/><path class="blanc" d="M17 24h14v15H17Z"/><path d="M27 24v5"/><path class="brique" d="M9 39h30c-1 3-3 4.5-6 4.5H15c-3 0-5-1.5-6-4.5Z"/></svg>La religion</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="blanc" d="M20 6v13L8.5 38A3 3 0 0 0 11 42.5h26a3 3 0 0 0 2.5-4.5L28 19V6"/><path class="sauge" d="M14.5 28h19l6 10a3 3 0 0 1-2.5 4.5H11A3 3 0 0 1 8.5 38Z"/><path d="M17 6h14"/><circle class="blanc" cx="21" cy="35" r="2"/><circle class="blanc" cx="28.5" cy="33" r="1.5"/></svg>La science</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="ciel" d="M20.2 10.0L20.7 4.3L27.3 4.3L27.8 10.0L31.2 11.4L35.6 7.7L40.3 12.4L36.6 16.8L38.0 20.2L43.7 20.7L43.7 27.3L38.0 27.8L36.6 31.2L40.3 35.6L35.6 40.3L31.2 36.6L27.8 38.0L27.3 43.7L20.7 43.7L20.2 38.0L16.8 36.6L12.4 40.3L7.7 35.6L11.4 31.3L10.0 27.8L4.3 27.3L4.3 20.7L10.0 20.2L11.4 16.8L7.7 12.4L12.4 7.7L16.7 11.4Z"/><circle class="blanc" cx="24" cy="24" r="6"/></svg>La technique</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="blanc" d="M13 6v6c0 6 8.5 8 8.5 12S13 30 13 36v6h22v-6c0-6-8.5-8-8.5-12S35 18 35 12V6Z"/><path class="ocre" d="M16.5 14h15c-1.5 3.5-6 5-7.5 8-1.5-3-6-4.5-7.5-8ZM15 42c0-5 5-8 9-8s9 3 9 8Z"/><path d="M9.5 6h29M9.5 42h29M24 24v5"/></svg>Le temps</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 15v-4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><rect class="brique" x="5" y="15" width="38" height="26" rx="3"/><path d="M5 25c12 5 26 5 38 0"/><rect class="ocre" x="20.5" y="25" width="7" height="6.5" rx="1"/></svg>Le travail</li>
+      <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="m31 31 11.5 11.5" stroke-width="4.5"/><circle class="sauge" cx="20.5" cy="20.5" r="15"/><path d="m13.5 21 5 5 9-10.5" stroke-width="3"/></svg>La vérité</li>
     </ul>
-  </main>
-  <footer>Site fait par un élève de terminale, pour les élèves.</footer>
-</div>
+  </section>
+
+  <div class="duo">
+    <section id="carte">
+      <h2>Carte mentale</h2>
+      <p class="note">Chaque notion aura la sienne, toujours construite de la même façon.</p>
+      <div class="carte">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="t-ciel" d="M50 50C32 50 38 14 16 14"/><path class="t-lilas" d="M50 50H16"/><path class="t-sauge" d="M50 50C32 50 38 86 16 86"/>
+          <path class="t-ocre" d="M50 50C68 50 62 14 84 14"/><path class="t-brique" d="M50 50H84"/><path class="t-encre" d="M50 50C68 50 62 86 84 86"/>
+        </svg>
+        <strong>L’État</strong>
+        <ul>
+          <li class="ciel">Définitions et distinctions</li>
+          <li class="ocre">Arguments</li>
+          <li class="lilas">Penseurs clés</li>
+          <li class="brique">Plans de dissertation</li>
+          <li class="sauge">Problématiques</li>
+          <li class="neutre">Exemples</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="outils">
+      <h2>Outils de révision</h2>
+      <p class="note">Ils s’ouvriront avec le premier cours.</p>
+      <ul class="outils">
+        <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="ciel" d="M14 6h26v30H14Z"/><path class="blanc" d="M7 12h26v30H7Z"/><path d="M13 20h14M13 27h14M13 34h8"/></svg><div><strong>Fiches de révision</strong>L’essentiel en une ou deux pages</div></li>
+        <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle class="sauge" cx="24" cy="24" r="19"/><path d="M18 18.5c.5-4 3-5.5 6-5.5 3.5 0 6 2 6 5.3 0 4.7-6 4.7-6 9.7M24 34.5v.3" stroke-width="3.2"/></svg><div><strong>Quiz</strong>Pour vérifier ce que tu as retenu</div></li>
+        <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="brique" d="M9 5h30v38H9Z"/><path d="M15 14h4M15 24h4M15 34h4M24 14h9M24 24h9M24 34h9"/></svg><div><strong>Plans de dissertation</strong>Trois parties, des auteurs, des arguments</div></li>
+        <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="lilas" d="M24 12c-5-4-11-5-19-5v31c8 0 14 1 19 5 5-4 11-5 19-5V7c-8 0-14 1-19 5Z"/><path d="M24 12v31"/></svg><div><strong>Version excellence</strong>Des nuances et des sujets plus difficiles</div></li>
+      </ul>
+    </section>
+  </div>
+
+  <footer id="apropos">
+    <h2>À propos</h2>
+    <p>Ce site est fait par un élève de terminale, pour les élèves. Les citations, les œuvres et les dates sont vérifiées avant d’être publiées.</p>
+  </footer>
+</main>
+
+<script>
+  const racine = document.documentElement, bouton = document.getElementById('theme');
+  const majBouton = () => bouton.setAttribute('aria-pressed', racine.dataset.theme === 'dark');
+  bouton.onclick = () => {
+    racine.dataset.theme = racine.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', racine.dataset.theme); } catch {}
+    majBouton();
+  };
+  majBouton();
+
+  // « etat » doit trouver « L’État » : on compare sans accents ni majuscules.
+  const simple = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/’/g, "'").toLowerCase().trim();
+  const form = document.getElementById('recherche'), champ = form.querySelector('input');
+  const statut = document.getElementById('etat-recherche'), texteInitial = statut.textContent;
+  const cartes = [...document.querySelectorAll('.notions li')];
+  champ.oninput = () => {
+    const q = simple(champ.value);
+    cartes.forEach(c => c.hidden = !simple(c.textContent).includes(q));
+    const n = cartes.filter(c => !c.hidden).length;
+    statut.textContent = !q ? texteInitial : n ? `${n} notion${n > 1 ? 's' : ''} pour « ${champ.value.trim()} »` : `Aucune notion pour « ${champ.value.trim()} ». Essaie « liberté » ou « travail ».`;
+  };
+  form.onsubmit = e => { e.preventDefault(); document.getElementById('notions').scrollIntoView(); };
+</script>
 </body>
 </html>
