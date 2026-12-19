@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La nature : la carte mentale – Bac Philo</title>
+<meta name="description" content="Carte mentale sur la nature pour le bac de philosophie : définitions, problèmes, auteurs, citations, liens et plans.">
+<script src="../theme.js"></script>
+<script src="../carte.js" defer></script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../notion.css">
+<style>
+  @page { size: A3 portrait; margin: 10mm; }
+  /* même taille de texte qu'à l'écran, sinon les traits tombent à côté */
+  @media print { html, html[data-theme=dark] { font-size: 16px; } }
+</style>
+</head>
+<body class="notion">
+<header class="entete">
+  <a class="retour" href="../index.html">Bac Philo</a>
+  <nav aria-label="La nature">
+    <a href="cours.html">Cours</a>
+    <a href="auteurs.html">Auteurs</a>
+    <a href="fiche.html">Fiche</a>
+    <a href="carte.html" aria-current="page">Carte mentale</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+
+<main>
+<div class="outils-carte">
+  <p>Clique sur une case pour l’ouvrir. Pour réviser, essaie de retrouver son contenu avant de cliquer.</p>
+  <button id="tout" class="bouton" type="button">Tout ouvrir</button>
+  <button class="bouton secondaire" type="button" onclick="print()">Imprimer</button>
+</div>
+
+<div class="mentale">
+<svg class="liens" aria-hidden="true"></svg>
+
+<div class="cote gauche">
+  <section class="branche b-def">
+    <h2>Définitions</h2>
+    <div class="feuilles">
+      <details><summary>La nature</summary><p>Ce qui existe et se développe de soi-même, sans avoir été produit par l’homme ; pour chaque être, le principe intérieur qui fait ce qu’il est.</p></details>
+      <details><summary>Trois sens</summary><p>L’ensemble des êtres et de leurs lois ; l’essence d’une chose ; en l’homme, ce qui est inné.</p></details>
+      <details><summary>Naturel et artificiel</summary><p>Ce qui a en soi le principe de son mouvement ; ce qui le reçoit d’un artisan.</p></details>
+      <details><summary>Nature et culture</summary><p>Ce qui est donné et universel ; ce qui est appris, transmis et réglé.</p></details>
+      <details><summary>Fait et norme</summary><p>Ce qui est ; ce qui doit être. On ne passe pas de l’un à l’autre sans justification.</p></details>
+      <details><summary>Droit naturel et droit positif</summary><p>Un droit fondé sur la raison de l’homme ; les lois en vigueur.</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-pb">
+    <h2>Le raisonnement</h2>
+    <div class="feuilles">
+      <details><summary>1. Définir <small>ch. 1-2</small></summary><p>Est naturel ce qui se développe de soi-même (Aristote). La science la pense sans fins (Spinoza, Darwin) ; la finalité reste une manière de juger le vivant (Kant).</p></details>
+      <details><summary>2. L’homme <small>ch. 3-4</small></summary><p>Sa nature est d’être perfectible (Rousseau) ; il devient homme par l’éducation (Kant) ; tout est en lui naturel et fabriqué (Merleau-Ponty).</p></details>
+      <details><summary>3. La norme <small>ch. 5-6</small></summary><p>Suivre la nature est vide ou immoral (Mill, Hume). Le droit naturel tient parce qu’il se fonde sur la raison (Antigone, Locke).</p></details>
+      <details><summary>4. La maîtrise <small>ch. 7-8</small></summary><p>Maîtriser la nature est légitime (Bacon, Descartes), mais notre puissance nous rend responsables d’elle (Jonas, Leopold).</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-plan">
+    <h2>Plans</h2>
+    <div class="feuilles">
+      <details><summary>Peut-on opposer la nature et la culture ?</summary><ol>
+        <li>Elles semblent s’opposer : Aristote, Lévi-Strauss</li>
+        <li>Mais en l’homme la nature ne s’isole pas : Pascal, Kant</li>
+        <li>La culture accomplit la nature humaine : Rousseau, Merleau-Ponty</li></ol></details>
+      <details><summary>Ce qui est naturel est-il normal ?</summary><ol>
+        <li>La nature semble fournir une norme : Aristote, Épictète</li>
+        <li>Mais elle ne dit pas ce qui doit être : Spinoza, Mill, Hume</li>
+        <li>La norme vient de l’homme : Antigone, Rousseau</li></ol></details>
+      <details><summary>Devons-nous maîtriser la nature ?</summary><ol>
+        <li>Une nécessité et un progrès : Mill, Descartes</li>
+        <li>Mais la maîtrise devient possession : Bacon, Jonas</li>
+        <li>Maîtriser notre maîtrise : Jonas, Leopold</li></ol></details>
+      <details><summary>Y a-t-il une nature humaine ?</summary><ol>
+        <li>Il semble que oui : Aristote, 1789</li>
+        <li>Mais elle est introuvable pure : Pascal, Sartre</li>
+        <li>Une nature ouverte : Rousseau, Sartre</li></ol></details>
+    </div>
+  </section>
+
+  <section class="branche b-fam">
+    <h2>Avec la famille</h2>
+    <div class="feuilles">
+      <details><summary>Technique</summary><p>Elle s’oppose au naturel, mais l’imite ou l’achève (Aristote). Devenue puissance, elle nous rend responsables de la nature (Jonas).</p></details>
+      <details><summary>Travail</summary><p>Il transforme une nature avare, et transforme en retour celui qui travaille. Pour Locke, il fonde la propriété.</p></details>
+      <details><summary>Art</summary><p>On a voulu qu’il imite la nature. Il nous apprend surtout à la voir : le paysage est déjà de la culture.</p></details>
+    </div>
+  </section>
+</div>
+
+<h1>La nature</h1>
+
+<div class="cote droite">
+  <section class="branche justifie">
+    <h2>Un ordre, un modèle</h2>
+    <div class="feuilles">
+      <details><summary>Aristote <small>la nature ne fait rien en vain</small></summary>
+        <p>Le naturel a en soi le principe de son mouvement ; la nature agit en vue d’une fin, et l’art l’imite ou l’achève.</p>
+        <blockquote>« la nature est un principe et une cause de mouvement et de repos »</blockquote><cite>Physique, II, 1</cite></details>
+      <details><summary>Rousseau <small>la perfectibilité</small></summary>
+        <p>L’homme peut se perfectionner, pour le meilleur et pour le pire. La nature sert à juger ce que la société a ajouté.</p>
+        <blockquote>« la faculté de se perfectionner »</blockquote><cite>Discours sur l’inégalité, I (1755)</cite></details>
+      <details><summary>Jonas <small>la responsabilité</small></summary>
+        <p>Notre puissance technique exige une éthique tournée vers l’avenir et la nature.</p>
+        <blockquote>« Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre. »</blockquote><cite>Le Principe responsabilité (1979)</cite></details>
+      <details><summary>Renforts <small>Épictète, Leopold</small></summary>
+        <p><b>Épictète :</b> vivre selon la nature, c’est vouloir ce qui dépend de nous (Manuel, I). <b>Leopold :</b> préserver « l’intégrité, la stabilité et la beauté de la communauté biotique » (1949).</p></details>
+    </div>
+  </section>
+
+  <section class="branche decrit">
+    <h2>Ils l’expliquent</h2>
+    <div class="feuilles">
+      <details><summary>Descartes <small>une machine</small></summary>
+        <p>Le vivant s’explique comme un mécanisme ; la science doit nous permettre d’agir sur la nature, d’abord pour la santé.</p>
+        <blockquote>« nous rendre comme maîtres et possesseurs de la nature »</blockquote><cite>Discours de la méthode, VI (1637)</cite></details>
+      <details><summary>Spinoza <small>pas de fins</small></summary>
+        <p>Ignorant les causes, nous projetons nos désirs sur la nature.</p>
+        <blockquote>« toutes les causes finales ne sont rien que des fictions des hommes »</blockquote><cite>Éthique, I, appendice (1677)</cite></details>
+      <details><summary>Lévi-Strauss <small>la règle</small></summary>
+        <p>L’universel relève de la nature, la règle de la culture ; la prohibition de l’inceste est le passage.</p>
+        <blockquote>« tout ce qui est astreint à une norme appartient à la culture »</blockquote><cite>Les Structures élémentaires de la parenté (1949)</cite></details>
+      <details><summary>Renforts <small>Darwin, Merleau-Ponty</small></summary>
+        <p><b>Darwin :</b> la sélection naturelle explique l’adaptation sans projet (1859). <b>Merleau-Ponty :</b> « Tout est fabriqué et tout est naturel chez l’homme » (1945).</p></details>
+    </div>
+  </section>
+
+  <section class="branche critique">
+    <h2>Pas une norme</h2>
+    <div class="feuilles">
+      <details><summary>Pascal <small>la coutume</small></summary>
+        <p>Ce que nous croyons naturel n’est peut-être qu’une habitude ancienne.</p>
+        <blockquote>« la coutume est une seconde nature, qui détruit la première »</blockquote><cite>Pensées, 93</cite></details>
+      <details><summary>Kant <small>l’éducation</small></summary>
+        <p>L’homme n’a pas d’instinct sûr ; il doit être discipliné et instruit. La finalité n’est qu’une manière de juger.</p>
+        <blockquote>« L’homme ne peut devenir homme que par l’éducation. »</blockquote><cite>Traité de pédagogie</cite></details>
+      <details><summary>Mill <small>amender la nature</small></summary>
+        <p>Suivre la nature est inutile ou immoral : elle commet chaque jour ce que nous punissons.</p>
+        <blockquote>« des actions que la nature accomplit tous les jours »</blockquote><cite>La Nature (1874)</cite></details>
+      <details><summary>Sartre <small>pas de nature humaine</small></summary>
+        <p>Sans Dieu, pas de modèle de l’homme : il existe d’abord et se fait ensuite.</p>
+        <blockquote>« L’homme n’est rien d’autre que ce qu’il se fait. »</blockquote><cite>L’existentialisme est un humanisme (1946)</cite></details>
+    </div>
+  </section>
+
+  <section class="branche b-lien">
+    <h2>Grandes oppositions</h2>
+    <div class="feuilles">
+      <details><summary>Aristote / Spinoza</summary><p>La nature a-t-elle des fins ? Oui, elle ne fait rien en vain. Non, ce sont des fictions humaines.</p></details>
+      <details><summary>Descartes / Kant</summary><p>Le vivant est-il une machine ? Oui, plus fine que les nôtres. Non, il se produit lui-même.</p></details>
+      <details><summary>Rousseau / Sartre</summary><p>Y a-t-il une nature humaine ? Oui, et c’est de changer. Non, l’homme se fait.</p></details>
+      <details><summary>Calliclès / Mill</summary><p>Faut-il suivre la nature ? Oui, elle donne raison au plus fort. Non, elle commet tous les crimes.</p></details>
+      <details><summary>Descartes / Jonas</summary><p>Maîtriser la nature ? Oui, pour la santé. Oui, mais en répondant de l’avenir.</p></details>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+</body>
+</html>
