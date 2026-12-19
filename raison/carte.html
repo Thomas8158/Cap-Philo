@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La raison : la carte mentale – Bac Philo</title>
+<meta name="description" content="Carte mentale sur la raison pour le bac de philosophie : définitions, problèmes, auteurs, citations, liens et plans.">
+<script src="../theme.js"></script>
+<script src="../carte.js" defer></script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../notion.css">
+<style>
+  @page { size: A3 portrait; margin: 10mm; }
+  /* même taille de texte qu'à l'écran, sinon les traits tombent à côté */
+  @media print { html, html[data-theme=dark] { font-size: 16px; } }
+</style>
+</head>
+<body class="notion">
+<header class="entete">
+  <a class="retour" href="../index.html">Bac Philo</a>
+  <nav aria-label="La raison">
+    <a href="cours.html">Cours</a>
+    <a href="auteurs.html">Auteurs</a>
+    <a href="fiche.html">Fiche</a>
+    <a href="carte.html" aria-current="page">Carte mentale</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+
+<main>
+<div class="outils-carte">
+  <p>Clique sur une case pour l’ouvrir. Pour réviser, essaie de retrouver son contenu avant de cliquer.</p>
+  <button id="tout" class="bouton" type="button">Tout ouvrir</button>
+  <button class="bouton secondaire" type="button" onclick="print()">Imprimer</button>
+</div>
+
+<div class="mentale">
+<svg class="liens" aria-hidden="true"></svg>
+
+<div class="cote gauche">
+  <section class="branche b-def">
+    <h2>Définitions</h2>
+    <div class="feuilles">
+      <details><summary>La raison</summary><p>Faculté de penser avec ordre : lier des idées, juger, distinguer le vrai du faux et le bien du mal, justifier ce qu’on affirme.</p></details>
+      <details><summary>Faculté et principe</summary><p>La raison que l’on a ; la raison que l’on cherche (« rien n’est sans raison »).</p></details>
+      <details><summary>Rationnel et raisonnable</summary><p>Conforme à la logique et au calcul ; mesuré, juste, attentif aux fins.</p></details>
+      <details><summary>Démontrer et persuader</summary><p>Par des raisons que tous doivent admettre ; par n’importe quel moyen.</p></details>
+      <details><summary>Rationalisme et empirisme</summary><p>La raison trouve des vérités en elle ; toutes les idées viennent des sens.</p></details>
+      <details><summary>Raison et passion</summary><p>Ce que l’on fait en pensant ; ce que l’on subit.</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-pb">
+    <h2>Le raisonnement</h2>
+    <div class="feuilles">
+      <details><summary>1. Connaître <small>ch. 1-2</small></summary><p>La raison est commune à tous (Descartes), mais a besoin de l’expérience pour connaître (Hume, Kant).</p></details>
+      <details><summary>2. Le réel <small>ch. 3-4</small></summary><p>Elle exige que tout ait une raison (Leibniz), sans pouvoir le prouver ni démontrer ses principes (Pascal).</p></details>
+      <details><summary>3. Agir <small>ch. 5-6</small></summary><p>Elle ne commande pas aux passions (Hume) mais les transforme (Spinoza), et juge les fins (Kant).</p></details>
+      <details><summary>4. Les limites <small>ch. 7-8</small></summary><p>Réduite au calcul, elle sert le pire (Adorno, Arendt). Son plus haut usage : reconnaître ses limites (Pascal, Kant).</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-plan">
+    <h2>Plans</h2>
+    <div class="feuilles">
+      <details><summary>La raison peut-elle tout expliquer ?</summary><ol>
+        <li>Elle l’exige : Leibniz, Descartes</li>
+        <li>Mais elle rencontre des limites : Kant, Pascal</li>
+        <li>Une exigence, pas une garantie : Kant, Pascal</li></ol></details>
+      <details><summary>La raison peut-elle maîtriser les passions ?</summary><ol>
+        <li>Elle paraît faite pour gouverner : Platon, Descartes</li>
+        <li>Mais elle n’a pas de force propre : Hume, Freud</li>
+        <li>Elle les transforme : Spinoza, Kant</li></ol></details>
+      <details><summary>Faut-il se méfier de la raison ?</summary><ol>
+        <li>Elle mérite confiance : Descartes, Kant</li>
+        <li>Mais elle peut devenir dangereuse : Adorno, Arendt</li>
+        <li>Se méfier d’une raison qui ne se critique plus : Kant, Pascal</li></ol></details>
+      <details><summary>Tous les hommes sont-ils également raisonnables ?</summary><ol>
+        <li>La raison est partagée : Descartes, Platon</li>
+        <li>Mais inégalement exercée : Hume, Kant</li>
+        <li>Être raisonnable est une tâche : Lévi-Strauss, Aristote</li></ol></details>
+    </div>
+  </section>
+
+  <section class="branche b-fam">
+    <h2>Avec la famille</h2>
+    <div class="feuilles">
+      <details><summary>Vérité</summary><p>La raison la cherche, mais un raisonnement valide peut partir de prémisses fausses. Elle distingue le philosophe du sophiste.</p></details>
+      <details><summary>Science</summary><p>Son œuvre la plus rigoureuse. Elle avance par hypothèses, et ne dit pas ce qu’il faut faire du pouvoir qu’elle donne.</p></details>
+      <details><summary>Religion</summary><p>La raison juge ce qu’elle affirme du monde ; elle ne peut ni prouver ni réfuter ce qui la dépasse. « C’est le cœur qui sent Dieu » (Pascal).</p></details>
+    </div>
+  </section>
+</div>
+
+<h1>La raison</h1>
+
+<div class="cote droite">
+  <section class="branche justifie">
+    <h2>Ils lui font confiance</h2>
+    <div class="feuilles">
+      <details><summary>Descartes <small>la méthode</small></summary>
+        <p>La raison est égale en tous ; ce qui manque, c’est la méthode. Le doute mène au cogito.</p>
+        <blockquote>« Le bon sens est la chose du monde la mieux partagée. »</blockquote><cite>Discours de la méthode, I (1637)</cite></details>
+      <details><summary>Leibniz <small>rien sans raison</small></summary>
+        <p>Tout fait a une raison suffisante, même si nous l’ignorons. La raison dernière est Dieu.</p>
+        <blockquote>« Pourquoi il y a plutôt quelque chose que rien ? »</blockquote><cite>Principes de la nature et de la grâce, § 7 (1714)</cite></details>
+      <details><summary>Spinoza <small>comprendre libère</small></summary>
+        <p>Une affection ne cède qu’à une plus forte, mais comprendre est une joie qui transforme la passion.</p>
+        <blockquote>« Une affection qui est une passion, cesse d’être une passion, sitôt que nous en formons une idée claire et distincte. »</blockquote><cite>Éthique, V, 3 (1677)</cite></details>
+      <details><summary>Hegel <small>la raison dans l’histoire</small></summary>
+        <p>La raison se réalise à travers les passions des hommes : c’est la ruse de la raison.</p>
+        <blockquote>« Ce qui est rationnel est effectif ; et ce qui est effectif est rationnel. »</blockquote><cite>Philosophie du droit, préface (1820)</cite></details>
+      <details><summary>Renforts <small>Platon, Aristote, Lévi-Strauss</small></summary>
+        <p><b>Platon :</b> l’esclave du Ménon démontre seul ; la raison est le cocher de l’âme. <b>Aristote :</b> le principe de non-contradiction ; la prudence. <b>Lévi-Strauss :</b> la pensée sauvage est une « science du concret » (1962).</p></details>
+    </div>
+  </section>
+
+  <section class="branche decrit">
+    <h2>Ils en tracent les limites</h2>
+    <div class="feuilles">
+      <details><summary>Hume <small>l’habitude</small></summary>
+        <p>Toute idée vient de l’expérience. La causalité est une habitude, et la raison ne fixe pas les fins.</p>
+        <blockquote>« La raison est, et ne doit être, que l’esclave des passions. »</blockquote><cite>Traité de la nature humaine, II, III, 3 (1739)</cite></details>
+      <details><summary>Kant <small>la critique</small></summary>
+        <p>La raison organise l’expérience mais ne connaît rien au-delà. Elle doit se critiquer et oser penser.</p>
+        <blockquote>« Des pensées sans contenu sont vides, des intuitions sans concepts sont aveugles. »</blockquote><cite>Critique de la raison pure (1781)</cite></details>
+      <details><summary>Pascal <small>le cœur</small></summary>
+        <p>On ne peut ni tout définir ni tout prouver. Les premiers principes sont sentis par le cœur.</p>
+        <blockquote>« Deux excès : exclure la raison, n’admettre que la raison. »</blockquote><cite>Pensées, fragment 253</cite></details>
+    </div>
+  </section>
+
+  <section class="branche critique">
+    <h2>Ils s’en méfient</h2>
+    <div class="feuilles">
+      <details><summary>Nietzsche <small>la grande raison du corps</small></summary>
+        <p>La raison exprime des instincts ; le langage nous fait croire à des choses stables et à des causes.</p>
+        <blockquote>« Il y a plus de raison dans ton corps que dans ta meilleure sagesse. »</blockquote><cite>Ainsi parlait Zarathoustra, I (1883)</cite></details>
+      <details><summary>Horkheimer et Adorno <small>la raison instrumentale</small></summary>
+        <p>La raison qui veut tout maîtriser réduit tout au calculable, y compris les hommes, et peut se retourner en barbarie.</p><cite>La Dialectique de la Raison (1947)</cite></details>
+    </div>
+  </section>
+
+  <section class="branche b-lien">
+    <h2>Grandes oppositions</h2>
+    <div class="feuilles">
+      <details><summary>Descartes / Hume</summary><p>D’où viennent nos idées ? De la raison, pour certaines. De l’expérience, toutes.</p></details>
+      <details><summary>Hume / Kant</summary><p>La causalité ? Une habitude. Une forme que l’esprit impose.</p></details>
+      <details><summary>Leibniz / Camus</summary><p>Le monde a-t-il une raison ? Oui, même si nous l’ignorons. Non, il reste muet.</p></details>
+      <details><summary>Hume / Spinoza</summary><p>La raison peut-elle agir sur les passions ? Non, elle les sert. Oui, en les comprenant.</p></details>
+      <details><summary>Hume / Kant</summary><p>La raison juge-t-elle les fins ? Non, seulement les moyens. Oui, par l’impératif catégorique.</p></details>
+      <details><summary>Kant / Adorno</summary><p>Les Lumières libèrent-elles ? Oui, par le courage de penser. Pas si la raison devient domination.</p></details>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+</body>
+</html>
