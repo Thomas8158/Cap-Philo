@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le devoir : la carte mentale – Bac Philo</title>
+<meta name="description" content="Carte mentale sur le devoir pour le bac de philosophie : définitions, problèmes, auteurs, citations, liens et plans.">
+<script src="../theme.js"></script>
+<script src="../carte.js" defer></script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../notion.css">
+<style>
+  @page { size: A3 portrait; margin: 10mm; }
+  /* même taille de texte qu'à l'écran, sinon les traits tombent à côté */
+  @media print { html, html[data-theme=dark] { font-size: 16px; } }
+</style>
+</head>
+<body class="notion">
+<header class="entete">
+  <a class="retour" href="../index.html">Bac Philo</a>
+  <nav aria-label="Le devoir">
+    <a href="cours.html">Cours</a>
+    <a href="auteurs.html">Auteurs</a>
+    <a href="fiche.html">Fiche</a>
+    <a href="carte.html" aria-current="page">Carte mentale</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+
+<main>
+<div class="outils-carte">
+  <p>Clique sur une case pour l’ouvrir. Pour réviser, essaie de retrouver son contenu avant de cliquer.</p>
+  <button id="tout" class="bouton" type="button">Tout ouvrir</button>
+  <button class="bouton secondaire" type="button" onclick="print()">Imprimer</button>
+</div>
+
+<div class="mentale">
+<svg class="liens" aria-hidden="true"></svg>
+
+<div class="cote gauche">
+  <section class="branche b-def">
+    <h2>Définitions</h2>
+    <div class="feuilles">
+      <details><summary>Le devoir</summary><p>Obligation morale qui s’impose à la volonté sans la contraindre, indépendamment de nos désirs et de notre intérêt.</p></details>
+      <details><summary>Contrainte et obligation</summary><p>Une force qui ne laisse pas le choix ; une exigence reconnue, à laquelle on pourrait se soustraire.</p></details>
+      <details><summary>Légalité et moralité</summary><p>Conformité extérieure à la loi ; valeur qui tient au motif de l’action.</p></details>
+      <details><summary>Conformément au devoir et par devoir</summary><p>Faire ce qui est bien, quel qu’en soit le motif ; le faire parce que c’est bien.</p></details>
+      <details><summary>Impératif hypothétique et catégorique</summary><p>Un commandement sous condition ; un commandement sans condition.</p></details>
+      <details><summary>Autonomie et hétéronomie</summary><p>Obéir à la loi que sa raison se donne ; la recevoir d’ailleurs.</p></details>
+      <details><summary>Conviction et responsabilité</summary><p>Agir selon ses principes ; répondre des conséquences prévisibles (Weber).</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-pb">
+    <h2>Le raisonnement</h2>
+    <div class="feuilles">
+      <details><summary>1. L’origine <small>ch. 1-2</small></summary><p>Le devoir a une histoire sociale et violente (Durkheim, Nietzsche), mais la force ne crée aucun devoir (Rousseau). Il se sent (Hume), mais doit valoir pour tous (Kant).</p></details>
+      <details><summary>2. L’exigence <small>ch. 3-4</small></summary><p>Agir par devoir, selon une maxime universelle, en respectant les personnes (Kant). Ou maximiser le bonheur de tous (Mill). Conviction et responsabilité (Weber).</p></details>
+      <details><summary>3. L’épreuve <small>ch. 5-6</small></summary><p>La vertu apprend à aimer le bien (Aristote) ; la morale rend digne du bonheur (Kant). Les conflits de devoirs demandent du jugement (Antigone, Sartre).</p></details>
+      <details><summary>4. Les limites <small>ch. 7-8</small></summary><p>Devoirs envers soi, autrui, les êtres sensibles, l’avenir (Kant, Levinas, Bentham, Jonas). Le devoir n’est pas l’obéissance (Socrate, Arendt).</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-plan">
+    <h2>Plans</h2>
+    <div class="feuilles">
+      <details><summary>Le devoir s’oppose-t-il à la liberté ?</summary><ol>
+        <li>Il semble une contrainte : Durkheim, Nietzsche</li>
+        <li>Mais seul un être libre a des devoirs : Rousseau, Kant</li>
+        <li>Le devoir est autonomie, pas soumission : Kant, Arendt</li></ol></details>
+      <details><summary>Faut-il juger une action à ses conséquences ?</summary><ol>
+        <li>Seules les conséquences comptent : Mill, Bentham</li>
+        <li>La valeur tient à l’intention : Kant</li>
+        <li>Intention et responsabilité : Weber, Jonas</li></ol></details>
+      <details><summary>Faire son devoir, est-ce obéir ?</summary><ol>
+        <li>Le devoir se présente comme obéissance : Durkheim, Socrate (Criton)</li>
+        <li>L’obéissance peut être le contraire du devoir : Antigone, Arendt</li>
+        <li>Obéir à la loi qu’on se donne : Kant</li></ol></details>
+      <details><summary>Le devoir rend-il heureux ?</summary><ol>
+        <li>Il s’oppose au bonheur : Kant</li>
+        <li>Il peut viser le bonheur : Mill, Aristote</li>
+        <li>Il rend digne d’être heureux : Kant</li></ol></details>
+    </div>
+  </section>
+
+  <section class="branche b-fam">
+    <h2>Avec la famille</h2>
+    <div class="feuilles">
+      <details><summary>Liberté</summary><p>Seul un être libre a des devoirs. Faire son devoir, c’est être autonome (Kant).</p></details>
+      <details><summary>État</summary><p>L’État peut exiger la légalité, pas la moralité. Le devoir peut se dresser contre lui (Antigone, Socrate).</p></details>
+      <details><summary>Justice</summary><p>La dignité fonde ce qui est dû à chacun. Le devoir moral déborde la justice légale.</p></details>
+      <details><summary>Bonheur</summary><p>Le devoir ne rend pas heureux, il rend digne de l’être (Kant). La vertu accorde le désir et le bien (Aristote).</p></details>
+    </div>
+  </section>
+</div>
+
+<h1>Le devoir</h1>
+
+<div class="cote droite">
+  <section class="branche justifie">
+    <h2>La raison le fonde</h2>
+    <div class="feuilles">
+      <details><summary>Kant <small>agir par devoir</small></summary>
+        <p>Seule une bonne volonté est bonne sans restriction. Le marchand honnête par intérêt n’agit pas par devoir.</p>
+        <blockquote>« Agis uniquement d’après la maxime qui fait que tu peux vouloir en même temps qu’elle devienne une loi universelle. »</blockquote><cite>Fondements, II (1785)</cite></details>
+      <details><summary>Mill <small>le plus grand bonheur</small></summary>
+        <p>Une action est bonne si elle accroît le bonheur de tous ; les plaisirs de l’esprit valent plus.</p>
+        <blockquote>« Il vaut mieux être Socrate insatisfait qu’un imbécile satisfait. »</blockquote><cite>L’Utilitarisme, ch. 2 (1861)</cite></details>
+      <details><summary>Platon <small>ne jamais commettre l’injustice</small></summary>
+        <p>Socrate refuse un ordre injuste, sans fuir sa condamnation.</p>
+        <blockquote>« J’obéirai plutôt au dieu qu’à vous. »</blockquote><cite>Apologie de Socrate, 29d</cite></details>
+      <details><summary>Renforts <small>Bentham, Jonas</small></summary>
+        <p><b>Bentham :</b> la question est de savoir si un être peut souffrir. <b>Jonas :</b> agir de façon compatible avec la permanence d’une vie authentiquement humaine sur terre (1979).</p></details>
+    </div>
+  </section>
+
+  <section class="branche decrit">
+    <h2>Le cœur et la vertu</h2>
+    <div class="feuilles">
+      <details><summary>Rousseau <small>la conscience</small></summary>
+        <p>La force ne crée aucun devoir ; la conscience sent le juste.</p>
+        <blockquote>« Céder à la force est un acte de nécessité, non de volonté. »</blockquote><cite>Du contrat social, I, 3 (1762)</cite></details>
+      <details><summary>Aristote <small>la vertu par l’habitude</small></summary>
+        <p>Le vertueux prend plaisir à bien agir.</p>
+        <blockquote>« On devient juste en pratiquant la justice. »</blockquote><cite>Éthique à Nicomaque, II, 1</cite></details>
+      <details><summary>Sophocle <small>les lois non écrites</small></summary>
+        <p>Antigone enterre son frère malgré Créon.</p>
+        <blockquote>« Les lois non écrites et immuables des Dieux. »</blockquote><cite>Antigone</cite></details>
+      <details><summary>Renforts <small>Hume, Sartre, Levinas, Weber</small></summary>
+        <p><b>Hume :</b> « la raison est, et ne doit être, que l’esclave des passions ». <b>Sartre :</b> l’élève entre Résistance et mère. <b>Levinas :</b> le visage d’autrui. <b>Weber :</b> conviction et responsabilité.</p></details>
+    </div>
+  </section>
+
+  <section class="branche critique">
+    <h2>Généalogie et limites</h2>
+    <div class="feuilles">
+      <details><summary>Nietzsche <small>une violence intériorisée</small></summary>
+        <p>La faute vient de la dette ; les instincts sans débouché se retournent contre soi.</p>
+        <blockquote>« Tous les instincts qui n’ont pas de débouché […] retournent en dedans. »</blockquote><cite>Généalogie de la morale, II, 16 (1887)</cite></details>
+      <details><summary>Renforts <small>Durkheim, Arendt</small></summary>
+        <p><b>Durkheim :</b> la morale est un fait social. <b>Arendt :</b> la banalité du mal, le pire commis sans penser (Eichmann à Jérusalem, 1963).</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-lien">
+    <h2>Grandes oppositions</h2>
+    <div class="feuilles">
+      <details><summary>Rousseau / Nietzsche</summary><p>D’où vient la conscience ? D’un instinct naturel. D’une violence intériorisée.</p></details>
+      <details><summary>Hume / Kant</summary><p>Le devoir se sent-il ? Oui, la raison sert les passions. Non, la raison se donne sa loi.</p></details>
+      <details><summary>Kant / Mill</summary><p>Qu’est-ce qui compte ? L’intention. Les conséquences.</p></details>
+      <details><summary>Antigone / Créon</summary><p>Obéir à la cité ? Non, pas contre les lois non écrites. Oui, sinon c’est l’anarchie.</p></details>
+      <details><summary>Socrate / Eichmann</summary><p>Le devoir est-il d’obéir ? Non, il faut refuser l’injustice. Oui, disait Eichmann.</p></details>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+</body>
+</html>
