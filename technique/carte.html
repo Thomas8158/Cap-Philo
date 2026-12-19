@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La technique : la carte mentale – Bac Philo</title>
+<meta name="description" content="Carte mentale sur la technique pour le bac de philosophie : définitions, problèmes, auteurs, citations, liens et plans.">
+<script src="../theme.js"></script>
+<script src="../carte.js" defer></script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../notion.css">
+<style>
+  @page { size: A3 portrait; margin: 10mm; }
+  /* même taille de texte qu'à l'écran, sinon les traits tombent à côté */
+  @media print { html, html[data-theme=dark] { font-size: 16px; } }
+</style>
+</head>
+<body class="notion">
+<header class="entete">
+  <a class="retour" href="../index.html">Bac Philo</a>
+  <nav aria-label="La technique">
+    <a href="cours.html">Cours</a>
+    <a href="auteurs.html">Auteurs</a>
+    <a href="fiche.html">Fiche</a>
+    <a href="carte.html" aria-current="page">Carte mentale</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+
+<main>
+<div class="outils-carte">
+  <p>Clique sur une case pour l’ouvrir. Pour réviser, essaie de retrouver son contenu avant de cliquer.</p>
+  <button id="tout" class="bouton" type="button">Tout ouvrir</button>
+  <button class="bouton secondaire" type="button" onclick="print()">Imprimer</button>
+</div>
+
+<div class="mentale">
+<svg class="liens" aria-hidden="true"></svg>
+
+<div class="cote gauche">
+  <section class="branche b-def">
+    <h2>Définitions</h2>
+    <div class="feuilles">
+      <details><summary>La technique</summary><p>L’ensemble des procédés, savoir-faire et instruments par lesquels l’homme produit des effets voulus, en transformant la matière.</p></details>
+      <details><summary><i lang="grc-Latn">Technè</i>, <i lang="la">ars</i></summary><p>En grec et en latin, un même mot pour le savoir-faire de l’artisan, du médecin et de l’artiste.</p></details>
+      <details><summary>Outil et machine</summary><p>L’outil prolonge la main et suit son mouvement ; la machine fonctionne seule et impose le sien.</p></details>
+      <details><summary>Technique et science</summary><p>Produire, transformer ; connaître, expliquer. Unies aujourd’hui dans la technoscience.</p></details>
+      <details><summary>Moyen et fin</summary><p>Ce qui sert ; ce qu’on vise. La technique dit comment faire, pas ce qu’il faut vouloir.</p></details>
+      <details><summary>Possible et souhaitable</summary><p>Ce qu’on peut faire ; ce qu’on doit vouloir. Le premier ne donne pas le second.</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-pb">
+    <h2>Le raisonnement</h2>
+    <div class="feuilles">
+      <details><summary>1. L’homme technicien <small>ch. 1-2</small></summary><p>Né démuni, l’homme fabrique tout (Prométhée) ; il fait des outils à faire des outils (Bergson). La science devient pratique (Descartes).</p></details>
+      <details><summary>2. Ce qu’elle fait de nous <small>ch. 3-4</small></summary><p>Elle libère de la nécessité (Aristote), mais crée des besoins (Rousseau), asservit l’ouvrier (Marx) et suit sa propre logique (Ellul).</p></details>
+      <details><summary>3. Un simple moyen ? <small>ch. 5-6</small></summary><p>Non : elle réduit le monde à un stock (Heidegger) ; nous la subissons faute de la comprendre (Simondon). Le possible n’est pas le souhaitable (Jonas).</p></details>
+      <details><summary>4. La maîtrise <small>ch. 7-8</small></summary><p>Elle transforme nos facultés (Phèdre, Leroi-Gourhan). La maîtriser, c’est la comprendre, la juger et décider ensemble de ses fins.</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-plan">
+    <h2>Plans</h2>
+    <div class="feuilles">
+      <details><summary>La technique nous libère-t-elle ?</summary><ol>
+        <li>Elle libère de la nécessité : Aristote, Descartes</li>
+        <li>Mais elle crée de nouvelles servitudes : Rousseau, Marx</li>
+        <li>Elle libère si nous restons maîtres de ses fins : Bergson, Protagoras</li></ol></details>
+      <details><summary>La technique est-elle neutre ?</summary><ol>
+        <li>Elle semble n’être qu’un moyen : conception instrumentale, Marx</li>
+        <li>Mais elle engage une manière de voir : Heidegger, Ellul</li>
+        <li>Pas neutre, mais pas un destin : Simondon, Jonas</li></ol></details>
+      <details><summary>Tout ce qui est possible est-il souhaitable ?</summary><ol>
+        <li>Le possible semble appeler sa réalisation : Descartes, Ellul</li>
+        <li>Mais la puissance n’est pas un critère moral : Rabelais, Anders</li>
+        <li>Les limites viennent de choix humains : Jonas, Protagoras</li></ol></details>
+      <details><summary>La technique est-elle le propre de l’homme ?</summary><ol>
+        <li>Les animaux ont aussi des techniques : Goodall, Bergson</li>
+        <li>La technique humaine est d’une autre nature : Prométhée, Aristote</li>
+        <li>Elle ne suffit pas à faire l’homme : Leroi-Gourhan, Protagoras</li></ol></details>
+    </div>
+  </section>
+
+  <section class="branche b-fam">
+    <h2>Avec la famille</h2>
+    <div class="feuilles">
+      <details><summary>Nature</summary><p>L’art imite ou achève la nature (Aristote) ; la technique moderne veut la maîtriser (Descartes), et nous rend responsables d’elle (Jonas).</p></details>
+      <details><summary>Travail</summary><p>La technique allège le travail et promet d’en délivrer ; mais l’ouvrier peut devenir le serviteur de la machine (Marx).</p></details>
+      <details><summary>Art</summary><p>Même mot à l’origine. L’art a besoin de technique, et peut offrir un autre regard sur le monde que l’efficacité (Heidegger).</p></details>
+    </div>
+  </section>
+</div>
+
+<h1>La technique</h1>
+
+<div class="cote droite">
+  <section class="branche justifie">
+    <h2>Elle accomplit l’homme</h2>
+    <div class="feuilles">
+      <details><summary>Aristote <small>la main, les navettes</small></summary>
+        <p>La main est l’outil des outils ; des machines autonomes rendraient l’esclavage inutile.</p>
+        <blockquote>« la main est l’instrument des instruments »</blockquote><cite>De l’âme, III, 8</cite></details>
+      <details><summary>Bergson <small>Homo faber</small></summary>
+        <p>L’intelligence fabrique des outils séparés du corps ; mais le corps agrandi attend un supplément d’âme.</p>
+        <blockquote>« des outils à faire des outils »</blockquote><cite>L’Évolution créatrice, II (1907)</cite></details>
+      <details><summary>Descartes <small>la maîtrise</small></summary>
+        <p>La science doit devenir pratique et servir d’abord la santé, « le premier bien ».</p>
+        <blockquote>« nous rendre comme maîtres et possesseurs de la nature »</blockquote><cite>Discours de la méthode, VI (1637)</cite></details>
+      <details><summary>Simondon <small>la culture technique</small></summary>
+        <p>L’aliénation vient de notre méconnaissance des machines : il faut les comprendre.</p>
+        <blockquote>« La culture s’est constituée en système de défense contre les techniques »</blockquote><cite>Du mode d’existence des objets techniques (1958)</cite></details>
+    </div>
+  </section>
+
+  <section class="branche decrit">
+    <h2>Ils l’analysent</h2>
+    <div class="feuilles">
+      <details><summary>Platon <small>Prométhée</small></summary>
+        <p>L’homme, oublié par la nature, reçoit le feu et les arts ; mais il lui faut aussi la justice, donnée à tous.</p>
+        <blockquote>« l’homme nu, sans chaussures, ni couverture, ni armes »</blockquote><cite>Protagoras, 321c</cite></details>
+      <details><summary>Leroi-Gourhan <small>l’extériorisation</small></summary>
+        <p>L’outil prolonge la main, l’écriture la mémoire, la machine la force : la technique a fait l’homme.</p><cite>Le Geste et la Parole (1964-1965)</cite></details>
+      <details><summary>Renforts <small>Goodall, Saint-Exupéry</small></summary>
+        <p><b>Goodall :</b> des chimpanzés fabriquent et transmettent des outils. <b>Saint-Exupéry :</b> l’avion, comme la charrue, est un outil qui fait rencontrer le monde (<cite>Terre des hommes</cite>, 1939).</p></details>
+    </div>
+  </section>
+
+  <section class="branche critique">
+    <h2>Ses dangers</h2>
+    <div class="feuilles">
+      <details><summary>Rousseau <small>les besoins</small></summary>
+        <p>Les commodités deviennent des besoins qui nous enchaînent.</p>
+        <blockquote>« la privation en devint beaucoup plus cruelle que la possession n’en était douce »</blockquote><cite>Discours sur l’inégalité, II (1755)</cite></details>
+      <details><summary>Marx <small>servir la machine</small></summary>
+        <p>Dans la fabrique, le mouvement est imposé à l’ouvrier ; c’est l’usage capitaliste qui asservit.</p>
+        <blockquote>« dans la fabrique il sert la machine »</blockquote><cite>Le Capital, I, ch. XV (1867)</cite></details>
+      <details><summary>Heidegger <small>l’arraisonnement</small></summary>
+        <p>La technique moderne somme la nature de livrer son énergie ; tout devient stock.</p>
+        <blockquote>« L’essence de la technique n’est rien de technique »</blockquote><cite>La Question de la technique (1953)</cite></details>
+      <details><summary>Jonas <small>la responsabilité</small></summary>
+        <p>Notre puissance exige une éthique tournée vers les générations futures.</p>
+        <blockquote>« Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre. »</blockquote><cite>Le Principe responsabilité (1979)</cite></details>
+      <details><summary>Renforts <small>Ellul, Anders, Rabelais</small></summary>
+        <p><b>Ellul :</b> la technique est devenue autonome. <b>Anders :</b> nous fabriquons plus que nous ne pouvons imaginer. <b>Rabelais :</b> « science sans conscience n’est que ruine de l’âme ».</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-lien">
+    <h2>Grandes oppositions</h2>
+    <div class="feuilles">
+      <details><summary>Platon / Aristote</summary><p>L’homme est-il démuni ? Oui, il doit tout fabriquer. Non, il a la main.</p></details>
+      <details><summary>Descartes / Rousseau</summary><p>La technique rend-elle heureux ? Elle soulage. Elle crée des besoins.</p></details>
+      <details><summary>Marx / Ellul</summary><p>Qu’est-ce qui asservit ? L’usage capitaliste. La technique elle-même.</p></details>
+      <details><summary>Heidegger / Simondon</summary><p>Faut-il s’en méfier ? Oui, elle réduit tout à un stock. Non, il faut la comprendre.</p></details>
+      <details><summary>Phèdre / Leroi-Gourhan</summary><p>Nous diminue-t-elle ? Elle affaiblit la mémoire. Elle a fait l’homme.</p></details>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+</body>
+</html>
