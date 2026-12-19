@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La conscience : la carte mentale – Bac Philo</title>
+<meta name="description" content="Carte mentale sur la conscience pour le bac de philosophie : définitions, problèmes, auteurs, citations, liens et plans.">
+<script src="../theme.js"></script>
+<script src="../carte.js" defer></script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../notion.css">
+<style>
+  @page { size: A3 portrait; margin: 10mm; }
+  /* même taille de texte qu'à l'écran, sinon les traits tombent à côté */
+  @media print { html, html[data-theme=dark] { font-size: 16px; } }
+</style>
+</head>
+<body class="notion">
+<header class="entete">
+  <a class="retour" href="../index.html">Bac Philo</a>
+  <nav aria-label="La conscience">
+    <a href="cours.html">Cours</a>
+    <a href="auteurs.html">Auteurs</a>
+    <a href="fiche.html">Fiche</a>
+    <a href="carte.html" aria-current="page">Carte mentale</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+
+<main>
+<div class="outils-carte">
+  <p>Clique sur une case pour l’ouvrir. Pour réviser, essaie de retrouver son contenu avant de cliquer.</p>
+  <button id="tout" class="bouton" type="button">Tout ouvrir</button>
+  <button class="bouton secondaire" type="button" onclick="print()">Imprimer</button>
+</div>
+
+<div class="mentale">
+<svg class="liens" aria-hidden="true"></svg>
+
+<div class="cote gauche">
+  <section class="branche b-def">
+    <h2>Définitions</h2>
+    <div class="feuilles">
+      <details><summary>La conscience</summary><p>Connaissance plus ou moins claire qu’un être a de ce qu’il vit, de ce qu’il fait et de lui-même. Du latin <i lang="la">cum scientia</i>, « savoir avec ».</p></details>
+      <details><summary>Conscience et connaissance</summary><p>Savoir qu’une chose est là ; savoir ce qu’elle est et pourquoi.</p></details>
+      <details><summary>Spontanée et réfléchie</summary><p>Tournée vers les choses ; retournée sur elle-même.</p></details>
+      <details><summary>Psychologique et morale</summary><p>Savoir ce que je vis ; juger la valeur de mes actes.</p></details>
+      <details><summary>Sujet et objet</summary><p>Celui qui pense, agit et répond de ses actes ; ce qui est pensé, observé ou utilisé.</p></details>
+      <details><summary>Perception et aperception</summary><p>Être affecté par le monde ; le remarquer consciemment (Leibniz).</p></details>
+      <details><summary>Non-conscient et inconscient</summary><p>Inaperçu, mais accessible par l’attention ; refoulé, tenu à l’écart par une force (Freud).</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-pb">
+    <h2>Le raisonnement</h2>
+    <div class="feuilles">
+      <details><summary>1. Le sujet <small>ch. 1-2</small></summary><p>La conscience me donne la certitude d’exister (Descartes) et mon identité (Locke), mais pas la connaissance de ce que je suis (Hume, Comte, Nietzsche).</p></details>
+      <details><summary>2. Le monde <small>ch. 3-4</small></summary><p>Elle est un mouvement vers les choses (Husserl), tourné vers l’action (Bergson), qui laisse dans l’ombre une infinité de perceptions (Leibniz).</p></details>
+      <details><summary>3. Les autres <small>ch. 5-6</small></summary><p>Elle est née de la communication (Nietzsche), se reconnaît dans le regard d’autrui (Hegel, Sartre) et fait la dignité de l’homme (Pascal).</p></details>
+      <details><summary>4. La morale <small>ch. 7-8</small></summary><p>La conscience morale n’est pas infaillible (Nietzsche) mais ne se délègue pas (Kant, Arendt). Elle ne prouve pas notre liberté (Spinoza), sans nous dispenser de répondre de nous (Sartre).</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-plan">
+    <h2>Plans</h2>
+    <div class="feuilles">
+      <details><summary>La conscience de soi est-elle une connaissance de soi ?</summary><ol>
+        <li>Elle semble une connaissance privilégiée : Descartes</li>
+        <li>Mais elle ne livre ni ce que je suis ni ce qui me fait agir : Hume, Leibniz, Nietzsche</li>
+        <li>Se connaître est un travail : Hegel, Sartre</li></ol></details>
+      <details><summary>Suis-je ce que j’ai conscience d’être ?</summary><ol>
+        <li>Je suis d’abord ce dont j’ai conscience : Descartes, Locke</li>
+        <li>Mais je suis plus que cela : Spinoza, Sartre (le regard)</li>
+        <li>Je suis ce que je fais de ce que je sais de moi : Sartre, Spinoza</li></ol></details>
+      <details><summary>La conscience fait-elle de l’homme un être à part ?</summary><ol>
+        <li>Elle semble le séparer de la nature : Pascal, Kant</li>
+        <li>Mais elle a des degrés et s’étend au vivant : Leibniz, Bergson</li>
+        <li>C’est la conscience réfléchie qui fait la personne : Locke, Pascal</li></ol></details>
+      <details><summary>Faut-il toujours écouter sa conscience ?</summary><ol>
+        <li>Elle est la voix du bien : Rousseau, Kant</li>
+        <li>Mais elle a une histoire : Nietzsche, Freud</li>
+        <li>L’éclairer et ne jamais la déléguer : Kant, Arendt</li></ol></details>
+    </div>
+  </section>
+
+  <section class="branche b-fam">
+    <h2>Avec la famille</h2>
+    <div class="feuilles">
+      <details><summary>Inconscient</summary><p>Il retire à la conscience sa souveraineté, mais on ne le connaît que par elle, et la cure vise à rendre conscient.</p></details>
+      <details><summary>Langage</summary><p>Conscience et langage se développent ensemble (Nietzsche) ; mais les mots rendent commun ce que je vis de singulier.</p></details>
+      <details><summary>Temps</summary><p>La conscience est mémoire et anticipation (Bergson, Locke). Elle ne se saisit jamais tout entière, et elle se sait mortelle.</p></details>
+    </div>
+  </section>
+</div>
+
+<h1>La conscience</h1>
+
+<div class="cote droite">
+  <section class="branche justifie">
+    <h2>Elle fonde le sujet</h2>
+    <div class="feuilles">
+      <details><summary>Descartes <small>la première certitude</small></summary>
+        <p>Si je doute, je pense ; pour penser, il faut être. Je suis une chose qui pense, et l’esprit se connaît mieux que le corps.</p>
+        <blockquote>« Je suis, j’existe, est nécessairement vraie, toutes les fois que je la prononce. »</blockquote><cite>Méditations métaphysiques, II (1641)</cite></details>
+      <details><summary>Locke <small>l’identité personnelle</small></summary>
+        <p>La conscience, et non la substance, fait la personne ; elle s’étend aussi loin que la mémoire. « Personne » est un terme juridique.</p>
+        <blockquote>« La conscience (...) fait que chacun est ce qu’il appelle soi. »</blockquote><cite>Essai sur l’entendement humain, II, 27, § 9 (1690)</cite></details>
+      <details><summary>Pascal <small>la dignité</small></summary>
+        <p>L’homme sait qu’il meurt ; l’univers qui l’écrase n’en sait rien. Toute notre dignité consiste en la pensée.</p>
+        <blockquote>« L’homme n’est qu’un roseau, le plus faible de la nature ; mais c’est un roseau pensant. »</blockquote><cite>Pensées, 347</cite></details>
+      <details><summary>Kant <small>la personne et le tribunal</small></summary>
+        <p>Dire « je » fait de l’homme une personne. La conscience morale est un tribunal intérieur qu’il faut cultiver.</p>
+        <blockquote>« Elle le suit comme son ombre quand il pense s’y soustraire. »</blockquote><cite>Doctrine de la vertu, § 13 (1797)</cite></details>
+      <details><summary>Renforts <small>Rousseau, Sartre</small></summary>
+        <p><b>Rousseau :</b> « Conscience ! conscience ! instinct divin, immortelle et céleste voix » (Émile, IV, 1762). <b>Sartre :</b> la conscience est liberté ; elle la fuit par la mauvaise foi, et se découvre sous le regard d’autrui (L’Être et le Néant, 1943).</p></details>
+    </div>
+  </section>
+
+  <section class="branche decrit">
+    <h2>Ils décrivent sa vie</h2>
+    <div class="feuilles">
+      <details><summary>Leibniz <small>les degrés</small></summary>
+        <p>Une infinité de petites perceptions sans aperception : le bruit de la mer est fait du bruit de chaque vague.</p>
+        <blockquote>« Cent mille riens ne sauraient faire quelque chose. »</blockquote><cite>Nouveaux Essais, préface</cite></details>
+      <details><summary>Bergson <small>mémoire et choix</small></summary>
+        <p>La conscience retient le passé et anticipe l’avenir pour choisir ; elle s’éteint dans l’habitude.</p>
+        <blockquote>« Conscience signifie d’abord mémoire. »</blockquote><cite>L’Énergie spirituelle (1919)</cite></details>
+      <details><summary>Husserl <small>l’intentionnalité</small></summary>
+        <p>Toute conscience est conscience de quelque chose : elle n’est pas une boîte, mais une visée du monde (formule de résumé).</p></details>
+    </div>
+  </section>
+
+  <section class="branche critique">
+    <h2>Ils en montrent les limites</h2>
+    <div class="feuilles">
+      <details><summary>Hume <small>pas de moi</small></summary>
+        <p>En moi, je ne trouve que des perceptions : le moi est un faisceau, son identité une fiction.</p>
+        <blockquote>« Je ne peux jamais me saisir moi-même sans une perception. »</blockquote><cite>Traité de la nature humaine, I, IV, 6 (1739)</cite></details>
+      <details><summary>Nietzsche <small>un outil social</small></summary>
+        <p>La conscience est née du besoin de communiquer ; elle ne saisit que la surface. La mauvaise conscience est l’agressivité retournée contre soi.</p>
+        <blockquote>« La conscience n’est en somme qu’un réseau de communications d’homme à homme. »</blockquote><cite>Le Gai Savoir, § 354</cite></details>
+      <details><summary>Spinoza <small>l’illusion de la liberté</small></summary>
+        <p>Nous avons conscience de nos actes, pas de leurs causes : c’est pourquoi nous nous croyons libres.</p>
+        <blockquote>« Les hommes ne se croient libres qu’à cause qu’ils ont conscience de leurs actions et ne l’ont pas des causes qui les déterminent. »</blockquote><cite>Éthique, III, 2, scolie (1677)</cite></details>
+      <details><summary>Renforts <small>Comte, Freud</small></summary>
+        <p><b>Comte :</b> « L’individu pensant ne saurait se partager en deux » (Cours de philosophie positive, 1830). <b>Freud :</b> une part de nous est refoulée ; la conscience morale vient du surmoi.</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-lien">
+    <h2>Grandes oppositions</h2>
+    <div class="feuilles">
+      <details><summary>Descartes / Hume</summary><p>Qu’est-ce que le moi ? Une chose qui pense, certaine d’elle-même. Un faisceau de perceptions.</p></details>
+      <details><summary>Descartes / Leibniz</summary><p>L’esprit est-il transparent ? Oui, penser c’est être conscient. Non, il y a des perceptions inaperçues.</p></details>
+      <details><summary>Descartes / Husserl</summary><p>Où est la conscience ? En elle-même. Toujours tournée vers les choses.</p></details>
+      <details><summary>Rousseau / Nietzsche</summary><p>D’où vient la conscience morale ? D’un instinct divin. De la société, qui retourne nos instincts contre nous.</p></details>
+      <details><summary>Spinoza / Sartre</summary><p>La conscience prouve-t-elle la liberté ? Non, nous ignorons les causes. L’homme est absolument libre, et il le fuit.</p></details>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+</body>
+</html>
