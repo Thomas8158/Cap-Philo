@@ -1,0 +1,233 @@
+/* Pages d'une notion : cours, fiche, carte mentale */
+body.notion { display: block; }
+.notion main > section { max-width: none; padding: 0; }
+.notion main { --surligne: #f3b95f66; }
+[data-theme=dark] .notion main { --surligne: #b57a2280; }
+.justifie { --pos: var(--sauge); } .decrit { --pos: var(--ciel); } .critique { --pos: var(--brique); }
+
+.entete { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: .5rem 2.5rem; padding: .6rem clamp(1.25rem, 4vw, 4rem); background: var(--barre); color: #fff; }
+.entete .retour { font: 1.25rem var(--serif); text-decoration: none; }
+.entete nav { display: flex; gap: .25rem; }
+.entete nav a { padding: .5rem .9rem; }
+.entete nav [aria-current] { background: #ffffff1f; color: #fff; font-weight: 600; }
+.entete #theme { margin: 0 0 0 auto; padding: .4rem 0; gap: .75rem; }
+
+/* Cours */
+.page-cours { display: grid; grid-template-columns: 13rem minmax(0, 47rem); gap: 4.5rem; padding: 3.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.sommaire { position: sticky; top: 6rem; align-self: start; max-height: calc(100vh - 8rem); overflow: auto; gap: 0; font-size: .95rem; }
+.sommaire a { padding: .22rem 0; color: var(--gris); }
+.sommaire a:hover { background: none; color: var(--encre); text-decoration: underline; }
+.sommaire .sous { padding-left: 1rem; }
+.cours { font-size: 1.0625rem; line-height: 1.7; }
+.cours h1, .fiche h1 { font-size: clamp(2.75rem, 6vw, 4.25rem); }
+.cours section, .cours article { scroll-margin-top: 4.5rem; }
+.cours section { margin-top: 5rem; }
+.cours h2 { font-size: 2.1rem; margin-bottom: 1.25rem; }
+.cours h3 { margin: 2.5rem 0 1rem; font: 700 1.4rem/1.25 var(--serif); }
+.cours p { margin: 0 0 1rem; }
+.chapeau { margin: 1.25rem 0 2rem !important; font: italic 1.3rem/1.55 var(--serif); }
+.imprimer { border: 0; font-family: inherit; font-size: 1rem; cursor: pointer; }
+.definition { padding: 1.25rem 1.5rem; border-radius: .6rem; background: var(--carte); border: 1px solid var(--trait); font-size: 1.15rem; }
+
+.cours dl { margin: 0; display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1.4rem 1.75rem; }
+.cours dt { font-weight: 600; line-height: 1.5; }
+.cours dd { margin: 0; }
+.cours dd ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .6rem; }
+.cours dd > :last-child { margin-bottom: 0; }
+.distinctions { grid-template-columns: 13rem minmax(0, 1fr) !important; }
+.problemes { display: grid; gap: .6rem; }
+
+.mouvement { padding-top: 3rem; border-top: 1px solid var(--trait); }
+.mouvement > h2 { font-size: 2.4rem; }
+.cours .rang { margin-bottom: .35rem; color: var(--gris); }
+.chapitre { margin-top: 3.5rem; }
+.cours .chapitre > h3 { margin: 0 0 1.25rem; font-size: 1.75rem; }
+.cours h4 { margin: 2.25rem 0 .7rem; font: 700 1.2rem/1.35 var(--serif); }
+.cours p a { text-decoration-color: var(--ocre); text-underline-offset: .2em; }
+.cours blockquote { margin: 1.5rem 0; }
+.cours dd blockquote { margin: 0 0 1rem; }
+.cours .bilan { margin-top: 2rem; padding: 1.25rem 1.5rem; border-radius: .6rem; background: color-mix(in srgb, var(--ocre) 14%, transparent); }
+.cours h3[id] { scroll-margin-top: 5.5rem; }
+.passage { font: italic 1.2rem/1.65 var(--serif); }
+.retenir { margin-top: 1.5rem; padding: 1.5rem 1.75rem; border: 1px solid var(--trait); border-top: 4px solid var(--ocre); border-radius: 0 0 .6rem .6rem; background: var(--carte); font-size: 1rem; line-height: 1.55; }
+.cours .retenir h4 { margin-top: 0; font-size: 1.35rem; }
+.retenir h5 { margin: 1.4rem 0 .4rem; font: 700 1.1rem var(--serif); }
+.cours .retenir ul { margin: 0 0 1rem; padding-left: 1.2rem; display: grid; gap: .4rem; list-style: disc; }
+.retenir summary { padding: .45rem 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--ocre); text-underline-offset: .25em; }
+.retenir details p { margin: .2rem 0 .8rem 1.1rem; }
+.auteur dd ul, .auteur dd ol { margin: 0 0 .8rem; padding-left: 1.2rem; display: grid; gap: .5rem; }
+.auteur dd ul { list-style: disc; }
+.auteur dd p { margin-bottom: .6rem; }
+.courtes .auteur { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--trait); }
+.cours .courtes .auteur h3 { font-size: 1.5rem; }
+.courtes .these { font-size: 1.15rem; margin-bottom: 1.25rem !important; }
+.defile { overflow-x: auto; }
+.comparer { width: 100%; min-width: 38rem; border-collapse: collapse; font-size: 1rem; line-height: 1.5; }
+.comparer th, .comparer td { padding: .75rem 1rem .75rem 0; text-align: left; vertical-align: top; }
+.comparer tr + tr, .comparer tbody tr { border-top: 1px solid var(--trait); }
+.comparer thead th { font: 700 1.15rem var(--serif); }
+
+.auteur { margin-top: 4.5rem; }
+.cours .auteur h3 { width: fit-content; margin: 0; padding: 0 .35rem; margin-left: -.35rem; font-size: 1.9rem; background: linear-gradient(transparent 58%, var(--pos) 58% 92%, transparent 92%); }
+.oeuvre { margin-top: .75rem !important; color: var(--gris); }
+.these { margin-bottom: 1.75rem !important; font: 1.3rem/1.5 var(--serif); }
+blockquote { margin: 0 0 1rem; font: italic 1.2rem/1.75 var(--serif); }
+blockquote.cle q, .feuilles blockquote q { background: var(--surligne); }
+blockquote q { padding: .15rem .25rem; box-decoration-break: clone; -webkit-box-decoration-break: clone; quotes: "«\00a0" "\00a0»"; }
+blockquote footer { padding: .4rem 0 0; color: var(--gris); font: .925rem/1.5 var(--sans); }
+.pos { display: inline-block; padding: .1rem .7rem; border-radius: 1rem; background: var(--pos); color: #1b2444; font-size: .95rem; }
+[data-theme=dark] .notion .auteur h3 { color: #fff; background: linear-gradient(transparent 80%, var(--pos) 80% 92%, transparent 92%); }
+
+.plan { margin-top: 2rem; padding: 1.75rem 2rem 1rem; border: 1px solid var(--trait); border-radius: .6rem; background: var(--carte); }
+.plan h3 { margin-top: 0; }
+.parties, .parties ol { margin: 0 0 1.25rem; padding-left: 1.75rem; display: grid; gap: .8rem; }
+.parties { list-style: upper-roman; }
+.parties ol { margin: .5rem 0 0; list-style: lower-alpha; gap: .4rem; }
+.parties em { display: block; color: var(--gris); font-style: normal; }
+.sources { display: grid; gap: .35rem; }
+
+/* Fiche */
+.fiche { max-width: 74rem; margin: auto; padding: 3rem clamp(1.25rem, 4vw, 4rem) 5rem; line-height: 1.5; }
+.fiche > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.fiche h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; }
+.fiche p { margin: 0 0 .75rem; }
+mark { background: var(--surligne); color: inherit; padding: .1em 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.paires { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.paires strong { display: block; }
+.fiche table { width: 100%; border-collapse: collapse; }
+.fiche thead th { padding: 0 .9rem .5rem; color: var(--gris); font-weight: 600; text-align: left; }
+.fiche tbody tr { border-top: 1px solid var(--trait); }
+.fiche tbody th, .fiche td { padding: .8rem .9rem; text-align: left; vertical-align: top; }
+.fiche tbody th { width: 21%; font: 700 1.15rem/1.35 var(--serif); box-shadow: inset .4rem 0 var(--pos); padding-left: 1.3rem; }
+.fiche tbody th cite { display: block; color: var(--gris); font: .875rem/1.4 var(--sans); }
+.fiche td:nth-child(2) { width: 34%; } .fiche td:nth-child(3) { width: 25%; font-family: var(--serif); font-style: italic; }
+.fiche td b { display: block; }
+.legende { margin-top: .75rem !important; }
+.etapes { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; color: var(--gris); }
+.fiche .etapes { margin: 0 auto 0 1rem; }
+.tete { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.tete .definition { margin: 0; }
+.temps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 0; padding: 0; list-style: none; counter-reset: t; }
+.temps li { padding-top: .7rem; border-top: 4px solid var(--ocre); counter-increment: t; }
+.temps strong { display: block; font: 700 1.15rem var(--serif); } .temps strong::before { content: counter(t) ". "; }
+.temps em { display: block; margin-top: .35rem; font-family: var(--serif); }
+.duels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 1.75rem; } .duels strong { display: block; }
+.deux { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem; }
+.pieges { display: grid; gap: .6rem; }
+
+/* Choix de la version du cours */
+.versions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .4rem 0 1rem; font-size: .95rem; color: var(--gris); }
+.versions a { padding: .25rem .8rem; border: 1px solid var(--trait); border-radius: 999px; color: var(--encre); text-decoration: none; }
+.versions a[aria-current] { background: var(--bouton); border-color: var(--bouton); color: var(--bouton-texte); font-weight: 600; }
+@media print { .versions { display: none; } }
+
+/* Carte mentale */
+.outils-carte { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem 1rem; padding: 1.5rem 1.25rem .5rem; }
+.outils-carte p { margin: 0 1rem 0 0; color: var(--gris); }
+.outils-carte .bouton { border: 0; padding: .6rem 1.1rem; font-family: inherit; font-size: 1rem; cursor: pointer; }
+.outils-carte .secondaire { background: none; color: inherit; box-shadow: inset 0 0 0 1px var(--gris); }
+.mentale { position: relative; width: 78rem; margin: 0 auto; padding: 1.5rem 0 4rem; display: grid; grid-template-columns: 1fr 9rem 1fr; gap: 3rem; align-items: center; }
+.liens { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--pos); pointer-events: none; }
+.b-def { --pos: var(--ocre); } .b-pb { --pos: var(--lilas); } .b-plan { --pos: #9aa3bd; } .b-lien { --pos: #9aa3bd; } .b-fam { --pos: #7fc4b8; }
+.liens g { stroke: var(--pos); }
+.mentale h1 { position: relative; padding: 1.5rem .5rem; border-radius: .8rem; background: var(--bouton); color: var(--bouton-texte); font-size: 2rem; text-align: center; }
+.cote { position: relative; display: grid; gap: 2.25rem; }
+.branche { display: grid; grid-template-columns: 9rem 1fr; gap: 2.5rem; align-items: center; }
+.gauche .branche { grid-template-columns: 1fr 9rem; }
+.gauche .branche h2 { order: 2; }
+.branche h2 { padding: .7rem .6rem; border-radius: .6rem; background: var(--pos); color: #1b2444; font-size: 1.125rem; letter-spacing: 0; line-height: 1.25; text-align: center; }
+.feuilles { display: grid; gap: .5rem; }
+.feuilles details { border: 1px solid var(--trait); border-radius: .5rem; background: var(--carte); font-size: .95rem; line-height: 1.45; }
+.feuilles summary { padding: .45rem .8rem; cursor: pointer; list-style: none; font: 1.0625rem/1.35 var(--serif); }
+.feuilles summary::-webkit-details-marker { display: none; }
+.feuilles summary::after { content: "+"; float: right; color: var(--gris); font-family: var(--sans); }
+.feuilles [open] > summary::after { content: "–"; }
+.feuilles small { margin-left: .35rem; color: var(--gris); font: .875rem var(--sans); }
+.feuilles details > :not(summary) { margin: 0 .8rem .6rem; }
+.feuilles ol { padding-left: 1.2rem; list-style: upper-roman; }
+.feuilles blockquote { font-size: 1rem; line-height: 1.45; }
+.feuilles cite { display: block; color: var(--gris); font-size: .875rem; }
+
+.mentale.large { width: 88rem; }
+/* .large : ajoutée par carte.js pendant l'impression, pour garder la vraie carte même depuis un téléphone */
+@media screen and (max-width: 1280px) {
+  .mentale:not(.large) { width: auto; max-width: 44rem; padding-inline: 1.25rem; display: block; }
+  .mentale:not(.large) .liens { display: none; }
+  .mentale:not(.large) h1 { margin-bottom: 1.5rem; }
+  .mentale:not(.large) .cote { display: block; }
+  .mentale:not(.large) .branche { display: block; margin-bottom: 2rem; }
+  .mentale:not(.large) .branche h2 { margin-bottom: .75rem; text-align: left; padding-inline: 1rem; }
+  .mentale:not(.large) .feuilles { margin-left: .9rem; padding-left: 1rem; border-left: 3px solid var(--pos); }
+}
+@media screen and (max-width: 960px) {
+  .page-cours { display: block; padding-top: 2rem; }
+  .sommaire { position: static; max-height: none; flex-wrap: wrap; gap: 0 1.1rem; margin-bottom: 2.5rem; }
+  .sommaire .sous { display: none; }
+  .paires, .temps, .duels { grid-template-columns: 1fr 1fr; }
+  .fiche .etapes { margin-left: 0; width: 100%; order: 3; }
+}
+@media screen and (max-width: 700px) {
+  .entete { flex-wrap: wrap; position: static; }
+  .entete .retour { flex: 1; }
+  .entete nav { order: 3; width: 100%; gap: 0; }
+  .entete nav a { padding-inline: .7rem; }
+  .entete nav a:first-child { margin-left: -.7rem; }
+  .cours dl, .distinctions { grid-template-columns: 1fr !important; gap: .3rem; }
+  .cours dd { margin-bottom: 1.25rem; }
+  .plan { padding: 1.25rem 1.25rem .5rem; }
+  .deux, .paires, .tete, .temps, .duels { grid-template-columns: 1fr; gap: .75rem; }
+  .retenir { padding: 1.25rem; }
+  .fiche thead { display: none; }
+  .fiche tbody tr, .fiche tbody th, .fiche td { display: block; width: auto !important; }
+  .fiche tbody tr { padding: .9rem 0; }
+  .fiche tbody th, .fiche td { padding: .2rem 0 .2rem 1.1rem; }
+  .fiche tbody th { padding-left: 1.1rem; }
+  .fiche td:last-child::before { content: "À discuter : "; font-weight: 600; }
+}
+
+@page { size: A4; margin: 14mm; }
+@media print {
+  html, html[data-theme=dark] { color-scheme: light; --fond: #fff; --carte: #fff; --encre: #111a33; --gris: #444c63; --trait: #cfd3dd; --bouton: #1b2444; --bouton-texte: #fff; font-size: 10.5pt; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .mentale.large { zoom: .58; }
+  .entete, .sommaire, .imprimer, .outils-carte { display: none !important; }
+  .page-cours, .fiche { display: block; max-width: none; padding: 0; }
+  .cours { font-size: 1rem; line-height: 1.5; }
+  .cours section { margin-top: 2rem; }
+  .auteur, .courtes .auteur { margin-top: 1.6rem; padding-top: 1.1rem; border-top: 1px solid var(--trait); }
+  .courtes .auteur { break-inside: avoid; }
+  .auteur dl { gap: .55rem 1.3rem; } .auteur dd ul, .auteur dd ol { gap: .2rem; margin-bottom: .4rem; } .auteur .these { margin-bottom: .9rem !important; font-size: 1.2rem; } #auteurs .auteur { font-size: .93rem; line-height: 1.42; }
+  .cours dd blockquote { margin-bottom: .5rem; font-size: 1.08rem; line-height: 1.5; }
+  .mouvement { padding-top: 1.5rem; }
+  .chapitre { margin-top: 1.75rem; } .cours .chapitre > h3 { font-size: 1.45rem; }
+  .cours h4 { margin: 1.1rem 0 .35rem; } .cours p { margin-bottom: .6rem; orphans: 3; widows: 3; }
+  .cours blockquote { margin: .7rem 0; }
+  .passage { font-size: 1.1rem; line-height: 1.5; }
+  .etapes { display: none; }
+  .retenir { margin-top: .8rem; padding: .8rem 1.1rem .4rem; font-size: .94rem; line-height: 1.42; break-inside: avoid; }
+  .cours .retenir ul { gap: .15rem; margin-bottom: .6rem; } .retenir h5 { margin-top: .6rem; } .retenir summary { padding: .1rem 0; text-decoration: none; }
+  .cours .bilan { margin-top: 1rem; padding: .7rem 1rem; break-inside: avoid; }
+  .comparer { min-width: 0; } .comparer tr { break-inside: avoid; }
+  [data-theme=dark] .notion .auteur h3 { color: inherit; }
+  .plan { margin-top: .8rem; padding: .7rem 1.1rem 0; font-size: .93rem; line-height: 1.42; }
+  .cours .plan h3 { margin-bottom: .5rem; } .cours .plan .oeuvre { margin-top: 0 !important; }
+  .cours .plan p, .cours .plan .parties { margin-bottom: .6rem; }
+  h1, h2, h3, h4, .rang, .oeuvre, .these { break-after: avoid; }
+  blockquote, .plan, dd li, .distinctions dt, .distinctions dd { break-inside: avoid; }
+  .cours h1 { font-size: 2.5rem; } .fiche h1 { font-size: 1.9rem; }
+  .notion main { --surligne: #ffe29e !important; }
+  .fiche { font-size: 8.4pt; line-height: 1.34; }
+  .fiche > header { margin-bottom: .3rem; }
+  .fiche h2 { margin: .7rem 0 .3rem; font-size: 1.1rem; }
+  .fiche p { margin-bottom: .4rem; }
+  .definition { padding: .4rem .7rem; font-size: 1.05em; }
+  .paires { gap: .5rem 1.1rem; } .tete { gap: .8rem; } .temps, .duels { gap: .5rem 1.1rem; } .temps li { padding-top: .25rem; border-top-width: 3px; }
+  .verso { break-before: page; }
+  .verso ~ *, .verso { font-size: 1.07em; line-height: 1.42; } .verso ~ * h2 { margin-top: 1rem; }
+  .fiche tbody th, .fiche td { padding: .28rem .5rem; }
+  .fiche tbody th { font-size: 1.15em; padding-left: .9rem; }
+  .fiche tbody th cite { font-size: .85em; }
+  .fiche tbody tr, .deux section { break-inside: avoid; }
+  .parties, .parties ol, .pieges { gap: .12rem; }
+  .parties ol { margin-top: .12rem; } .fiche .parties { margin-bottom: 0; }
+}
