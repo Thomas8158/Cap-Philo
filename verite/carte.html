@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La vérité : la carte mentale – Bac Philo</title>
+<meta name="description" content="Carte mentale sur la vérité pour le bac de philosophie : définitions, problèmes, auteurs, citations, liens et plans.">
+<script src="../theme.js"></script>
+<script src="../carte.js" defer></script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../notion.css">
+<style>
+  @page { size: A3 portrait; margin: 10mm; }
+  /* même taille de texte qu'à l'écran, sinon les traits tombent à côté */
+  @media print { html, html[data-theme=dark] { font-size: 16px; } }
+</style>
+</head>
+<body class="notion">
+<header class="entete">
+  <a class="retour" href="../index.html">Bac Philo</a>
+  <nav aria-label="La vérité">
+    <a href="cours.html">Cours</a>
+    <a href="auteurs.html">Auteurs</a>
+    <a href="fiche.html">Fiche</a>
+    <a href="carte.html" aria-current="page">Carte mentale</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+
+<main>
+<div class="outils-carte">
+  <p>Clique sur une case pour l’ouvrir. Pour réviser, essaie de retrouver son contenu avant de cliquer.</p>
+  <button id="tout" class="bouton" type="button">Tout ouvrir</button>
+  <button class="bouton secondaire" type="button" onclick="print()">Imprimer</button>
+</div>
+
+<div class="mentale">
+<svg class="liens" aria-hidden="true"></svg>
+
+<div class="cote gauche">
+  <section class="branche b-def">
+    <h2>Définitions</h2>
+    <div class="feuilles">
+      <details><summary>La vérité</summary><p>Qualité d’un jugement qui s’accorde avec ce qui est : dire de ce qui est qu’il est, et de ce qui n’est pas qu’il n’est pas.</p></details>
+      <details><summary>Vérité et réalité</summary><p>Ce qui est dit de ce qui est ; ce qui est. Une pierre n’est ni vraie ni fausse.</p></details>
+      <details><summary>Vérité et certitude</summary><p>Accord avec le réel ; absence de doute. On peut être certain et se tromper.</p></details>
+      <details><summary>Erreur, mensonge, illusion</summary><p>Dire faux de bonne foi ; dire ce qu’on sait faux pour tromper ; une erreur que le désir ou la nature entretiennent.</p></details>
+      <details><summary>Vérité et véracité</summary><p>Accord avec le réel ; accord entre ce qu’on dit et ce qu’on pense.</p></details>
+      <details><summary>Vérités de raison et de fait</summary><p>Nécessaires, leur contraire est impossible ; contingentes, il faut les constater.</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-pb">
+    <h2>Le raisonnement</h2>
+    <div class="feuilles">
+      <details><summary>1. Définir <small>ch. 1-2</small></summary><p>Un accord avec le réel (Aristote), sans critère universel (Kant). Vérités de raison et de fait (Leibniz).</p></details>
+      <details><summary>2. Atteindre <small>ch. 3-4</small></summary><p>Le relativisme se contredit (Platon). Le doute méthodique mène à une certitude (Descartes).</p></details>
+      <details><summary>3. Les obstacles <small>ch. 5-6</small></summary><p>Précipitation et pentes de l’esprit (Descartes, Bacon) ; illusion née du désir et de l’amour-propre (Pascal, Freud).</p></details>
+      <details><summary>4. La valeur <small>ch. 7-8</small></summary><p>Mentir ruine la confiance (Kant). La vérité est interrogée (Nietzsche), mais elle libère et fonde un monde commun (Spinoza, Arendt).</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-plan">
+    <h2>Plans</h2>
+    <div class="feuilles">
+      <details><summary>La vérité est-elle relative ?</summary><ol>
+        <li>Elle semble dépendre de chacun : Protagoras, Pascal</li>
+        <li>Mais le relativisme se détruit : Platon, Aristote</li>
+        <li>La connaissance est relative, pas la vérité : Leibniz, Nietzsche</li></ol></details>
+      <details><summary>Peut-on renoncer à la vérité ?</summary><ol>
+        <li>Il semble raisonnable d’y renoncer : sceptiques, Nietzsche</li>
+        <li>Mais on ne peut pas : Descartes, Platon</li>
+        <li>Renoncer à la posséder, pas à la chercher : Spinoza, Arendt</li></ol></details>
+      <details><summary>Faut-il toujours dire la vérité ?</summary><ol>
+        <li>Il est parfois juste de mentir : Constant, Pascal</li>
+        <li>Mais le mensonge ruine la confiance : Kant, Arendt</li>
+        <li>Ne jamais tromper, sans tout dire : Kant</li></ol></details>
+      <details><summary>D’où vient l’erreur ?</summary><ol>
+        <li>De nos facultés : Descartes I, Platon</li>
+        <li>De notre manière de juger : Descartes IV, Bacon</li>
+        <li>De notre désir : Pascal, Freud</li></ol></details>
+    </div>
+  </section>
+
+  <section class="branche b-fam">
+    <h2>Avec la famille</h2>
+    <div class="feuilles">
+      <details><summary>Raison</summary><p>Elle cherche la vérité, mais un raisonnement valide peut être faux, et certaines vérités ne se démontrent pas.</p></details>
+      <details><summary>Science</summary><p>La recherche la plus méthodique du vrai ; ses théories restent révisables. Elle ne possède pas la vérité, elle la cherche.</p></details>
+      <details><summary>Religion</summary><p>Une vérité reçue dans la foi, d’un autre ordre que la vérité scientifique. Les confondre : dogmatisme ou mépris.</p></details>
+    </div>
+  </section>
+</div>
+
+<h1>La vérité</h1>
+
+<div class="cote droite">
+  <section class="branche justifie">
+    <h2>Elle est accessible</h2>
+    <div class="feuilles">
+      <details><summary>Aristote <small>la correspondance</small></summary>
+        <p>Le vrai est dans le jugement, quand il s’accorde avec ce qui est.</p>
+        <blockquote>« Dire que l’être est, que le non-être n’est pas, c’est le vrai. »</blockquote><cite>Métaphysique, Γ, 7</cite></details>
+      <details><summary>Platon <small>la caverne</small></summary>
+        <p>Le relativisme se contredit. Nous prenons les ombres pour le réel et résistons à la lumière.</p>
+        <blockquote>« L’homme est la mesure de toutes choses » (Protagoras, qu’il réfute).</blockquote><cite>Théétète, 152a ; République, VII</cite></details>
+      <details><summary>Descartes <small>le doute méthodique</small></summary>
+        <p>Douter pour ne plus douter. L’erreur vient de la volonté qui juge avant de comprendre.</p>
+        <blockquote>« Je suis, j’existe, est nécessairement vraie, toutes les fois que je la prononce. »</blockquote><cite>Méditations, II (1641)</cite></details>
+      <details><summary>Spinoza <small>la vérité, signe d’elle-même</small></summary>
+        <p>Pas de critère extérieur ; l’erreur est une idée incomplète.</p>
+        <blockquote>« La vérité est norme d’elle-même et du faux. »</blockquote><cite>Éthique, II, 43, scolie (1677)</cite></details>
+    </div>
+  </section>
+
+  <section class="branche decrit">
+    <h2>Ses conditions et ses limites</h2>
+    <div class="feuilles">
+      <details><summary>Leibniz et Hume <small>raison et fait</small></summary>
+        <p>Vérités nécessaires et contingentes ; pour Hume, les faits reposent sur l’habitude.</p>
+        <blockquote>« Il y a aussi deux sortes de vérités, celles de raisonnement et celles de fait. »</blockquote><cite>Leibniz, Monadologie, § 33</cite></details>
+      <details><summary>Kant <small>critère et véracité</small></summary>
+        <p>Aucun critère universel du vrai. Mais un devoir absolu de ne pas mentir.</p>
+        <blockquote>« La véracité […] est le devoir formel de l’homme envers chacun. »</blockquote><cite>Sur un prétendu droit de mentir (1797)</cite></details>
+      <details><summary>Pascal <small>l’amour-propre</small></summary>
+        <p>Nous haïssons la vérité qui nous montre nos défauts.</p>
+        <blockquote>« Il ne veut pas qu’on lui dise la vérité. »</blockquote><cite>Pensées, 100</cite></details>
+      <details><summary>Renforts <small>Bacon, Freud, Arendt, Constant</small></summary>
+        <p><b>Bacon :</b> les idoles de l’esprit. <b>Freud :</b> l’illusion dérive d’un désir. <b>Arendt :</b> les vérités de fait sont fragiles. <b>Constant :</b> « nul homme n’a droit à la vérité qui nuit à autrui ».</p></details>
+    </div>
+  </section>
+
+  <section class="branche critique">
+    <h2>Ils interrogent sa valeur</h2>
+    <div class="feuilles">
+      <details><summary>Nietzsche <small>illusions oubliées</small></summary>
+        <p>Nos vérités sont des métaphores usées ; la volonté de vérité à tout prix est un reste de foi.</p>
+        <blockquote>« Les vérités sont des illusions dont on a oublié qu’elles le sont. »</blockquote><cite>Vérité et mensonge au sens extra-moral (1873)</cite></details>
+      <details><summary>Protagoras, sceptiques, James <small>relatif, douteux, utile</small></summary>
+        <p><b>Protagoras :</b> chacun est la mesure. <b>Sceptiques :</b> suspendre son jugement. <b>James :</b> « le vrai […] n’est que ce qui est avantageux dans l’ordre de notre pensée ».</p></details>
+    </div>
+  </section>
+
+  <section class="branche b-lien">
+    <h2>Grandes oppositions</h2>
+    <div class="feuilles">
+      <details><summary>Protagoras / Platon</summary><p>La vérité est-elle relative ? Oui, chacun est la mesure. Non, le relativisme se contredit.</p></details>
+      <details><summary>Sceptiques / Descartes</summary><p>Que donne le doute ? La suspension du jugement. Une première certitude.</p></details>
+      <details><summary>Descartes / Spinoza</summary><p>D’où vient l’erreur ? De la volonté. D’une idée incomplète.</p></details>
+      <details><summary>Kant / Spinoza</summary><p>Un critère du vrai ? Aucun d’universel. La vérité est son propre signe.</p></details>
+      <details><summary>Constant / Kant</summary><p>Peut-on mentir ? À qui n’a pas droit à la vérité, oui. Jamais.</p></details>
+      <details><summary>Nietzsche / Arendt</summary><p>Que vaut la vérité ? Un reste de foi. La condition d’un monde commun.</p></details>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+</body>
+</html>
