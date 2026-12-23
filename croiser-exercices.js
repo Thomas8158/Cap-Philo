@@ -110,8 +110,8 @@ function problematiser(c) {
   }];
 }
 function appeler(c) {
-  const siens = c.auteurs.map(a => a[0]), notions = [c.a, c.b];
-  const ailleurs = [...new Set(TOUS.filter(x => !notions.includes(x.a) && !notions.includes(x.b)).flatMap(x => x.auteurs.map(a => a[0])))].filter(n => !siens.includes(n) && TOUS.every(x => !(notions.includes(x.a) || notions.includes(x.b)) || x.auteurs.every(a => a[0] !== n)));
+  const siens = c.auteurs.map(a => a[0]), notions = [c.a, c.b]; // un auteur utile à ces notions n'est jamais compté faux
+  const ailleurs = [...new Set(TOUS.filter(x => !notions.includes(x.a) && !notions.includes(x.b)).flatMap(x => x.auteurs.map(a => a[0])))].filter(n => !siens.includes(n) && !c.autres.includes(n) && TOUS.every(x => !(notions.includes(x.a) || notions.includes(x.b)) || x.auteurs.every(a => a[0] !== n)));
   const noms = melanger([...siens, ...melanger(ailleurs).slice(0, 4)]), lieu = el('div');
   return [[el('p', { class: 'question' }, c.sujet), el('p', { class: 'aide' }, `Coche les ${siens.length} auteurs que nos cours permettent d’appeler ici.`), lieu], suite => {
     lieu.append(cocher(noms.map(n => [n, n]), (pris, marquer) => {
@@ -123,15 +123,15 @@ function appeler(c) {
   }];
 }
 function batir(c) {
-  const lieu = el('div'); let ordre;
+  const [sujet, probleme, plan, raison] = melanger(c.plans)[0], lieu = el('div'); let ordre;
   do ordre = melanger([0, 1, 2]); while (ordre.every((x, i) => x === i));
-  return [[el('p', { class: 'question' }, c.sujet), el('p', {}, el('strong', {}, 'Problème : '), minuscule(c.probleme)), lieu], suite => {
+  return [[el('p', { class: 'question' }, sujet), el('p', {}, el('strong', {}, 'Problème : '), minuscule(probleme)), lieu], suite => {
     let essais = 0;
     const aide = el('p', { class: 'aide', role: 'status' }, 'Mets les trois parties dans un ordre qui fait avancer la réflexion.');
     const ol = el('ol', { class: 'puzzle' });
     const dessiner = garde => {
-      ol.replaceChildren(...ordre.map((k, i) => el('li', {}, el('span', { class: 'piece' }, c.plan[k][0]), el('span', { class: 'fleches' },
-        [[-1, '↑', 'Monter'], [1, '↓', 'Descendre']].map(([pas, signe, mot]) => bouton(signe, () => { const j = i + pas; if (!ordre[j] && ordre[j] !== 0) return; [ordre[i], ordre[j]] = [ordre[j], ordre[i]]; dessiner([j, pas]); }, 'fleche', { 'aria-label': `${mot} : ${c.plan[k][0]}` }))))));
+      ol.replaceChildren(...ordre.map((k, i) => el('li', {}, el('span', { class: 'piece' }, plan[k][0]), el('span', { class: 'fleches' },
+        [[-1, '↑', 'Monter'], [1, '↓', 'Descendre']].map(([pas, signe, mot]) => bouton(signe, () => { const j = i + pas; if (!ordre[j] && ordre[j] !== 0) return; [ordre[i], ordre[j]] = [ordre[j], ordre[i]]; dessiner([j, pas]); }, 'fleche', { 'aria-label': `${mot} : ${plan[k][0]}` }))))));
       if (garde) ol.children[garde[0]].querySelectorAll('button')[garde[1] < 0 ? 0 : 1].focus();
     };
     dessiner();
@@ -143,21 +143,21 @@ function batir(c) {
         ordre = [0, 1, 2]; dessiner();
       }
       ol.querySelectorAll('.fleches').forEach(x => x.remove()); verifier.parentElement.remove(); aide.remove();
-      lieu.append(el('div', { class: 'retour juste' }, el('strong', {}, essais < 3 ? 'Le plan tient. ' : 'Voici l’ordre attendu. '), c.ordre));
+      lieu.append(el('div', { class: 'retour juste' }, el('strong', {}, essais < 3 ? 'Le plan tient. ' : 'Voici l’ordre attendu. '), raison));
       appuyer();
     });
     lieu.append(aide, ol, el('p', { class: 'suite' }, verifier));
     function appuyer() { // deuxième étape : un appui par partie
-      const restants = melanger(c.plan.map((p, i) => ({ i, texte: [el('strong', {}, p[1]), p[2]] }))); let k = 0, fautes = 0;
+      const restants = melanger(plan.map((p, i) => ({ i, texte: [el('strong', {}, p[1]), p[2]] }))); let k = 0, fautes = 0;
       const consigne = el('p', { class: 'aide', role: 'status' }), choix = el('div', { class: 'reponses' });
-      const demander = () => { consigne.textContent = `Quel appui pour la partie ${['I', 'II', 'III'][k]} : « ${c.plan[k][0]} » ?`; };
+      const demander = () => { consigne.textContent = `Quel appui pour la partie ${['I', 'II', 'III'][k]} : « ${plan[k][0]} » ?`; };
       choix.append(...restants.map(r => bouton(r.texte, e => {
-        if (r.i !== k) { fautes++; const b = e.currentTarget; b.classList.add('secoue'); setTimeout(() => b.classList.remove('secoue'), 400); consigne.textContent = `Cet argument sert une autre partie. Pour « ${c.plan[k][0]} », que faut-il montrer ?`; return; }
-        e.currentTarget.remove(); ol.children[k].querySelector('.piece').append(el('small', {}, el('strong', {}, c.plan[k][1]), ` ${c.plan[k][2]}`)); k++;
+        if (r.i !== k) { fautes++; const b = e.currentTarget; b.classList.add('secoue'); setTimeout(() => b.classList.remove('secoue'), 400); consigne.textContent = `Cet argument sert une autre partie. Pour « ${plan[k][0]} », que faut-il montrer ?`; return; }
+        e.currentTarget.remove(); ol.children[k].querySelector('.piece').append(el('small', {}, el('strong', {}, plan[k][1]), ` ${plan[k][2]}`)); k++;
         if (k < 3) { demander(); choix.querySelector('button')?.focus(); return; }
         consigne.remove(); choix.remove();
         const ok = essais === 1 && fautes <= 1; noter(c, 'plan', ok);
-        suite(ok, [c.sujet, c.plan.map((p, i) => `${['I', 'II', 'III'][i]}. ${p[0]}.`).join(' '), [adresse(c), 'Relire ce croisement']], el('p', {}, ok ? 'Trois parties, trois appuis : il reste à rédiger.' : 'Le plan est complet maintenant. Relis-le de haut en bas : chaque partie doit répondre à la précédente.'));
+        suite(ok, [sujet, plan.map((p, i) => `${['I', 'II', 'III'][i]}. ${p[0]}.`).join(' '), [adresse(c), 'Relire ce croisement']], el('p', {}, ok ? 'Trois parties, trois appuis : il reste à rédiger.' : 'Le plan est complet maintenant. Relis-le de haut en bas : chaque partie doit répondre à la précédente.'));
       }, 'jeton')));
       demander(); lieu.append(consigne, choix); voirAvant(choix);
     }

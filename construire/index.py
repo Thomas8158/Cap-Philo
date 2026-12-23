@@ -189,7 +189,7 @@ def fabriquer():
             'oeuvres': [[titre, PHILOSOPHES[a][0], liens] for (a, _), (titre, liens) in oeuvres.items()],
             'concepts': list(concepts.values()), 'citations': list(citations.values()),
             'chapitres': chapitres, 'plans': plans, 'videos': videos,
-            'croisements': [[f['id'], croiser.titre(f), f['question'], f['sujet'], f['probleme']] for f in croiser.ordonner(fiches)],
+            'croisements': [[f['id'], croiser.titre(f), f['question'], [[x['sujet'], x['probleme'], x['annee']] for x in f['sujets']], f['bac']] for f in croiser.ordonner(fiches)],
         }, 'textes': textes, 'mots': mots, 'manquants': sans_definition,
     }
 

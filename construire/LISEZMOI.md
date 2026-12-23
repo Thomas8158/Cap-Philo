@@ -10,4 +10,4 @@ Les cours, les auteurs, les fiches et les cartes s'écrivent à la main dans `<n
 6. `python3 construire/verifier.py` : liens, repères, fraîcheur des données, et texte de cours perdu par rapport à `origin/main`.
 7. `node construire/essais.js` : ouvre toutes les pages en trois largeurs et rejoue les gestes d'un élève (demande Playwright).
 
-Fichiers écrits à la main : `questions/` (exercices), `glossaire.txt` (définitions absentes des fiches), `philosophes.txt` (noms et autres écritures), `themes.txt` (mots qui mènent à une notion), `croisements.txt` et `sujets.txt` (liens entre notions).
+Fichiers écrits à la main : `questions/` (exercices), `glossaire.txt` (définitions absentes des fiches), `philosophes.txt` (noms et autres écritures), `themes.txt` (mots qui mènent à une notion), `croisements.txt` (liens entre notions, une problématique et un plan), `plans.txt` (plans détaillés et autres sujets), `sujets-bac.txt` (sujets tombés au bac, avec leur source) et `sujets.txt` (exercice de repérage).

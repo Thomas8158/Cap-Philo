@@ -50,7 +50,7 @@ const GROUPES = {
     for (const [q, type, attendu] of [
       ['Kant', 'auteur', 'Emmanuel Kant'], ['rouseau', 'auteur', 'Jean-Jacques Rousseau'], ['nietsche', 'auteur', 'Friedrich Nietzsche'], ['l’etat', 'notion', 'L’État'],
       ['robots', 'notion', 'La technique'], ['mort', 'notion', 'Le temps'], ['contrat social', 'oeuvre', 'Du contrat social'], ['libre arbitre', 'concept', 'Libre arbitre'],
-      ['animal politique', 'citation', 'animal politique'], ['peut-on désobéir', 'chapitre', 'désobéir'], ['mensonge', 'plan', 'vérité'], ['peut-on être libre en travaillant', 'plan', 'Peut-on être libre en travaillant'], ['art et nature', 'croisement', 'La nature et l’art'], ['flashcards travail', 'outil', 'Flashcards'], ['anneau de Gygès', 'passage', 'La justice']]) {
+      ['animal politique', 'citation', 'animal politique'], ['peut-on désobéir', 'chapitre', 'désobéir'], ['mensonge', 'plan', 'vérité'], ['peut-on être libre en travaillant', 'plan', 'Peut-on être libre en travaillant'], ['art et nature', 'croisement', 'La nature et l’art'], ['l’état doit-il nous rendre heureux', 'plan', 'L’État doit-il nous rendre heureux'], ['peut-on opposer le loisir au travail', 'plan', 'Peut-on opposer le loisir au travail'], ['flashcards travail', 'outil', 'Flashcards'], ['anneau de Gygès', 'passage', 'La justice']]) {
       const r = await premier(q, type);
       verifier(`« ${q} » trouve ${attendu}`, r.some(x => x.includes(attendu)), JSON.stringify(r.slice(0, 3)));
     }
@@ -122,14 +122,17 @@ const GROUPES = {
   async croiser(nav) {
     const p = await onglet(nav, 'ordinateur');
     await p.aller('croiser.html');
-    verifier('la carte montre 17 notions et 50 liens', await p.locator('.noeud').count() === 17 && await p.locator('.trait').count() === 50 && await p.locator('#croisements li:visible').count() === 50);
+    verifier('la carte montre 17 notions et 93 liens', await p.locator('.noeud').count() === 17 && await p.locator('.trait').count() === 93 && await p.locator('#croisements li:visible').count() === 93);
     await p.click('.noeud[data-notion=liberte]'); await p.waitForTimeout(100);
-    verifier('choisir une notion ne garde que ses croisements', await p.locator('#croisements li:visible').count() === 9 && /9 croisements avec la liberté/.test(await p.textContent('#titre-liste')));
+    verifier('choisir une notion ne garde que ses croisements', await p.locator('#croisements li:visible').count() === 15 && /15 croisements avec la liberté/.test(await p.textContent('#titre-liste')));
     await p.click('.noeud[data-notion=liberte]'); await p.waitForTimeout(100);
-    verifier('un second clic rend toute la carte', await p.locator('#croisements li:visible').count() === 50);
+    verifier('un second clic rend toute la carte', await p.locator('#croisements li:visible').count() === 93);
     await p.selectOption('#choix-notion', 'justice');
     verifier('la liste déroulante suit la carte', await p.getAttribute('.noeud[aria-current]', 'data-notion') === 'justice');
     await p.click('#croisements li:visible a >> nth=0'); await p.waitForURL(/croisements\/.*justice/);
+    verifier('un croisement donne au moins trois plans complets', await p.evaluate(() => { const plans = [...document.querySelectorAll('.plan')]; return plans.length >= 3 && plans.every(x => x.querySelectorAll('.parties > li').length === 3 && x.querySelectorAll('.parties li li a').length >= 3 && /Réponse finale/.test(x.textContent)); }));
+    await p.click('.usages a >> nth=0');
+    verifier('un auteur mène au plan où il sert', await p.evaluate(() => document.querySelector(':target')?.matches('.plan')));
     await p.click('.lieux a >> nth=0'); await p.waitForURL(/cours\.html#p-/);
     verifier('d’un croisement au passage exact du cours', await p.evaluate(() => { const r = document.querySelector(':target').getBoundingClientRect(); return r.top >= 50 && r.top < innerHeight; }));
     await p.aller('travail/cours.html#ch4'); await p.waitForTimeout(150);
@@ -144,10 +147,10 @@ const GROUPES = {
       problematiser: async () => { const c = D.croisements.find(x => x.sujet === p.q); await p.locator('.jeton', { hasText: c.probleme }).click(); },
       appeler: async () => { const c = D.croisements.find(x => x.sujet === p.q); for (const a of c.auteurs) await p.locator('.puce', { hasText: new RegExp(`^${a[0].replace('.', '\\.')}$`) }).click(); await p.click('.suite .bouton'); },
       batir: async () => {
-        const c = D.croisements.find(x => x.sujet === p.q);
-        for (let i = 0; i < 2; i++) for (let k = 0; k < 2 && (await p.locator('.puzzle li .piece').allTextContents())[i] !== c.plan[i][0]; k++) await p.locator('.puzzle li', { hasText: c.plan[i][0] }).locator('.fleche').first().click();
+        const pieces = await p.locator('.puzzle li .piece').allTextContents(), plan = D.croisements.flatMap(x => x.plans).find(x => x[0] === p.q && pieces.includes(x[2][0][0]))[2];
+        for (let i = 0; i < 2; i++) for (let k = 0; k < 2 && (await p.locator('.puzzle li .piece').allTextContents())[i] !== plan[i][0]; k++) await p.locator('.puzzle li', { hasText: plan[i][0] }).locator('.fleche').first().click();
         await p.click('.suite .bouton');
-        for (const x of c.plan) await p.locator('.reponses .jeton', { hasText: x[2] }).click();
+        for (const x of plan) await p.locator('.reponses .jeton', { hasText: x[2] }).click();
       },
     };
     const mener = async (nom, gestes, total) => {

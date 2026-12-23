@@ -1,0 +1,607 @@
+# Sujets de dissertation donnés au bac, rangés par croisement de deux notions.
+# == a b           le croisement
+# sujet            relevé dans les annales de 1996 à 2021 (sujets donnés au bac ou prévus pour une session de remplacement)
+# sujet | année    année et série connues par une autre source
+# Sources : recueil de Marc Anglaret et Paul Hamel, https://philosophie.dis.ac-guyane.fr/IMG/pdf/sujets-bac-philo_dissertations_1996-2021.pdf ;
+# pour les années : education.gouv.fr, eduscol, diplomeo.com, cidj.com, letudiant.fr.
+== art bonheur
+Y a-t-il un art d’être heureux ?
+L’art nous aide-t-il à vivre ? | 2023, technologique
+Avons-nous besoin d’art ? | 2025, technologique
+== conscience art
+L’art transforme-t-il notre conscience du réel ?
+L’expérience de l’œuvre d’art modifie-t-elle la conscience que nous avons du monde ?
+La création artistique est-elle seulement l’expression d’une subjectivité ?
+== art langage
+« Ceci n’est pas de l’art » : peut-on justifier ce jugement ?
+L’art est-il un langage ?
+Les arts sont-ils un langage ?
+L’art n’est-il qu’un mode d’expression subjectif ?
+L’art sait-il montrer ce que le langage ne peut pas dire ?
+La valeur d’une œuvre d’art réside-t-elle dans le message qu’elle propose ?
+Peut-on reprocher à une œuvre d’art de ne rien vouloir dire ?
+Toute œuvre d’art veut-elle dire quelque chose ?
+Une œuvre d’art a-t-elle toujours un sens ?
+Une œuvre d’art est-elle un message ?
+Une œuvre d’art gagne-t-elle à être commentée ?
+À quoi bon expliquer une œuvre d’art ? | 2019, série L
+== art liberte
+Choisit-on d’être artiste ?
+De quelle liberté l’art témoigne-t-il ?
+Est-on totalement libre dans l’interprétation d’une œuvre d’art ?
+L’artiste fait-il ce qu’il veut ?
+La liberté de l’artiste rend-elle impossible toute définition de l’art ?
+L’artiste est-il maître de son œuvre ? | 2014
+== art devoir
+Peut-on reprocher à une œuvre d’art d’être choquante ?
+Peut-on reprocher à une œuvre d’art d’être immorale ?
+Peut-on, au nom de la morale, condamner un artiste pour l’une de ses œuvres ?
+Une œuvre d’art peut-elle être immorale ?
+Y a-t-il un sens à juger une œuvre d’art du point de vue moral ?
+Une œuvre d’art doit-elle toujours plaire ? | 2025, générale, Amérique du Nord
+== art etat
+L’art est-il le reflet d’une société ?
+L’art peut-il transformer la société ?
+Les œuvres d’art ne sont-elles qu’un reflet de la société ?
+Une société peut-elle se passer d’art ?
+Une société peut-elle se passer d’artistes ?
+Les pratiques artistiques transforment-elles le monde ? | 2022, générale
+== nature art
+Faut-il prendre la nature pour modèle ?
+L’art doit-il suivre la nature ?
+L’art transforme-t-il la nature ou la dévoile-t-il ?
+S’il y a une beauté naturelle, rend-elle l’art inutile ?
+== art science
+L’art a-t-il pour fonction d’exprimer ce qui échappe à la science ?
+L’art est-il moins nécessaire que la science ? | 2011, série ES
+== technique art
+L’activité artistique peut-elle se passer de techniques ?
+L’art doit-il refuser toute règle ?
+L’art exige-t-il une maîtrise technique ?
+L’art existerait-il sans la technique ?
+L’art n’obéit-il à aucune règle ?
+L’art peut-il se passer d’une maîtrise technique ?
+L’art peut-il se passer de règles ? | 2010, série S
+La maîtrise technique suffit-elle à définir l’artiste ?
+La technique nous est-elle plus nécessaire que l’art ?
+Reconnaît-on l’artiste à son savoir-faire ?
+Un artiste est-il un artisan ?
+Un objet technique peut-il être une œuvre d’art ?
+Y a-t-il des règles de l’art ?
+Y a-t-il lieu de distinguer l’art et la technique ?
+Y a-t-il une beauté des objets techniques ?
+Y a-t-il une différence essentielle entre l’artiste et l’artisan ?
+== art temps
+L’art est-il éphémère ?
+L’art peut-il nous affranchir de l’ordre du temps ?
+La beauté est-elle intemporelle ?
+Les œuvres d’art sont-elles éternelles ?
+Pourquoi conserver les œuvres d’art ?
+Une œuvre d’art s’adresse-t-elle seulement aux hommes de son temps ?
+== travail art
+Ce qu’il y a de travail dans l’art est-il encore de l’art ?
+En quel sens peut-on parler d’un travail de l’artiste ?
+L’artiste travaille-t-il ?
+La création artistique est-elle un travail ?
+Y a-t-il du travail dans les œuvres d’art ?
+L’artiste est-il maître de son travail ? | 2024, technologique
+== verite art
+Faut-il séparer la beauté et la vérité ?
+L’art est-il indifférent à la vérité ?
+L’art est-il un moyen d’accéder à la vérité ?
+L’art nous mène-t-il au vrai ?
+L’art peut-il manifester la vérité ?
+L’artiste nous fait-il découvrir des vérités ?
+L’artiste peut-il dire la vérité ?
+Peut-on aimer une œuvre d’art sans la comprendre ?
+Peut-on convaincre autrui qu’une œuvre d’art est belle ?
+Peut-on reprocher à l’art d’être mensonger ?
+Une œuvre d’art peut-elle être plus vraie que son modèle ?
+Y a-t-il une vérité dans l’art ?
+L’art nous apprend-il quelque chose ? | 2023, technologique
+== bonheur conscience
+La conscience de ce que nous sommes peut-elle faire obstacle à notre bonheur ?
+La conscience fait-elle le malheur de l’homme ?
+La conscience fait-elle obstacle à notre bonheur ?
+Peut-on être heureux sans le savoir ?
+== devoir bonheur
+A-t-on le devoir d’être heureux ?
+Avons-nous le devoir de faire le bonheur des autres ?
+Devons-nous chercher à être heureux ?
+Est-ce un devoir d’être heureux ?
+Faire son devoir sans être heureux, est-ce toute la morale ?
+Suffit-il de remplir ses devoirs pour être heureux ?
+Faut-il choisir entre faire le bien et se rendre heureux ?
+L’exigence morale est-elle un obstacle à la poursuite du bonheur ?
+La morale peut-elle se définir comme l’art d’être heureux ?
+La recherche du bonheur est-elle nécessairement immorale ?
+Puis-je faire le bien en faisant mon bien ?
+Doit-on tout faire pour être heureux ? | 2014
+== etat bonheur
+L’État doit-il garantir le bonheur des citoyens ?
+L’État doit-il viser le bonheur des individus ?
+La politique doit-elle viser le bonheur du peuple ?
+Le bonheur est-il le but de la politique ?
+Les lois peuvent-elles faire notre bonheur ? | 2019, technologique
+== justice bonheur
+L’homme injuste peut-il être heureux ?
+Le malheur donne-t-il le droit d’être injuste ?
+Peut-on être heureux en étant injuste ?
+Peut-on vivre heureux dans l’injustice ?
+Pour être vraiment heureux, faut-il être juste ?
+Peut-on être heureux quand les autres ne le sont pas ? | 2026, générale
+== liberte bonheur
+Faut-il choisir entre être heureux et être libre ?
+Le bonheur peut-il se passer de liberté ?
+Peut-on être à la fois libre et heureux ?
+Peut-on être heureux sans être libre ?
+Sommes-nous d’autant plus heureux que nous sommes plus libres ?
+Vouloir être libre, est-ce accepter la possibilité du malheur ?
+Le bonheur dépend-il de nous ? | 2010, série S
+== bonheur raison
+Obéir à la raison suffit-il à rendre heureux ?
+Peut-on apprendre à être heureux ?
+Pour être heureux, faut-il être raisonnable ?
+Suffit-il d’être raisonnable pour être heureux ?
+Le bonheur est-il affaire de raison ? | 2023, générale
+== bonheur religion
+Suffit-il de croire que l’on est heureux pour l’être ?
+Peut-on se tromper en se croyant heureux ?
+La religion a-t-elle pour but de consoler les hommes ?
+== bonheur technique
+La technique peut-elle garantir le bonheur ?
+Le progrès technique est-il la condition du bonheur ?
+Le progrès technique est-il une assurance de bonheur ?
+Le progrès technique peut-il combler toutes les attentes de l’humanité ?
+Le progrès technique peut-il procurer le bonheur ?
+Y a-t-il des techniques pour être heureux ?
+== bonheur temps
+N’y a-t-il de bonheur que dans l’instant ?
+Ne peut-on être heureux qu’au passé ?
+Peut-on ne pas connaître son bonheur ?
+Qu’attendons-nous pour être heureux ?
+== bonheur travail
+Faut-il travailler pour être heureux ?
+Travailler moins, est-ce vivre mieux ? | 2016, série S
+== bonheur verite
+Être plus savant, est-ce être plus heureux ?
+Faut-il préférer la vérité à son bonheur ?
+Faut-il préférer la vérité au bonheur ?
+Faut-il préférer le bonheur à la vérité ?
+L’ignorant peut-il être heureux ?
+La connaissance peut-elle nuire au bonheur ?
+La vérité rend-elle heureux ?
+Le savoir est-il une condition du bonheur ?
+Les connaissances nous aident-elles à vivre ?
+== devoir conscience
+Suffit-il d’avoir bonne conscience pour être sûr d’agir moralement ?
+Suffit-il d’être conscient de ses actes pour en être responsable ?
+Suis-je le seul à savoir ce que je dois faire ?
+Agir selon sa conscience, est-ce agir selon ses valeurs personnelles ?
+Avoir bonne conscience, est-ce un signe suffisant de moralité ?
+Faut-il se connaître soi-même pour bien agir ?
+Peut-on être immoral sans le savoir ?
+Suffit-il de suivre sa conscience pour être dans son droit ?
+== conscience etat
+Le citoyen doit-il obéir à l’État ou à sa conscience ?
+Que vaut la loi du cœur contre la loi de l’État ?
+== conscience inconscient
+L’hypothèse de l’inconscient est-elle nécessaire à la connaissance de soi ?
+L’hypothèse de l’inconscient exclut-elle toute connaissance de soi ?
+L’inconscient n’est-il qu’un moindre degré de conscience ?
+L’inconscient n’est-il qu’une conscience obscurcie ?
+L’inconscient pense-t-il ?
+Peut-on agir inconsciemment ?
+Peut-on concevoir une conscience sans inconscient ?
+Peut-on s’excuser en disant : « j’ai agi inconsciemment » ?
+Puis-je ne pas savoir ce que je fais ?
+Une pensée peut-elle être inconsciente ?
+L’inconscient échappe-t-il à toute forme de connaissance ? | 2021, générale
+== conscience justice
+Ressentir l’injustice m’apprend-il ce qui est juste ?
+Éprouver l’injustice, est-ce nécessaire pour savoir ce qui est juste ? | 2018, série S
+== conscience langage
+N’exprime-t-on que ce dont on a conscience ?
+Penser, est-ce se parler à soi-même ?
+Peut-on ne pas savoir ce que l’on dit ?
+Sait-on toujours ce que l’on dit ?
+Sans langage, puis-je prendre conscience de moi-même ?
+== liberte conscience
+La conscience d’être libre peut-elle être illusoire ?
+La conscience de soi rend-elle libre ?
+La conscience est-elle ce qui me rend libre ?
+La conscience est-elle source de liberté ou de contrainte ?
+La conscience implique-t-elle la maîtrise de soi ?
+Prendre conscience, est-ce se libérer ?
+Suffit-il de prendre conscience de ce qui nous détermine pour nous en libérer ?
+Toute prise de conscience est-elle libératrice ?
+== conscience raison
+Le doute est-il une force ou une faiblesse ?
+Peut-on penser sans douter ?
+== conscience travail
+Le travail permet-il de prendre conscience de soi ?
+== conscience verite
+La conscience peut-elle nous tromper ?
+Peut-on se mentir à soi-même ?
+Sommes-nous tels que nous croyons être ?
+== conscience temps
+Changer, est-ce devenir quelqu’un d’autre ?
+Faut-il du temps pour devenir soi-même ?
+Suis-je ce que mon passé a fait de moi ?
+Suis-je la même personne en des temps différents ?
+== liberte devoir
+Accomplir son devoir, est-ce agir librement ?
+Faire son devoir, est-ce renoncer à sa liberté ?
+Faire son devoir, est-ce un choix ?
+Les devoirs sont-ils seulement des contraintes ?
+Nos obligations portent-elles atteinte à notre liberté ?
+Peut-on opposer le devoir à la liberté ?
+Peut-on rester libre et se sentir obligé ?
+Un homme libre est-il un homme sans obligation ?
+L’interdit est-il une condition de la liberté ?
+Peut-on être méchant et libre ?
+Puis-je être libre sans être responsable ?
+Sommes-nous libres quand nous agissons mal ?
+Reconnaître ses devoirs, est-ce renoncer à sa liberté ? | 2019, série S
+== devoir nature
+Est-ce un devoir de respecter la nature ?
+La nature nous impose-t-elle des devoirs ?
+Ce qui est naturel peut-il être mauvais ?
+L’homme est-il responsable de la nature ?
+L’homme a-t-il un droit sur la nature ?
+La nature a-t-elle des droits ?
+Sommes-nous responsables de la nature ?
+== devoir technique
+Les inventions techniques ont-elles élargi le champ de nos devoirs ?
+La technique est-elle moralement neutre ?
+La technique ôte-t-elle à l’homme sa responsabilité ?
+La technique peut-elle mettre en péril la morale ?
+Le progrès technique génère-t-il de nouveaux devoirs moraux ?
+La technique peut-elle être mauvaise ? | 2026, technologique
+== devoir travail
+Est-ce un devoir de travailler ?
+Travailler est-il un devoir ?
+Doit-on faire du travail une valeur ?
+Faut-il considérer le travail comme un mal nécessaire ?
+Faut-il faire l’éloge du travail ?
+Faut-il renoncer à faire du travail une valeur ?
+Le travail a-t-il une valeur morale ?
+== devoir verite
+A-t-on le droit de se taire quand on connaît la vérité ?
+Peut-on avoir de bonnes raisons de ne pas dire la vérité ?
+Avons-nous le devoir de chercher la vérité ? | 2012
+== devoir raison
+L’existence du mal met-elle en échec la raison ?
+La raison peut-elle être mise au service du mal ?
+Quelles raisons avons-nous d’agir moralement ?
+Suffit-il d’être rationnel pour être raisonnable ?
+Y a-t-il un mauvais usage de la raison ? | 2017, technologique
+== devoir religion
+La morale peut-elle se passer d’un fondement religieux ?
+La religion et la morale ont-elles la même finalité ?
+== devoir science
+La morale a-t-elle un rôle à jouer dans les sciences ?
+La morale doit-elle imposer des limites à la science ?
+La science est-elle en mesure de dicter des conclusions morales ?
+Les sciences peuvent-elles nous éclairer sur le bien et le mal ?
+Peut-on mal agir sans le savoir ?
+Une vérité scientifique peut-elle être dangereuse ? | 2010, série ES
+== devoir inconscient
+Puis-je invoquer l’inconscient sans ruiner la morale ?
+== devoir langage
+Parler, n’est-ce pas toujours en un sens donner sa parole ?
+== devoir justice
+Est-ce à la justice de dire où est le mal ?
+La justice est-elle affaire de morale ?
+Toute désobéissance doit-elle être punie ?
+Avons-nous le devoir de faire respecter nos droits ?
+Les hommes peuvent-ils avoir des droits sans avoir des devoirs ?
+Se conformer à la loi, est-ce agir par devoir ?
+Tout droit implique-t-il un devoir ?
+Peut-on être juste avec les autres sans les aimer ?
+Suffit-il de faire son devoir pour être juste ? | 2025, générale, Amérique du Nord
+Tout ce que j’ai le droit de faire est-il juste ? | 2017, série L
+== devoir etat
+Ce que la morale interdit, l’État peut-il le prescrire ?
+L’État doit-il être sans pitié ?
+L’État n’est-il nécessaire que parce que les hommes manquent de morale ?
+Le rôle de l’État est-il de définir le bien commun ?
+La morale est-elle la meilleure des politiques ? | 2019, série ES
+L’État nous doit-il quelque chose ? | 2024, générale
+== justice etat
+Est-ce à l’État de faire régner la justice ?
+L’État doit-il garantir la justice dans les échanges ?
+L’État doit-il mettre fin aux injustices ?
+L’État doit-il préférer l’injustice au désordre ?
+L’État peut-il être impartial ?
+L’intervention de l’État est-elle nécessaire pour réduire les injustices ?
+La justice ne relève-t-elle que de l’État ?
+La justice peut-elle se passer d’institutions ?
+Le but de l’État est-il de rendre la société plus juste ?
+Faut-il être juste pour bien gouverner ?
+L’exercice du pouvoir est-il compatible avec le respect de la justice ?
+La loi suffit-elle à définir le juste ?
+Peut-il y avoir des lois injustes ?
+Peut-il être juste de désobéir à la loi ?
+Pourquoi n’a-t-on pas le droit de se faire justice soi-même ?
+Pour être juste, suffit-il d’obéir aux lois ? | 2016, technologique
+Est-il injuste de désobéir aux lois ? | 2021, technologique
+Revient-il à l’État de décider de ce qui est juste ? | 2022, générale
+Vouloir la paix, est-ce vouloir la justice ? | 2023, générale
+La justice a-t-elle besoin de la force ? | 2025, générale, Asie
+== liberte etat
+L’autorité de l’État s’oppose-t-elle à la liberté des individus ?
+L’État est-il le garant de ma liberté ?
+L’État favorise-t-il la liberté ?
+L’État peut-il assurer à la fois la liberté et la sécurité des individus ?
+La force de l’État est-elle nécessaire à la liberté des citoyens ?
+La liberté individuelle est-elle un danger pour l’État ?
+La limitation du pouvoir de l’État garantit-elle la liberté des individus ?
+Obéir à l’État, est-ce renoncer à sa liberté ?
+Qu’est-ce qu’un État libre ?
+Être libre, est-ce n’obéir à aucune loi ?
+Obéir aux lois, est-ce perdre sa liberté ?
+Serions-nous plus libres sans les lois ?
+Les lois sont-elles une garantie pour notre liberté ?
+Serions-nous plus libres sans l’État ? | 2012
+== etat nature
+Les hommes ont-ils besoin d’être gouvernés ?
+Peut-on concevoir une société sans État ?
+Peut-on se passer de l’État ?
+Une société sans État est-elle possible ?
+== etat travail
+L’État peut-il exiger de chacun qu’il travaille ?
+Y a-t-il un droit au travail ?
+Le travail divise-t-il les hommes ? | 2019, série ES
+== etat science
+Faut-il connaître scientifiquement les sociétés pour savoir les gouverner ?
+La politique est-elle une science ou un art ?
+== etat technique
+La compétence technique peut-elle fonder l’autorité politique ?
+La maîtrise de la technique donne-t-elle le pouvoir de gouverner les hommes ?
+== etat langage
+Le langage est-il un instrument de pouvoir ?
+Discuter, est-ce renoncer à la violence ? | 2021, générale
+== etat religion
+La religion n’a-t-elle de fonction que sociale ?
+La religion peut-elle se définir par sa fonction sociale ?
+Une société sans religion est-elle possible ?
+La religion peut-elle n’être qu’une affaire privée ?
+La religion unit-elle ou sépare-t-elle les hommes ?
+La fonction de la religion est-elle d’unir les hommes ?
+Les religions séparent-elles les hommes ?
+== liberte inconscient
+L’hypothèse de l’inconscient rend-elle vaine toute aspiration à la liberté ?
+L’idée d’inconscient remet-elle en cause la liberté ?
+L’inconscient me gouverne-t-il ?
+L’inconscient pèse-t-il sur nous comme un destin ?
+Se croire libre, est-ce être inconscient ?
+== science inconscient
+Avons-nous réellement un inconscient ?
+L’hypothèse de l’inconscient a-t-elle une valeur scientifique ?
+== liberte justice
+Faut-il rendre les hommes libres ou égaux ?
+L’exigence de justice et celle de liberté sont-elles séparables ?
+La justice peut-elle se passer de contraindre ?
+Les hommes peuvent-ils en même temps être libres et égaux ?
+La liberté est-elle menacée par l’égalité ? | 2011, série ES
+== justice nature
+Le sentiment de la justice est-il naturel ?
+Peut-on dire de la nature qu’elle est injuste ?
+Peut-on parler d’injustices naturelles ?
+Le droit doit-il être fondé sur la nature ?
+Le droit peut-il être naturel ?
+La nature est-elle injuste ? | 2021, Amérique du Nord
+== justice travail
+Est-il injuste d’exploiter le travail d’autrui ?
+== langage liberte
+Est-on prisonnier de la langue dans laquelle on parle ?
+La liberté de parole suffit-elle à rendre l’homme libre ?
+Le droit d’expression autorise-t-il à soutenir n’importe quelle opinion ?
+Sommes-nous maîtres de nos paroles ?
+Y a-t-il des limites à la liberté d’expression ?
+Avons-nous la maîtrise de nos paroles ? | 2026, générale
+== langage raison
+Est-il raisonnable de se quereller pour des mots ?
+Faut-il toujours éviter de se contredire ?
+La conviction d’avoir raison fait-elle obstacle au dialogue ?
+Le langage trahit-il la pensée ? | 2009, série L
+== langage technique
+Le langage n’est-il qu’un outil ?
+== verite langage
+La discussion est-elle source de vérité ?
+La franchise est-elle au service de la vérité ?
+La vérité peut-elle se passer des mots ?
+Le dialogue est-il le chemin de la vérité ?
+Le langage peut-il être un obstacle à la recherche de la vérité ?
+Peut-on toujours dire la vérité ?
+Qu’est-ce qu’une parole vraie ?
+La vérité est-elle toujours convaincante ? | 2025, générale
+Débattre, est-ce chercher la vérité ? | 2026, technologique
+== liberte nature
+L’homme est-il libre par nature ?
+L’homme est-il un animal dénaturé ?
+Que veut-on dire quand on parle de nature humaine ?
+La culture dénature-t-elle l’homme ? | 2011, série S
+== liberte raison
+Faut-il être raisonnable pour être libre ?
+Un choix peut-il être rationnel ?
+== liberte science
+L’explication scientifique des conduites humaines est-elle incompatible avec l’affirmation de la liberté ?
+Le savoir me libère-t-il ?
+Les sciences humaines pensent-elles l’homme comme un être prévisible ?
+== liberte technique
+De quoi la technique nous libère-t-elle ?
+La technique accroît-elle notre liberté ?
+La technique nous libère-t-elle ?
+Le développement technique est-il une menace pour la liberté ?
+Le progrès technique peut-il être aliénant ?
+Les réussites techniques de l’homme peuvent-elles se retourner contre sa liberté ?
+Peut-on être esclave d’un objet technique ?
+Serions-nous plus libres sans machines ?
+Si la technique est libératrice, de quoi nous libère-t-elle ?
+== liberte temps
+Le fait de ne pas connaître l’avenir est-il une entrave à notre liberté ?
+Maîtrise-t-on le temps ?
+Peut-on se libérer du passé ?
+Pour se libérer du passé faut-il l’oublier ?
+Mon passé détermine-t-il mon avenir ?
+Sommes-nous condamnés à subir le temps ?
+Est-il possible d’échapper au temps ? | 2019, série L
+Sommes-nous responsables de l’avenir ? | 2021, générale
+== liberte travail
+La liberté humaine est-elle limitée par la nécessité de travailler ?
+Le travail est-il en lui-même aliénation ?
+Le travail est-il pour l’homme un obstacle à la liberté ?
+Le travail n’est-il qu’une contrainte ?
+Le travail n’est-il que servitude ?
+Le travail peut-il cesser d’être une contrainte ?
+Le travail peut-il rendre libre ?
+Travailler, est-ce s’affranchir de toute dépendance ?
+== liberte verite
+L’esprit cesse-t-il d’être libre lorsque la vérité s’impose à lui ?
+L’esprit reste-t-il libre quand il se soumet au vrai ?
+L’ignorance est-elle un obstacle à la liberté ?
+La liberté de pensée est-elle compatible avec la nécessité de la vérité ?
+La vérité est-elle contraignante ou libératrice ?
+La vérité est-elle libératrice ?
+Reconnaître la vérité, est-ce renoncer à sa liberté de penser ?
+Reconnaître le vrai, est-ce perdre sa liberté ?
+La recherche de la vérité nous rend-elle plus libre ? | 2023, technologique
+== nature raison
+L’homme est-il raisonnable par nature ?
+Le projet de maîtriser la nature est-il raisonnable ?
+== nature religion
+L’homme est-il par nature un être religieux ?
+== science nature
+Les sciences de l’homme ont-elles pour modèle les sciences de la nature ?
+Nature et société sont-elles au même titre objet de science ?
+== nature technique
+Ce qui est naturel a-t-il nécessairement plus de valeur que ce qui est artificiel ?
+La nature nous fournit-elle des outils ?
+La technique doit-elle permettre de dépasser les limites de l’humain ?
+La technique ne nous sert-elle qu’à nous rendre maîtres de la nature ?
+La technique nous éloigne-t-elle de la nature ?
+La technique s’oppose-t-elle à la nature ?
+Le développement technique met-il l’homme en contradiction avec la nature ?
+Peut-on protéger la nature sans faire appel à la technique ?
+Pourquoi l’homme transforme-t-il la nature ?
+Respecter la nature, est-ce renoncer à la transformer ?
+Le développement technique transforme-t-il les hommes ? | 2009, série ES
+La technique nous libère-t-elle de la nature ? | 2021, technologique
+Transformer la nature, est-ce gagner en liberté ? | 2023, technologique
+== nature travail
+Est-il naturel à l’homme de travailler ?
+Le travail n’est-il qu’une lutte avec la nature ?
+Les hommes doivent-ils choisir entre l’exploitation de la nature et sa protection ?
+Respecter la nature, est-ce renoncer à la travailler ?
+== raison religion
+Est-il déraisonnable de croire en Dieu ?
+La raison entre-t-elle nécessairement en conflit avec la religion ?
+La religion est-elle contraire à la raison ?
+La religion est-elle étrangère à la raison ?
+Les croyances religieuses sont-elles irrationnelles ?
+Une religion peut-elle se fonder sur la raison ?
+Croire, est-ce renoncer à la raison ?
+La croyance est-elle un échec de la raison ?
+Toute croyance est-elle contraire à la raison ? | 2012
+== raison science
+Faut-il renoncer à s’interroger sur ce qui est hors de portée de la connaissance scientifique ?
+La rationalité scientifique satisfait-elle tous les besoins de la raison ?
+Peut-on avoir raison contre les faits ? | 2011, série S
+Suffit-il d’observer pour connaître ? | 2017, série L
+La raison peut-elle rendre raison de tout ? | 2017, série ES
+Y a-t-il des questions auxquelles aucune science ne répond ? | 2009, série S
+== raison technique
+Est-ce raisonnable d’avoir peur du progrès technique ?
+L’invention technique relève-t-elle de la raison ou de l’imagination ?
+La raison se reconnaît-elle dans la technique ?
+La technique échappe-t-elle à la raison ?
+== raison temps
+Est-il raisonnable de lutter contre le temps ?
+Y a-t-il une connaissance rationnelle de ce qui change ?
+Peut-il y avoir des lois de l’histoire ?
+Qu’est-il raisonnable d’espérer de l’histoire ?
+Le cours de l’histoire est-il prévisible ?
+== raison verite
+Comment puis-je savoir si j’ai raison ?
+Est-ce seulement par la raison qu’on peut accéder à la vérité ?
+Est-il raisonnable de prétendre posséder la vérité ?
+La cohérence d’une pensée suffit-elle à garantir sa vérité ?
+La raison est-elle la source de toute vérité ?
+La vérité est-elle un produit de la raison ?
+Peut-on être sûr d’avoir raison ?
+Qu’est-ce qui fonde nos certitudes ?
+Y a-t-il des vérités qui échappent à la raison ?
+== science religion
+Croire en la science, est-ce une forme de religion ?
+Science et religion s’opposent-elles ?
+La connaissance scientifique abolit-elle toute croyance ?
+La science peut-elle faire disparaître la religion ?
+Le savoir scientifique s’établit-il contre la croyance ?
+Savoir, est-ce ne rien croire ? | 2021, technologique
+== verite religion
+N’y a-t-il de foi que religieuse ?
+Peut-on expliquer la croyance religieuse sans la détruire ?
+Peut-on opposer le respect des opinions à la recherche de la vérité ? | 2023, technologique
+== science technique
+L’efficacité technique suppose-t-elle nécessairement la connaissance scientifique ?
+La technique n’est-elle qu’une application de la science ?
+Le progrès scientifique est-il lié à l’évolution des techniques ?
+== science temps
+Dans quelle mesure une connaissance scientifique donne-t-elle du pouvoir sur l’avenir ?
+L’avenir peut-il être objet de connaissances ?
+Prévoir, est-ce expliquer ?
+Peut-on prévoir l’avenir ?
+== verite science
+Ce qui est vrai est-il toujours vérifiable ?
+Faut-il chercher des vérités hors de la science ?
+La recherche scientifique est-elle une recherche de la vérité ?
+La science a-t-elle le monopole de la vérité ?
+Les connaissances scientifiques sont-elles vraies ?
+Les vérités scientifiques ne sont-elles que conventionnelles ?
+Les vérités scientifiques sont-elles indiscutables ?
+N’y a-t-il de vérité que dans les sciences ?
+Ne doit-on tenir pour vrai que ce qui est scientifiquement prouvé ?
+Peut-on dire des vérités scientifiques qu’elles sont provisoires ?
+Peut-on remettre en question une vérité établie scientifiquement ?
+Une vérité scientifique peut-elle être approximative ?
+Peut-on prouver une hypothèse scientifique ? | 2011, série L
+Les vérités scientifiques sont-elles définitives ? | 2021, Amérique du Nord
+La science peut-elle satisfaire notre besoin de vérité ? | 2024, générale
+La science nous éloigne-t-elle de la réalité ? | 2025, générale, Asie
+== technique travail
+Doit-on attendre de la technique qu’elle mette fin au travail ?
+La technique doit-elle nous libérer du travail ?
+La technique résout-elle tous les problèmes qui se posent au travail ?
+Le progrès technique appauvrit-il le travail humain ?
+Le travail ne nous libère-t-il de la nature que pour nous asservir à la technique ?
+Les machines doivent-elles se substituer aux travailleurs ?
+Les machines nous libèrent-elles du travail ?
+Peut-on attendre du progrès technique qu’il nous libère du travail ?
+Peut-on dire d’une machine qu’elle travaille ?
+Travailler, est-ce seulement mettre en œuvre des techniques ?
+== technique verite
+La recherche de l’efficacité technique exclut-elle le souci de la vérité ?
+== technique temps
+Notre avenir dépend-il de la technique ? | 2025, générale
+== temps travail
+Travailler, est-ce perdre son temps ?
+Travaillons-nous pour avoir des loisirs ?
+Peut-on opposer le loisir au travail ?
+== temps verite
+Existe-t-il des vérités définitives ?
+L’idée d’une vérité provisoire est-elle contradictoire ?
+La vérité est-elle soumise au temps ?
+La vérité peut-elle changer ?
+Une même affirmation peut-elle être vraie aujourd’hui et fausse demain ?
+Toute vérité est-elle définitive ? | 2018, série ES
+== inconscient temps
+Que pouvons-nous faire de notre passé ?
+Pourquoi revenir sur le passé ?
+Peut-on faire comme si le passé n’existait pas ?
+Faut-il enterrer le passé ?
+Faut-il oublier le passé pour se donner un avenir ? | 2010, série L
+== langage temps
+Commémorer le passé, est-ce le connaître ?
+L’humanité peut-elle se désintéresser de son passé ?

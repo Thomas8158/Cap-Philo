@@ -1,4 +1,4 @@
-"""Fabrique tout ce qui croise deux notions, à partir de croisements.txt et de sujets.txt : python3 construire/croiser.py
+"""Fabrique tout ce qui croise deux notions, à partir de croisements.txt, plans.txt, sujets-bac.txt et sujets.txt : python3 construire/croiser.py
 
 - croisements/<a>-<b>.html : une page par croisement ;
 - croiser.html : la carte des 17 notions et la liste des croisements ;
@@ -55,15 +55,91 @@ def passage(cible, auteur):
     n, ancre = cible.split('#')
     h = COURS[n].find(id=ancre)
     assert h is not None and h.name == 'h4', f'passage inconnu : {cible}'
-    texte = [t(h)]
+    motif = FAMILIERS.get(auteur, PHILOSOPHES[auteur][0].split()[-1])
+    texte, references = [t(h)], []
     for x in h.find_next_siblings():
         if x.name == 'h4':
             break
         texte.append(t(x))
-    motif = FAMILIERS.get(auteur, PHILOSOPHES[auteur][0].split()[-1])
+        if x.name == 'blockquote' and x.footer and re.match(motif, t(x.footer)):  # l'œuvre exacte d'où vient la citation du passage
+            references.append(re.split(r',? \(?(?:traduction|traduit|trad\.|orthographe)', t(x.footer))[0].split(', ', 1)[-1])
     assert re.search(motif, ' '.join(texte)), f'{cible} ne parle pas de {auteur}'
     chapitre = h.find_parent('article', class_='chapitre')
-    return {'lien': f'{n}/cours.html#{ancre}', 'notion': n, 'chapitre': int(chapitre['id'][2:]), 'titre': t(h).replace('\u00a0', ' ')}
+    return {'lien': f'{n}/cours.html#{ancre}', 'notion': n, 'chapitre': int(chapitre['id'][2:]), 'titre': t(h).replace('\u00a0', ' '), 'references': references}
+
+def reference(texte):
+    """« Pensées, fragment 172 (édition Brunschvicg) », sans les notes d'édition ni ce qui suit la référence."""
+    texte = texte.split('. «')[0].replace(', même passage', '')
+    return re.sub(r'[ ,]*(\(chapitre IV|cité par Kant) dans la$', '', texte).strip(' .;')
+
+cle = lambda sujet: re.sub(r'\W', '', sujet.lower())
+def lire_bac():
+    """Les sujets donnés au bac : {croisement: [[sujet, année]]} et {sujet: année}. L'année est vide quand on ne la connaît pas."""
+    par_paire, annees, paire = {}, {}, None
+    for l in lignes('sujets-bac.txt'):
+        if l.startswith('== '):
+            paire = frozenset(l[3:].split())
+            assert paire not in par_paire, l
+            par_paire[paire] = []
+        else:
+            sujet, _, annee = l.partition(' | ')
+            assert sujet.endswith('?') and cle(sujet) not in annees, l
+            par_paire[paire].append([sujet, annee]); annees[cle(sujet)] = annee
+    return par_paire, annees
+
+def lire_plans():
+    """Ce qui complète le plan du sujet principal, puis d'autres sujets avec leur plan, pour chaque croisement."""
+    sortie, p, s = {}, None, None
+    def appuis(texte):
+        return [dict(zip(('id', 'texte'), x.split(' : ', 1))) for x in texte.split(' | ')]
+    for l in lignes('plans.txt'):
+        signe, texte = l.split(' ', 1)
+        if signe == '==':
+            p, s = {'appuis': [], 'transitions': [], 'sujets': []}, None
+            assert frozenset(texte.split()) not in sortie, l
+            sortie[frozenset(texte.split())] = p
+        elif signe == '+':
+            s = {'sujet': texte, 'plan': []}; p['sujets'].append(s)
+        elif signe in ('P', 'C'):
+            champ = {'P': 'probleme', 'C': 'reponse'}[signe]
+            assert champ not in (s or p), l
+            (s or p)[champ] = texte
+        elif signe == '~':
+            assert s is None, l
+            p['transitions'].append(texte)
+        elif s is None:
+            assert int(signe) == len(p['appuis']) + 1, l
+            p['appuis'] += appuis(texte)
+        else:
+            these, reste = texte.split(' | ', 1)
+            assert int(signe) == len(s['plan']) + 1, l
+            s['plan'].append({'these': these, 'appuis': appuis(reste)})
+    return sortie
+
+def completer(fiches):
+    """Ajoute à chaque croisement ses sujets, leurs plans, et la liste des auteurs qui y servent."""
+    bac, annees = lire_bac()
+    plans = lire_plans()
+    assert set(plans) == {frozenset((f['a'], f['b'])) for f in fiches} >= set(bac)
+    for f in fiches:
+        paire = frozenset((f['a'], f['b']))
+        detail, siens, autres = plans[paire], {x['id']: x for x in f['auteurs']}, {}
+        assert len(detail['appuis']) == 3 and len(detail['transitions']) == 2 and len(detail['sujets']) >= 2, f['id']
+        for partie, appui, transition in zip(f['plan'], detail['appuis'], [*detail['transitions'], '']):
+            partie['appuis'].append(appui); partie['transition'] = transition
+        f['sujets'] = [{'sujet': f['sujet'], 'probleme': f['probleme'], 'plan': f['plan'], 'reponse': detail['reponse'], 'ordre': f['ordre']}, *detail['sujets']]
+        for i, s in enumerate(f['sujets'], 1):
+            assert len(s['plan']) == 3 and s['sujet'].endswith('?') and s['probleme'].endswith('?') and s['reponse'], s['sujet']
+            s['annee'] = annees.get(cle(s['sujet']))  # None : ce sujet n'est pas dans les annales, il est de nous
+            for k, partie in enumerate(s['plan']):
+                for x in partie['appuis']:
+                    x['nom'], connu = PHILOSOPHES[x['id']][0], siens.get(x['id'])
+                    x['lien'] = connu['passages'][0]['lien'] if connu else fiche_auteur(x['id'], [f['a'], f['b']])
+                    fiche = connu or autres.setdefault(x['id'], {'nom': x['nom'], 'fiche': x['lien'], 'idee': x['texte']})
+                    fiche.setdefault('usages', []).append((i, k))
+        rediges = {cle(s['sujet']) for s in f['sujets']}
+        f['autres'], f['bac'] = autres, [x for x in bac.get(paire, []) if cle(x[0]) not in rediges]
+    return fiches
 
 def lire():
     fiches, f = [], None
@@ -87,12 +163,12 @@ def lire():
             these, appui = texte.split(' | ')
             a, argument = appui.split(' : ', 1)
             assert int(signe) == len(f['plan']) + 1 and a in [x['id'] for x in f['auteurs']], l
-            f['plan'].append({'these': these, 'auteur': PHILOSOPHES[a][0], 'argument': argument})
+            f['plan'].append({'these': these, 'appuis': [{'id': a, 'texte': argument}]})
     for f in fiches:
         assert len(f['plan']) == 3 and len(f['faux']) == 2 and len(f['auteurs']) >= 3 and len(f) == 16, f['id']
         assert f['sujet'].endswith('?') and f['probleme'].endswith('?') and f['question'].endswith('?'), f['id']
         f['famille'] = TEINTE[f['a']] == TEINTE[f['b']]
-    return fiches
+    return completer(fiches)
 
 def lire_sujets():
     sortie = []
@@ -138,9 +214,53 @@ def tete(titre, description, r='', styles=(), ici=''):
     return TETE.format(titre=joli(titre), description=html.escape(description), r=r, styles=''.join(f'<link rel="stylesheet" href="{r}{s}">\n' if s.endswith('css') else f'<script src="{r}{s}" defer></script>\n' for s in styles),
         ici_carte=' aria-current="page"' if ici == 'carte' else '', ici_exercices=' aria-current="page"' if ici == 'exercices' else '')
 
+ROMAINS = ['I', 'II', 'III']
+EN_LETTRES = {3: 'Trois', 4: 'Quatre'}
+RECUEIL = 'https://philosophie.dis.ac-guyane.fr/IMG/pdf/sujets-bac-philo_dissertations_1996-2021.pdf'
+minuscule = lambda x: x[0].lower() + x[1:]
+def etiquette(annee):
+    """D'où vient un sujet : une année du bac, les annales sans année connue, ou nous."""
+    if annee is None:
+        return '<span class="origine">Sujet d’entraînement</span>'
+    return f'<span class="origine tombe">{"Bac " + joli(annee) if annee else "Annales du bac"}</span>'
+def usages(x):
+    """Où cet auteur sert dans les plans de la page."""
+    par_sujet = {}
+    for i, k in x.get('usages', []):
+        par_sujet.setdefault(i, []).append(ROMAINS[k])
+    lieux = [f'<a href="#sujet-{i}">sujet {i}, partie{"s" if len(set(k)) > 1 else ""} {" et ".join(dict.fromkeys(k))}</a>' for i, k in par_sujet.items()]
+    return f'<p class="usages">Sert dans : {" ; ".join(lieux)}.</p>' if lieux else ''
+def liste_sujets(f):
+    """Les sujets dont le plan est rédigé, puis les autres sujets des annales, les plus récents d'abord."""
+    restants = sorted(f['bac'], key=lambda x: x[1][:4], reverse=True)
+    puces = lambda sujets: ''.join(f'\n    <li>{joli(sujet)} {etiquette(annee)}</li>' for sujet, annee in sujets)
+    s = '  <ol class="sujets">' + ''.join(f'\n    <li><a href="#sujet-{i}">{joli(x["sujet"])}</a> {etiquette(x["annee"])}</li>' for i, x in enumerate(f['sujets'], 1)) + '\n  </ol>'
+    if restants:
+        s += f'\n  <h3>Aussi tombés au bac</h3>\n  <ul class="sujets">{puces(restants[:6])}\n  </ul>'
+    if restants[6:]:
+        s += f'\n  <details class="suite-sujets"><summary>{"Voir un autre sujet" if len(restants) == 7 else f"Voir {len(restants) - 6} autres sujets"}</summary><ul class="sujets">{puces(restants[6:])}\n  </ul></details>'
+    if not f['bac'] and all(x['annee'] is None for x in f['sujets']):
+        return s + '\n  <p class="provenance">Nous n’avons trouvé aucun sujet du bac qui réunisse ces deux notions. Ceux-ci sont écrits sur le même modèle.</p>'
+    return s + f'\n  <p class="provenance">« Annales du bac » : sujet donné ou prévu pour une session de remplacement entre 1996 et 2021, dont nous n’avons pas retrouvé l’année (<a href="{RECUEIL}">recueil des annales, PDF</a>).</p>'
+def plan_detaille(x, i):
+    s = [f'''  <article class="plan" id="sujet-{i}">
+    <p class="tete-plan">Sujet {i} {etiquette(x['annee'])}</p>
+    <h3>{joli(x['sujet'])}</h3>
+    <p><strong>Problème :</strong> {joli(minuscule(x['probleme']))}</p>
+    <ol class="parties">''']
+    for p in x['plan']:
+        balise = 'ol' if len(p['appuis']) > 1 else 'ul'
+        appuis = ''.join(f'<li><a href="../{y["lien"]}">{joli(y["nom"])}</a> {joli(y["texte"])}</li>' for y in p['appuis'])
+        transition = f'<p class="transition"><strong>Transition.</strong> {joli(p["transition"])}</p>' if p.get('transition') else ''
+        s.append(f'      <li><strong>{joli(p["these"])}</strong><{balise}>{appuis}</{balise}>{transition}</li>')
+    s.append(f'    </ol>\n    <p><strong>Réponse finale :</strong> {joli(minuscule(x["reponse"]))}</p>')
+    if 'ordre' in x:
+        s.append(f'    <p><strong>Pourquoi cet ordre :</strong> {joli(minuscule(x["ordre"]))}</p>')
+    return '\n'.join([*s, '  </article>'])
+
 def page_croisement(f, fiches):
     a, b, A, B = nom(f['a'], True), nom(f['b'], True), nom(f['a']), nom(f['b'])
-    s = [tete(titre(f), f"{f['question']} Lien, auteurs, problématique et plan pour croiser {a} et {b} au bac de philosophie.", '../', ['croiser.css'])]
+    s = [tete(titre(f), f"{f['question']} Sujets de bac, plans détaillés et auteurs à citer pour croiser {a} et {b}.", '../', ['croiser.css'])]
     s.append(f'''<main class="cours croisement">
 <header>
   <p class="fil-croisement"><a href="../croiser.html">Croiser les notions</a></p>
@@ -156,33 +276,35 @@ def page_croisement(f, fiches):
   </div>
   <p class="definition"><strong>À ne pas confondre.</strong> {joli(f['difference'])}</p>
 </section>
-<section id="auteurs">
-  <h2>Les auteurs qui aident</h2>
-  <ul class="appuis">''')
-    for x in f['auteurs']:
-        lieux = ''.join(f'<li><a href="../{p["lien"]}">{joli(nom(p["notion"]))}, chapitre {p["chapitre"]} : {joli(p["titre"])}</a></li>' for p in x['passages'])
-        s.append(f'''    <li id="{x['id']}"><h3><a href="../{x['fiche']}">{joli(x['nom'])}</a></h3><p>{joli(x['idee'])}</p><ul class="lieux">{lieux}</ul></li>''')
-    s.append(f'''  </ul>
+<section id="sujets">
+  <h2>Les sujets possibles</h2>
+{liste_sujets(f)}
 </section>
 <section id="dissertation">
-  <h2>En dissertation</h2>
-  <article class="plan">
-    <h3>{joli(f['sujet'])}</h3>
-    <p><strong>Problème :</strong> {joli(f['probleme'][0].lower() + f['probleme'][1:])}</p>
-    <ol class="parties">''')
-    for p in f['plan']:
-        s.append(f"      <li><strong>{joli(p['these'])}</strong><br>{joli(p['argument'])} <em>{joli(p['auteur'])}</em></li>")
-    autres = [g for g in ordonner(fiches) if g is not f and {g['a'], g['b']} & {f['a'], f['b']}]
-    liste = lambda n: ''.join(f'<li><a href="{g["id"]}.html">{joli(nom(g["b"] if g["a"] == n else g["a"]))}</a></li>' for g in autres if n in (g['a'], g['b']))
-    s.append(f'''    </ol>
-    <p><strong>Pourquoi cet ordre :</strong> {joli(f['ordre'])}</p>
-  </article>
-  <dl class="outils-croisement">
+  <h2>{EN_LETTRES[len(f["sujets"])]} plans détaillés</h2>''')
+    s += [plan_detaille(x, i) for i, x in enumerate(f['sujets'], 1)]
+    s.append(f'''  <dl class="outils-croisement">
     <dt><span class="repere r-exemple">Un exemple</span></dt><dd>{joli(f['exemple'])}</dd>
     <dt><span class="repere r-probleme">Un piège</span></dt><dd>{joli(f['piege'])}</dd>
   </dl>
   <p class="suite-croisement"><a class="bouton" href="../croiser-exercices.html#{f['id']}">M’exercer sur ce croisement</a></p>
 </section>
+<section id="auteurs">
+  <h2>Les auteurs à citer, et pourquoi</h2>
+  <ul class="appuis">''')
+    for x in f['auteurs']:
+        lieux = ''.join(f'<li><a href="../{p["lien"]}">{joli(nom(p["notion"]))}, chapitre {p["chapitre"]} : {joli(p["titre"])}</a></li>' for p in x['passages'])
+        references = {cle(re.sub(r'\(.*?\)|de l’édition Brunschvicg', '', y)): y for p in x['passages'] for y in p['references']}.values()
+        ligne = f'<p class="reference"><strong>Référence :</strong> {joli(" ; ".join(map(reference, references)))}</p>' if references else ''
+        s.append(f'''    <li id="{x['id']}"><h3><a href="../{x['fiche']}">{joli(x['nom'])}</a></h3><p>{joli(x['idee'])}</p>{ligne}<ul class="lieux">{lieux}</ul>{usages(x)}</li>''')
+    s.append('  </ul>')
+    if f['autres']:
+        s.append('  <h3>D’autres auteurs utiles</h3>\n  <ul class="autres-auteurs">')
+        s += [f'    <li id="{i}"><a href="../{x["fiche"]}">{joli(x["nom"])}</a> {joli(x["idee"])}{usages(x)}</li>' for i, x in f['autres'].items()]
+        s.append('  </ul>')
+    autres = [g for g in ordonner(fiches) if g is not f and {g['a'], g['b']} & {f['a'], f['b']}]
+    liste = lambda n: ''.join(f'<li><a href="{g["id"]}.html">{joli(nom(g["b"] if g["a"] == n else g["a"]))}</a></li>' for g in autres if n in (g['a'], g['b']))
+    s.append(f'''</section>
 <section id="suite">
   <h2>Pour aller plus loin</h2>
   <ul class="plus-loin">''')
@@ -232,13 +354,13 @@ def carte(fiches):
 
 def page_centrale(fiches):
     fiches = ordonner(fiches)
-    items = '\n'.join(f'''<li data-de="{f['a']} {f['b']}"><a href="croisements/{f['id']}.html"><strong>{joli(titre(f))}</strong><span>{joli(f['question'])}</span></a></li>''' for f in fiches)
+    items = '\n'.join(f'''<li data-de="{f['a']} {f['b']}"><a href="croisements/{f['id']}.html"><strong>{joli(titre(f))}</strong><span>{joli(f['question'])}</span> <small>{len(f['sujets']) + len(f['bac'])} sujets</small></a></li>''' for f in fiches)
     legende = ''.join(f'<li class="fam-{teinte}">{joli(x)}</li>' for teinte, x, _ in FAMILLES)
     options = ''.join(f'<option value="{n}">{nom(n)}</option>' for n in NOTIONS)
-    return tete('Croiser les notions', f'{len(fiches)} croisements entre les 17 notions du programme de philosophie : lien, auteurs, problématique et plan.', '', ['croiser.css', 'croiser.js'], 'carte') + f'''<main class="page-croiser">
+    return tete('Croiser les notions', f'{len(fiches)} croisements entre les 17 notions du programme de philosophie : sujets de bac, plans détaillés et auteurs à citer.', '', ['croiser.css', 'croiser.js'], 'carte') + f'''<main class="page-croiser">
 <header>
   <h1>Croiser les notions</h1>
-  <p class="chapeau">Un sujet de bac nomme rarement une seule notion. Choisis-en une sur la carte pour voir ce qui la relie aux autres.</p>
+  <p class="chapeau">Un sujet de bac nomme rarement une seule notion. Choisis-en une sur la carte pour trouver les sujets qui la relient aux autres, des plans détaillés et les auteurs à citer.</p>
 </header>
 <div class="carte-et-liste">
 <section class="cote-carte" aria-label="Carte des notions">
@@ -284,8 +406,8 @@ def section_cours(n, fiches, allege=False):
                   f'<p id="lien-{m}-2">{joli(f["ba"] if f["a"] == n else f["ab"])}</p>',
                   f'<p id="lien-{m}-3"><strong>À ne pas confondre.</strong> {joli(f["difference"])}</p>',
                   f'<p id="lien-{m}-4"><strong>Auteurs :</strong> {noms}. <strong>Un sujet :</strong> {joli(f["sujet"])}</p>',
-                  f'<p id="lien-{m}-5"><a href="../croisements/{f["id"]}.html">Voir les passages, le problème et le plan</a></p>', '</article>']
-        s += [f'<h3 id="lien-famille">Dans la même famille</h3>', f'<p id="lien-famille-1">Le cours vient de les expliquer. Chaque page ajoute une problématique et un plan.</p>', '<ul class="croises">', *map(puce, famille), '</ul>']
+                  f'<p id="lien-{m}-5"><a href="../croisements/{f["id"]}.html">Voir {len(f["sujets"]) + len(f["bac"])} sujets, {EN_LETTRES[len(f["sujets"])].lower()} plans détaillés et les auteurs à citer</a></p>', '</article>']
+        s += [f'<h3 id="lien-famille">Dans la même famille</h3>', f'<p id="lien-famille-1">Le cours vient de les expliquer. Chaque page ajoute des sujets de bac, des plans détaillés et les auteurs à citer.</p>', '<ul class="croises">', *map(puce, famille), '</ul>']
     s += ['</section>', '<!-- fin des notions liées -->']
     return '\n'.join(s) + '\n'
 
@@ -306,9 +428,10 @@ def par_chapitre(fiches):
     return sortie
 
 def donnees(fiches):
-    garder = ('id', 'a', 'b', 'question', 'lien', 'difference', 'sujet', 'probleme', 'faux', 'ordre')
+    garder = ('id', 'a', 'b', 'question', 'lien', 'difference', 'sujet', 'probleme', 'faux')
+    plan = lambda x: [x['sujet'], x['probleme'], [[p['these'], p['appuis'][0]['nom'], p['appuis'][0]['texte']] for p in x['plan']], x.get('ordre', x['reponse'])]
     return {'notions': NOMS, 'croisements': [{**{k: f[k] for k in garder},
-        'auteurs': [[x['nom'], x['idee'], x['passages'][0]['lien']] for x in f['auteurs']], 'plan': [[p['these'], p['auteur'], p['argument']] for p in f['plan']]} for f in ordonner(fiches)], 'sujets': lire_sujets()}
+        'auteurs': [[x['nom'], x['idee'], x['passages'][0]['lien']] for x in f['auteurs']], 'autres': [x['nom'] for x in f['autres'].values()], 'plans': [plan(x) for x in f['sujets']]} for f in ordonner(fiches)], 'sujets': lire_sujets()}
 
 def fabriquer():
     """Tous les fichiers fabriqués : {chemin: contenu}."""
