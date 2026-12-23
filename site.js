@@ -40,7 +40,7 @@ const suite = notion ? page || 'cours.html' : 'cours.html';
 const menu = el('div', { class: 'menu-notions', id: 'menu-notions', hidden: true },
   el('p', {}, notion ? 'Passer à une autre notion' : 'Les 17 notions'),
   el('ul', {}, ...Object.entries(NOTIONS).map(([id, nom]) => el('li', {}, el('a', { href: `${RACINE}${id}/${suite}`, 'aria-current': id === notion ? 'true' : null }, nom)))),
-  el('p', { class: 'aussi' }, el('a', { href: `${RACINE}index.html` }, 'Accueil'), el('a', { href: `${RACINE}mon-espace.html` }, 'Mon espace'), el('a', { href: `${RACINE}bac.html` }, 'Réussir l’épreuve'), el('a', { href: `${RACINE}croiser.html` }, 'Croiser les notions'), el('a', { href: `${RACINE}philosophes.html` }, 'Les philosophes'), el('a', { href: `${RACINE}recherche.html` }, 'Rechercher dans le site')));
+  el('p', { class: 'aussi' }, el('a', { href: `${RACINE}index.html` }, 'Accueil'), el('a', { href: `${RACINE}reviser.html` }, 'Réviser'), el('a', { href: `${RACINE}mon-espace.html` }, 'Mon espace'), el('a', { href: `${RACINE}bac.html` }, 'Réussir l’épreuve'), el('a', { href: `${RACINE}croiser.html` }, 'Croiser les notions'), el('a', { href: `${RACINE}philosophes.html` }, 'Les philosophes'), el('a', { href: `${RACINE}recherche.html` }, 'Rechercher dans le site')));
 const ouvreur = el('button', { type: 'button', class: 'ouvre-notions', 'aria-expanded': 'false', 'aria-controls': 'menu-notions' }, notion ? NOTIONS[notion] : 'Notions');
 const basculer = oui => { menu.hidden = !oui; ouvreur.setAttribute('aria-expanded', String(oui)); entete.classList.toggle('ouverte', oui); };
 ouvreur.onclick = () => basculer(menu.hidden);

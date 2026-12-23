@@ -408,6 +408,141 @@ const GROUPES = {
     verifier('l’accueil mène à « Mon espace »', await p.textContent('h1') === 'Mes progrès');
     verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
   },
+
+  async memoriser(nav) {
+    const p = await onglet(nav, 'ordinateur'), lireCle = (cle, q = p) => q.evaluate(c => JSON.parse(localStorage.getItem(c)), cle), avancer = jours => p.evaluate(jours => {
+      for (const cle of Object.keys(localStorage)) if (cle.endsWith('/memoire')) { const x = JSON.parse(localStorage.getItem(cle)); Object.values(x).forEach(f => { f.d -= jours; f.v -= jours; }); localStorage.setItem(cle, JSON.stringify(x)); }
+    }, jours);
+
+    p.setDefaultTimeout(8000);
+    // Le rythme : 1, 3, 7, 15, 35 jours, et tout repasse avant l'épreuve.
+    await p.aller('reviser.html');
+    verifier('sans notion choisie, la page le demande', /Choisis au moins une notion/.test(await p.textContent('.resume')) && !(await p.$('text=/^Réviser \\d/')));
+    const rythme = await p.evaluate(() => {
+      const M = window.Memoire, t = M.jour(), suite = [];
+      for (let i = 0; i < 7; i++) {
+        M.repondre('verite', 'q0', true); const x = JSON.parse(localStorage.getItem('jeux:verite/memoire')); suite.push(x.q0.d - t);
+        M.repondre('verite', 'q0', true); if (JSON.parse(localStorage.getItem('jeux:verite/memoire')).q0.n !== i + 1) suite.push('compté deux fois le même jour');
+        x.q0.d = t; localStorage.setItem('jeux:verite/memoire', JSON.stringify(x));
+      }
+      M.repondre('verite', 'q0', false); suite.push(JSON.parse(localStorage.getItem('jeux:verite/memoire')).q0.d - t); localStorage.clear();
+      return { suite, reste: Date.UTC(2027, 5, 14) / 864e5 - t - 2 };
+    });
+    const attendu = [1, 3, 7, 15, 35, 80, 150].map(x => rythme.reste > 0 ? Math.max(1, Math.min(x, rythme.reste)) : x).concat(1);
+    verifier('une carte sue revient de plus en plus tard, une carte ratée le lendemain', rythme.suite.join() === attendu.join(), rythme.suite.join());
+
+    // Une séance entière sur deux notions, avec une carte ratée.
+    await p.reload(); await p.click('[data-notion=etat]'); await p.click('[data-notion=temps]');
+    await p.selectOption('.taille select', '10'); await p.click('text=Apprendre 10 nouvelles cartes'); await p.waitForSelector('.carte-memo');
+    verifier('les réponses attendent que la carte soit retournée', !(await p.isVisible('.bouton.su')));
+    const vues = [], repondre = async (page, su) => { vues.push(await page.textContent('.recto')); await page.keyboard.press('Enter'); await page.click(su ? '.bouton.su' : '.bouton.rate'); };
+    await repondre(p, false);
+    for (let i = 0; i < 10; i++) await repondre(p, true);
+    verifier('une carte ratée revient dans la séance', vues.length === 11 && vues.slice(1).filter(x => x === vues[0]).length === 1 && new Set(vues).size === 10, JSON.stringify(vues));
+    verifier('la séance finit sur un bilan', /10 cartes vues, dont 1 que tu ne savais pas encore/.test(await p.textContent('.resume')) && /10 cartes reviennent demain/.test(await p.textContent('.resume')) && await p.locator('.a-revoir dt').count() === 1, await p.textContent('.resume'));
+    const etat1 = await lireCle('jeux:etat/memoire'), temps1 = await lireCle('jeux:temps/memoire');
+    verifier('les deux notions alternent et leurs dates sont gardées', Object.keys(etat1).length === 5 && Object.keys(temps1).length === 5 && [...Object.values(etat1), ...Object.values(temps1)].filter(f => f.n === 0).length === 1);
+
+    await avancer(1); await p.aller('index.html');
+    verifier('l’accueil annonce les cartes du jour', await p.textContent('#cartes-du-jour') === '10 cartes à revoir aujourd’hui.');
+    await p.aller('mon-espace.html');
+    verifier('« Mon espace » aussi', /10 cartes à revoir aujourd’hui/.test(await p.textContent('#jeu')));
+    await p.click('text=Réviser >> nth=-1'); await p.waitForURL(/reviser/);
+    verifier('le lendemain, les cartes sont dues', /10 cartes à revoir aujourd’hui/.test(await p.textContent('.resume')));
+    await p.click('text=/^Réviser \\d+ cartes/'); await p.waitForSelector('.carte-memo');
+    await p.keyboard.press('Enter');
+    verifier('chaque bouton dit quand la carte revient', /revient (demain|dans 3 jours)/.test(await p.textContent('.bouton.su')));
+    await p.click('text=Arrêter ici');
+    verifier('on peut s’arrêter sans rien perdre', /10 cartes à revoir/.test(await p.textContent('.resume')));
+
+    // Les cartes classées avant l'arrivée des dates comptent.
+    await p.evaluate(() => { localStorage.clear(); localStorage.setItem('jeux:art/cartes', JSON.stringify({ q0: 'su', q1: 'revoir', disparue: 'su' })); });
+    await p.reload();
+    verifier('les anciennes cartes sont reprises', /2 cartes à revoir/.test(await p.textContent('.resume')) && await p.getAttribute('[data-notion=art]', 'aria-pressed') === 'true', await p.textContent('.resume'));
+
+    // Le quiz mélangé, sur plusieurs notions.
+    await p.click('.entete nav >> text=Quiz mélangé'); await p.waitForSelector('text=Commencer le quiz');
+    await p.click('text=Toutes'); await p.click('text=Commencer le quiz'); await p.waitForSelector('.quiz .jeton');
+    const genres = new Set(), notions = new Set(); let justes = 0, expliquees = 0;
+    for (let i = 0; i < 12; i++) {
+      const [, notion, genre] = (await p.textContent('.avancement')).split(' · '); genres.add(genre); notions.add(notion);
+      await p.click('.quiz .jeton >> nth=0');
+      if (await p.locator('.retour.juste').count()) justes++;
+      if ((await p.locator('.retour p').allTextContents()).some(x => x.length > 15) && await p.locator('.jeton.bonne').count() === 1) expliquees++;
+      await p.click('.suite .bouton');
+    }
+    verifier('douze questions variées, sur quatre notions', genres.size >= 5 && notions.size === 4, [...genres, ...notions].join());
+    verifier('chaque réponse est expliquée, et le score est juste', expliquees === 12 && await p.textContent('.score') === `${justes} / 12`, `${expliquees}, ${justes}`);
+
+    // Toutes les questions possibles des 17 notions : une seule bonne réponse, une explication, un lien qui existe.
+    const defauts = [];
+    for (const n of ['art', 'bonheur', 'conscience', 'devoir', 'etat', 'inconscient', 'justice', 'langage', 'liberte', 'nature', 'raison', 'religion', 'science', 'technique', 'temps', 'travail', 'verite']) {
+      await p.aller(`${n}/entrainement.html`);
+      const r = await p.evaluate(() => {
+        const N = window.NOTION, mauvais = [], qs = window.Cartes.questions(N), ids = window.Cartes.paquet(N).map(c => c.id);
+        for (const q of qs) if (new Set(q.options).size !== q.options.length || q.options.some(o => !o) || q.options[q.juste] === undefined || !q.pourquoi.length || q.pourquoi.some(x => !x || /undefined/.test(x)) || (q.carte && !ids.includes(q.carte)) || /undefined/.test(q.question + q.consigne)) mauvais.push(`${q.genre} ${q.consigne} ${q.question}`);
+        if (new Set(ids).size !== ids.length) mauvais.push('numéros en double');
+        const mots = N.trous.flat().flatMap(([, t]) => t.match(/\[.+?\]/g) || []);
+        if (N.trous.length !== 2 || N.trous.flat().length !== 8 || mots.length < 8) mauvais.push('texte à trous');
+        if (N.copie.phrases.length !== 8 || N.copie.phrases.filter(x => x[1]).length !== 4) mauvais.push('copie à corriger');
+        return { mauvais, liens: qs.map(q => q.lien[0]), genres: new Set(qs.map(q => q.genre)).size, total: qs.length };
+      });
+      if (r.mauvais.length || r.genres < 6 || r.total < 40) defauts.push(`${n} : ${r.genres} genres, ${r.total} questions, ${r.mauvais.slice(0, 3).join(' ; ')}`);
+      for (const l of new Set(r.liens)) { const [f, a] = l.split('#'); if (f !== 'entrainement.html' && a && !fs.readFileSync(path.join(RACINE, n, f), 'utf8').includes(`id="${a}"`)) defauts.push(`${n}/${l}`); }
+    }
+    verifier('les questions des 17 notions tiennent debout', !defauts.length, defauts.join(' | '));
+
+    // Les nouveaux exercices, au téléphone, rejoués jusqu'au bout.
+    const q = await onglet(nav, 'telephone'), sansDebord = () => q.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
+    q.setDefaultTimeout(8000);
+    await q.aller('justice/entrainement.html#trous');
+    const reponses = await q.evaluate(() => window.NOTION.trous[0].flatMap(([, t]) => [...t.matchAll(/\[(.+?)\]/g)].map(m => m[1])));
+    const placer = async mots => { for (const m of mots) await q.click(`.mots-a-placer .puce:not(:disabled):text-is("${m}")`); };
+    await placer([reponses[1], reponses[0], ...reponses.slice(2)]); await q.click('text=Vérifier');
+    verifier('texte à trous : les mots mal placés sont rendus', await q.locator('.case-trou.mauvaise').count() === 2 && await q.locator('.mots-a-placer .puce:not(:disabled)').count() === 2);
+    await placer(reponses.slice(0, 2)); await q.click('text=Vérifier');
+    verifier('texte à trous : la correction renvoie au cours', /Tout est à sa place/.test(await q.textContent('.retour.juste')) && await q.locator('.idees-trous a').count() === 4 && (await lireCle('jeux:justice/records', q)).trous.join() === `${reponses.length - 2},${reponses.length}` && await sansDebord());
+    await q.click('text=Passer à la deuxième moitié');
+    verifier('texte à trous : la deuxième moitié s’ouvre', await q.locator('.case-trou:not(:disabled)').count() >= 4);
+
+    await q.aller('justice/entrainement.html#erreurs');
+    for (const i of await q.evaluate(() => window.NOTION.copie.phrases.map((x, i) => x[1] ? i : -1).filter(i => i >= 0))) await q.locator('.phrase-copie').nth(i).click();
+    await q.click('text=Vérifier');
+    verifier('copie à corriger : quatre erreurs expliquées', await q.locator('.phrase-corrigee.juste .pourquoi').count() === 4 && (await lireCle('jeux:justice/records', q)).erreurs.join() === '4,4' && await sansDebord());
+
+    await q.aller('justice/entrainement.html#progressif');
+    const plan = await q.evaluate(() => { const x = window.NOTION.plans[0]; return [...x.parties.map(y => y.titre), x.reponse[0].toUpperCase() + x.reponse.slice(1)]; });
+    await q.locator('.reponses .jeton').filter({ hasNotText: plan[0] }).first().click();
+    verifier('plan progressif : une erreur est expliquée et ne bloque pas', /sa place dans ce plan|autre sujet/.test(await q.textContent('.retour.faux')));
+    for (const t of plan) await q.locator('.reponses .jeton').filter({ hasText: t }).click();
+    verifier('plan progressif : le plan entier se dévoile', await q.locator('.plan-monte > li').count() === 3 && /3 étapes sur 4/.test(await q.textContent('.retour.juste')) && (await lireCle('jeux:justice/records', q)).progressif.join() === '3,4' && await sansDebord());
+
+    await q.aller('justice/entrainement.html#reconstruire');
+    const idees = await q.evaluate(() => { const t = [...document.querySelectorAll('.titre-bac')].map(b => b.textContent); return [...document.querySelectorAll('.reserve .jeton')].map(j => t.indexOf(window.NOTION.chapitres.find(c => c.points.includes(j.textContent)).titre)); });
+    for (const col of idees) { await q.click('.reserve .jeton >> nth=0'); await q.locator('.titre-bac').nth(col).click(); }
+    await q.click('text=Vérifier');
+    verifier('carte à reconstruire : la réponse de chaque branche s’affiche', await q.locator('.idees-trous dt').count() === 4 && (await lireCle('jeux:justice/records', q)).carte[0] === idees.length && await sansDebord());
+
+    await q.aller('justice/entrainement.html#quiz');
+    for (let i = 0; i < 10; i++) { await q.click('.quiz .jeton >> nth=0'); await q.click('.quiz .suite .bouton'); }
+    verifier('quiz d’une notion : dix questions, un score gardé', (await lireCle('jeux:justice/records', q)).quiz[1] === 10 && await sansDebord());
+    await q.aller('mon-espace.html');
+    verifier('« Mon espace » compte les nouveaux exercices', /Copie à corriger|Texte à trous/.test(await q.textContent('#jeu')) && await sansDebord());
+
+    // La sauvegarde garde les dates ; entre deux appareils, la dernière réponse compte.
+    const fusion = await q.evaluate(() => {
+      const jeu = memoire => ({ justice: { notes: {}, jeux: { memoire } } });
+      localStorage.clear(); localStorage.setItem('jeux:justice/memoire', JSON.stringify({ q0: { n: 2, d: 110, v: 100 }, q1: { n: 0, d: 91, v: 90 } }));
+      window.Compte.restaurer(jeu({ q0: { n: 0, d: 96, v: 95 }, q1: { n: 3, d: 107, v: 92 }, q2: { n: 1, d: 2, v: 1 } }));
+      return JSON.parse(localStorage.getItem('jeux:justice/memoire'));
+    });
+    verifier('deux appareils : la dernière réponse compte', fusion.q0.n === 2 && fusion.q1.n === 3 && fusion.q2.n === 1, JSON.stringify(fusion));
+    await q.aller('mon-espace.html#sauvegarde');
+    await q.setInputFiles('#fichier', { name: 'x.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({ donnees: { art: { notes: {}, jeux: { memoire: { q0: { n: 1, d: 20000, v: 19999 }, q1: { n: 'x' } } } } } })) });
+    await q.click('text=Ajouter à ce qui est ici');
+    verifier('un fichier de sauvegarde rend les dates, sans rien d’abîmé', JSON.stringify(await lireCle('jeux:art/memoire', q)) === '{"q0":{"n":1,"d":20000,"v":19999}}');
+    verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
+  },
 };
 
 (async () => {

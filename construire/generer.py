@@ -38,6 +38,44 @@ def questions(notion):
             d['ateliers'].append({'intuitions': [c[0][1:].strip(), c[1]], 'leurres': leurres})
     return d
 
+def memoriser():
+    """Textes à trous et copies à corriger, écrits dans memoriser.txt."""
+    tout, x = {}, None
+    for ligne in (RACINE / 'construire' / 'memoriser.txt').read_text('utf8').splitlines():
+        if not ligne.strip() or ligne[0] == '#':
+            continue
+        if ligne.startswith('== '):
+            x = tout[ligne[3:].strip()] = {'trous': {}, 'copie': {'sujet': '', 'phrases': []}}
+        elif ligne[0] == '~':
+            ch, *mots = [y.strip() for y in ligne[1:].split('|')]
+            x['trous'][f'ch{ch}'] = mots
+        elif ligne[0] == '!':
+            x['copie']['sujet'] = ligne[1:].strip()
+        elif ligne[0] in '+-':
+            texte, _, pourquoi = ligne[1:].partition('=>')
+            assert (ligne[0] == '-') == bool(pourquoi), ligne
+            x['copie']['phrases'].append([texte.strip(), pourquoi.strip()])
+        else:
+            raise ValueError(ligne)
+    return tout
+
+def trouer(d, trous):
+    """Deux textes par notion : la réponse des chapitres 1 à 4, puis 5 à 8, avec les mots cachés entre crochets."""
+    textes = []
+    for moitie in (d['chapitres'][:4], d['chapitres'][4:]):
+        entier = ' '.join(c['reponse'] for c in moitie)
+        assert len({m.lower() for c in moitie for m in trous[c['id']]}) == sum(len(trous[c['id']]) for c in moitie), d['notion']
+        morceaux = []
+        for c in moitie:
+            for mot in trous[c['id']]:
+                seul = rf'(?<!\w){re.escape(mot)}(?!\w)'
+                assert len(re.findall(seul, entier, re.I)) == 1 and re.search(seul, c['reponse']), (d['notion'], c['id'], mot)
+            assert '[' not in c['reponse'], c
+            motif = '|'.join(rf'(?<!\w){re.escape(m)}(?!\w)' for m in trous[c['id']])
+            morceaux.append([c['id'], re.sub(f'({motif})', r'[\1]', c['reponse'])])
+        textes.append(morceaux)
+    return textes
+
 def duel(paire):
     """« Question ? Réponse de l'un. Réponse de l'autre. »"""
     noms, texte = paire
@@ -50,9 +88,13 @@ def duel(paire):
         r['texte'] = reste.strip()
     return r
 
+MEMOIRE = memoriser()
 for n in NOTIONS:
     d, _ = extraire(n)
     d |= questions(n)
+    d['trous'] = trouer(d, MEMOIRE[n]['trous'])
+    d['copie'] = MEMOIRE[n]['copie']
+    assert sum(bool(p) for _, p in d['copie']['phrases']) == 4 and len(d['copie']['phrases']) == 8, n
     assert len(d['ateliers']) == len(d['plans']) == 4, n
     assert all(p['probleme'] and p['reponse'] for p in d['plans']), (n, [p['sujet'] for p in d['plans'] if not (p['probleme'] and p['reponse'])])
     d['duels'] = [duel(x) for x in d['duels']]

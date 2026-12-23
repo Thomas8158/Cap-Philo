@@ -1,0 +1,329 @@
+# Textes à trous et copies à corriger, repris par generer.py dans donnees.js.
+# == notion
+# ~ chapitre | mots à cacher dans la réponse de ce chapitre (la phrase vient du cours, elle n'est pas recopiée ici)
+# ! sujet de la copie à corriger
+# + phrase juste            - phrase fausse => ce qui ne va pas, et ce qu'il fallait écrire
+# Les phrases fausses reprennent les pièges signalés dans les cours. Il en faut quatre par copie.
+
+== etat
+~ 1 | institution
+~ 2 | arbitre
+~ 3 | devoir
+~ 4 | historique | égaux
+~ 5 | arbitraire | limité
+~ 6 | exigence
+~ 7 | justice
+~ 8 | contenu
+! L’État est-il l’ennemi de la liberté ?
++ Si être libre, c’est ne rencontrer aucun obstacle, alors toute loi réduit ma liberté.
+- Dans le Léviathan, Hobbes écrit d’ailleurs que « l’homme est un loup pour l’homme ». => La formule n’est pas dans le Léviathan, mais dans la dédicace d’un autre livre, Du citoyen (1642). Et Hobbes la reprend à l’auteur latin Plaute.
+- Il raconte l’époque où les premiers hommes se faisaient la guerre, avant de signer un contrat. => L’état de nature est d’abord une hypothèse : que se passerait-il sans pouvoir commun ? Personne n’a signé le contrat un jour précis.
++ Pour échapper à cette guerre, chacun renonce à se gouverner lui-même en échange de la sécurité.
+- Locke dit la même chose : les hommes abandonnent tous leurs droits à l’État. => Chez Locke, les droits existent avant l’État. Le pouvoir est confié comme une mission, pour protéger la vie, la liberté et les biens.
++ Rousseau change la question : si le peuple fait lui-même la loi, lui obéir, c’est rester libre.
+- Il suffit donc de suivre la majorité, puisque la volonté générale est l’avis du plus grand nombre. => La volonté générale vise l’intérêt commun. Une majorité peut se tromper si elle ne suit que des intérêts particuliers.
++ L’État n’est pas l’ennemi de la liberté par nature, mais il peut le devenir si les citoyens cessent de le surveiller.
+
+== liberte
+~ 1 | obstacle | asservir
+~ 2 | ignorance
+~ 3 | déterminisme
+~ 4 | situation
+~ 5 | gouverner
+~ 6 | courage
+~ 7 | indépendance
+~ 8 | coutume | qualité
+! La liberté est-elle une illusion ?
++ Nous nous sentons libres chaque fois que nous choisissons.
++ Spinoza répond que nous avons conscience de nos actions, mais que nous ignorons les causes qui les déterminent.
+- Pour lui, l’homme ne peut donc jamais être libre. => Spinoza nie le libre arbitre, pas la liberté. On devient libre en comprenant, c’est-à-dire en agissant par sa propre nature.
+- Et si tout a une cause, alors tout arrivera quoi que nous fassions. => C’est confondre le déterminisme et le fatalisme. Le déterminisme dit que tout a une cause, et nos actions font partie de ces causes.
++ Kant voit dans le devoir ce qui révèle notre liberté : si je dois, c’est que je peux.
++ Sartre écrit que l’homme est « condamné à être libre » : nous ne pouvons pas ne pas choisir.
+- Cela veut dire que nous pouvons faire tout ce que nous voulons, dans n’importe quelle situation. => Sartre dit que nous devons choisir et répondre de nos choix. Il ne dit pas que tout est possible : la liberté s’exerce toujours en situation.
+- Il ajoute que « ma liberté s’arrête là où commence celle des autres ». => C’est un proverbe moderne, sans auteur sûr. Il n’est pas de Sartre. Cite plutôt l’article 4 de la Déclaration de 1789.
+
+== devoir
+~ 1 | société | contraint
+~ 2 | raison
+~ 3 | respect | inclination
+~ 4 | dignité
+~ 5 | vertu | digne
+~ 6 | jugement
+~ 7 | générations
+~ 8 | refuser
+! Faut-il juger une action à ses conséquences ?
+- Un devoir est une contrainte : il nous force à agir. => La contrainte force, le devoir oblige. Une obligation suppose qu’on puisse s’y soustraire : c’est pourquoi elle s’adresse à un être libre.
++ Pour Kant, la valeur morale d’une action se trouve dans l’intention, et non dans ses effets.
++ Le marchand honnête par intérêt agit conformément au devoir, mais il n’agit pas par devoir.
+- Kant condamne donc toute action qui nous fait plaisir. => Il dit seulement que le plaisir ou l’intérêt ne suffisent pas à donner une valeur morale à une action. Cette caricature vient de la satire de Schiller.
+- Il nous interdit aussi de nous servir des autres, même pour acheter notre pain. => Il interdit de traiter les autres simplement comme des moyens. Je peux acheter mon pain si je respecte aussi le boulanger comme une personne.
++ Mill répond qu’une action est bonne dans la mesure où elle tend à accroître le bonheur.
+- L’utilitarisme demande donc à chacun de chercher d’abord son propre bonheur. => C’est le contraire : il demande de chercher le plus grand bonheur de tous, chacun comptant pour un. Ne le confonds pas avec l’égoïsme.
++ Weber montre que la conviction et la responsabilité doivent se compléter.
+
+== justice
+~ 1 | masque | raison
+~ 2 | légal
+~ 3 | proportionnelle | équité
+~ 4 | conventions
+~ 5 | vengeance | tiers
+~ 6 | mérite
+~ 7 | propriété
+~ 8 | rareté | amitié
+! Le juste se réduit-il au légal ?
++ Nous disons parfois qu’une loi est injuste : nous la jugeons donc au nom d’autre chose qu’elle-même.
+- Platon pense pourtant que la justice est l’intérêt du plus fort. => C’est la thèse de Thrasymaque, un personnage que Socrate réfute. Écris « Thrasymaque, dans La République de Platon ».
++ Pour Hobbes, là où il n’y a pas de loi, il n’y a pas non plus d’injustice.
+- Pascal se moque des lois parce qu’il pense que la justice n’existe pas. => Pascal ne nie pas qu’il y ait une vraie justice. Il dit que nous ne la connaissons plus, et qu’il vaut mieux suivre la coutume que provoquer des guerres civiles.
++ Aristote montre que l’équité corrige la loi, parce que toute loi est générale.
+- Être équitable, c’est donc donner exactement la même chose à chacun. => C’est l’égalité stricte. L’équité, elle, tient compte des situations particulières.
++ Rawls imagine que l’on choisit les principes de la justice sans connaître sa place dans la société.
+- Il en conclut que toutes les inégalités sont injustes. => Rawls accepte des inégalités, à condition qu’elles profitent aux plus défavorisés et que les positions soient ouvertes à tous.
+
+== bonheur
+~ 1 | limite
+~ 2 | fin | indéterminé
+~ 3 | jugements | stoïciens
+~ 4 | extérieures
+~ 5 | définitif
+~ 6 | divertissement | compréhension
+~ 7 | digne
+~ 8 | despotisme
+! Le bonheur est-il affaire de plaisir ?
+- Le bonheur et le plaisir sont deux mots pour dire la même chose. => Le plaisir est partiel et passager, le bonheur est global et durable. C’est la première distinction à poser.
++ Calliclès soutient qu’il faut laisser grandir ses passions, et Socrate lui répond par l’image des tonneaux percés.
+- Épicure est de l’avis de Calliclès : il conseille de profiter de tous les plaisirs. => Le plaisir que vise Épicure est l’absence de douleur et de trouble. Il recommande la sobriété et demande de trier ses désirs.
++ Il distingue les désirs naturels et nécessaires, les désirs seulement naturels et les désirs vains.
+- Les stoïciens, eux, conseillent de ne rien faire, pour ne jamais être déçu. => Ils disent d’agir, mais sans faire dépendre son bonheur du résultat, qui n’est pas en notre pouvoir.
++ Pour Mill, mieux vaut un Socrate insatisfait qu’un imbécile satisfait.
+- Kant va plus loin et juge que le bonheur est une mauvaise chose. => Kant dit que le bonheur ne peut pas fonder la morale. Il fait même d’assurer son bonheur un devoir indirect.
++ Selon lui, la morale nous rend dignes d’être heureux.
+
+== raison
+~ 1 | capacité
+~ 2 | formes | contenu
+~ 3 | rationnel
+~ 4 | indémontrables | argumenter
+~ 5 | comprenant
+~ 6 | moyens | raisonnable
+~ 7 | critique
+~ 8 | limites
+! La raison peut-elle tout expliquer ?
++ Pour Descartes, la raison est égale en tous les hommes, qui diffèrent par la manière de la conduire.
+- Descartes doute pourtant de tout, et il conclut que rien n’est certain. => Son doute est une méthode pour trouver une certitude, pas une conclusion. C’est le sceptique qui s’arrête au doute.
++ Hume montre que l’idée de cause vient de l’habitude : nous attendons l’effet parce que nous l’avons souvent vu suivre.
+- Hume pense donc que la raison ne vaut rien. => Il délimite son rôle : elle découvre le vrai et le faux, mais elle ne fixe pas nos fins. Et il le montre par des raisonnements.
++ Kant répond que la raison apporte les formes de la connaissance, et l’expérience son contenu.
+- Pascal ajoute que « le cœur a ses raisons », car l’amour ne se commande pas. => Chez Pascal, le cœur désigne d’abord une connaissance immédiate, celle des premiers principes et de Dieu. Il ne parle pas du sentiment amoureux.
+- Un plan criminel, même bien préparé, ne peut pas être rationnel. => Il peut l’être : le rationnel concerne les moyens et la cohérence. C’est raisonnable qu’il n’est pas, car le raisonnable juge aussi les fins.
++ La raison peut tout examiner, mais elle ne peut pas tout connaître.
+
+== verite
+~ 1 | évidence | infaillible
+~ 2 | contingentes
+~ 3 | relativisme
+~ 4 | méthodique | impasse
+~ 5 | apparences
+~ 6 | désirs | amour-propre
+~ 7 | confiance | véracité
+~ 8 | commun
+! La vérité est-elle relative ?
+- Une pierre est vraie, puisqu’elle existe. => Une pierre est réelle, elle n’est pas « vraie ». La vérité est une qualité de nos jugements quand ils s’accordent avec ce qui est.
++ Il y a des vérités de raison, qui sont nécessaires, et des vérités de fait, qui auraient pu être autres.
+- Chacun a sa vérité : c’est une évidence. => C’est confondre l’opinion, le goût et la vérité. Et la phrase se contredit, puisqu’elle prétend être vraie pour tous.
++ Chacun cherche la vérité depuis son point de vue, sans que la vérité dépende pour autant de chacun.
+- Celui qui se trompe de bonne foi est donc un menteur. => Il dit faux, mais il est sincère. Le mensonge est un manque de véracité : il suppose l’intention de tromper.
++ Descartes se sert du doute comme d’un instrument, pour trouver ce qui lui résiste.
+- Nietzsche conclut que rien n’est vrai et que tout se vaut. => Nietzsche interroge la valeur et l’origine de la vérité. Il ne prône pas l’indifférence : il demande plus de courage face au vrai.
++ Le relativisme généralisé se détruit lui-même, car il voudrait être vrai pour tout le monde.
+
+== science
+~ 1 | rompt | preuve
+~ 2 | hypothèse
+~ 3 | réfutée | provisoire
+~ 4 | révolutions
+~ 5 | comprendre
+~ 6 | valeurs
+~ 7 | maîtrise
+~ 8 | politique | citoyens
+! La science progresse-t-elle vers la vérité ?
++ La science rompt avec l’opinion, parce que l’opinion affirme sans justifier.
+- Une théorie physique bien vérifiée est prouvée une fois pour toutes. => Elle est corroborée tant qu’elle résiste aux tentatives de réfutation, mais jamais prouvée définitivement. Seules les mathématiques démontrent.
++ Pour Popper, une théorie est scientifique si l’on peut dire quelle expérience la réfuterait.
+- Puisqu’une théorie peut être remplacée, elle ne vaut pas mieux qu’une opinion. => Une théorie révisable n’est pas arbitraire : elle a résisté à des épreuves, elle prédit, et elle dit comment on pourrait la contredire.
++ Bachelard montre que la science avance en rectifiant ses erreurs.
+- Kuhn pense au contraire que la science ne fait aucun progrès. => Il nie que ce progrès soit régulier et cumulatif. Il reconnaît que les nouveaux paradigmes résolvent plus de problèmes que les anciens.
+- La science a d’ailleurs pour but de fabriquer des machines utiles. => C’est confondre la science et la technique. La science cherche à connaître, la technique à produire.
++ La science explique toujours mieux, sans posséder une vérité définitive.
+
+== religion
+~ 1 | sacré | communauté
+~ 2 | crainte
+~ 3 | démontrer
+~ 4 | déraisonnable
+~ 5 | lien
+~ 6 | séparer | force
+~ 7 | désir
+~ 8 | morale
+! La religion n’est-elle qu’une illusion ?
+- Toute religion consiste à croire en un Dieu créateur. => Certaines religions n’ont pas de Dieu créateur, et toutes comprennent aussi des rites et une communauté. Pars d’une définition comme celle de Durkheim.
++ Pour Durkheim, une religion unit une communauté autour de choses sacrées.
+- Marx n’y voit qu’un somnifère qui endort le peuple. => Cite la phrase entière : la religion est aussi « le soupir de la créature opprimée ». Marx y voit une protestation contre la misère autant qu’un calmant.
++ Freud appelle illusion une croyance qui naît du désir.
+- Une illusion est donc toujours fausse. => Chez Freud, une illusion n’est pas forcément une erreur : elle peut se trouver vraie. Ce qui la définit, c’est qu’elle vient du désir.
+- Pascal, lui, prouve l’existence de Dieu par son pari. => Le pari montre seulement qu’il est raisonnable de parier que Dieu existe. Pour Pascal, la foi est un don de Dieu, sensible au cœur.
++ Kant montre que la raison ne peut ni démontrer ni réfuter l’existence de Dieu.
++ Expliquer pourquoi l’on croit ne suffit pas à prouver que l’on croit à tort.
+
+== conscience
+~ 1 | certitude | identité
+~ 2 | détour
+~ 3 | mouvement
+~ 4 | degrés
+~ 5 | autrui
+~ 6 | réfléchie
+~ 7 | infaillible | éclairée
+~ 8 | connaître
+! La conscience de soi est-elle une connaissance de soi ?
+- Dans les Méditations, Descartes écrit : « Je pense, donc je suis. » => La formule est dans le Discours de la méthode (1637). Dans les Méditations, il écrit que la proposition « je suis, j’existe » est vraie chaque fois que je la prononce.
+- C’est un raisonnement : tout ce qui pense existe, or je pense, donc j’existe. => Descartes ne part pas d’une règle générale. C’est une évidence éprouvée chaque fois que je pense, pas un syllogisme.
++ Cette certitude me dit que je suis, mais elle ne me dit pas encore tout ce que je suis.
++ Leibniz remarque que nous avons sans cesse des perceptions dont nous ne nous apercevons pas.
+- Ces petites perceptions sont déjà l’inconscient refoulé dont parlera Freud. => Elles peuvent devenir conscientes dès qu’on y prête attention. L’inconscient de Freud est refoulé : une force l’empêche de revenir.
+- Hume va plus loin : pour lui, il ne se passe rien en nous et personne n’existe. => Hume dit que nous ne trouvons en nous que des perceptions, et aucune idée d’un moi simple et permanent. Il ne nie pas que nous les vivions.
++ Pour Hegel, l’homme se reconnaît aussi dans ce qu’il produit.
++ Se connaître demande donc un détour, alors que la conscience de soi est immédiate.
+
+== inconscient
+~ 1 | freudien
+~ 2 | symptômes | hypothèse
+~ 3 | refoulés | déguisement
+~ 4 | surmoi
+~ 5 | responsabilité
+~ 6 | réfutable | interprétatif
+~ 7 | société
+~ 8 | liberté
+! L’hypothèse de l’inconscient remet-elle en cause la liberté ?
+- Freud a découvert l’inconscient comme on découvre une planète. => Il en a fait l’hypothèse, pour expliquer des faits. L’idée de pensées non conscientes existait déjà. Ce qui est nouveau chez Freud, c’est le refoulement.
++ Il s’appuie sur ce que la conscience n’explique pas : les oublis, les rêves, les symptômes.
+- Il l’appelle aussi le subconscient, car il se trouve juste au-dessous de la conscience. => Freud n’emploie pas ce mot, qui fait croire à une conscience affaiblie. L’inconscient est séparé de la conscience par une censure.
++ Un désir refoulé peut s’exprimer sous un déguisement.
+- Pour comprendre un rêve, il suffit de chercher chaque image dans un dictionnaire. => Freud refuse de donner un sens fixe aux images. On interprète un rêve à partir des associations du rêveur, qui dépendent de son histoire.
++ Le moi négocie sans cesse avec le ça, le surmoi et la réalité.
+- Nous ne sommes donc plus responsables de rien, et Freud le reconnaît. => Freud tient chacun pour responsable de ses rêves : l’inconscient élargit la responsabilité au lieu de la supprimer. Sartre, lui, y voit un risque de mauvaise foi.
++ Comprendre ce qui nous détermine peut au contraire nous rendre plus libres.
+
+== langage
+~ 1 | communiquent | juge
+~ 2 | passions
+~ 3 | conceptuelle
+~ 4 | généraux | singulier
+~ 5 | conventions
+~ 6 | vérité
+~ 7 | indicible
+~ 8 | reformuler
+! Les mots trahissent-ils la pensée ?
+- Le langage, la langue et la parole désignent la même chose. => Le langage est la faculté de parler, la langue un système propre à une communauté, la parole l’usage qu’en fait un individu.
++ Pour Saussure, le signe est arbitraire : rien, dans la nature, n’unit ce son à cette idée.
+- Chacun peut donc donner aux mots le sens qu’il veut. => « Arbitraire » veut dire sans lien naturel, non pas choisi par chacun. Le sens des mots s’impose à l’individu.
++ Bergson remarque que les mots sont généraux, alors que ce que nous vivons est singulier.
+- Il en conclut qu’il vaudrait mieux se passer du langage. => Il critique l’usage ordinaire des mots. Il reconnaît que le poète sait faire dire au langage ce qu’il n’était pas fait pour exprimer.
++ Pour Hegel, une pensée qui ne trouve pas ses mots est une pensée encore confuse.
+- Wittgenstein veut taire l’indicible parce qu’il le méprise. => Il demande au contraire de le respecter : l’indicible ne se dit pas, il se montre.
++ Écrire, c’est souvent chercher le mot juste au lieu de se contenter d’un mot tout fait.
+
+== temps
+~ 1 | mesure
+~ 2 | esprit | forme
+~ 3 | espace | durée
+~ 4 | projet
+~ 5 | oublier
+~ 6 | choix
+~ 7 | création
+~ 8 | revivre | parole
+! Faut-il vivre dans l’instant présent ?
+- Augustin montre que le temps n’existe pas. => Il montre que le passé et l’avenir n’existent pas comme des choses. Il conclut qu’ils existent dans l’esprit, par la mémoire et par l’attente.
++ On ne peut donc pas vivre dans l’instant pur, qui n’existe que pour la pensée.
+- Bergson dit simplement que le temps passe plus ou moins vite selon notre humeur. => Sa thèse est plus forte : le temps des horloges est de l’espace, et la durée vécue n’est pas une quantité.
++ Pour lui, la durée vécue est continue et ne se découpe pas.
+- Épicure, lui, nous invite à tout essayer avant de mourir. => Jouir de la vie, pour Épicure, c’est se délivrer de la crainte et des désirs vains. Ce n’est pas un appel à l’excès.
++ Que notre temps soit compté donne du poids à nos choix.
+- Nietzsche conseille enfin d’effacer notre passé. => Il cherche la juste dose : trop de mémoire paralyse, mais une force saine sait aussi se nourrir du passé.
++ Habiter le présent, c’est y réunir une mémoire et un projet, au lieu de le fuir.
+
+== nature
+~ 1 | principe | artisan
+~ 2 | finalité
+~ 3 | perfectible
+~ 4 | transforme
+~ 5 | norme
+~ 6 | raisonnable
+~ 7 | possession
+~ 8 | puissance | responsables
+! Ce qui est naturel est-il normal ?
+- La nature, c’est la campagne et les animaux. => C’est un sens parmi d’autres. La nature d’une chose est aussi son essence et, en l’homme, ce qui est inné. Une bonne copie distingue ces sens.
++ Une chose est naturelle quand elle a en elle-même le principe de son mouvement.
+- Si un comportement est naturel, on peut donc en conclure qu’il est bon. => C’est passer d’un fait à une norme sans le justifier : l’erreur que dénoncent Hume et Mill.
++ Hume fait remarquer que ce qui est ne nous dit pas ce qui doit être.
+- Dans le Gorgias, Platon affirme pourtant que la nature donne plus au plus fort. => C’est la thèse de Calliclès, que Socrate combat dans ce dialogue. Nomme toujours le personnage qui parle.
++ Rousseau voit dans la perfectibilité ce qui distingue l’homme.
+- Il nous demande donc de retourner vivre à l’état sauvage. => L’état de nature est une hypothèse pour comprendre et pour critiquer. Rousseau dit lui-même qu’on ne peut pas revenir en arrière.
++ La nature ne peut donc pas servir de règle à elle seule.
+
+== technique
+~ 1 | corps | inventions
+~ 2 | précède
+~ 3 | nécessité
+~ 4 | besoins | logique
+~ 5 | neutre
+~ 6 | possible
+~ 7 | déshumanise
+~ 8 | efficacité
+! La technique est-elle neutre ?
+- La technique commence avec les machines et les ordinateurs. => Le silex taillé, l’écriture et la cuisine sont déjà des techniques. Remonte aux origines avant de parler du numérique.
++ On dit souvent qu’un outil n’est ni bon ni mauvais, et que tout dépend de son usage.
+- Descartes veut que nous soyons les maîtres de la nature, pour en faire ce qu’il nous plaît. => Il écrit « comme maîtres et possesseurs de la nature », et il vise d’abord la santé. Cite toujours le « comme ».
+- Marx, lui, voudrait que l’on détruise les machines. => Il critique leur usage capitaliste, pas les machines elles-mêmes, qui pourraient réduire la peine des hommes.
++ Dans la fabrique qu’il décrit, l’ouvrier ne se sert plus de son outil : il sert la machine.
++ Heidegger trouve que définir la technique comme un moyen est exact, mais insuffisant.
+- Il propose donc de revenir aux outils d’autrefois. => Il cherche à penser l’essence de la technique. Il ne propose pas de retour en arrière.
++ Une technique engage déjà une manière de voir le monde et de s’y rapporter.
+
+== travail
+~ 1 | malédiction | facultés
+~ 2 | conscient
+~ 3 | propriété
+~ 4 | extérieur | rythme
+~ 5 | échange | reconnaissance
+~ 6 | discipliner
+~ 7 | bonheur
+~ 8 | contraint
+! Le travail libère-t-il ?
+- Travailler, c’est avoir un emploi. => Le travail est une activité, l’emploi un statut rémunéré. L’élève qui révise ou le parent qui élève ses enfants travaillent sans avoir d’emploi.
++ Pour Marx, le travail est ce par quoi l’homme se fait, car il réalise un but conscient.
+- Marx rejette pourtant le travail, qu’il juge inhumain. => Il critique le travail aliéné, pas le travail en lui-même, et réclame que l’on réduise le travail contraint.
++ Chez Hegel, l’esclave se forme et prend conscience de lui-même en travaillant.
+- À la fin, l’esclave devient le maître et commande à son tour. => Hegel ne décrit pas une révolution, mais la naissance de la conscience de soi.
++ Le travail aliène quand le travailleur n’en choisit ni le but ni le rythme.
+- Aristote préfère le loisir, c’est-à-dire la paresse. => Le loisir est pour lui le temps des activités les plus hautes, comme la pensée. Ne le confonds pas avec l’oisiveté.
++ Il faut donc dire de quel travail on parle, et à quelles conditions il libère.
+
+== art
+~ 1 | imiter
+~ 2 | règles | utile
+~ 3 | agréable | désintéressé
+~ 4 | manière
+~ 5 | habitudes
+~ 6 | morale | portée
+~ 7 | regard
+~ 8 | vital
+! Le beau est-il affaire de goût ?
+- Dire « ce plat est bon » ou « ce tableau est beau », c’est la même chose. => C’est confondre l’agréable et le beau. L’agréable plaît aux sens de chacun ; le beau plaît sans intérêt et prétend à l’accord de tous.
++ Kant remarque que celui qui dit « c’est beau » attend l’accord des autres.
+- Il en conclut que « des goûts et des couleurs, on ne discute pas ». => C’est presque l’inverse : ce proverbe vaut pour l’agréable, mais le jugement sur le beau demande l’accord des autres.
++ Un jugement de goût repose sur un sentiment, mais ce sentiment est désintéressé.
+- Une œuvre qui montre la laideur ou la mort ne peut donc pas être belle. => C’est confondre le beau et le joli. La beauté tient à la manière de représenter : Baudelaire fait de l’or avec la boue.
++ Pour Hegel, l’art n’imite pas la nature : il manifeste la vérité sous une forme sensible.
+- Quant à l’art contemporain, mon petit frère pourrait en faire autant. => Ce n’est pas un argument. La question posée par Duchamp et Danto est philosophique : qu’est-ce qui fait qu’un objet est une œuvre ?
++ Le goût se discute donc, même s’il ne se démontre pas.

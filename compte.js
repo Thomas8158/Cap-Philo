@@ -60,6 +60,8 @@ function trois(b, l, d, conflit) {
   return conflit(l, d);
 }
 const textes = (l, d) => !l || d.includes(l) ? d : !d || l.includes(d) ? l : `${l}\n\n[Autre version, écrite sur un autre appareil]\n${d}`;
+// Pour une carte à mémoriser, la dernière réponse compte, d'où qu'elle vienne.
+const recente = (l, d) => d.v > l.v ? d : l;
 // Dans un brouillon de dissertation, chaque étape est un texte ; ailleurs, un mot ('su', 'revoir') que l'appareil garde tel quel.
 const brouillon = (l, d) => typeof l === 'string' && typeof d === 'string' && /\s/.test(l + d) ? textes(l, d) : l;
 const noteDouble = (l, d) => ({ ...l, note: textes(l.note || '', d.note || '') });
@@ -69,7 +71,7 @@ const parId = liste => Object.fromEntries((liste || []).map(a => [a.id, a]));
 function chaque(b, l, d, choisir) {
   const sortie = {};
   for (const k of new Set([...Object.keys(d || {}), ...Object.keys(l || {})])) {
-    const v = choisir(b?.[k], l?.[k], d?.[k]);
+    const v = choisir(b?.[k], l?.[k], d?.[k], k);
     if (!vide(v)) sortie[k] = v;
   }
   return sortie;
@@ -77,9 +79,9 @@ function chaque(b, l, d, choisir) {
 function reunir(b, l, d) {
   return {
     notes: chaque(b.notes, l.notes, d.notes, (x, y, z) => Object.values(chaque(parId(x), parId(y), parId(z), (p, q, r) => trois(p, q, r, noteDouble)))),
-    jeux: chaque(b.jeux, l.jeux, d.jeux, (x, y, z) =>
+    jeux: chaque(b.jeux, l.jeux, d.jeux, (x, y, z, nom) =>
       typeof (y ?? z) === 'string' ? trois(x, y, z, textes)
-        : chaque(x, y, z, Array.isArray(Object.values(y ?? z)[0]) ? (p, q, r) => meilleur(q, r) : (p, q, r) => trois(p, q, r, brouillon))),
+        : chaque(x, y, z, Array.isArray(Object.values(y ?? z)[0]) ? (p, q, r) => meilleur(q, r) : (p, q, r) => trois(p, q, r, nom === 'memoire' ? recente : brouillon))),
   };
 }
 

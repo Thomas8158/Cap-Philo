@@ -25,11 +25,7 @@ const lire = nom => { try { return JSON.parse(localStorage.getItem(cle(nom))) ??
 const ecrire = (nom, v) => { memoire[nom] = v; try { localStorage.setItem(cle(nom), JSON.stringify(v)); document.dispatchEvent(new Event('sauvegarde')); } catch {} };
 const record = (jeu, points, sur) => { const r = lire('records') || {}; if (!r[jeu] || points / sur > r[jeu][0] / r[jeu][1]) { r[jeu] = [points, sur]; ecrire('records', r); } };
 
-const AUTEURS = N.auteurs.map(a => ({
-  ...a, court: a.fiche?.nom || a.nom, position: a.fiche?.position || a.position,
-  oeuvre: a.fiche?.oeuvre || '', citation: a.citation || (/^[«A-Z].*[»”)]/.test(a.fiche?.citation || '') && a.fiche.citation.includes('«') ? a.fiche.citation : ''),
-  resume: a.fiche?.these || a.these, limite: a.fiche?.limite || a.limite,
-}));
+const AUTEURS = window.Cartes.auteurs(N), Memoire = window.Memoire;
 const CENTRAUX = AUTEURS.filter(a => a.fiche);
 const trouver = nom => AUTEURS.find(a => a.court === nom || a.nom === nom || a.nom.split(' ').at(-1) === nom || nom.startsWith(a.court + ' '));
 
@@ -96,16 +92,11 @@ function comparer() {
 /* ---------- Se tester ---------- */
 // #flashcards-1 ouvre les cartes « à revoir », #flashcards-2 à 5 un seul paquet (liens de « Mon espace »).
 function flashcards(option) {
-  const cartes = [
-    ...N.tests.map((x, i) => ({ id: `q${i}`, type: 'Questions', recto: x.q, verso: [el('p', {}, x.r)], lien: [`cours.html#${x.chapitre}`, 'Relire le chapitre'] })),
-    ...AUTEURS.filter(a => a.citation).map(a => ({ id: `c-${a.id}`, type: 'Citations', recto: a.citation, cite: true, verso: [el('p', {}, el('strong', {}, a.nom), a.source || a.oeuvre ? ` (${a.source || a.oeuvre})` : ''), el('p', {}, 'Ce qui est en jeu : ' + a.these)], lien: [`auteurs.html#${a.id}`, 'Voir sa fiche'] })),
-    ...CENTRAUX.map(a => ({ id: `a-${a.id}`, type: 'Auteurs', recto: `Que soutient ${a.court} dans ce cours ?`, verso: [el('p', {}, el('strong', {}, a.resume), ' ', a.fiche.argument), el('p', {}, 'À discuter : ' + a.limite)], lien: [`auteurs.html#${a.id}`, 'Voir sa fiche'] })),
-    ...N.distinctions.map(([t, d], i) => { const m = t.split(' / '), r = d.split(' / '); return { id: `d${i}`, type: 'Distinctions', recto: `${m.join(' / ')} : quelle différence ?`, verso: m.length === r.length ? m.map((x, j) => el('p', {}, el('strong', {}, x + ' : '), r[j])) : [el('p', {}, d)], lien: ['fiche.html', 'Voir la fiche'] }; }),
-  ];
-  let tri = lire('cartes') || {}, type = { 2: 'Questions', 3: 'Citations', 4: 'Auteurs', 5: 'Distinctions' }[option] || 'Toutes', seulement = option === '1' && Object.values(tri).includes('revoir'), pile = [], total = 0;
+  const cartes = window.Cartes.paquet(N);
+  let tri = lire('cartes') || {}, type = { 2: 'Questions', 3: 'Citations', 4: 'Auteurs', 5: 'Définitions' }[option] || 'Toutes', seulement = option === '1' && Object.values(tri).includes('revoir'), pile = [], total = 0;
   const lot = () => cartes.filter(c => (type === 'Toutes' || c.type === type));
   function relancer() { pile = melanger(lot().filter(c => seulement ? tri[c.id] === 'revoir' : tri[c.id] !== 'su')); total = pile.length; rendre(); }
-  function classer(c, etat) { tri = { ...lire('cartes'), [c.id]: etat }; ecrire('cartes', tri); pile.shift(); rendre(); corps.querySelector('.carte-memo')?.focus(); }
+  function classer(c, etat) { Memoire.repondre(N.notion, c.id, etat === 'su'); tri = lire('cartes'); pile.shift(); rendre(); corps.querySelector('.carte-memo')?.focus(); }
   function rendre() {
     const l = lot(), su = l.filter(c => tri[c.id] === 'su').length, revoir = l.filter(c => tri[c.id] === 'revoir').length;
     const barres = [
@@ -117,18 +108,75 @@ function flashcards(option) {
     if (!c) {
       poser(barres, el('div', { class: 'fin' }, el('p', { class: 'question' }, revoir ? `Paquet terminé. Il te reste ${pluriel(revoir, 'carte')} à revoir.` : 'Tout est acquis dans ce paquet.')),
         el('p', { class: 'suite' }, revoir ? bouton('Reprendre les « à revoir »', () => { seulement = true; relancer(); }) : null,
-          bouton('Remettre ce paquet à zéro', () => { tri = { ...lire('cartes') }; l.forEach(x => delete tri[x.id]); ecrire('cartes', tri); seulement = false; relancer(); }, 'bouton secondaire')));
+          bouton('Remettre ce paquet à zéro', () => { tri = { ...lire('cartes') }; l.forEach(x => delete tri[x.id]); ecrire('cartes', tri); Memoire.oublier(N.notion, l.map(x => x.id)); seulement = false; relancer(); }, 'bouton secondaire')));
       return;
     }
-    const gestes = el('p', { class: 'suite', hidden: true }, bouton('À revoir', () => classer(c, 'revoir'), 'bouton rate'), bouton('Acquis', () => classer(c, 'su'), 'bouton su'), lien(...c.lien));
-    const verso = el('span', { class: 'face verso', 'aria-hidden': 'true' }, c.verso.map(p => el('span', { class: 'para' }, ...p.cloneNode(true).childNodes)));
-    const carte = el('button', { type: 'button', class: 'carte-memo', onclick: () => { const t = carte.classList.toggle('tournee'); gestes.hidden = false; verso.setAttribute('aria-hidden', String(!t)); recto.setAttribute('aria-hidden', String(t)); aide.textContent = t ? 'Le savais-tu ?' : 'Clique sur la carte pour la retourner.'; } });
-    const recto = el('span', { class: 'face recto' + (c.cite ? ' cite' : '') }, el('small', {}, c.type === 'Citations' ? 'Qui a écrit cela, et pourquoi ?' : c.type), c.recto);
-    carte.append(recto, verso);
+    const geste = (mot, su) => bouton([mot, el('small', {}, `revient ${Memoire.delai(N.notion, c.id, su)}`)], () => classer(c, su ? 'su' : 'revoir'), `bouton avec-delai ${su ? 'su' : 'rate'}`);
+    const gestes = el('p', { class: 'suite', hidden: true }, geste('À revoir', false), geste('Acquis', true), lien(...c.lien));
+    const carte = window.Cartes.dessiner(c, t => { gestes.hidden = false; aide.textContent = t ? 'Le savais-tu ?' : 'Clique sur la carte pour la retourner.'; });
     const aide = el('p', { class: 'aide' }, 'Réponds de mémoire, puis clique sur la carte pour la retourner.');
     poser(barres, carte, aide, gestes, el('p', { class: 'aide' }, `Encore ${pluriel(pile.length, 'carte')} dans ce tour.`));
   }
   relancer();
+}
+
+function quiz() {
+  const liste = window.Cartes.composer(window.Cartes.questions(N).map(q => ({ ...q, notion: N.notion })), 10);
+  const zoneQuiz = el('div', { class: 'quiz' });
+  poser(el('p', {}, 'Dix questions de toutes sortes : citations, thèses, objections, distinctions, pièges et duels d’auteurs. Le tirage change à chaque fois.'), zoneQuiz);
+  window.Cartes.jouer(zoneQuiz, liste, { rate: q => q.carte && Memoire.repondre(N.notion, q.carte, false), finir: (points, erreurs) => fin('quiz', points, liste.length, quiz, erreurs) });
+}
+
+// Les phrases viennent du cours (la réponse de chaque chapitre), les mots cachés de construire/memoriser.txt.
+function trous() {
+  let moitie = 0;
+  function rendre() {
+    const texte = N.trous[moitie], cases = [];
+    let ici = 0, essais = 0;
+    const paragraphes = texte.map(([ch, phrase]) => el('p', {}, phrase.split(/((?:\S*’)?\[.+?\][.,]?)/).map((x, i) => {
+      if (i % 2 === 0) return x;
+      const [, avant, mot, apres] = x.match(/(.*)\[(.+)\](.*)/), c = { mot, ch, pris: null };
+      c.bouton = bouton('', () => { if (c.pris) liberer(c); ici = cases.indexOf(c); montrer(); }, 'case-trou');
+      cases.push(c);
+      return el('span', { class: 'trou' }, avant, c.bouton, apres); // « l’ » et le point restent collés au trou
+    })));
+    const mots = melanger(cases).map(({ mot }) => bouton(mot, e => { const c = cases[ici]; if (!c || c.juste) return; if (c.pris) liberer(c); c.pris = e.currentTarget; c.pris.disabled = true; c.bouton.classList.remove('mauvaise'); const vide = cases.findIndex(x => !x.pris); ici = vide < 0 ? ici : cases.findIndex((x, k) => k > ici && !x.pris) >= 0 ? cases.findIndex((x, k) => k > ici && !x.pris) : vide; montrer(); (mots.find(m => !m.disabled) || verifier).focus({ preventScroll: true }); }, 'puce'));
+    const liberer = c => { c.pris.disabled = false; c.pris = null; c.bouton.classList.remove('mauvaise'); };
+    const montrer = () => {
+      cases.forEach((c, k) => { c.bouton.textContent = c.pris ? c.pris.textContent : '…'; c.bouton.setAttribute('aria-label', c.pris ? `Trou ${k + 1} : ${c.pris.textContent}` : `Trou ${k + 1}, vide`); c.bouton.classList.toggle('ici', k === ici && !c.juste); });
+      const reste = cases.filter(c => !c.pris).length;
+      verifier.disabled = reste > 0; info.textContent = reste ? `Encore ${pluriel(reste, 'mot')} à placer. Le trou encadré est celui que tu remplis.` : 'Tout est rempli : vérifie.';
+    };
+    const info = el('p', { class: 'aide', role: 'status' }), bilan = el('div');
+    const verifier = bouton('Vérifier', () => {
+      essais++;
+      const faux = cases.filter(c => c.pris.textContent !== c.mot), justes = cases.length - faux.length;
+      if (essais === 1) record('trous', justes, cases.length);
+      cases.forEach(c => { c.juste = !faux.includes(c); c.bouton.classList.toggle('bonne', c.juste); c.bouton.classList.toggle('mauvaise', !c.juste); c.bouton.disabled = c.juste; });
+      if (faux.length && essais === 1) {
+        faux.forEach(liberer); faux.forEach(c => c.bouton.classList.add('mauvaise')); ici = cases.indexOf(faux[0]); montrer();
+        info.textContent = `${justes} sur ${cases.length}. Les mots mal placés sont retirés : essaie encore une fois, puis tu auras la correction.`; return;
+      }
+      cases.forEach(c => { c.bouton.disabled = true; c.bouton.textContent = c.mot; c.bouton.classList.remove('ici'); }); verifier.remove(); reserve.remove(); info.textContent = '';
+      const aRelire = [...new Set((faux.length ? faux : cases).map(c => c.ch))].map(id => N.chapitres.find(c => c.id === id));
+      bilan.replaceChildren(retour(!faux.length, faux.length ? 'Le texte complet est au-dessus. Relis les idées d’où viennent les mots manqués :' : essais === 1 ? 'Tout est juste du premier coup. Les idées derrière ces phrases :' : 'Tout est à sa place. Les idées derrière ces phrases :'),
+        el('dl', { class: 'idees-trous' }, aRelire.flatMap(c => [el('dt', {}, lien(`cours.html#${c.id}`, c.titre)), ...c.points.map(p => el('dd', {}, p))])),
+        el('p', { class: 'suite' }, bouton(moitie ? 'Revenir à la première moitié' : 'Passer à la deuxième moitié', () => { moitie = 1 - moitie; rendre(); }), bouton('Recommencer', rendre, 'bouton secondaire')));
+      voirAvant(bilan);
+    }, 'bouton', { disabled: true });
+    const reserve = el('div', { class: 'choix-jeu mots-a-placer', role: 'group', 'aria-label': 'Mots à placer' }, mots);
+    poser(choixDe('Partie du cours', [[0, 'Chapitres 1 à 4'], [1, 'Chapitres 5 à 8']], moitie, m => { moitie = m; rendre(); }), el('p', {}, 'Ces phrases résument le cours. Remets chaque mot à sa place : elles sont à savoir redire.'),
+      el('div', { class: 'texte-troue' }, paragraphes), reserve, info, el('p', { class: 'suite' }, verifier), bilan);
+    montrer();
+  }
+  rendre();
+}
+
+function reconstruire() {
+  const branches = melanger(N.chapitres.filter(c => c.points.length > 1)).slice(0, 4).sort((a, b) => N.chapitres.indexOf(a) - N.chapitres.indexOf(b));
+  poser(el('p', {}, 'Voici quatre branches de la carte mentale. Les idées des philosophes se sont détachées : remets chacune sous la question à laquelle elle répond.'),
+    colonnes({ jeu: 'carte', rejouer: reconstruire, titres: branches.map(c => c.titre), cartes: branches.flatMap((c, col) => melanger(c.points).slice(0, 2).map(texte => ({ texte, col }))),
+      bravo: el('div', { class: 'retour juste' }, el('strong', {}, 'Ce que chaque branche conclut'), el('dl', { class: 'idees-trous' }, branches.flatMap(c => [el('dt', {}, lien(`cours.html#${c.id}`, c.titre)), el('dd', {}, c.reponse)])), lien('carte.html', 'Voir la carte entière')) }));
 }
 
 function vraiFaux() {
@@ -360,6 +408,67 @@ function construirePlan(option) {
   rendre();
 }
 
+// Le plan se construit une partie après l'autre : chaque bon choix dévoile ses arguments et ouvre le choix suivant.
+function planProgressif() {
+  let index = 0;
+  const ROLES = ['Dans ce plan, la première partie prend au sérieux la réponse qui vient d’abord à l’esprit, et lui donne ses meilleurs arguments.', 'La deuxième partie part de ce que la première laissait de côté : elle répond « pourtant », sans répéter.', 'La troisième partie ne compte pas les points. Elle change la question, ou montre à quelle condition les deux premières se tiennent.', 'La conclusion répond à la question posée, en tenant compte du chemin parcouru.'];
+  const CONSIGNES = ['Par quoi commencer ?', 'Qu’est-ce qui vient contredire cette première partie ?', 'Comment dépasser cette opposition ?', 'À quelle réponse ce plan conduit-il ?'];
+  function rendre() {
+    const p = N.plans[index], ailleurs = N.plans.filter(x => x !== p);
+    let etape = 0, points = 0;
+    const plan = el('ol', { class: 'plan-monte' }), choix = el('div');
+    function avancer() {
+      const bonne = etape < 3 ? p.parties[etape].titre : maj(p.reponse);
+      const fausses = etape === 3 ? melanger(ailleurs).slice(0, 2).map(x => maj(x.reponse))
+        : [...p.parties.slice(etape + 1).map(x => x.titre), ...melanger(ailleurs).map(x => x.parties[etape].titre)].filter(x => x !== bonne).slice(0, 2);
+      let premier = true;
+      const info = el('div'), options = melanger([bonne, ...fausses]).map(t => bouton(t, e => {
+        const b = e.currentTarget;
+        if (t !== bonne) {
+          premier = false; b.disabled = true; b.classList.add('mauvaise');
+          const sienne = p.parties.findIndex(x => x.titre === t);
+          info.replaceChildren(retour(false, sienne > etape ? `Cette idée a sa place dans ce plan, mais plus tard : ${sienne === 1 ? 'elle répond à une objection qui n’a pas encore été posée' : 'elle dépasse une opposition que tu n’as pas encore montrée'}.` : `Cette phrase vient du plan d’un autre sujet : « ${ailleurs.find(x => maj(x.reponse) === t || x.parties.some(y => y.titre === t)).sujet} » Relis bien la question posée ici.`)); return;
+        }
+        if (premier) points++;
+        if (etape < 3) plan.append(el('li', {}, el('strong', {}, bonne), el('ul', {}, p.parties[etape].arguments.map(a => el('li', {}, a.idee, el('small', {}, a.appui))))));
+        else plan.after(el('p', { class: 'definition coul-idee' }, el('strong', {}, 'Réponse. '), bonne));
+        const role = ROLES[etape++];
+        if (etape === 4) { record('progressif', points, 4); choix.replaceChildren(retour(true, `${role} Tu as trouvé ${points} étape${points > 1 ? 's' : ''} sur 4 du premier coup.`, el('p', {}, lien(`cours.html#${p.id}`, 'Voir le plan détaillé'))), el('p', { class: 'suite' }, index < N.plans.length - 1 ? bouton('Sujet suivant', () => { index++; rendre(); }) : null, bouton('Recommencer', rendre, 'bouton secondaire'))); }
+        else { avancer(); choix.prepend(retour(true, role)); }
+        choix.querySelector('.jeton, .bouton')?.focus({ preventScroll: true }); voirAvant(choix);
+      }, 'jeton'));
+      choix.replaceChildren(el('h2', {}, CONSIGNES[etape]), el('div', { class: 'reponses' }, options), info);
+    }
+    poser(choixSujet(index, i => { index = i; rendre(); }), el('p', { class: 'question' }, p.sujet), el('p', { class: 'definition coul-probleme' }, el('strong', {}, 'Problème. '), maj(p.probleme)), plan, choix);
+    avancer();
+  }
+  rendre();
+}
+
+// Une copie écrite pour l'exercice, avec quatre erreurs (construire/memoriser.txt).
+function copieACorriger() {
+  const { sujet, phrases } = N.copie, total = phrases.filter(x => x[1]).length;
+  const info = el('p', { class: 'aide', role: 'status' }), bilan = el('div');
+  const compter = () => { const n = boutons.filter(b => b.getAttribute('aria-pressed') === 'true').length; info.textContent = n ? `${pluriel(n, 'phrase')} choisie${n > 1 ? 's' : ''} sur ${total}.` : 'Clique sur une phrase pour la choisir.'; verifier.disabled = n !== total; };
+  const boutons = phrases.map(([texte]) => bouton(texte, e => { const b = e.currentTarget; b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); compter(); }, 'phrase-copie', { 'aria-pressed': 'false' }));
+  const verifier = bouton('Vérifier', () => {
+    const trouvees = phrases.filter(([, p], i) => p && boutons[i].getAttribute('aria-pressed') === 'true').length;
+    record('erreurs', trouvees, total);
+    copie.replaceChildren(...phrases.map(([texte, pourquoi], i) => {
+      const choisie = boutons[i].getAttribute('aria-pressed') === 'true';
+      return el('div', { class: pourquoi ? `phrase-corrigee ${choisie ? 'juste' : 'faux'}` : 'phrase-corrigee' }, el('p', {}, texte),
+        pourquoi ? el('p', { class: 'pourquoi' }, el('strong', {}, choisie ? 'Erreur trouvée. ' : 'Erreur manquée. '), pourquoi) : choisie ? el('p', { class: 'pourquoi' }, el('strong', {}, 'Cette phrase est juste. '), 'Tu peux l’écrire dans une copie.') : null);
+    }));
+    verifier.remove(); info.textContent = '';
+    bilan.replaceChildren(el('p', { class: 'question' }, `${trouvees} erreur${trouvees > 1 ? 's' : ''} sur ${total}`), el('p', {}, trouvees === total ? 'Tu as l’œil. Relis tes propres copies de la même façon : nomme celui qui parle, vérifie ce qu’il soutient, et distingue les mots proches.' : 'Ces erreurs reviennent souvent dans les copies. Relis les corrections, puis recommence dans quelques jours.'),
+      el('p', { class: 'suite' }, bouton('Recommencer', copieACorriger, 'bouton secondaire'), lien('fiche.html', 'Relire la fiche')));
+    corps.scrollIntoView({ block: 'start' });
+  }, 'bouton', { disabled: true });
+  const copie = el('div', { class: 'copie-a-corriger' }, boutons);
+  poser(el('p', { class: 'question' }, sujet), el('p', {}, 'Un élève a écrit ces huit phrases. Quatre contiennent une erreur qu’un correcteur relèverait : mauvaise attribution, contresens, mots confondus. Trouve-les.'), copie, info, el('p', { class: 'suite' }, verifier), bilan);
+  compter();
+}
+
 function trier() {
   let genre = 'temps', index = 0;
   const GENRES = [['temps', 'Pour, contre, dépassement'], ['limite', 'Ce que dit l’auteur, sa limite'], ['position', 'Les auteurs par position']];
@@ -514,15 +623,21 @@ function expliquer() {
 const GROUPES = [
   { nom: 'Voir et comparer', couleur: 'ciel', jeux: [
     ['comparer', 'Comparateur d’auteurs', 'Deux ou trois auteurs côte à côte : problème, thèse, citation, limite', comparer],
-    ['carte.html', 'Carte mentale', 'Ouvre les branches une à une, avec un lien vers le cours']] },
+    ['carte.html', 'Carte mentale', 'Ouvre les branches une à une, avec un lien vers le cours'],
+    ['reconstruire', 'Reconstruire la carte', 'Remets les idées des philosophes sur les bonnes branches', reconstruire]] },
   { nom: 'Se tester', couleur: 'sauge', jeux: [
-    ['flashcards', 'Flashcards', 'Questions, citations, auteurs, distinctions, à trier en « à revoir » et « acquis »', flashcards],
+    ['flashcards', 'Flashcards', 'Questions, citations, auteurs, définitions, à trier en « à revoir » et « acquis »', flashcards],
+    ['../reviser.html', 'Réviser au bon moment', 'Tes cartes de toutes les notions, le jour où tu risques de les oublier'],
+    ['quiz', 'Quiz mélangé', 'Dix questions variées, corrigées une à une', quiz],
+    ['trous', 'Texte à trous', 'Les phrases clés du cours, à compléter mot par mot', trous],
     ['vrai-faux', 'Vrai, faux ou piège ?', 'Dix affirmations, avec ou sans chrono', vraiFaux],
     ['paires', 'Les paires', 'Relie chaque auteur à son idée, son œuvre ou sa limite', paires],
     ['fiche.html', 'Fiche à trous', 'Ouvre la fiche, puis appuie sur « À trous » en bas']] },
   { nom: 'Construire une dissertation', couleur: 'ocre', jeux: [
     ['problematiser', 'Trouver le problème', 'Repère les deux idées qui se contredisent, puis formule la question', problematiser],
     ['plan', 'Construire le plan', 'Place les arguments et les auteurs en I, II ou III', construirePlan],
+    ['progressif', 'Plan progressif', 'Choisis une partie, découvre ses arguments, puis la suivante', planProgressif],
+    ['erreurs', 'Copie à corriger', 'Quatre erreurs se cachent dans cette copie', copieACorriger],
     ['puzzle', 'Puzzle de dissertation', 'Remets une introduction ou un plan dans l’ordre', puzzle],
     ['tri', 'Tri de cartes', 'Pour, contre, dépassement ; thèse et limite ; positions des auteurs', trier],
     ['repliques', 'Qui répond à qui ?', 'Trouve l’objection qui vise le bon argument', repliques],

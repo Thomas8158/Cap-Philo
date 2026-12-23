@@ -18,7 +18,8 @@ const texte = (v, max = 100000) => typeof v === 'string' && v.length <= max, obj
 const NOM = /^(?!__proto__$)[\w/-]{1,120}$/;
 const mot = v => v === 'su' || v === 'revoir', score = v => Array.isArray(v) && v.length === 2 && v.every(entier) && v[1] > 0;
 const place = v => v === 1 || (objet(v) && /^[\w-]*$/.test(v.ou ?? '') && /^(ch\d+)?$/.test(v.ch ?? '') && typeof v.part === 'number' && typeof v.le === 'number');
-const VALEURS = [[/^(cartes|croiser|textes)$/, mot], [/^records$/, score], [/^lecture$/, place], [/^disserte-/, v => texte(v) && v !== '']];
+const date = v => objet(v) && entier(v.n) && entier(v.d) && entier(v.v);
+const VALEURS = [[/^memoire$/, date], [/^(cartes|croiser|textes)$/, mot], [/^records$/, score], [/^lecture$/, place], [/^disserte-/, v => texte(v) && v !== '']];
 const ECRITS = /^(texte|raconte|question|explique)-/;
 function annotation(a) {
   if (!objet(a) || !/^[\w-]{1,60}$/.test(a.id) || !Object.hasOwn(STYLES, a.style) || !texte(a.texte, 20000) || !a.texte || !entier(a.debut) || !entier(a.fin) || !/^[\w-]*$/.test(a.ancre ?? '')) return null;
