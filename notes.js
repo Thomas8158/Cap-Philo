@@ -1,5 +1,5 @@
 // Surligner, entourer, annoter une page de cours, puis relire et exporter ses notes.
-// Tout reste dans le navigateur de l'élève (localStorage) : rien n'est envoyé.
+// Tout est écrit dans le navigateur de l'élève (localStorage) ; compte.js s'occupe de l'envoi si l'élève a un compte.
 (() => {
 const main = document.querySelector('main');
 const [notion, page] = decodeURI(location.pathname).replace(/\.html$/, '').split('/').slice(-2);
@@ -36,7 +36,7 @@ const icone = d => {
 };
 const memoire = {}; // secours si le navigateur refuse localStorage (navigation privée)
 const lire = cle => { try { return JSON.parse(localStorage.getItem(cle)) ?? memoire[cle]; } catch { return memoire[cle]; } };
-const ecrire = (cle, valeur) => { memoire[cle] = valeur; try { localStorage.setItem(cle, JSON.stringify(valeur)); return true; } catch { return false; } };
+const ecrire = (cle, valeur) => { memoire[cle] = valeur; try { localStorage.setItem(cle, JSON.stringify(valeur)); document.dispatchEvent(new Event('sauvegarde')); return true; } catch { return false; } };
 
 const annonce = el('div', { class: 'annonce', role: 'status' });
 let minuteur;
@@ -311,7 +311,7 @@ function lister() {
   if (!liste.length) sortie.push(el('div', { class: 'vide' },
     el('p', {}, 'Sélectionne un passage du cours pour le surligner, l’entourer ou y attacher une note.'),
     el('ul', {}, ...['idee', 'citation', 'exemple', 'probleme'].map(s => el('li', { class: `filtre-${s}` }, el('span', { class: 'pastille' }), STYLES[s].nom))),
-    el('p', {}, 'Tes notes restent dans ce navigateur, sur cet appareil.')));
+    el('p', {}, window.Compte.phrase('Tes notes'))));
   listeNotes.replaceChildren(...sortie);
 }
 
@@ -426,9 +426,21 @@ notes.forEach(dessiner);
 appliquerSite(); compter();
 const visee = () => { const a = location.hash.startsWith('#an-') && notes.find(x => '#an-' + x.id === location.hash); if (a) allerA(a); };
 addEventListener('hashchange', visee); requestAnimationFrame(visee);
-addEventListener('storage', e => { // même cours ouvert dans un autre onglet
-  if (e.key === cle(page)) { notes.forEach(a => morceaux(a.id).forEach(devoiler)); notes = lire(cle(page)) || []; notes.forEach(dessiner); }
-  if (e.key?.startsWith(`notes:${notion}/`)) { compter(); if (!panneau.contains(document.activeElement)) lister(); }
+addEventListener('storage', e => { // même cours ouvert dans un autre onglet, ou sur un autre appareil (compte.js)
+  if (e.key === cle(page)) {
+    notes.forEach(a => morceaux(a.id).forEach(devoiler));
+    const connues = new Map(notes.map(a => [a.id, a])); // on garde les mêmes objets : une note en cours d'écriture y reste attachée
+    memoire[e.key] = null;
+    notes = (lire(e.key) || []).map(n => Object.assign(connues.get(n.id) || {}, n));
+    notes.forEach(dessiner);
+  }
+  if (!e.key?.startsWith(`notes:${notion}/`)) return;
+  compter();
+  if (!panneau.contains(document.activeElement)) lister();
+  else listeNotes.querySelectorAll('[data-carte]').forEach(c => {
+    const a = notes.find(x => x.id === c.dataset.carte), zone = c.querySelector('textarea');
+    if (a && zone.value !== a.note) zone.value = a.note;
+  });
 });
 
 window.Lecture = { main, dock, el, icone, lire, ecrire, dire, envelopper, devoiler, notion, page, BLOCS };

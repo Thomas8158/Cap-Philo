@@ -131,3 +131,11 @@ footer p { max-width: 38rem; margin: .75rem 0 0; color: var(--gris); }
 
 .choix-notion { display: flex; align-items: center; gap: .75rem; margin-block: 1rem; }
 .choix-notion select { min-height: 2.6rem; padding: .4rem .7rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--carte); color: inherit; font: inherit; }
+
+/* Lien « Mon compte » (ajouté par compte.js) */
+.entete .lien-compte { display: flex; align-items: center; gap: .55rem; margin-left: auto; padding: .4rem .25rem; color: #d7dbe9; text-decoration: none; white-space: nowrap; }
+.entete .lien-compte:hover { color: #fff; text-decoration: underline; text-underline-offset: .25em; }
+.entete .lien-compte .ico { width: 1.35rem; height: 1.35rem; stroke: currentColor; stroke-width: 3.6; }
+.entete .lien-compte + #theme { margin-left: 0; }
+.lien-compte.connecte .ico circle { fill: var(--ocre); }
+@media screen and (max-width: 1100px) { .entete .lien-compte span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .entete .lien-compte { padding: .6rem; } }

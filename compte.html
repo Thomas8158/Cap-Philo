@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon compte – Bac Philo</title>
+<meta name="description" content="Créer un compte pour garder ses notes et sa progression sur tous ses appareils.">
+<script src="theme.js"></script>
+<script src="compte.js" defer></script>
+<script src="compte-page.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="notion.css">
+<link rel="stylesheet" href="compte.css">
+</head>
+<body class="notion" data-compte="tout">
+<header class="entete">
+  <a class="retour" href="index.html">Bac Philo</a>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+<main class="page-compte">
+<noscript>Les comptes ont besoin de JavaScript.</noscript>
+
+<div id="ferme" hidden>
+  <h1>Mon compte</h1>
+  <p class="chapeau">Les comptes ne sont pas encore ouverts. En attendant, tes notes et tes scores restent dans ton navigateur.</p>
+</div>
+
+<div id="dehors" hidden>
+  <h1>Garde tes notes et ta progression</h1>
+  <p class="chapeau">Tout le site est ouvert sans compte. Le compte sert à retrouver tes notes, tes textes et tes scores, où que tu révises.</p>
+  <div class="acces">
+    <div>
+      <div class="volets" role="group" aria-label="Créer un compte ou se connecter">
+        <button type="button" data-mode="creer">Créer un compte</button>
+        <button type="button" data-mode="entrer">Se connecter</button>
+      </div>
+      <form id="acces">
+        <label class="champ">Adresse e-mail <input name="email" type="email" autocomplete="email" required></label>
+        <label class="champ">Mot de passe <input name="mdp" type="password" required minlength="8">
+          <small id="aide-mdp">Au moins 8 caractères, et pas celui de ta messagerie.</small></label>
+        <label class="coche" id="garder"><input name="garder" type="checkbox" checked> <span></span></label>
+        <label class="coche" id="accord"><input name="accord" type="checkbox"> <span>J’ai 15 ans ou plus, ou un de mes parents est d’accord. J’ai lu <a href="confidentialite.html">ce que devient ce que j’écris</a>.</span></label>
+        <div class="gestes">
+          <button class="bouton" id="valider"></button>
+          <button class="discret" type="button" id="oubli">Mot de passe oublié ?</button>
+        </div>
+        <p class="message" id="message-acces" role="status"></p>
+      </form>
+    </div>
+    <ul class="raisons">
+      <li><strong>Commence sur ton téléphone, continue sur l’ordinateur</strong><span>Ce que tu surlignes d’un côté apparaît de l’autre.</span></li>
+      <li><strong>Rien ne se perd</strong><span>Certains navigateurs effacent les données d’un site quand on n’y revient pas. Ton compte les garde.</span></li>
+      <li><strong>C’est gratuit, et tu peux tout effacer</strong><span>Une adresse e-mail suffit. Un bouton supprime ton compte et tout ce qu’il contient.</span></li>
+    </ul>
+  </div>
+</div>
+
+<div id="dedans" hidden>
+  <h1>Mon compte</h1>
+  <p class="chapeau" id="adresse"></p>
+  <p class="message" id="synchro" role="status"></p>
+</div>
+
+<section class="progres" id="progres" hidden>
+  <h2>Ma progression</h2>
+  <ul></ul>
+</section>
+
+<section class="reglages" id="reglages" hidden>
+  <div>
+    <h2>Me déconnecter</h2>
+    <p>Tes notes restent dans ton compte et sont retirées de cet appareil. C’est à faire sur un ordinateur partagé, au lycée par exemple.</p>
+    <div class="gestes"><button class="bouton secondaire" type="button" id="sortir">Me déconnecter</button> <button class="discret" type="button" id="sortir-quand-meme" hidden>Me déconnecter quand même</button></div>
+    <p class="message souci" id="message-sortie" role="status"></p>
+  </div>
+  <div>
+    <h2>Mes données</h2>
+    <p>Tu peux télécharger tout ce que contient ton compte, changer de mot de passe par e-mail, ou tout supprimer. <a href="confidentialite.html">Ce que devient ce que tu écris</a></p>
+    <div class="gestes">
+      <button class="bouton secondaire" type="button" id="telecharger">Télécharger mes données</button>
+      <button class="bouton secondaire" type="button" id="changer">Changer de mot de passe</button>
+      <button class="discret" type="button" id="supprimer" aria-expanded="false" aria-controls="suppression">Supprimer mon compte</button>
+    </div>
+    <form id="suppression" hidden>
+      <p><strong>Ton compte, tes notes, tes textes et tes scores seront effacés, ici et en ligne.</strong> On ne peut pas revenir en arrière.</p>
+      <label class="champ">Ton mot de passe, pour confirmer <input name="mdp" type="password" autocomplete="current-password" required></label>
+      <div class="gestes"><button class="bouton danger">Tout supprimer</button> <button class="discret" type="button" id="renoncer">Garder mon compte</button></div>
+    </form>
+    <p class="message" id="message-donnees" role="status"></p>
+  </div>
+</section>
+</main>
+</body>
+</html>

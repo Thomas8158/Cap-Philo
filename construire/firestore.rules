@@ -1,0 +1,18 @@
+rules_version = '2';
+// À coller dans la console Firebase : Firestore Database > Règles.
+// Chaque élève ne peut lire, écrire et effacer que ses propres notes.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /eleves/{uid}/notions/{notion} {
+      function chezSoi() { return request.auth != null && request.auth.uid == uid; }
+      allow read, delete: if chezSoi();
+      allow create, update: if chezSoi()
+        && notion in ['art', 'bonheur', 'conscience', 'devoir', 'etat', 'inconscient', 'justice', 'langage', 'liberte',
+                      'nature', 'raison', 'religion', 'science', 'technique', 'temps', 'travail', 'verite']
+        && request.resource.data.keys().hasOnly(['donnees', 'maj'])
+        && request.resource.data.donnees is string
+        && request.resource.data.donnees.size() < 300000
+        && request.resource.data.maj == request.time;
+    }
+  }
+}
