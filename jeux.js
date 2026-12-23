@@ -22,7 +22,7 @@ const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
 const cle = nom => `jeux:${N.notion}/${nom}`;
 const memoire = {};
 const lire = nom => { try { return JSON.parse(localStorage.getItem(cle(nom))) ?? memoire[nom]; } catch { return memoire[nom]; } };
-const ecrire = (nom, v) => { memoire[nom] = v; try { localStorage.setItem(cle(nom), JSON.stringify(v)); } catch {} };
+const ecrire = (nom, v) => { memoire[nom] = v; try { localStorage.setItem(cle(nom), JSON.stringify(v)); document.dispatchEvent(new Event('sauvegarde')); } catch {} };
 const record = (jeu, points, sur) => { const r = lire('records') || {}; if (!r[jeu] || points / sur > r[jeu][0] / r[jeu][1]) { r[jeu] = [points, sur]; ecrire('records', r); } };
 
 const AUTEURS = N.auteurs.map(a => ({
@@ -104,7 +104,7 @@ function flashcards() {
   let tri = lire('cartes') || {}, type = 'Toutes', seulement = false, pile = [], total = 0;
   const lot = () => cartes.filter(c => (type === 'Toutes' || c.type === type));
   function relancer() { pile = melanger(lot().filter(c => seulement ? tri[c.id] === 'revoir' : tri[c.id] !== 'su')); total = pile.length; rendre(); }
-  function classer(c, etat) { tri[c.id] = etat; ecrire('cartes', tri); pile.shift(); rendre(); corps.querySelector('.carte-memo')?.focus(); }
+  function classer(c, etat) { tri = { ...lire('cartes'), [c.id]: etat }; ecrire('cartes', tri); pile.shift(); rendre(); corps.querySelector('.carte-memo')?.focus(); }
   function rendre() {
     const l = lot(), su = l.filter(c => tri[c.id] === 'su').length, revoir = l.filter(c => tri[c.id] === 'revoir').length;
     const barres = [
@@ -116,7 +116,7 @@ function flashcards() {
     if (!c) {
       poser(barres, el('div', { class: 'fin' }, el('p', { class: 'question' }, revoir ? `Paquet terminé. Il te reste ${pluriel(revoir, 'carte')} à revoir.` : 'Tout est acquis dans ce paquet.')),
         el('p', { class: 'suite' }, revoir ? bouton('Reprendre les « à revoir »', () => { seulement = true; relancer(); }) : null,
-          bouton('Remettre ce paquet à zéro', () => { l.forEach(x => delete tri[x.id]); ecrire('cartes', tri); seulement = false; relancer(); }, 'bouton secondaire')));
+          bouton('Remettre ce paquet à zéro', () => { tri = { ...lire('cartes') }; l.forEach(x => delete tri[x.id]); ecrire('cartes', tri); seulement = false; relancer(); }, 'bouton secondaire')));
       return;
     }
     const gestes = el('p', { class: 'suite', hidden: true }, bouton('À revoir', () => classer(c, 'revoir'), 'bouton rate'), bouton('Acquis', () => classer(c, 'su'), 'bouton su'), lien(...c.lien));
@@ -265,7 +265,7 @@ function problematiser() {
       boutons.forEach((b, i) => { b.disabled = true; b.classList.add(cartes[i].ok ? 'bonne' : 'eteinte'); });
       verifier.remove();
       const cleTexte = `question-${p.id}`;
-      const essai = el('textarea', { rows: 3, 'aria-label': 'Ma question centrale', placeholder: 'Écris ta question en une phrase', oninput: e => ecrire(cleTexte, e.target.value) });
+      const essai = el('textarea', { rows: 3, 'data-cle': cleTexte, 'aria-label': 'Ma question centrale', placeholder: 'Écris ta question en une phrase', oninput: e => ecrire(cleTexte, e.target.value) });
       essai.value = lire(cleTexte) || '';
       const modele = el('div', { hidden: true },
         el('p', { class: 'definition coul-probleme' }, el('strong', {}, 'Une formulation possible. '), maj(p.probleme)),
@@ -447,7 +447,7 @@ function ecrireIci() {
     const titre = quoi === 'introduction' ? 'mon introduction' : 'mon paragraphe';
     const compte = el('span', { class: 'compte' });
     const compter = () => { const n = (texte.value.match(/[\p{L}\p{N}]+/gu) || []).length; compte.textContent = pluriel(n, 'mot'); comparer.disabled = n < 15; };
-    const texte = el('textarea', { rows: 14, 'aria-label': maj(titre), placeholder: 'Écris ici. Ton texte est gardé dans ce navigateur.', oninput: () => { ecrire(cleTexte, texte.value); compter(); } });
+    const texte = el('textarea', { rows: 14, 'data-cle': cleTexte, 'aria-label': maj(titre), placeholder: 'Écris ici. Ton texte est enregistré au fur et à mesure.', oninput: () => { ecrire(cleTexte, texte.value); compter(); } });
     texte.value = lire(cleTexte) || '';
     const reperes = el('ul', { class: 'reperes' }, pieces.map(([nom]) => el('li', { class: `coul-${COULEUR[nom]}` }, el('label', {}, el('input', { type: 'checkbox' }), el('span', {}, el('strong', {}, nom), el('small', {}, CONSEILS[nom]))))));
     const corrige = el('section', { class: 'corrige', hidden: true }, el('h2', {}, 'L’exemple corrigé'), el('p', {}, 'Compare la structure, pas les mots. Retrouves-tu chaque étape dans ton texte ? Coche dans les repères ce qui s’y trouve vraiment.'),
@@ -493,7 +493,7 @@ function expliquer() {
     } else {
       nettoyer = null;
       const compte = el('span', { class: 'compte', role: 'status' });
-      const texte = el('textarea', { rows: 7, 'aria-label': 'Mon explication', placeholder: 'Cinq phrases au maximum', oninput: () => { ecrire(cle5, texte.value); compter(); } });
+      const texte = el('textarea', { rows: 7, 'data-cle': cle5, 'aria-label': 'Mon explication', placeholder: 'Cinq phrases au maximum', oninput: () => { ecrire(cle5, texte.value); compter(); } });
       const compter = () => { const n = texte.value.split(/[.!?…]+(?:\s|$)/).filter(x => x.trim()).length; compte.textContent = `${pluriel(n, 'phrase')} sur 5`; compte.classList.toggle('trop', n > 5); };
       texte.value = lire(cle5) || '';
       exercice = el('div', {}, el('p', {}, 'Explique en cinq phrases au maximum, comme à un camarade qui a séché le cours.'), texte, el('p', { class: 'suite' }, bouton('J’ai fini', montrer), compte));
@@ -541,7 +541,7 @@ function accueil() {
   zone.replaceChildren(el('header', {}, el('h1', {}, 'S’entraîner'), el('p', { class: 'chapeau' }, `${N.nom}. On comprend mieux en essayant de formuler soi-même qu’en relisant. Choisis selon ta façon de retenir.`)),
     ...GROUPES.map(g => el('section', { class: `groupe-jeux g-${g.couleur}` }, el('h2', {}, g.nom), el('ul', {}, g.jeux.map(([id, nom, texte, f]) => el('li', {}, el('a', { href: f ? `#${id}` : id }, el('strong', {}, nom), el('span', {}, texte),
       id === 'flashcards' && acquis ? el('em', {}, `${acquis} acquise${acquis > 1 ? 's' : ''}`) : r[id] && !['problematiser'].includes(id) ? el('em', {}, `Meilleur score : ${r[id][0]} / ${r[id][1]}`) : r[id] ? el('em', {}, 'Déjà fait') : null)))))),
-    el('p', { class: 'aide' }, 'Tes scores et tes textes restent dans ce navigateur, sur cet appareil.'));
+    el('p', { class: 'aide' }, window.Compte.phrase('Tes scores et tes textes')));
 }
 function aller() {
   nettoyer?.(); nettoyer = null;
@@ -558,4 +558,12 @@ function aller() {
 }
 addEventListener('hashchange', aller);
 aller();
+addEventListener('storage', e => { // changé dans un autre onglet, ou sur un autre appareil (compte.js)
+  const nom = e.key?.startsWith(cle('')) && e.key.slice(cle('').length);
+  if (!nom) return;
+  memoire[nom] = null;
+  const zoneTexte = zone.querySelector(`[data-cle="${nom}"]`);
+  if (zoneTexte && zoneTexte.value !== (lire(nom) || '')) zoneTexte.value = lire(nom) || '';
+  if (!menu.querySelector('[aria-current]')?.dataset.id) accueil();
+});
 })();
