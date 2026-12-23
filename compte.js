@@ -4,7 +4,12 @@
 (() => {
 // Réglages du projet Firebase (publics par nature : ce sont les règles d'accès,
 // dans construire/firestore.rules, qui protègent les données). null = comptes fermés.
-const CONFIG = null;
+const CONFIG = {
+  apiKey: 'AIzaSyC0O537coSc54PYEbQX5UR6xtLgWBY9IIE',
+  authDomain: 'cap-philo.firebaseapp.com',
+  projectId: 'cap-philo',
+  appId: '1:965271063904:web:12780dfb4e719d991ce205',
+};
 
 const RACINE = document.currentScript.src.replace(/compte\.js.*$/, '');
 const CLE = /^(notes|jeux):([a-z]+)\/(.+)$/; // notes:etat/cours, jeux:etat/records
