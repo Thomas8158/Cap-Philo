@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rechercher – Bac Philo</title>
+<meta name="description" content="Chercher dans les 17 cours de philosophie : notions, philosophes, œuvres, définitions, citations, chapitres, plans et exercices.">
+<script src="theme.js"></script>
+<script src="compte.js" defer></script>
+<script src="site.js" defer></script>
+<script src="recherche.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="notion.css">
+<link rel="stylesheet" href="recherche.css">
+</head>
+<body class="notion">
+<header class="entete">
+  <a class="retour" href="index.html">Bac Philo</a>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+<main class="page-recherche">
+<h1>Rechercher</h1>
+<noscript>La recherche a besoin de JavaScript. Tu peux aussi <a href="index.html#notions">choisir une notion</a>.</noscript>
+<form id="recherche" role="search">
+  <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="m31 31 11 11"/></svg>
+  <input type="search" name="q" aria-label="Rechercher dans tout le site" placeholder="Un auteur, une idée, une citation…" autocomplete="off" enterkeyhint="search">
+</form>
+<p class="note" id="etat-recherche" role="status"></p>
+<div class="filtres" id="filtres" role="group" aria-label="Type de résultat"></div>
+<div id="resultats"></div>
+<section id="idees" hidden>
+  <h2>Que chercher ?</h2>
+  <dl>
+    <dt>Un philosophe</dt><dd><a href="?q=Kant">Kant</a> <a href="?q=Hannah+Arendt">Hannah Arendt</a> <a href="?q=Spinoza">Spinoza</a></dd>
+    <dt>Une idée, un mot à définir</dt><dd><a href="?q=contrat+social">contrat social</a> <a href="?q=libre+arbitre">libre arbitre</a> <a href="?q=refoulement">refoulement</a></dd>
+    <dt>Un thème, sans savoir quelle notion il concerne</dt><dd><a href="?q=robots">robots</a> <a href="?q=mensonge">mensonge</a> <a href="?q=mort">mort</a> <a href="?q=animaux">animaux</a></dd>
+    <dt>Un bout de citation</dt><dd><a href="?q=animal+politique">animal politique</a> <a href="?q=condamné+à+être+libre">condamné à être libre</a></dd>
+    <dt>Un sujet</dt><dd><a href="?q=Peut-on+désobéir">Peut-on désobéir ?</a> <a href="?q=La+science+doit-elle+être+utile">La science doit-elle être utile ?</a></dd>
+  </dl>
+</section>
+</main>
+</body>
+</html>

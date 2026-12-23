@@ -264,3 +264,72 @@ mark { color: inherit; padding: .1em 0; box-decoration-break: clone; -webkit-box
   .parties, .parties ol, .pieges { gap: .12rem; }
   .parties ol { margin-top: .12rem; } .fiche .parties { margin-bottom: 0; }
 }
+
+/* ---------- Se repérer dans un cours (lecture.js) ---------- */
+html:has(.notion) { scroll-behavior: auto; } /* un saut de dix chapitres ne se fait pas défiler */
+.cours [id] { scroll-margin-top: 5.5rem; }
+@keyframes cible { from, 40% { background-color: color-mix(in srgb, var(--ocre) 38%, transparent); } to { background-color: transparent; } }
+.notion main [id^="p-"]:target { border-radius: .25rem; animation: cible 3s ease-out; }
+.fil { display: none; }
+.sommaire .avancement { margin: 0 0 .5rem; color: var(--encre); font-weight: 600; line-height: 1.4; }
+.ouvre-reperes { cursor: pointer; }
+.sommaire .ouvre-reperes { width: fit-content; margin-bottom: 1rem; padding: .35rem .8rem; border: 1px solid var(--trait); border-radius: 1rem; background: var(--carte); color: inherit; font: .95rem var(--sans); }
+.sommaire .ouvre-reperes:hover { border-color: var(--gris); }
+.sommaire a[aria-current] { color: var(--encre); font-weight: 700; background: none; }
+.sommaire a.lu::after { content: "✓"; margin-left: auto; color: var(--gris); font-weight: 400; }
+.jauge-lecture { height: 3px; background: #ffffff2b; } .jauge-lecture span { display: block; width: 0; height: 100%; background: var(--ocre); }
+
+.reprise { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .5rem 1.25rem; padding: .7rem clamp(1.25rem, 4vw, 4rem); border-bottom: 1px solid var(--trait); background: color-mix(in srgb, var(--ocre) 18%, var(--fond)); }
+.reprise p { margin: 0; }
+.reprise .bouton { padding: .5rem 1rem; }
+.reprise button { width: 2.5rem; height: 2.5rem; border: 0; background: none; color: inherit; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+.reperes-ch { position: fixed; z-index: 4; top: 4.6rem; left: clamp(1.25rem, 4vw, 4rem); width: min(22rem, calc(100vw - 2.5rem)); max-height: calc(100vh - 11rem); overflow: auto; padding: 1.1rem 1.3rem 1.3rem; border: 1px solid var(--trait); border-radius: .8rem; background: var(--carte); box-shadow: 0 8px 30px #0003; font-size: .95rem; line-height: 1.5; }
+.reperes-ch:not(.ouvert) { display: none; }
+.reperes-ch h2 { font-size: 1.35rem; }
+.reperes-ch h3 { margin: 1.1rem 0 .4rem; font: 600 .95rem var(--sans); color: var(--gris); }
+.pastilles { display: flex; flex-wrap: wrap; gap: .35rem; }
+.pastilles a { display: block; padding: .2rem .7rem; border: 1px solid var(--trait); border-radius: 1rem; background: var(--fond); text-decoration: none; }
+.pastilles a:hover { border-color: var(--gris); }
+.reperes-ch details { border-bottom: 1px solid var(--trait); }
+.reperes-ch summary { padding: .4rem 0; cursor: pointer; }
+.reperes-ch summary::first-letter { text-transform: uppercase; }
+.reperes-ch details p { margin: 0 0 .7rem; color: var(--gris); }
+
+.suite-chapitre { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
+.suite-chapitre a { display: block; padding: .85rem 1.1rem; border: 1px solid var(--trait); border-radius: .6rem; background: var(--carte); color: var(--encre); text-decoration: none; }
+.suite-chapitre a:hover { border-color: var(--gris); background: var(--carte); }
+.suite-chapitre a::before { content: attr(data-mot); display: block; color: var(--gris); font-size: .9rem; }
+.suite-chapitre a::after { content: attr(data-titre); font: 700 1.1rem/1.35 var(--serif); }
+.suite-chapitre .apres { grid-column: 2; text-align: right; }
+
+@media screen and (min-width: 1400px) {
+  .page-cours:has(.reperes-ch) { grid-template-columns: 13rem minmax(0, 47rem) minmax(13rem, 17rem); gap: 3.25rem; }
+  .reperes-ch, .reperes-ch:not(.ouvert) { display: block; position: sticky; top: 6rem; left: auto; align-self: start; width: auto; max-height: calc(100vh - 12rem); padding: 0 0 0 1.25rem; border: 0; border-left: 1px solid var(--trait); border-radius: 0; background: none; box-shadow: none; }
+  .sommaire .ouvre-reperes { display: none; }
+  .avec-panneau .reperes-ch { display: none; }
+  .avec-panneau .page-cours:has(.reperes-ch) { grid-template-columns: 13rem minmax(0, 47rem); gap: 3.25rem; }
+}
+@media screen and (max-width: 960px) {
+  .fil { position: sticky; top: 0; z-index: 3; display: grid; grid-template-columns: minmax(0, 1fr) auto; background: var(--barre); color: #fff; }
+  .fil button { min-height: 2.9rem; border: 0; background: none; color: inherit; font: .95rem var(--sans); cursor: pointer; }
+  .ouvre-sommaire { display: flex; align-items: center; gap: .6rem; min-width: 0; padding: 0 .5rem 0 1.25rem; text-align: left; }
+  .ouvre-sommaire::before { content: ""; flex: none; width: 1.05rem; height: .8rem; background: linear-gradient(currentColor 0 0) 0 0 / 100% 2px no-repeat, linear-gradient(currentColor 0 0) 0 50% / 100% 2px no-repeat, linear-gradient(currentColor 0 0) 0 100% / 100% 2px no-repeat; }
+  .fil .ou { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+  .fil .part { color: #c9cee0; font-variant-numeric: tabular-nums; }
+  .fil .ouvre-reperes { padding: 0 1.25rem 0 .9rem; border-left: 1px solid #ffffff2b; }
+  .fil [aria-expanded=true] { background: #ffffff1f; }
+  .fil .jauge-lecture { grid-column: 1 / -1; }
+  .entete { position: static; }
+  .cours [id] { scroll-margin-top: 4.25rem; }
+  .avec-lecture .sommaire { display: none; }
+  .avec-lecture .sommaire.ouvert { position: fixed; z-index: 4; inset: 3.1rem 0 auto; display: block; max-height: min(75vh, calc(100vh - 7.5rem)); margin: 0; padding: 1rem 1.25rem 1.25rem; border-bottom: 1px solid var(--trait); background: var(--carte); box-shadow: 0 18px 30px #0004; font-size: 1.05rem; }
+  .avec-lecture .sommaire.ouvert a { display: flex; padding: .55rem 0; }
+  .avec-lecture .sommaire.ouvert .sous { padding-left: 1.1rem; }
+  .sommaire .ouvre-reperes { display: none; }
+  .reperes-ch { top: 3.7rem; left: auto; right: .75rem; max-height: calc(100vh - 8.5rem); }
+  .avec-lecture .page-cours { padding-top: 2rem; }
+}
+@media screen and (max-width: 560px) { .suite-chapitre { grid-template-columns: 1fr; } .suite-chapitre .apres { grid-column: 1; } }
+@media print { .fil, .reprise, .reperes-ch, .suite-chapitre { display: none !important; } }
+@media (prefers-reduced-motion: reduce) { .notion main [id^="p-"]:target { animation-timing-function: step-end; } }

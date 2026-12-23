@@ -7,9 +7,12 @@
 <meta name="description" content="Cours complet sur la science pour le bac de philosophie : huit questions, des philosophes qui se répondent, et les liens avec la raison, la vérité et la religion.">
 <script src="../theme.js"></script>
 <script src="../compte.js" defer></script>
+<script src="../site.js" defer></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
 <link rel="stylesheet" href="../outils.css">
+<script src="mots.js" defer></script>
+<script src="../lecture.js" defer></script>
 <script src="../notes.js" defer></script>
 <script src="../trous.js" defer></script>
 <script src="../ecoute.js" defer></script>
@@ -58,541 +61,541 @@
 <header>
   <h1>La science</h1>
   <p class="versions" aria-label="Version du cours">Version : <a href="cours.html" aria-current="page">complète</a> <a href="cours-allege.html">allégée</a></p>
-  <p class="chapeau">La science est le savoir le plus sûr que nous ayons, et aucune de ses théories n’est définitivement prouvée. Ce cours avance de question en question. Les philosophes y interviennent quand leur réponse devient nécessaire, et ils se répondent.</p>
+  <p id="p-42ii2" class="chapeau">La science est le savoir le plus sûr que nous ayons, et aucune de ses théories n’est définitivement prouvée. Ce cours avance de question en question. Les philosophes y interviennent quand leur réponse devient nécessaire, et ils se répondent.</p>
   <button class="bouton imprimer" type="button" onclick="print()">Imprimer ou enregistrer en PDF</button>
 </header>
 
 <section id="ouverture">
 <h2>Pourquoi la science fait problème</h2>
-<p>Pendant la pandémie de Covid-19, on a entendu deux phrases opposées. La première : « c’est scientifique », pour clore une discussion, comme si ce mot suffisait à prouver qu’une chose est vraie. La seconde : « les scientifiques ne sont même pas d’accord entre eux », pour conclure qu’on pouvait croire ce qu’on voulait. Les deux phrases se trompent, et pour la même raison : elles ne savent pas ce qu’est une science.</p>
-<p>Car la science a un statut étrange. C’est le savoir le plus fiable que l’humanité ait produit : il a permis d’aller sur la Lune, de vaincre la variole, de prévoir les éclipses à la seconde près. Et pourtant, aucune théorie scientifique n’est définitivement prouvée : la physique de Newton, qui semblait la vérité même pendant deux siècles, a été corrigée par celle d’Einstein. La science doute d’elle-même, se dispute, se corrige. Voilà le <strong>paradoxe</strong> qui traverse ce cours : <mark><strong>la science est notre savoir le plus sûr, et c’est un savoir qui reste toujours révisable</strong></mark>.</p>
-<p>Ce paradoxe en appelle un second. La science nous donne un pouvoir immense sur la nature : soigner, construire, communiquer, mais aussi détruire une ville en une seconde. Or elle ne nous dit pas ce que nous devons faire de ce pouvoir. Le savoir le plus puissant est aussi celui qui se tait sur les fins.</p>
+<p id="p-c425y">Pendant la pandémie de Covid-19, on a entendu deux phrases opposées. La première : « c’est scientifique », pour clore une discussion, comme si ce mot suffisait à prouver qu’une chose est vraie. La seconde : « les scientifiques ne sont même pas d’accord entre eux », pour conclure qu’on pouvait croire ce qu’on voulait. Les deux phrases se trompent, et pour la même raison : elles ne savent pas ce qu’est une science.</p>
+<p id="p-a44ez">Car la science a un statut étrange. C’est le savoir le plus fiable que l’humanité ait produit : il a permis d’aller sur la Lune, de vaincre la variole, de prévoir les éclipses à la seconde près. Et pourtant, aucune théorie scientifique n’est définitivement prouvée : la physique de Newton, qui semblait la vérité même pendant deux siècles, a été corrigée par celle d’Einstein. La science doute d’elle-même, se dispute, se corrige. Voilà le <strong>paradoxe</strong> qui traverse ce cours : <mark><strong>la science est notre savoir le plus sûr, et c’est un savoir qui reste toujours révisable</strong></mark>.</p>
+<p id="p-y11wj">Ce paradoxe en appelle un second. La science nous donne un pouvoir immense sur la nature : soigner, construire, communiquer, mais aussi détruire une ville en une seconde. Or elle ne nous dit pas ce que nous devons faire de ce pouvoir. Le savoir le plus puissant est aussi celui qui se tait sur les fins.</p>
 
 <h3>De quoi parle-t-on exactement ?</h3>
-<p>Le mot vient du latin <i lang="la">scientia</i>, qui signifie simplement « connaissance ». Dans un sens large, on appelle science tout savoir organisé : on parle encore de la « science » d’un artisan. Mais depuis le XVII<sup>e</sup> siècle, le mot désigne d’abord un type précis de connaissance, celui qu’inventent Galilée, Descartes ou Newton, et qui a donné naissance à la physique, à la chimie, puis à la biologie.</p>
-<p class="definition"><strong>La science</strong> est une connaissance méthodique et rationnelle, qui cherche les lois des phénomènes, les exprime autant que possible en langage mathématique, et les soumet à l’épreuve de l’expérience et de la critique des autres savants.</p>
-<p>Trois distinctions nous serviront tout au long du cours.</p>
-<p>La première sépare la <strong>science</strong> et l’<strong>opinion</strong>. L’opinion affirme sans pouvoir justifier ; la science justifie tout ce qu’elle affirme, et indique comment on pourrait la contredire. Une opinion peut être vraie, mais par hasard ; une théorie scientifique peut être fausse, mais on sait comment le découvrir.</p>
-<p>La deuxième sépare plusieurs sortes de sciences. Les sciences <strong>formelles</strong>, comme les mathématiques et la logique, démontrent à partir de définitions et d’axiomes, sans recourir à l’expérience. Les sciences <strong>expérimentales</strong>, comme la physique ou la biologie, étudient la nature en l’observant et en l’expérimentant. Les sciences <strong>humaines</strong>, comme la sociologie, l’histoire ou la psychologie, étudient l’homme, ce qui pose des problèmes particuliers.</p>
-<p>La troisième sépare l’<strong>observation</strong>, qui constate ce qui se produit, et l’<strong>expérimentation</strong>, qui provoque un phénomène dans des conditions choisies pour tester une hypothèse. Il faut aussi distinguer l’<strong>hypothèse</strong>, proposition provisoire à vérifier, la <strong>loi</strong>, relation constante entre des phénomènes, et la <strong>théorie</strong>, ensemble organisé de lois qui les explique. Enfin, la <strong>science</strong>, qui cherche à connaître, n’est pas la <strong>technique</strong>, qui cherche à produire, même si chacune nourrit l’autre.</p>
+<p id="p-vbqet">Le mot vient du latin <i lang="la">scientia</i>, qui signifie simplement « connaissance ». Dans un sens large, on appelle science tout savoir organisé : on parle encore de la « science » d’un artisan. Mais depuis le XVII<sup>e</sup> siècle, le mot désigne d’abord un type précis de connaissance, celui qu’inventent Galilée, Descartes ou Newton, et qui a donné naissance à la physique, à la chimie, puis à la biologie.</p>
+<p id="p-xpi8w" class="definition"><strong>La science</strong> est une connaissance méthodique et rationnelle, qui cherche les lois des phénomènes, les exprime autant que possible en langage mathématique, et les soumet à l’épreuve de l’expérience et de la critique des autres savants.</p>
+<p id="p-78qgj">Trois distinctions nous serviront tout au long du cours.</p>
+<p id="p-pu8ah">La première sépare la <strong>science</strong> et l’<strong>opinion</strong>. L’opinion affirme sans pouvoir justifier ; la science justifie tout ce qu’elle affirme, et indique comment on pourrait la contredire. Une opinion peut être vraie, mais par hasard ; une théorie scientifique peut être fausse, mais on sait comment le découvrir.</p>
+<p id="p-1hdtd">La deuxième sépare plusieurs sortes de sciences. Les sciences <strong>formelles</strong>, comme les mathématiques et la logique, démontrent à partir de définitions et d’axiomes, sans recourir à l’expérience. Les sciences <strong>expérimentales</strong>, comme la physique ou la biologie, étudient la nature en l’observant et en l’expérimentant. Les sciences <strong>humaines</strong>, comme la sociologie, l’histoire ou la psychologie, étudient l’homme, ce qui pose des problèmes particuliers.</p>
+<p id="p-zxmw0">La troisième sépare l’<strong>observation</strong>, qui constate ce qui se produit, et l’<strong>expérimentation</strong>, qui provoque un phénomène dans des conditions choisies pour tester une hypothèse. Il faut aussi distinguer l’<strong>hypothèse</strong>, proposition provisoire à vérifier, la <strong>loi</strong>, relation constante entre des phénomènes, et la <strong>théorie</strong>, ensemble organisé de lois qui les explique. Enfin, la <strong>science</strong>, qui cherche à connaître, n’est pas la <strong>technique</strong>, qui cherche à produire, même si chacune nourrit l’autre.</p>
 
 <h3>Le chemin que nous allons suivre</h3>
-<p>Nous avancerons en quatre temps. Nous chercherons d’abord comment la science construit son savoir, contre l’opinion et à partir de l’expérience (I). Nous demanderons ensuite ce que vaut ce savoir : peut-on prouver une théorie, et la science progresse-t-elle vraiment (II) ? Nous examinerons ses limites : peut-elle étudier l’homme, et répondre à toutes nos questions (III) ? Enfin, nous nous demanderons ce que vaut le pouvoir qu’elle nous donne, et s’il faut le limiter (IV). Chaque chapitre part d’une difficulté que le précédent n’a pas résolue.</p>
+<p id="p-17x03">Nous avancerons en quatre temps. Nous chercherons d’abord comment la science construit son savoir, contre l’opinion et à partir de l’expérience (I). Nous demanderons ensuite ce que vaut ce savoir : peut-on prouver une théorie, et la science progresse-t-elle vraiment (II) ? Nous examinerons ses limites : peut-elle étudier l’homme, et répondre à toutes nos questions (III) ? Enfin, nous nous demanderons ce que vaut le pouvoir qu’elle nous donne, et s’il faut le limiter (IV). Chaque chapitre part d’une difficulté que le précédent n’a pas résolue.</p>
 <h3>Comment lire et retenir ce cours</h3>
-<p>Lis-le d’abord comme une histoire, sans rien apprendre. Ensuite, sers-toi des repères. <mark>Ce qui est surligné est à retenir</mark> ; quand c’est une citation, elle est à savoir par cœur. Chaque chapitre se termine par un encadré <strong>À retenir</strong> et par trois questions. Essaie d’y répondre de mémoire avant d’ouvrir la réponse : c’est en cherchant qu’on retient, plus qu’en relisant.</p>
-<p>Trois sortes de phrases se mêlent dans ce cours, et il faut les distinguer. Entre guillemets, c’est le <strong>texte</strong> de l’auteur. Sans guillemets, c’est un <strong>résumé</strong> de sa pensée. Quand tu lis « Popper pourrait répondre » ou « on peut prolonger », c’est une <strong>reconstruction</strong> faite pour t’aider à réfléchir : ne la présente jamais comme une citation.</p>
+<p id="p-22u02">Lis-le d’abord comme une histoire, sans rien apprendre. Ensuite, sers-toi des repères. <mark>Ce qui est surligné est à retenir</mark> ; quand c’est une citation, elle est à savoir par cœur. Chaque chapitre se termine par un encadré <strong>À retenir</strong> et par trois questions. Essaie d’y répondre de mémoire avant d’ouvrir la réponse : c’est en cherchant qu’on retient, plus qu’en relisant.</p>
+<p id="p-2ux56">Trois sortes de phrases se mêlent dans ce cours, et il faut les distinguer. Entre guillemets, c’est le <strong>texte</strong> de l’auteur. Sans guillemets, c’est un <strong>résumé</strong> de sa pensée. Quand tu lis « Popper pourrait répondre » ou « on peut prolonger », c’est une <strong>reconstruction</strong> faite pour t’aider à réfléchir : ne la présente jamais comme une citation.</p>
 </section>
 
 <section id="construire" class="mouvement">
-<p class="rang">Premier mouvement</p>
+<p id="p-zgcq7" class="rang">Premier mouvement</p>
 <h2>I. Construire le savoir : d’où vient la connaissance scientifique ?</h2>
-<p class="passage">On imagine souvent que la science part de ce que tout le monde voit, et qu’elle le mesure avec plus de soin. Mais si elle ne faisait que prolonger le sens commun, pourquoi ses résultats sont-ils si souvent contraires à ce que nous croyons voir ? Le Soleil semble tourner autour de la Terre, un objet lourd semble tomber plus vite qu’un léger. La science commence peut-être par une rupture.</p>
+<p id="p-d2ezk" class="passage">On imagine souvent que la science part de ce que tout le monde voit, et qu’elle le mesure avec plus de soin. Mais si elle ne faisait que prolonger le sens commun, pourquoi ses résultats sont-ils si souvent contraires à ce que nous croyons voir ? Le Soleil semble tourner autour de la Terre, un objet lourd semble tomber plus vite qu’un léger. La science commence peut-être par une rupture.</p>
 
 <article id="ch1" class="chapitre">
 <h3>1. La science s’oppose-t-elle à l’opinion ?</h3>
-<h4><span class="repere r-probleme">Le problème</span></h4>
-<p>Tout le monde « sait » qu’il fait plus chaud en été parce que la Terre est plus proche du Soleil. C’est faux : la Terre est au plus près du Soleil au début du mois de janvier, en plein hiver pour nous. Ce qui fait l’été, c’est l’inclinaison de l’axe terrestre. L’opinion avait une explication simple, évidente, et fausse. Faut-il en conclure que la science doit partir de nos connaissances ordinaires et les préciser, ou au contraire qu’elle doit d’abord les détruire ?</p>
-<p>La question n’est pas seulement historique. Si la science prolonge l’opinion, chacun peut juger de ses résultats avec son bon sens. Si elle s’y oppose, elle devient un savoir de spécialistes, que l’on doit croire sans le comprendre. Ni l’un ni l’autre n’est satisfaisant.</p>
+<h4 id="p-1qr7v"><span class="repere r-probleme">Le problème</span></h4>
+<p id="p-9b0t5">Tout le monde « sait » qu’il fait plus chaud en été parce que la Terre est plus proche du Soleil. C’est faux : la Terre est au plus près du Soleil au début du mois de janvier, en plein hiver pour nous. Ce qui fait l’été, c’est l’inclinaison de l’axe terrestre. L’opinion avait une explication simple, évidente, et fausse. Faut-il en conclure que la science doit partir de nos connaissances ordinaires et les préciser, ou au contraire qu’elle doit d’abord les détruire ?</p>
+<p id="p-k7yfa">La question n’est pas seulement historique. Si la science prolonge l’opinion, chacun peut juger de ses résultats avec son bon sens. Si elle s’y oppose, elle devient un savoir de spécialistes, que l’on doit croire sans le comprendre. Ni l’un ni l’autre n’est satisfaisant.</p>
 
-<h4>Platon : l’opinion et la science</h4>
-<p>La distinction est ancienne. <a href="auteurs.html#platon">Platon</a> opposait déjà l’<strong>opinion</strong> (<i lang="grc-Latn">doxa</i>), qui affirme sans savoir pourquoi, à la <strong>science</strong> (<i lang="grc-Latn">épistémè</i>), qui sait rendre raison de ce qu’elle affirme. Une opinion vraie ressemble, dit-il dans le <cite>Ménon</cite>, aux statues de Dédale qui s’enfuient si on ne les attache pas : elle ne devient science que lorsqu’on l’attache par un raisonnement qui en donne la cause. L’opinion n’est donc pas forcément fausse, mais elle est fragile, parce qu’elle ne sait pas pourquoi elle est vraie.</p>
+<h4 id="p-ac0v1">Platon : l’opinion et la science</h4>
+<p id="p-8k3xc">La distinction est ancienne. <a href="auteurs.html#platon">Platon</a> opposait déjà l’<strong>opinion</strong> (<i lang="grc-Latn">doxa</i>), qui affirme sans savoir pourquoi, à la <strong>science</strong> (<i lang="grc-Latn">épistémè</i>), qui sait rendre raison de ce qu’elle affirme. Une opinion vraie ressemble, dit-il dans le <cite>Ménon</cite>, aux statues de Dédale qui s’enfuient si on ne les attache pas : elle ne devient science que lorsqu’on l’attache par un raisonnement qui en donne la cause. L’opinion n’est donc pas forcément fausse, mais elle est fragile, parce qu’elle ne sait pas pourquoi elle est vraie.</p>
 
-<h4>Bachelard : il faut rompre avec l’opinion</h4>
-<p>Au XX<sup>e</sup> siècle, le philosophe <a href="auteurs.html#bachelard">Gaston Bachelard</a> (1884-1962), ancien employé des postes devenu professeur de physique puis de philosophie, durcit cette opposition. Dans <cite>La Formation de l’esprit scientifique</cite> (1938), il affirme que l’opinion n’est pas un premier degré de science, mais son principal obstacle :</p>
-<blockquote class="cle"><q>L’opinion pense mal ; elle ne pense pas : elle traduit des besoins en connaissances.</q><footer>Bachelard, <cite>La Formation de l’esprit scientifique</cite>, chapitre premier (1938)</footer></blockquote>
-<p>La formule est dure, et il faut bien la comprendre. L’opinion « pense mal » parce qu’elle ne cherche pas le vrai, mais l’utile et le rassurant. Elle juge les choses d’après ce qu’elles nous apportent : un remède « naturel » doit être bon, une explication simple doit être juste. Elle transforme ainsi nos désirs en certitudes. C’est pourquoi on ne peut pas la corriger peu à peu : il faut <strong>rompre</strong> avec elle.</p>
-<p>Bachelard appelle <strong>obstacles épistémologiques</strong> (du grec <i lang="grc-Latn">épistémè</i>, science) ces habitudes de pensée qui empêchent de connaître. Le premier est l’expérience immédiate : ce que l’on voit, touche, ressent, et qui paraît si évident qu’on ne l’interroge pas. Un autre est la généralisation trop rapide : on croit avoir compris une loi parce qu’on a vu quelques cas. Un autre encore est l’image familière : les savants du XVIII<sup>e</sup> siècle imaginaient l’électricité comme une sorte de colle ou de fluide, parce que cela leur parlait. Pour Bachelard, l’esprit scientifique se forme en se corrigeant : on ne connaît jamais qu’<em>contre</em> une connaissance antérieure.</p>
-<p>On retrouve ici une idée que le cours sur la vérité avait rencontrée chez Bacon : l’esprit humain a des pentes naturelles qui le trompent. Mais Bachelard va plus loin. L’obstacle n’est pas seulement en dehors de la science, chez les ignorants. Il est en chaque savant, et la science elle-même, en vieillissant, se fige en habitudes qu’il faudra briser.</p>
+<h4 id="p-ftwk9">Bachelard : il faut rompre avec l’opinion</h4>
+<p id="p-xethn">Au XX<sup>e</sup> siècle, le philosophe <a href="auteurs.html#bachelard">Gaston Bachelard</a> (1884-1962), ancien employé des postes devenu professeur de physique puis de philosophie, durcit cette opposition. Dans <cite>La Formation de l’esprit scientifique</cite> (1938), il affirme que l’opinion n’est pas un premier degré de science, mais son principal obstacle :</p>
+<blockquote id="p-e3n7e" class="cle"><q>L’opinion pense mal ; elle ne pense pas : elle traduit des besoins en connaissances.</q><footer>Bachelard, <cite>La Formation de l’esprit scientifique</cite>, chapitre premier (1938)</footer></blockquote>
+<p id="p-s7sen">La formule est dure, et il faut bien la comprendre. L’opinion « pense mal » parce qu’elle ne cherche pas le vrai, mais l’utile et le rassurant. Elle juge les choses d’après ce qu’elles nous apportent : un remède « naturel » doit être bon, une explication simple doit être juste. Elle transforme ainsi nos désirs en certitudes. C’est pourquoi on ne peut pas la corriger peu à peu : il faut <strong>rompre</strong> avec elle.</p>
+<p id="p-k95ee">Bachelard appelle <strong>obstacles épistémologiques</strong> (du grec <i lang="grc-Latn">épistémè</i>, science) ces habitudes de pensée qui empêchent de connaître. Le premier est l’expérience immédiate : ce que l’on voit, touche, ressent, et qui paraît si évident qu’on ne l’interroge pas. Un autre est la généralisation trop rapide : on croit avoir compris une loi parce qu’on a vu quelques cas. Un autre encore est l’image familière : les savants du XVIII<sup>e</sup> siècle imaginaient l’électricité comme une sorte de colle ou de fluide, parce que cela leur parlait. Pour Bachelard, l’esprit scientifique se forme en se corrigeant : on ne connaît jamais qu’<em>contre</em> une connaissance antérieure.</p>
+<p id="p-zh95c">On retrouve ici une idée que le cours sur la vérité avait rencontrée chez Bacon : l’esprit humain a des pentes naturelles qui le trompent. Mais Bachelard va plus loin. L’obstacle n’est pas seulement en dehors de la science, chez les ignorants. Il est en chaque savant, et la science elle-même, en vieillissant, se fige en habitudes qu’il faudra briser.</p>
 
-<h4>Faut-il mépriser le sens commun ?</h4>
-<p>Cette position a pourtant une conséquence inquiétante. Si la science rompt avec tout ce que nous croyons, le citoyen ordinaire ne peut plus la comprendre, et il doit la croire sur parole. La science deviendrait une nouvelle autorité, aussi peu discutable que les dogmes qu’elle a remplacés.</p>
-<p>On peut répondre deux choses. D’abord, la rupture n’est pas un mépris. La science ne dit pas que l’opinion est stupide : elle dit qu’elle ne justifie pas ce qu’elle affirme. Ce que la science demande au citoyen, ce n’est pas de croire, c’est de comprendre comment on sait : par quelle expérience, avec quelle marge d’erreur, contre quelles objections. Ensuite, la science ne vit pas sans un minimum de confiance dans nos sens : c’est bien avec ses yeux que l’astronome lit l’écran de son télescope. Elle ne supprime pas l’expérience ordinaire, elle la soumet à des conditions de contrôle. <mark>La science ne prolonge pas l’opinion, elle la rectifie : elle remplace l’évidence par la preuve.</mark></p>
-<p class="bilan"><strong>Où en sommes-nous ?</strong> La science commence par une rupture avec l’opinion, qui affirme sans justifier et prend ses désirs pour des connaissances. Mais si la science ne part pas de ce que nous voyons, d’où part-elle ? Il faut maintenant comprendre le rôle exact de l’expérience.</p>
+<h4 id="p-rnasi">Faut-il mépriser le sens commun ?</h4>
+<p id="p-sqzt8">Cette position a pourtant une conséquence inquiétante. Si la science rompt avec tout ce que nous croyons, le citoyen ordinaire ne peut plus la comprendre, et il doit la croire sur parole. La science deviendrait une nouvelle autorité, aussi peu discutable que les dogmes qu’elle a remplacés.</p>
+<p id="p-udpy0">On peut répondre deux choses. D’abord, la rupture n’est pas un mépris. La science ne dit pas que l’opinion est stupide : elle dit qu’elle ne justifie pas ce qu’elle affirme. Ce que la science demande au citoyen, ce n’est pas de croire, c’est de comprendre comment on sait : par quelle expérience, avec quelle marge d’erreur, contre quelles objections. Ensuite, la science ne vit pas sans un minimum de confiance dans nos sens : c’est bien avec ses yeux que l’astronome lit l’écran de son télescope. Elle ne supprime pas l’expérience ordinaire, elle la soumet à des conditions de contrôle. <mark>La science ne prolonge pas l’opinion, elle la rectifie : elle remplace l’évidence par la preuve.</mark></p>
+<p id="p-phvq1" class="bilan"><strong>Où en sommes-nous ?</strong> La science commence par une rupture avec l’opinion, qui affirme sans justifier et prend ses désirs pour des connaissances. Mais si la science ne part pas de ce que nous voyons, d’où part-elle ? Il faut maintenant comprendre le rôle exact de l’expérience.</p>
 <aside class="retenir">
-<h4>À retenir</h4>
-<p><strong>La réponse.</strong> La science ne prolonge pas l’opinion : elle rompt avec elle, parce que l’opinion affirme sans justifier. Elle ne méprise pas l’expérience ordinaire, elle la soumet à la preuve.</p>
+<h4 id="p-zbdiw">À retenir</h4>
+<p id="p-76x2c"><strong>La réponse.</strong> La science ne prolonge pas l’opinion : elle rompt avec elle, parce que l’opinion affirme sans justifier. Elle ne méprise pas l’expérience ordinaire, elle la soumet à la preuve.</p>
 <ul>
-<li><strong>Platon :</strong> l’opinion, même vraie, ne sait pas pourquoi elle est vraie.</li>
-<li><strong>Bachelard :</strong> « L’opinion pense mal ; elle ne pense pas : elle traduit des besoins en connaissances. »</li>
-<li><strong>L’obstacle épistémologique :</strong> l’habitude de pensée qui empêche de connaître, jusque chez le savant.</li>
+<li id="p-c89u6"><strong>Platon :</strong> l’opinion, même vraie, ne sait pas pourquoi elle est vraie.</li>
+<li id="p-epte8"><strong>Bachelard :</strong> « L’opinion pense mal ; elle ne pense pas : elle traduit des besoins en connaissances. »</li>
+<li id="p-5w07j"><strong>L’obstacle épistémologique :</strong> l’habitude de pensée qui empêche de connaître, jusque chez le savant.</li>
 </ul>
-<p><strong>À savoir définir :</strong> opinion, science, rupture, obstacle épistémologique.</p>
+<p id="p-byv5s"><strong>À savoir définir :</strong> opinion, science, rupture, obstacle épistémologique.</p>
 <h5>Teste-toi</h5>
-<details><summary>Pourquoi, selon Bachelard, ne peut-on pas corriger l’opinion peu à peu ?</summary><p>Parce qu’elle ne cherche pas le vrai : elle traduit des besoins en connaissances. Il faut rompre avec sa manière de penser, pas seulement avec ses erreurs.</p></details>
-<details><summary>Donne un exemple d’obstacle épistémologique.</summary><p>L’expérience immédiate (le Soleil semble tourner autour de la Terre), la généralisation hâtive, ou une image familière qui tient lieu d’explication.</p></details>
-<details><summary>La science demande-t-elle au citoyen de la croire sur parole ?</summary><p>Non : elle lui demande de comprendre comment on sait, par quelles preuves et avec quelles limites.</p></details>
+<details id="p-qfq7v"><summary>Pourquoi, selon Bachelard, ne peut-on pas corriger l’opinion peu à peu ?</summary><p id="p-r6cmc">Parce qu’elle ne cherche pas le vrai : elle traduit des besoins en connaissances. Il faut rompre avec sa manière de penser, pas seulement avec ses erreurs.</p></details>
+<details id="p-8rjrz"><summary>Donne un exemple d’obstacle épistémologique.</summary><p id="p-82rac">L’expérience immédiate (le Soleil semble tourner autour de la Terre), la généralisation hâtive, ou une image familière qui tient lieu d’explication.</p></details>
+<details id="p-i1uqm"><summary>La science demande-t-elle au citoyen de la croire sur parole ?</summary><p id="p-x01da">Non : elle lui demande de comprendre comment on sait, par quelles preuves et avec quelles limites.</p></details>
 </aside>
 </article>
 
 <article id="ch2" class="chapitre">
 <h3>2. La science part-elle de l’observation ?</h3>
-<h4><span class="repere r-probleme">Le problème</span></h4>
-<p>Si la science rompt avec l’opinion, ce n’est pas pour s’enfermer dans des idées : elle prétend connaître la nature telle qu’elle est. Il semble donc qu’elle doive partir des faits, les observer avec patience, et en tirer des lois. C’est ce que l’on appelle l’<strong>induction</strong> : aller de cas particuliers à une loi générale. Mais un fait observé sans question ne nous apprend rien. Qui regarderait le ciel toute sa vie sans hypothèse ne découvrirait jamais la gravitation. La science part-elle des faits, ou des idées ?</p>
+<h4 id="p-9jzn6"><span class="repere r-probleme">Le problème</span></h4>
+<p id="p-pj5r5">Si la science rompt avec l’opinion, ce n’est pas pour s’enfermer dans des idées : elle prétend connaître la nature telle qu’elle est. Il semble donc qu’elle doive partir des faits, les observer avec patience, et en tirer des lois. C’est ce que l’on appelle l’<strong>induction</strong> : aller de cas particuliers à une loi générale. Mais un fait observé sans question ne nous apprend rien. Qui regarderait le ciel toute sa vie sans hypothèse ne découvrirait jamais la gravitation. La science part-elle des faits, ou des idées ?</p>
 
-<h4>Bacon : obéir à la nature pour la commander</h4>
-<p>Au début du XVII<sup>e</sup> siècle, <a href="auteurs.html#bacon">Francis Bacon</a> (1561-1626) reproche à la science de son temps de raisonner à partir de livres, et surtout d’Aristote, au lieu d’interroger la nature. Dans le <cite>Novum Organum</cite> (1620), il propose une méthode nouvelle : rassembler patiemment les faits, les classer en tables, éliminer les cas qui ne conviennent pas, et s’élever ainsi peu à peu jusqu’aux lois. Il en tire une maxime célèbre :</p>
-<blockquote class="cle"><q>La science et la puissance humaine se correspondent dans tous les points et vont au même but ; c’est l’ignorance où nous sommes de la cause qui nous prive de l’effet ; car on ne peut vaincre la nature qu’en lui obéissant.</q><footer>Bacon, <cite>Novum Organum</cite>, livre I, aphorisme 3 (1620), traduction Riaux</footer></blockquote>
-<p>Pour agir sur la nature, il faut connaître ses lois, et pour les connaître, il faut l’observer telle qu’elle est, sans lui imposer nos idées. Bacon est ainsi le premier grand défenseur de la science expérimentale. Mais sa méthode a un défaut : elle donne trop peu de place aux mathématiques et à l’hypothèse. Bacon accumule les faits ; il ne dit pas comment on invente une idée qui les explique.</p>
+<h4 id="p-t27zu">Bacon : obéir à la nature pour la commander</h4>
+<p id="p-jn7v2">Au début du XVII<sup>e</sup> siècle, <a href="auteurs.html#bacon">Francis Bacon</a> (1561-1626) reproche à la science de son temps de raisonner à partir de livres, et surtout d’Aristote, au lieu d’interroger la nature. Dans le <cite>Novum Organum</cite> (1620), il propose une méthode nouvelle : rassembler patiemment les faits, les classer en tables, éliminer les cas qui ne conviennent pas, et s’élever ainsi peu à peu jusqu’aux lois. Il en tire une maxime célèbre :</p>
+<blockquote id="p-bv37n" class="cle"><q>La science et la puissance humaine se correspondent dans tous les points et vont au même but ; c’est l’ignorance où nous sommes de la cause qui nous prive de l’effet ; car on ne peut vaincre la nature qu’en lui obéissant.</q><footer>Bacon, <cite>Novum Organum</cite>, livre I, aphorisme 3 (1620), traduction Riaux</footer></blockquote>
+<p id="p-4uq44">Pour agir sur la nature, il faut connaître ses lois, et pour les connaître, il faut l’observer telle qu’elle est, sans lui imposer nos idées. Bacon est ainsi le premier grand défenseur de la science expérimentale. Mais sa méthode a un défaut : elle donne trop peu de place aux mathématiques et à l’hypothèse. Bacon accumule les faits ; il ne dit pas comment on invente une idée qui les explique.</p>
 
-<h4>Galilée : la nature est écrite en langue mathématique</h4>
-<p>À la même époque, <a href="auteurs.html#galilee">Galilée</a> (1564-1642) fonde la physique moderne d’une tout autre manière. Il ne se contente pas d’observer : il mesure, il calcule, et il construit des expériences pour vérifier ses calculs. Dans <cite>L’Essayeur</cite> (1623), il écrit :</p>
-<blockquote class="cle"><q>La philosophie est écrite dans ce très grand livre qui se tient constamment ouvert devant nos yeux (je veux dire l’univers), mais on ne peut le comprendre si l’on n’apprend d’abord à comprendre la langue et à connaître les caractères dans lesquels il est écrit. Il est écrit dans la langue mathématique, et ses caractères sont des triangles, des cercles et d’autres figures géométriques.</q><footer>Galilée, <cite>L’Essayeur</cite> (<cite>Il Saggiatore</cite>), § 6 (1623), traduit de l’italien</footer></blockquote>
-<p>Le mot « philosophie » désigne ici ce que nous appelons la science de la nature. L’idée est révolutionnaire : ce qui est réel dans les choses, ce n’est pas ce que nous en percevons, la couleur, l’odeur, la chaleur, mais ce qui se mesure, la grandeur, la figure, le mouvement. Pour lire la nature, il ne suffit pas d’ouvrir les yeux : il faut connaître sa langue. Galilée étudie la chute des corps en faisant rouler des billes sur un plan incliné, pour ralentir le mouvement et pouvoir le mesurer. Ce n’est pas une observation naturelle, c’est une situation construite.</p>
+<h4 id="p-tr1bw">Galilée : la nature est écrite en langue mathématique</h4>
+<p id="p-ipe22">À la même époque, <a href="auteurs.html#galilee">Galilée</a> (1564-1642) fonde la physique moderne d’une tout autre manière. Il ne se contente pas d’observer : il mesure, il calcule, et il construit des expériences pour vérifier ses calculs. Dans <cite>L’Essayeur</cite> (1623), il écrit :</p>
+<blockquote id="p-bm6fp" class="cle"><q>La philosophie est écrite dans ce très grand livre qui se tient constamment ouvert devant nos yeux (je veux dire l’univers), mais on ne peut le comprendre si l’on n’apprend d’abord à comprendre la langue et à connaître les caractères dans lesquels il est écrit. Il est écrit dans la langue mathématique, et ses caractères sont des triangles, des cercles et d’autres figures géométriques.</q><footer>Galilée, <cite>L’Essayeur</cite> (<cite>Il Saggiatore</cite>), § 6 (1623), traduit de l’italien</footer></blockquote>
+<p id="p-z0yam">Le mot « philosophie » désigne ici ce que nous appelons la science de la nature. L’idée est révolutionnaire : ce qui est réel dans les choses, ce n’est pas ce que nous en percevons, la couleur, l’odeur, la chaleur, mais ce qui se mesure, la grandeur, la figure, le mouvement. Pour lire la nature, il ne suffit pas d’ouvrir les yeux : il faut connaître sa langue. Galilée étudie la chute des corps en faisant rouler des billes sur un plan incliné, pour ralentir le mouvement et pouvoir le mesurer. Ce n’est pas une observation naturelle, c’est une situation construite.</p>
 
-<h4>Kant : la raison interroge la nature comme un juge</h4>
-<p><a href="auteurs.html#kant">Kant</a> tire la leçon philosophique de cette révolution dans la préface de la seconde édition de la <cite>Critique de la raison pure</cite> (1787). Lorsque Galilée a fait rouler ses billes sur un plan incliné, écrit-il, une lumière s’est faite pour tous les physiciens. Ils ont compris que <mark>« la raison ne voit que ce qu’elle produit elle-même d’après son propre plan »</mark> et qu’elle doit forcer la nature à répondre à ses questions, au lieu de se laisser mener par elle comme à la lisière. Et Kant ajoute une comparaison saisissante :</p>
-<blockquote><q>La raison doit aller à la nature […] pour être instruite par elle, certes, mais non pas comme un écolier qui se laisse dicter tout ce qu’il plaît au maître, mais comme un juge en fonction qui force les témoins à répondre aux questions qu’il leur pose.</q><footer>Kant, <cite>Critique de la raison pure</cite>, préface de la seconde édition (1787), B XIII, traduit de l’allemand</footer></blockquote>
-<p>Sans question préalable, les observations ne se relient jamais en une loi nécessaire : elles restent un amas de constatations. C’est la raison qui fixe le plan de l’enquête, et l’expérience qui répond par oui ou par non.</p>
+<h4 id="p-kfaww">Kant : la raison interroge la nature comme un juge</h4>
+<p id="p-p0689"><a href="auteurs.html#kant">Kant</a> tire la leçon philosophique de cette révolution dans la préface de la seconde édition de la <cite>Critique de la raison pure</cite> (1787). Lorsque Galilée a fait rouler ses billes sur un plan incliné, écrit-il, une lumière s’est faite pour tous les physiciens. Ils ont compris que <mark>« la raison ne voit que ce qu’elle produit elle-même d’après son propre plan »</mark> et qu’elle doit forcer la nature à répondre à ses questions, au lieu de se laisser mener par elle comme à la lisière. Et Kant ajoute une comparaison saisissante :</p>
+<blockquote id="p-2g9xc"><q>La raison doit aller à la nature […] pour être instruite par elle, certes, mais non pas comme un écolier qui se laisse dicter tout ce qu’il plaît au maître, mais comme un juge en fonction qui force les témoins à répondre aux questions qu’il leur pose.</q><footer>Kant, <cite>Critique de la raison pure</cite>, préface de la seconde édition (1787), B XIII, traduit de l’allemand</footer></blockquote>
+<p id="p-besz3">Sans question préalable, les observations ne se relient jamais en une loi nécessaire : elles restent un amas de constatations. C’est la raison qui fixe le plan de l’enquête, et l’expérience qui répond par oui ou par non.</p>
 
-<h4>Claude Bernard : l’idée, puis l’expérience</h4>
-<p>Au XIX<sup>e</sup> siècle, le médecin <a href="auteurs.html#bernard">Claude Bernard</a> (1813-1878), fondateur de la physiologie expérimentale, décrit précisément cette démarche dans son <cite>Introduction à l’étude de la médecine expérimentale</cite> (1865). Il reprend d’abord une formule du naturaliste Cuvier : « L’observateur écoute la nature ; l’expérimentateur l’interroge et la force à se dévoiler. » Puis il montre que toute recherche commence par une idée, qu’il appelle l’<strong>idée expérimentale</strong> :</p>
-<blockquote class="cle"><q>L’expérimentateur, plus modeste, pose au contraire son idée comme une question, comme une interprétation anticipée de la nature, plus ou moins probable, dont il déduit logiquement des conséquences qu’il confronte à chaque instant avec la réalité au moyen de l’expérience.</q><footer>Claude Bernard, <cite>Introduction à l’étude de la médecine expérimentale</cite>, première partie, chapitre II (1865)</footer></blockquote>
-<p>« Plus modeste » : Claude Bernard oppose ici l’expérimentateur au philosophe scolastique, qui pose son idée comme une vérité absolue et en déduit tout par la logique. L’expérimentateur, lui, pose son idée comme une <strong>hypothèse</strong>, et il la soumet au jugement des faits. Il faut une idée pour chercher : « si l’on expérimentait sans idée préconçue, on irait à l’aventure ». Mais il faut aussi être prêt à l’abandonner si l’expérience la contredit. La science n’est donc ni un recueil de faits, ni un système d’idées : c’est un dialogue entre les deux.</p>
-<p>Le mathématicien <a href="auteurs.html#poincare">Henri Poincaré</a> (1854-1912) le dira d’une image célèbre dans <cite>La Science et l’Hypothèse</cite> (1902) : « on fait la science avec des faits comme une maison avec des pierres ; mais une accumulation de faits n’est pas plus une science qu’un tas de pierres n’est une maison ».</p>
-<p class="bilan"><strong>Où en sommes-nous ?</strong> La science ne part ni de l’observation pure, ni de l’idée seule : elle part d’une question, d’une hypothèse que la raison invente, et que l’expérience vient juger. Mais si une expérience peut juger une hypothèse, peut-elle la prouver définitivement ?</p>
+<h4 id="p-i3j4q">Claude Bernard : l’idée, puis l’expérience</h4>
+<p id="p-qayi9">Au XIX<sup>e</sup> siècle, le médecin <a href="auteurs.html#bernard">Claude Bernard</a> (1813-1878), fondateur de la physiologie expérimentale, décrit précisément cette démarche dans son <cite>Introduction à l’étude de la médecine expérimentale</cite> (1865). Il reprend d’abord une formule du naturaliste Cuvier : « L’observateur écoute la nature ; l’expérimentateur l’interroge et la force à se dévoiler. » Puis il montre que toute recherche commence par une idée, qu’il appelle l’<strong>idée expérimentale</strong> :</p>
+<blockquote id="p-9des0" class="cle"><q>L’expérimentateur, plus modeste, pose au contraire son idée comme une question, comme une interprétation anticipée de la nature, plus ou moins probable, dont il déduit logiquement des conséquences qu’il confronte à chaque instant avec la réalité au moyen de l’expérience.</q><footer>Claude Bernard, <cite>Introduction à l’étude de la médecine expérimentale</cite>, première partie, chapitre II (1865)</footer></blockquote>
+<p id="p-zzhue">« Plus modeste » : Claude Bernard oppose ici l’expérimentateur au philosophe scolastique, qui pose son idée comme une vérité absolue et en déduit tout par la logique. L’expérimentateur, lui, pose son idée comme une <strong>hypothèse</strong>, et il la soumet au jugement des faits. Il faut une idée pour chercher : « si l’on expérimentait sans idée préconçue, on irait à l’aventure ». Mais il faut aussi être prêt à l’abandonner si l’expérience la contredit. La science n’est donc ni un recueil de faits, ni un système d’idées : c’est un dialogue entre les deux.</p>
+<p id="p-davi3">Le mathématicien <a href="auteurs.html#poincare">Henri Poincaré</a> (1854-1912) le dira d’une image célèbre dans <cite>La Science et l’Hypothèse</cite> (1902) : « on fait la science avec des faits comme une maison avec des pierres ; mais une accumulation de faits n’est pas plus une science qu’un tas de pierres n’est une maison ».</p>
+<p id="p-k5tr6" class="bilan"><strong>Où en sommes-nous ?</strong> La science ne part ni de l’observation pure, ni de l’idée seule : elle part d’une question, d’une hypothèse que la raison invente, et que l’expérience vient juger. Mais si une expérience peut juger une hypothèse, peut-elle la prouver définitivement ?</p>
 <aside class="retenir">
-<h4>À retenir</h4>
-<p><strong>La réponse.</strong> La science ne part pas de l’observation passive, mais d’une hypothèse que la raison invente et que l’expérience juge. Elle est un dialogue entre l’idée et le fait.</p>
+<h4 id="p-4h5je">À retenir</h4>
+<p id="p-9m7m9"><strong>La réponse.</strong> La science ne part pas de l’observation passive, mais d’une hypothèse que la raison invente et que l’expérience juge. Elle est un dialogue entre l’idée et le fait.</p>
 <ul>
-<li><strong>Bacon :</strong> « on ne peut vaincre la nature qu’en lui obéissant ».</li>
-<li><strong>Galilée :</strong> l’univers « est écrit dans la langue mathématique ».</li>
-<li><strong>Kant :</strong> la raison interroge la nature « comme un juge » qui force les témoins à répondre.</li>
-<li><strong>Claude Bernard :</strong> l’expérimentateur pose son idée « comme une question ».</li>
+<li id="p-kzde7"><strong>Bacon :</strong> « on ne peut vaincre la nature qu’en lui obéissant ».</li>
+<li id="p-czj3g"><strong>Galilée :</strong> l’univers « est écrit dans la langue mathématique ».</li>
+<li id="p-fv2hb"><strong>Kant :</strong> la raison interroge la nature « comme un juge » qui force les témoins à répondre.</li>
+<li id="p-qwk0h"><strong>Claude Bernard :</strong> l’expérimentateur pose son idée « comme une question ».</li>
 </ul>
-<p><strong>À savoir définir :</strong> induction, observation, expérimentation, hypothèse, loi.</p>
+<p id="p-xibf7"><strong>À savoir définir :</strong> induction, observation, expérimentation, hypothèse, loi.</p>
 <h5>Teste-toi</h5>
-<details><summary>Pourquoi Galilée fait-il rouler des billes sur un plan incliné plutôt que de regarder tomber des objets ?</summary><p>Pour ralentir le mouvement et pouvoir le mesurer : il construit une situation qui permet de tester son calcul, au lieu d’observer la nature telle qu’elle se présente.</p></details>
-<details><summary>Que veut dire Kant en comparant la raison à un juge ?</summary><p>Que la raison ne se laisse pas dicter ce qu’elle doit penser : elle pose ses questions à la nature, d’après un plan, et l’oblige à répondre par l’expérience.</p></details>
-<details><summary>Quelle différence Claude Bernard fait-il entre le scolastique et l’expérimentateur ?</summary><p>Le scolastique pose son idée comme une vérité absolue ; l’expérimentateur la pose comme une question, qu’il soumet à l’expérience.</p></details>
+<details id="p-fef05"><summary>Pourquoi Galilée fait-il rouler des billes sur un plan incliné plutôt que de regarder tomber des objets ?</summary><p id="p-ngpsm">Pour ralentir le mouvement et pouvoir le mesurer : il construit une situation qui permet de tester son calcul, au lieu d’observer la nature telle qu’elle se présente.</p></details>
+<details id="p-8sn7c"><summary>Que veut dire Kant en comparant la raison à un juge ?</summary><p id="p-nbhmk">Que la raison ne se laisse pas dicter ce qu’elle doit penser : elle pose ses questions à la nature, d’après un plan, et l’oblige à répondre par l’expérience.</p></details>
+<details id="p-8zfgc"><summary>Quelle différence Claude Bernard fait-il entre le scolastique et l’expérimentateur ?</summary><p id="p-4zmnq">Le scolastique pose son idée comme une vérité absolue ; l’expérimentateur la pose comme une question, qu’il soumet à l’expérience.</p></details>
 </aside>
 </article>
 </section>
 
 <section id="prouver" class="mouvement">
-<p class="rang">Deuxième mouvement</p>
+<p id="p-hrxye" class="rang">Deuxième mouvement</p>
 <h2>II. La valeur du savoir : que vaut une vérité scientifique ?</h2>
-<p class="passage">Nous savons maintenant comment la science procède : elle invente des hypothèses et les soumet à l’expérience. Mais que se passe-t-il quand l’expérience dit oui ? L’hypothèse est-elle alors prouvée ? Et si les théories d’hier ont été corrigées, que vaudront demain celles d’aujourd’hui ?</p>
+<p id="p-wur8a" class="passage">Nous savons maintenant comment la science procède : elle invente des hypothèses et les soumet à l’expérience. Mais que se passe-t-il quand l’expérience dit oui ? L’hypothèse est-elle alors prouvée ? Et si les théories d’hier ont été corrigées, que vaudront demain celles d’aujourd’hui ?</p>
 
 <article id="ch3" class="chapitre">
 <h3>3. Une théorie scientifique peut-elle être prouvée ?</h3>
-<h4><span class="repere r-probleme">Le problème</span></h4>
-<p>On dit souvent qu’une chose est « scientifiquement prouvée ». En mathématiques, cela a un sens : un théorème démontré l’est pour toujours. Mais dans les sciences de la nature ? Une loi physique affirme quelque chose de <em>tous</em> les cas, passés, présents et futurs : tous les corps tombent avec la même accélération dans le vide, toute l’eau pure bout à 100 °C sous une pression normale. Or nous n’avons jamais observé qu’un nombre fini de cas. Comment pourrions-nous être sûrs de la loi ?</p>
+<h4 id="p-rzyu8"><span class="repere r-probleme">Le problème</span></h4>
+<p id="p-05hs0">On dit souvent qu’une chose est « scientifiquement prouvée ». En mathématiques, cela a un sens : un théorème démontré l’est pour toujours. Mais dans les sciences de la nature ? Une loi physique affirme quelque chose de <em>tous</em> les cas, passés, présents et futurs : tous les corps tombent avec la même accélération dans le vide, toute l’eau pure bout à 100 °C sous une pression normale. Or nous n’avons jamais observé qu’un nombre fini de cas. Comment pourrions-nous être sûrs de la loi ?</p>
 
-<h4>Hume : le problème de l’induction</h4>
-<p>Le philosophe écossais <a href="auteurs.html#hume">David Hume</a> (1711-1776) a posé ce problème avec une netteté redoutable dans son <cite>Enquête sur l’entendement humain</cite> (1748). Il remarque d’abord que les lois de la nature ne sont pas des vérités logiques : leur contraire n’a rien de contradictoire.</p>
-<blockquote><q>Que le soleil ne se lèvera pas demain n’est pas une proposition moins intelligible, et n’implique pas plus de contradiction, que l’affirmation qu’il se lèvera.</q><footer>Hume, <cite>Enquête sur l’entendement humain</cite>, section IV (1748), traduit de l’anglais</footer></blockquote>
-<p>Si nous sommes pourtant sûrs que le soleil se lèvera, c’est que nous l’avons toujours vu se lever. Mais de ce que quelque chose s’est toujours produit, on ne peut pas conclure logiquement que cela se produira toujours. Pour le faire, il faudrait supposer que la nature reste uniforme, que l’avenir ressemble au passé. Et cette supposition, d’où vient-elle ? De l’expérience passée, justement. On tourne en rond. Hume conclut que nos inférences sur l’avenir reposent sur l’<strong>habitude</strong>, non sur la raison. Le philosophe Bertrand Russell en donnera plus tard une image cruelle : le poulet nourri chaque matin par le fermier en conclut que le fermier le nourrira toujours, jusqu’au jour où celui-ci lui tord le cou.</p>
+<h4 id="p-m39gq">Hume : le problème de l’induction</h4>
+<p id="p-qg9z2">Le philosophe écossais <a href="auteurs.html#hume">David Hume</a> (1711-1776) a posé ce problème avec une netteté redoutable dans son <cite>Enquête sur l’entendement humain</cite> (1748). Il remarque d’abord que les lois de la nature ne sont pas des vérités logiques : leur contraire n’a rien de contradictoire.</p>
+<blockquote id="p-sa72g"><q>Que le soleil ne se lèvera pas demain n’est pas une proposition moins intelligible, et n’implique pas plus de contradiction, que l’affirmation qu’il se lèvera.</q><footer>Hume, <cite>Enquête sur l’entendement humain</cite>, section IV (1748), traduit de l’anglais</footer></blockquote>
+<p id="p-05b4i">Si nous sommes pourtant sûrs que le soleil se lèvera, c’est que nous l’avons toujours vu se lever. Mais de ce que quelque chose s’est toujours produit, on ne peut pas conclure logiquement que cela se produira toujours. Pour le faire, il faudrait supposer que la nature reste uniforme, que l’avenir ressemble au passé. Et cette supposition, d’où vient-elle ? De l’expérience passée, justement. On tourne en rond. Hume conclut que nos inférences sur l’avenir reposent sur l’<strong>habitude</strong>, non sur la raison. Le philosophe Bertrand Russell en donnera plus tard une image cruelle : le poulet nourri chaque matin par le fermier en conclut que le fermier le nourrira toujours, jusqu’au jour où celui-ci lui tord le cou.</p>
 
-<h4>Popper : on ne peut pas vérifier, mais on peut réfuter</h4>
-<p>Le philosophe autrichien <a href="auteurs.html#popper">Karl Popper</a> (1902-1994) accepte entièrement l’argument de Hume, mais il en tire une conséquence inattendue dans <cite>La Logique de la découverte scientifique</cite> (1934). Il est vrai, dit-il, qu’aucun nombre d’observations ne peut <strong>vérifier</strong> une loi universelle : on aura beau voir des milliers de cygnes blancs, cela ne prouve pas que tous les cygnes sont blancs. Mais une seule observation peut la <strong>réfuter</strong> : il suffit d’un cygne noir, et on en a trouvé en Australie. Entre la vérification et la réfutation, il y a une asymétrie logique.</p>
-<p>Popper en conclut que la science ne procède pas par induction, mais par <strong>conjectures et réfutations</strong>. Le savant propose une hypothèse audacieuse, en déduit des prédictions précises, et cherche par tous les moyens à la mettre en défaut. Une théorie qui résiste à ces épreuves n’est pas prouvée : elle est <strong>corroborée</strong>, c’est-à-dire qu’elle a survécu jusqu’ici. Elle reste provisoire, et c’est sa force.</p>
-<p>Il en tire aussi un critère pour distinguer ce qui est scientifique de ce qui ne l’est pas : le <strong>critère de réfutabilité</strong>. Une théorie est scientifique si l’on peut décrire une observation qui la contredirait. La théorie de la relativité d’Einstein prédisait que la lumière des étoiles serait déviée d’un angle précis en passant près du Soleil ; l’observation de l’éclipse de 1919 aurait pu la ruiner, et elle l’a confirmée. À l’inverse, l’astrologie s’arrange toujours pour expliquer après coup ce qui arrive. Popper pensait la même chose de la psychanalyse et du marxisme de son temps : une théorie qui explique tout, quoi qu’il arrive, ne dit en réalité rien du monde. <mark>Une théorie est scientifique non parce qu’elle est prouvée, mais parce qu’elle pourrait être réfutée.</mark></p>
+<h4 id="p-nfyah">Popper : on ne peut pas vérifier, mais on peut réfuter</h4>
+<p id="p-2tjry">Le philosophe autrichien <a href="auteurs.html#popper">Karl Popper</a> (1902-1994) accepte entièrement l’argument de Hume, mais il en tire une conséquence inattendue dans <cite>La Logique de la découverte scientifique</cite> (1934). Il est vrai, dit-il, qu’aucun nombre d’observations ne peut <strong>vérifier</strong> une loi universelle : on aura beau voir des milliers de cygnes blancs, cela ne prouve pas que tous les cygnes sont blancs. Mais une seule observation peut la <strong>réfuter</strong> : il suffit d’un cygne noir, et on en a trouvé en Australie. Entre la vérification et la réfutation, il y a une asymétrie logique.</p>
+<p id="p-syhhh">Popper en conclut que la science ne procède pas par induction, mais par <strong>conjectures et réfutations</strong>. Le savant propose une hypothèse audacieuse, en déduit des prédictions précises, et cherche par tous les moyens à la mettre en défaut. Une théorie qui résiste à ces épreuves n’est pas prouvée : elle est <strong>corroborée</strong>, c’est-à-dire qu’elle a survécu jusqu’ici. Elle reste provisoire, et c’est sa force.</p>
+<p id="p-y0cvi">Il en tire aussi un critère pour distinguer ce qui est scientifique de ce qui ne l’est pas : le <strong>critère de réfutabilité</strong>. Une théorie est scientifique si l’on peut décrire une observation qui la contredirait. La théorie de la relativité d’Einstein prédisait que la lumière des étoiles serait déviée d’un angle précis en passant près du Soleil ; l’observation de l’éclipse de 1919 aurait pu la ruiner, et elle l’a confirmée. À l’inverse, l’astrologie s’arrange toujours pour expliquer après coup ce qui arrive. Popper pensait la même chose de la psychanalyse et du marxisme de son temps : une théorie qui explique tout, quoi qu’il arrive, ne dit en réalité rien du monde. <mark>Une théorie est scientifique non parce qu’elle est prouvée, mais parce qu’elle pourrait être réfutée.</mark></p>
 
-<h4>Les limites de la réfutation</h4>
-<p>Le critère de Popper est précieux, mais il simplifie un peu la pratique réelle. Quand une expérience contredit une théorie, on ne sait pas toujours ce qui est en cause : la théorie elle-même, l’instrument de mesure, ou une hypothèse secondaire. En 1846, les astronomes constatent qu’Uranus ne suit pas l’orbite prévue par la théorie de Newton. Faut-il abandonner Newton ? Le Verrier suppose plutôt qu’une planète inconnue perturbe Uranus, calcule sa position, et on découvre Neptune exactement là. La théorie avait raison de résister. Les savants ne jettent donc pas une théorie au premier démenti, et ils ont parfois raison.</p>
-<p>Cela ne ruine pas l’idée de Popper ; cela montre que la réfutation est elle-même un jugement, qui demande du temps et une discussion entre savants. La science n’est pas une machine à produire des certitudes, mais une communauté qui soumet ses idées à une critique organisée.</p>
+<h4 id="p-ajxwm">Les limites de la réfutation</h4>
+<p id="p-f0svg">Le critère de Popper est précieux, mais il simplifie un peu la pratique réelle. Quand une expérience contredit une théorie, on ne sait pas toujours ce qui est en cause : la théorie elle-même, l’instrument de mesure, ou une hypothèse secondaire. En 1846, les astronomes constatent qu’Uranus ne suit pas l’orbite prévue par la théorie de Newton. Faut-il abandonner Newton ? Le Verrier suppose plutôt qu’une planète inconnue perturbe Uranus, calcule sa position, et on découvre Neptune exactement là. La théorie avait raison de résister. Les savants ne jettent donc pas une théorie au premier démenti, et ils ont parfois raison.</p>
+<p id="p-neddt">Cela ne ruine pas l’idée de Popper ; cela montre que la réfutation est elle-même un jugement, qui demande du temps et une discussion entre savants. La science n’est pas une machine à produire des certitudes, mais une communauté qui soumet ses idées à une critique organisée.</p>
 
-<h4>Ce que vaut une vérité scientifique</h4>
-<p>Faut-il conclure que la science ne sait rien, puisqu’elle ne prouve rien définitivement ? Ce serait confondre deux choses. Une théorie scientifique n’est pas certaine comme un théorème, mais elle n’est pas non plus une opinion parmi d’autres. Elle a résisté à des épreuves que ses concurrentes n’ont pas passées, elle permet des prédictions précises, et elle dit à quelles conditions on devrait l’abandonner. Poincaré le soulignait : « avant tout le savant doit prévoir ». <mark>La vérité scientifique est provisoire, mais elle n’est pas arbitraire : c’est la meilleure connaissance disponible, et elle sait comment se corriger.</mark></p>
-<p>C’est exactement ce qu’oubliaient les deux phrases de notre ouverture. Dire « c’est scientifique, donc c’est vrai pour toujours », c’est oublier que la science est révisable. Dire « les scientifiques se disputent, donc tout se vaut », c’est oublier que leurs disputes sont réglées par des preuves, et que la dispute est justement la manière dont la science avance.</p>
-<p class="bilan"><strong>Où en sommes-nous ?</strong> Aucune théorie de la nature n’est définitivement prouvée ; elle est corroborée tant qu’elle résiste à la réfutation. Mais si les théories se remplacent, peut-on encore parler de progrès ? Et vers quoi la science progresse-t-elle ?</p>
+<h4 id="p-y6j6g">Ce que vaut une vérité scientifique</h4>
+<p id="p-02e1w">Faut-il conclure que la science ne sait rien, puisqu’elle ne prouve rien définitivement ? Ce serait confondre deux choses. Une théorie scientifique n’est pas certaine comme un théorème, mais elle n’est pas non plus une opinion parmi d’autres. Elle a résisté à des épreuves que ses concurrentes n’ont pas passées, elle permet des prédictions précises, et elle dit à quelles conditions on devrait l’abandonner. Poincaré le soulignait : « avant tout le savant doit prévoir ». <mark>La vérité scientifique est provisoire, mais elle n’est pas arbitraire : c’est la meilleure connaissance disponible, et elle sait comment se corriger.</mark></p>
+<p id="p-nkrw1">C’est exactement ce qu’oubliaient les deux phrases de notre ouverture. Dire « c’est scientifique, donc c’est vrai pour toujours », c’est oublier que la science est révisable. Dire « les scientifiques se disputent, donc tout se vaut », c’est oublier que leurs disputes sont réglées par des preuves, et que la dispute est justement la manière dont la science avance.</p>
+<p id="p-fk5yf" class="bilan"><strong>Où en sommes-nous ?</strong> Aucune théorie de la nature n’est définitivement prouvée ; elle est corroborée tant qu’elle résiste à la réfutation. Mais si les théories se remplacent, peut-on encore parler de progrès ? Et vers quoi la science progresse-t-elle ?</p>
 <aside class="retenir">
-<h4>À retenir</h4>
-<p><strong>La réponse.</strong> Une théorie de la nature ne peut pas être prouvée définitivement, mais elle peut être réfutée. Elle vaut tant qu’elle résiste aux épreuves : provisoire, mais pas arbitraire.</p>
+<h4 id="p-r94xm">À retenir</h4>
+<p id="p-4cx65"><strong>La réponse.</strong> Une théorie de la nature ne peut pas être prouvée définitivement, mais elle peut être réfutée. Elle vaut tant qu’elle résiste aux épreuves : provisoire, mais pas arbitraire.</p>
 <ul>
-<li><strong>Hume :</strong> rien ne garantit que l’avenir ressemblera au passé ; l’induction repose sur l’habitude.</li>
-<li><strong>Popper :</strong> une théorie est scientifique si elle est réfutable ; résister aux épreuves, c’est être corroborée, pas prouvée.</li>
-<li><strong>Poincaré :</strong> « avant tout le savant doit prévoir ».</li>
+<li id="p-j8hq7"><strong>Hume :</strong> rien ne garantit que l’avenir ressemblera au passé ; l’induction repose sur l’habitude.</li>
+<li id="p-zw2a1"><strong>Popper :</strong> une théorie est scientifique si elle est réfutable ; résister aux épreuves, c’est être corroborée, pas prouvée.</li>
+<li id="p-tcvqz"><strong>Poincaré :</strong> « avant tout le savant doit prévoir ».</li>
 </ul>
-<p><strong>À savoir définir :</strong> induction, vérification, réfutation, corroboration, critère de réfutabilité.</p>
+<p id="p-ga28k"><strong>À savoir définir :</strong> induction, vérification, réfutation, corroboration, critère de réfutabilité.</p>
 <h5>Teste-toi</h5>
-<details><summary>Pourquoi, selon Hume, ne peut-on pas prouver que le soleil se lèvera demain ?</summary><p>Parce que le contraire n’est pas contradictoire, et que conclure du passé à l’avenir suppose que la nature est uniforme, ce que seule l’expérience passée nous fait croire : c’est un cercle.</p></details>
-<details><summary>Qu’est-ce que l’asymétrie dont parle Popper ?</summary><p>Mille observations ne vérifient pas une loi universelle, mais une seule observation contraire peut la réfuter.</p></details>
-<details><summary>Pourquoi l’astrologie n’est-elle pas une science selon Popper ?</summary><p>Parce qu’elle s’arrange pour expliquer après coup tout ce qui arrive : aucune observation ne pourrait la contredire.</p></details>
+<details id="p-61hr7"><summary>Pourquoi, selon Hume, ne peut-on pas prouver que le soleil se lèvera demain ?</summary><p id="p-9c9uk">Parce que le contraire n’est pas contradictoire, et que conclure du passé à l’avenir suppose que la nature est uniforme, ce que seule l’expérience passée nous fait croire : c’est un cercle.</p></details>
+<details id="p-qy8nx"><summary>Qu’est-ce que l’asymétrie dont parle Popper ?</summary><p id="p-djuda">Mille observations ne vérifient pas une loi universelle, mais une seule observation contraire peut la réfuter.</p></details>
+<details id="p-qahn0"><summary>Pourquoi l’astrologie n’est-elle pas une science selon Popper ?</summary><p id="p-55hgy">Parce qu’elle s’arrange pour expliquer après coup tout ce qui arrive : aucune observation ne pourrait la contredire.</p></details>
 </aside>
 </article>
 
 <article id="ch4" class="chapitre">
 <h3>4. La science progresse-t-elle ?</h3>
-<h4><span class="repere r-probleme">Le problème</span></h4>
-<p>Il semble évident que la science progresse : nous en savons plus qu’au Moyen Âge, et un lycéen d’aujourd’hui connaît des choses que Newton ignorait. Mais l’histoire des sciences est aussi faite de ruptures. La physique d’Aristote a été abandonnée, celle de Newton a été corrigée. Si chaque théorie finit par être remplacée, la science avance-t-elle vers la vérité, ou change-t-elle seulement de point de vue ?</p>
+<h4 id="p-8prfy"><span class="repere r-probleme">Le problème</span></h4>
+<p id="p-6smvd">Il semble évident que la science progresse : nous en savons plus qu’au Moyen Âge, et un lycéen d’aujourd’hui connaît des choses que Newton ignorait. Mais l’histoire des sciences est aussi faite de ruptures. La physique d’Aristote a été abandonnée, celle de Newton a été corrigée. Si chaque théorie finit par être remplacée, la science avance-t-elle vers la vérité, ou change-t-elle seulement de point de vue ?</p>
 
-<h4>Pascal : l’humanité est un même homme qui apprend</h4>
-<p>Au XVII<sup>e</sup> siècle, <a href="auteurs.html#pascal">Pascal</a> défend l’idée d’un progrès continu contre ceux qui respectent aveuglément les Anciens. Dans un fragment de préface pour un <cite>Traité du vide</cite> (vers 1651), il remarque que les animaux ne progressent pas : l’abeille fait aujourd’hui sa ruche comme il y a mille ans. L’homme, lui, accumule le savoir de génération en génération, de sorte que</p>
-<blockquote class="cle"><q>toute la suite des hommes, pendant le cours de tant de siècles, doit être considérée comme un même homme qui subsiste toujours et qui apprend continuellement.</q><footer>Pascal, fragment de préface pour le <cite>Traité du vide</cite> (vers 1651)</footer></blockquote>
-<p>Il en tire une conséquence amusante : si l’humanité est un seul homme qui grandit, ce sont les Modernes qui sont vieux et expérimentés, et les Anciens qui étaient jeunes. « Ceux que nous appelons anciens étaient véritablement nouveaux en toutes choses. » Il n’y a donc aucune raison de les croire sur parole en matière de physique.</p>
+<h4 id="p-9fvvh">Pascal : l’humanité est un même homme qui apprend</h4>
+<p id="p-nyg26">Au XVII<sup>e</sup> siècle, <a href="auteurs.html#pascal">Pascal</a> défend l’idée d’un progrès continu contre ceux qui respectent aveuglément les Anciens. Dans un fragment de préface pour un <cite>Traité du vide</cite> (vers 1651), il remarque que les animaux ne progressent pas : l’abeille fait aujourd’hui sa ruche comme il y a mille ans. L’homme, lui, accumule le savoir de génération en génération, de sorte que</p>
+<blockquote id="p-1r4kv" class="cle"><q>toute la suite des hommes, pendant le cours de tant de siècles, doit être considérée comme un même homme qui subsiste toujours et qui apprend continuellement.</q><footer>Pascal, fragment de préface pour le <cite>Traité du vide</cite> (vers 1651)</footer></blockquote>
+<p id="p-y9xvr">Il en tire une conséquence amusante : si l’humanité est un seul homme qui grandit, ce sont les Modernes qui sont vieux et expérimentés, et les Anciens qui étaient jeunes. « Ceux que nous appelons anciens étaient véritablement nouveaux en toutes choses. » Il n’y a donc aucune raison de les croire sur parole en matière de physique.</p>
 
-<h4>Comte : la loi des trois états</h4>
-<p>Au XIX<sup>e</sup> siècle, <a href="auteurs.html#comte">Auguste Comte</a> (1798-1857), fondateur du <strong>positivisme</strong>, fait du progrès scientifique la loi même de l’histoire. Selon sa <strong>loi des trois états</strong>, exposée dans le <cite>Discours sur l’esprit positif</cite> (1844), l’esprit humain passe successivement par trois manières d’expliquer le monde. À l’âge <strong>théologique</strong>, il explique les phénomènes par la volonté de dieux ou d’esprits : la foudre est la colère de Zeus. À l’âge <strong>métaphysique</strong>, il les explique par des forces abstraites : la nature « a horreur du vide ». À l’âge <strong>positif</strong>, enfin, il renonce à chercher les causes dernières et se contente de découvrir les lois :</p>
-<blockquote><q>La révolution fondamentale qui caractérise la virilité de notre intelligence consiste essentiellement à substituer partout, à l’inaccessible détermination des causes proprement dites, la simple recherche des lois, c’est-à-dire des relations constantes qui existent entre les phénomènes observés.</q><footer>Comte, <cite>Discours sur l’esprit positif</cite> (1844)</footer></blockquote>
-<p>Le but de cette connaissance des lois est de prévoir : l’esprit positif consiste, écrit Comte, « à voir pour prévoir ». Le progrès est donc à la fois continu et orienté : chaque science passe par les trois états, et l’humanité tout entière avance vers l’âge positif.</p>
+<h4 id="p-36v3j">Comte : la loi des trois états</h4>
+<p id="p-sgiaa">Au XIX<sup>e</sup> siècle, <a href="auteurs.html#comte">Auguste Comte</a> (1798-1857), fondateur du <strong>positivisme</strong>, fait du progrès scientifique la loi même de l’histoire. Selon sa <strong>loi des trois états</strong>, exposée dans le <cite>Discours sur l’esprit positif</cite> (1844), l’esprit humain passe successivement par trois manières d’expliquer le monde. À l’âge <strong>théologique</strong>, il explique les phénomènes par la volonté de dieux ou d’esprits : la foudre est la colère de Zeus. À l’âge <strong>métaphysique</strong>, il les explique par des forces abstraites : la nature « a horreur du vide ». À l’âge <strong>positif</strong>, enfin, il renonce à chercher les causes dernières et se contente de découvrir les lois :</p>
+<blockquote id="p-z81ed"><q>La révolution fondamentale qui caractérise la virilité de notre intelligence consiste essentiellement à substituer partout, à l’inaccessible détermination des causes proprement dites, la simple recherche des lois, c’est-à-dire des relations constantes qui existent entre les phénomènes observés.</q><footer>Comte, <cite>Discours sur l’esprit positif</cite> (1844)</footer></blockquote>
+<p id="p-8y8in">Le but de cette connaissance des lois est de prévoir : l’esprit positif consiste, écrit Comte, « à voir pour prévoir ». Le progrès est donc à la fois continu et orienté : chaque science passe par les trois états, et l’humanité tout entière avance vers l’âge positif.</p>
 
-<h4>Bachelard et Kuhn : un progrès par ruptures</h4>
-<p>Le XX<sup>e</sup> siècle a compliqué ce tableau. <a href="auteurs.html#bachelard">Bachelard</a> montre que la science ne progresse pas en ajoutant des vérités à d’autres, mais en <strong>rectifiant</strong> ses erreurs : la physique d’Einstein ne s’ajoute pas à celle de Newton, elle la réorganise entièrement, et montre qu’elle n’est valable que dans un domaine limité. Le progrès scientifique est fait de ruptures avec la science passée elle-même.</p>
-<p>L’historien des sciences américain <a href="auteurs.html#kuhn">Thomas Kuhn</a> (1922-1996) va plus loin dans <cite>La Structure des révolutions scientifiques</cite> (1962). Il distingue deux sortes de périodes. Pendant la <strong>science normale</strong>, les savants travaillent à l’intérieur d’un <strong>paradigme</strong>, c’est-à-dire d’un ensemble de théories, de méthodes et d’exemples admis par toute la communauté : ils résolvent des problèmes sans remettre en cause le cadre. Puis les anomalies s’accumulent, la crise éclate, et un nouveau paradigme remplace l’ancien : c’est une <strong>révolution scientifique</strong>, comme le passage du géocentrisme de Ptolémée à l’héliocentrisme de Copernic. Or, selon Kuhn, deux paradigmes successifs sont difficilement comparables : ils ne posent pas les mêmes questions, et les mots n’y ont pas le même sens. On ne peut donc pas dire simplement que le nouveau est « plus vrai » que l’ancien.</p>
+<h4 id="p-15yiv">Bachelard et Kuhn : un progrès par ruptures</h4>
+<p id="p-3adee">Le XX<sup>e</sup> siècle a compliqué ce tableau. <a href="auteurs.html#bachelard">Bachelard</a> montre que la science ne progresse pas en ajoutant des vérités à d’autres, mais en <strong>rectifiant</strong> ses erreurs : la physique d’Einstein ne s’ajoute pas à celle de Newton, elle la réorganise entièrement, et montre qu’elle n’est valable que dans un domaine limité. Le progrès scientifique est fait de ruptures avec la science passée elle-même.</p>
+<p id="p-ci8vv">L’historien des sciences américain <a href="auteurs.html#kuhn">Thomas Kuhn</a> (1922-1996) va plus loin dans <cite>La Structure des révolutions scientifiques</cite> (1962). Il distingue deux sortes de périodes. Pendant la <strong>science normale</strong>, les savants travaillent à l’intérieur d’un <strong>paradigme</strong>, c’est-à-dire d’un ensemble de théories, de méthodes et d’exemples admis par toute la communauté : ils résolvent des problèmes sans remettre en cause le cadre. Puis les anomalies s’accumulent, la crise éclate, et un nouveau paradigme remplace l’ancien : c’est une <strong>révolution scientifique</strong>, comme le passage du géocentrisme de Ptolémée à l’héliocentrisme de Copernic. Or, selon Kuhn, deux paradigmes successifs sont difficilement comparables : ils ne posent pas les mêmes questions, et les mots n’y ont pas le même sens. On ne peut donc pas dire simplement que le nouveau est « plus vrai » que l’ancien.</p>
 
-<h4>Peut-on encore parler de progrès ?</h4>
-<p>Kuhn ne nie pas que la science progresse : les nouveaux paradigmes résolvent plus de problèmes, et plus précisément, que les anciens. On ne revient jamais en arrière : aucun physicien ne retournera à la physique d’Aristote. Mais ce progrès n’est pas une marche tranquille vers une vérité fixée d’avance. Il ressemble plutôt à une évolution, où l’on s’éloigne de théories moins capables, sans savoir à quoi ressemblera la théorie finale, si elle existe.</p>
-<p>On peut donc tenir ensemble les deux idées. La science progresse, au sens où elle explique toujours plus de phénomènes, avec plus de précision, et où ses erreurs passées deviennent visibles. Mais elle progresse par crises et par ruptures, et ses vérités d’aujourd’hui seront peut-être, demain, des cas particuliers d’une théorie plus large. <mark>Le progrès scientifique n’est pas une accumulation de vérités, mais une rectification continue des erreurs.</mark></p>
-<p class="bilan"><strong>Où en sommes-nous ?</strong> La science progresse, non en s’approchant en ligne droite de la vérité, mais en corrigeant ses erreurs par des ruptures successives. Elle a conquis la physique, la chimie, la biologie. Peut-elle conquérir aussi l’homme lui-même ? Et y a-t-il des questions qui lui échappent ?</p>
+<h4 id="p-pbzy4">Peut-on encore parler de progrès ?</h4>
+<p id="p-nf4zx">Kuhn ne nie pas que la science progresse : les nouveaux paradigmes résolvent plus de problèmes, et plus précisément, que les anciens. On ne revient jamais en arrière : aucun physicien ne retournera à la physique d’Aristote. Mais ce progrès n’est pas une marche tranquille vers une vérité fixée d’avance. Il ressemble plutôt à une évolution, où l’on s’éloigne de théories moins capables, sans savoir à quoi ressemblera la théorie finale, si elle existe.</p>
+<p id="p-pap48">On peut donc tenir ensemble les deux idées. La science progresse, au sens où elle explique toujours plus de phénomènes, avec plus de précision, et où ses erreurs passées deviennent visibles. Mais elle progresse par crises et par ruptures, et ses vérités d’aujourd’hui seront peut-être, demain, des cas particuliers d’une théorie plus large. <mark>Le progrès scientifique n’est pas une accumulation de vérités, mais une rectification continue des erreurs.</mark></p>
+<p id="p-ms7pp" class="bilan"><strong>Où en sommes-nous ?</strong> La science progresse, non en s’approchant en ligne droite de la vérité, mais en corrigeant ses erreurs par des ruptures successives. Elle a conquis la physique, la chimie, la biologie. Peut-elle conquérir aussi l’homme lui-même ? Et y a-t-il des questions qui lui échappent ?</p>
 <aside class="retenir">
-<h4>À retenir</h4>
-<p><strong>La réponse.</strong> La science progresse, mais pas par accumulation tranquille : par rectification des erreurs et par révolutions. Elle explique toujours mieux, sans posséder une vérité définitive.</p>
+<h4 id="p-thguu">À retenir</h4>
+<p id="p-ia37t"><strong>La réponse.</strong> La science progresse, mais pas par accumulation tranquille : par rectification des erreurs et par révolutions. Elle explique toujours mieux, sans posséder une vérité définitive.</p>
 <ul>
-<li><strong>Pascal :</strong> l’humanité est « un même homme qui subsiste toujours et qui apprend continuellement ».</li>
-<li><strong>Comte :</strong> trois états, théologique, métaphysique, positif ; chercher les lois plutôt que les causes.</li>
-<li><strong>Bachelard :</strong> on progresse en rectifiant ses erreurs.</li>
-<li><strong>Kuhn :</strong> science normale, paradigme, révolution scientifique.</li>
+<li id="p-wcrfq"><strong>Pascal :</strong> l’humanité est « un même homme qui subsiste toujours et qui apprend continuellement ».</li>
+<li id="p-nwi5s"><strong>Comte :</strong> trois états, théologique, métaphysique, positif ; chercher les lois plutôt que les causes.</li>
+<li id="p-z6q21"><strong>Bachelard :</strong> on progresse en rectifiant ses erreurs.</li>
+<li id="p-3s4k3"><strong>Kuhn :</strong> science normale, paradigme, révolution scientifique.</li>
 </ul>
-<p><strong>À savoir définir :</strong> progrès, positivisme, paradigme, révolution scientifique.</p>
+<p id="p-h331d"><strong>À savoir définir :</strong> progrès, positivisme, paradigme, révolution scientifique.</p>
 <h5>Teste-toi</h5>
-<details><summary>Pourquoi Pascal dit-il que les Anciens étaient « nouveaux » ?</summary><p>Parce que si l’humanité est un seul homme qui apprend, les Anciens en étaient l’enfance ; c’est nous qui avons l’expérience des siècles.</p></details>
-<details><summary>Qu’est-ce qu’un paradigme selon Kuhn ?</summary><p>L’ensemble des théories, méthodes et exemples admis par une communauté scientifique à une époque, à l’intérieur duquel les savants travaillent.</p></details>
-<details><summary>Kuhn nie-t-il le progrès scientifique ?</summary><p>Non : il nie qu’il soit une marche linéaire vers une vérité fixée d’avance. Les nouveaux paradigmes résolvent plus de problèmes que les anciens.</p></details>
+<details id="p-x8fx4"><summary>Pourquoi Pascal dit-il que les Anciens étaient « nouveaux » ?</summary><p id="p-gkev6">Parce que si l’humanité est un seul homme qui apprend, les Anciens en étaient l’enfance ; c’est nous qui avons l’expérience des siècles.</p></details>
+<details id="p-gzamm"><summary>Qu’est-ce qu’un paradigme selon Kuhn ?</summary><p id="p-rnhkd">L’ensemble des théories, méthodes et exemples admis par une communauté scientifique à une époque, à l’intérieur duquel les savants travaillent.</p></details>
+<details id="p-drmac"><summary>Kuhn nie-t-il le progrès scientifique ?</summary><p id="p-un1b7">Non : il nie qu’il soit une marche linéaire vers une vérité fixée d’avance. Les nouveaux paradigmes résolvent plus de problèmes que les anciens.</p></details>
 </aside>
 </article>
 </section>
 
 <section id="limites" class="mouvement">
-<p class="rang">Troisième mouvement</p>
+<p id="p-htvjj" class="rang">Troisième mouvement</p>
 <h2>III. Les limites : la science peut-elle tout connaître ?</h2>
-<p class="passage">La science a conquis la matière inerte, puis le vivant. Il semble qu’il ne lui reste qu’un domaine à conquérir : l’homme lui-même, sa société, son esprit. Mais l’homme est-il un objet comme les autres ? Et quand la science aura tout expliqué, aura-t-elle répondu à toutes nos questions ?</p>
+<p id="p-pxy63" class="passage">La science a conquis la matière inerte, puis le vivant. Il semble qu’il ne lui reste qu’un domaine à conquérir : l’homme lui-même, sa société, son esprit. Mais l’homme est-il un objet comme les autres ? Et quand la science aura tout expliqué, aura-t-elle répondu à toutes nos questions ?</p>
 
 <article id="ch5" class="chapitre">
 <h3>5. Peut-on faire de l’homme un objet de science ?</h3>
-<h4><span class="repere r-probleme">Le problème</span></h4>
-<p>Un physicien peut répéter mille fois la même expérience sur une bille. Peut-on faire de même avec un être humain ? L’homme pense, il donne un sens à ce qu’il fait, il peut changer de conduite s’il apprend ce que l’on dit de lui. Une prédiction économique peut provoquer la crise qu’elle annonce. Et il y a des expériences qu’on n’a pas le droit de faire sur un homme. Faut-il en conclure que les sciences humaines ne seront jamais de vraies sciences, ou qu’elles doivent être des sciences d’un autre genre ?</p>
+<h4 id="p-b9nqs"><span class="repere r-probleme">Le problème</span></h4>
+<p id="p-0a5ym">Un physicien peut répéter mille fois la même expérience sur une bille. Peut-on faire de même avec un être humain ? L’homme pense, il donne un sens à ce qu’il fait, il peut changer de conduite s’il apprend ce que l’on dit de lui. Une prédiction économique peut provoquer la crise qu’elle annonce. Et il y a des expériences qu’on n’a pas le droit de faire sur un homme. Faut-il en conclure que les sciences humaines ne seront jamais de vraies sciences, ou qu’elles doivent être des sciences d’un autre genre ?</p>
 
-<h4>Claude Bernard : le vivant obéit aussi à des lois</h4>
-<p>La première conquête avait été celle du vivant. On a longtemps pensé que les êtres vivants échappaient aux lois de la physique, parce qu’une « force vitale » mystérieuse les animait. <a href="auteurs.html#bernard">Claude Bernard</a> combat cette idée. Pour lui, l’expérimentateur doit admettre le <strong>déterminisme</strong>, c’est-à-dire que chaque phénomène dépend de conditions précises, et cela vaut « aussi bien dans les corps vivants que dans les corps bruts ». La vie a ses propres lois, mais ce sont des lois, que l’on peut découvrir en expérimentant. C’est ce qui a rendu possible la médecine moderne.</p>
+<h4 id="p-49dbw">Claude Bernard : le vivant obéit aussi à des lois</h4>
+<p id="p-7femv">La première conquête avait été celle du vivant. On a longtemps pensé que les êtres vivants échappaient aux lois de la physique, parce qu’une « force vitale » mystérieuse les animait. <a href="auteurs.html#bernard">Claude Bernard</a> combat cette idée. Pour lui, l’expérimentateur doit admettre le <strong>déterminisme</strong>, c’est-à-dire que chaque phénomène dépend de conditions précises, et cela vaut « aussi bien dans les corps vivants que dans les corps bruts ». La vie a ses propres lois, mais ce sont des lois, que l’on peut découvrir en expérimentant. C’est ce qui a rendu possible la médecine moderne.</p>
 
-<h4>Durkheim : traiter les faits sociaux comme des choses</h4>
-<p>À la fin du XIX<sup>e</sup> siècle, le sociologue français <a href="auteurs.html#durkheim">Émile Durkheim</a> (1858-1917) veut faire pour la société ce que Claude Bernard a fait pour le vivant. Dans <cite>Les Règles de la méthode sociologique</cite> (1895), il pose sa règle fondamentale :</p>
-<blockquote class="cle"><q>La première règle et la plus fondamentale est de considérer les faits sociaux comme des choses.</q><footer>Durkheim, <cite>Les Règles de la méthode sociologique</cite>, chapitre II (1895)</footer></blockquote>
-<p>Cela ne veut pas dire que les faits sociaux sont des objets matériels. Cela veut dire qu’il faut les étudier de l’extérieur, comme des réalités que l’on ne connaît pas encore, en se méfiant des idées toutes faites que nous en avons. Chacun croit savoir ce qu’est la famille, le crime ou la religion, parce qu’il en a l’expérience ; c’est justement cette fausse familiarité qu’il faut écarter, comme Bachelard demandait de rompre avec l’opinion. Durkheim montre ainsi, dans <cite>Le Suicide</cite> (1897), que le taux de suicide varie de manière régulière selon la religion, l’état civil, la situation économique : l’acte le plus intime a aussi des causes sociales, que l’on peut mesurer.</p>
+<h4 id="p-s0ikp">Durkheim : traiter les faits sociaux comme des choses</h4>
+<p id="p-qrc9k">À la fin du XIX<sup>e</sup> siècle, le sociologue français <a href="auteurs.html#durkheim">Émile Durkheim</a> (1858-1917) veut faire pour la société ce que Claude Bernard a fait pour le vivant. Dans <cite>Les Règles de la méthode sociologique</cite> (1895), il pose sa règle fondamentale :</p>
+<blockquote id="p-eeucn" class="cle"><q>La première règle et la plus fondamentale est de considérer les faits sociaux comme des choses.</q><footer>Durkheim, <cite>Les Règles de la méthode sociologique</cite>, chapitre II (1895)</footer></blockquote>
+<p id="p-jfv8v">Cela ne veut pas dire que les faits sociaux sont des objets matériels. Cela veut dire qu’il faut les étudier de l’extérieur, comme des réalités que l’on ne connaît pas encore, en se méfiant des idées toutes faites que nous en avons. Chacun croit savoir ce qu’est la famille, le crime ou la religion, parce qu’il en a l’expérience ; c’est justement cette fausse familiarité qu’il faut écarter, comme Bachelard demandait de rompre avec l’opinion. Durkheim montre ainsi, dans <cite>Le Suicide</cite> (1897), que le taux de suicide varie de manière régulière selon la religion, l’état civil, la situation économique : l’acte le plus intime a aussi des causes sociales, que l’on peut mesurer.</p>
 
-<h4>Dilthey : expliquer la nature, comprendre l’homme</h4>
-<p>Le philosophe allemand <a href="auteurs.html#dilthey">Wilhelm Dilthey</a> (1833-1911) objecte que l’on perd ainsi l’essentiel. Il distingue deux démarches. Les sciences de la nature <strong>expliquent</strong> : elles cherchent les causes et les lois des phénomènes, de l’extérieur. Les sciences de l’esprit, comme l’histoire, <strong>comprennent</strong> : elles cherchent le sens que les hommes ont donné à leurs actions, de l’intérieur. Pour comprendre pourquoi César a franchi le Rubicon, il ne suffit pas de connaître des lois générales : il faut saisir ses intentions, ses raisons, sa situation. On n’explique pas une lettre d’amour par la chimie de l’encre.</p>
-<p>Le sociologue <strong>Max Weber</strong> (1864-1920) a tenté de réunir les deux démarches : une sociologie <strong>compréhensive</strong>, qui comprend le sens que les acteurs donnent à leurs actions, et qui explique en même temps leurs effets. Comprendre et expliquer ne s’opposent pas forcément ; ils se complètent.</p>
+<h4 id="p-1mjyj">Dilthey : expliquer la nature, comprendre l’homme</h4>
+<p id="p-9t73m">Le philosophe allemand <a href="auteurs.html#dilthey">Wilhelm Dilthey</a> (1833-1911) objecte que l’on perd ainsi l’essentiel. Il distingue deux démarches. Les sciences de la nature <strong>expliquent</strong> : elles cherchent les causes et les lois des phénomènes, de l’extérieur. Les sciences de l’esprit, comme l’histoire, <strong>comprennent</strong> : elles cherchent le sens que les hommes ont donné à leurs actions, de l’intérieur. Pour comprendre pourquoi César a franchi le Rubicon, il ne suffit pas de connaître des lois générales : il faut saisir ses intentions, ses raisons, sa situation. On n’explique pas une lettre d’amour par la chimie de l’encre.</p>
+<p id="p-mpsha">Le sociologue <strong>Max Weber</strong> (1864-1920) a tenté de réunir les deux démarches : une sociologie <strong>compréhensive</strong>, qui comprend le sens que les acteurs donnent à leurs actions, et qui explique en même temps leurs effets. Comprendre et expliquer ne s’opposent pas forcément ; ils se complètent.</p>
 
-<h4>Les difficultés propres aux sciences humaines</h4>
-<p>Il faut reconnaître trois difficultés. D’abord, le savant fait partie de ce qu’il étudie : il a des opinions politiques, une religion, une classe sociale, qui risquent d’orienter son regard. Ensuite, l’objet réagit à ce qu’on dit de lui : une prévision électorale peut changer le vote. Enfin, l’expérimentation est très limitée, par la complexité des situations et par la morale. Ces difficultés n’interdisent pas la connaissance, mais elles imposent une vigilance particulière et des méthodes propres : statistique, comparaison, enquête, archives.</p>
-<p>Elles rappellent surtout une chose : connaître les déterminations de l’homme, ce n’est pas nier sa liberté. Savoir que le suicide a des causes sociales n’empêche pas chaque suicide d’être un drame singulier. <mark>L’homme peut être objet de science, à condition de ne pas réduire ce qu’il fait à ce qu’on peut en mesurer : il faut expliquer, mais aussi comprendre.</mark></p>
-<p class="bilan"><strong>Où en sommes-nous ?</strong> Les sciences humaines sont possibles, mais elles doivent unir l’explication par les causes et la compréhension du sens. Reste une question plus large : même si la science expliquait tout, aurait-elle répondu à tout ce que nous voulons savoir ?</p>
+<h4 id="p-sw4u6">Les difficultés propres aux sciences humaines</h4>
+<p id="p-b2v3b">Il faut reconnaître trois difficultés. D’abord, le savant fait partie de ce qu’il étudie : il a des opinions politiques, une religion, une classe sociale, qui risquent d’orienter son regard. Ensuite, l’objet réagit à ce qu’on dit de lui : une prévision électorale peut changer le vote. Enfin, l’expérimentation est très limitée, par la complexité des situations et par la morale. Ces difficultés n’interdisent pas la connaissance, mais elles imposent une vigilance particulière et des méthodes propres : statistique, comparaison, enquête, archives.</p>
+<p id="p-9wjfr">Elles rappellent surtout une chose : connaître les déterminations de l’homme, ce n’est pas nier sa liberté. Savoir que le suicide a des causes sociales n’empêche pas chaque suicide d’être un drame singulier. <mark>L’homme peut être objet de science, à condition de ne pas réduire ce qu’il fait à ce qu’on peut en mesurer : il faut expliquer, mais aussi comprendre.</mark></p>
+<p id="p-eavt8" class="bilan"><strong>Où en sommes-nous ?</strong> Les sciences humaines sont possibles, mais elles doivent unir l’explication par les causes et la compréhension du sens. Reste une question plus large : même si la science expliquait tout, aurait-elle répondu à tout ce que nous voulons savoir ?</p>
 <aside class="retenir">
-<h4>À retenir</h4>
-<p><strong>La réponse.</strong> L’homme peut être étudié scientifiquement, mais pas comme une chose seulement : il faut expliquer les causes de ses conduites et comprendre le sens qu’il leur donne.</p>
+<h4 id="p-w2140">À retenir</h4>
+<p id="p-m3smq"><strong>La réponse.</strong> L’homme peut être étudié scientifiquement, mais pas comme une chose seulement : il faut expliquer les causes de ses conduites et comprendre le sens qu’il leur donne.</p>
 <ul>
-<li><strong>Claude Bernard :</strong> le déterminisme vaut pour le vivant comme pour la matière.</li>
-<li><strong>Durkheim :</strong> « considérer les faits sociaux comme des choses ».</li>
-<li><strong>Dilthey :</strong> les sciences de la nature expliquent, les sciences de l’esprit comprennent.</li>
-<li><strong>Weber :</strong> une sociologie compréhensive, qui unit les deux.</li>
+<li id="p-9xic1"><strong>Claude Bernard :</strong> le déterminisme vaut pour le vivant comme pour la matière.</li>
+<li id="p-9e9dm"><strong>Durkheim :</strong> « considérer les faits sociaux comme des choses ».</li>
+<li id="p-gnqeu"><strong>Dilthey :</strong> les sciences de la nature expliquent, les sciences de l’esprit comprennent.</li>
+<li id="p-rfv81"><strong>Weber :</strong> une sociologie compréhensive, qui unit les deux.</li>
 </ul>
-<p><strong>À savoir définir :</strong> déterminisme, sciences humaines, expliquer, comprendre.</p>
+<p id="p-hw4yi"><strong>À savoir définir :</strong> déterminisme, sciences humaines, expliquer, comprendre.</p>
 <h5>Teste-toi</h5>
-<details><summary>Que veut dire Durkheim par « traiter les faits sociaux comme des choses » ?</summary><p>Les étudier de l’extérieur, comme des réalités inconnues, en écartant les idées toutes faites que nous en avons parce que nous les vivons.</p></details>
-<details><summary>Quelle différence Dilthey fait-il entre expliquer et comprendre ?</summary><p>Expliquer, c’est chercher les causes et les lois de l’extérieur ; comprendre, c’est saisir de l’intérieur le sens qu’un homme donne à son action.</p></details>
-<details><summary>Cite deux difficultés propres aux sciences humaines.</summary><p>Le savant fait partie de son objet ; l’objet réagit à ce qu’on dit de lui ; l’expérimentation est limitée par la complexité et par la morale.</p></details>
+<details id="p-pvdrr"><summary>Que veut dire Durkheim par « traiter les faits sociaux comme des choses » ?</summary><p id="p-g7pri">Les étudier de l’extérieur, comme des réalités inconnues, en écartant les idées toutes faites que nous en avons parce que nous les vivons.</p></details>
+<details id="p-0vnzu"><summary>Quelle différence Dilthey fait-il entre expliquer et comprendre ?</summary><p id="p-hurud">Expliquer, c’est chercher les causes et les lois de l’extérieur ; comprendre, c’est saisir de l’intérieur le sens qu’un homme donne à son action.</p></details>
+<details id="p-tjvjg"><summary>Cite deux difficultés propres aux sciences humaines.</summary><p id="p-b0x3x">Le savant fait partie de son objet ; l’objet réagit à ce qu’on dit de lui ; l’expérimentation est limitée par la complexité et par la morale.</p></details>
 </aside>
 </article>
 
 <article id="ch6" class="chapitre">
 <h3>6. La science peut-elle répondre à toutes nos questions ?</h3>
-<h4><span class="repere r-probleme">Le problème</span></h4>
-<p>La science explique comment l’univers a commencé, comment la vie est apparue, comment le cerveau produit nos émotions. Il semble qu’il n’y ait aucune question à laquelle elle ne puisse, un jour, répondre. Mais pourquoi y a-t-il quelque chose plutôt que rien ? Ma vie a-t-elle un sens ? Que dois-je faire ? La science peut-elle répondre à ces questions-là, ou n’y a-t-il là, comme le disent certains, que de faux problèmes ?</p>
+<h4 id="p-re9zs"><span class="repere r-probleme">Le problème</span></h4>
+<p id="p-u09cj">La science explique comment l’univers a commencé, comment la vie est apparue, comment le cerveau produit nos émotions. Il semble qu’il n’y ait aucune question à laquelle elle ne puisse, un jour, répondre. Mais pourquoi y a-t-il quelque chose plutôt que rien ? Ma vie a-t-elle un sens ? Que dois-je faire ? La science peut-elle répondre à ces questions-là, ou n’y a-t-il là, comme le disent certains, que de faux problèmes ?</p>
 
-<h4>Le scientisme : la science répondra à tout</h4>
-<p>Au XIX<sup>e</sup> siècle, l’enthousiasme pour les progrès de la science a donné naissance au <strong>scientisme</strong> : la croyance que la science peut répondre à toutes les questions, et que celles auxquelles elle ne répond pas n’ont pas de sens. Comte en est l’un des inspirateurs : pour lui, l’âge positif doit remplacer définitivement la théologie et la métaphysique, et même organiser la société et la morale. Les questions sur les causes premières ou sur la fin dernière des choses sont déclarées « inaccessibles » : il faut y renoncer.</p>
-<p>Le scientisme se contredit pourtant. L’affirmation « seule la science connaît » n’est pas elle-même une vérité scientifique : aucune expérience ne pourrait la prouver. C’est une thèse philosophique, et même une croyance.</p>
+<h4 id="p-90jrq">Le scientisme : la science répondra à tout</h4>
+<p id="p-e466w">Au XIX<sup>e</sup> siècle, l’enthousiasme pour les progrès de la science a donné naissance au <strong>scientisme</strong> : la croyance que la science peut répondre à toutes les questions, et que celles auxquelles elle ne répond pas n’ont pas de sens. Comte en est l’un des inspirateurs : pour lui, l’âge positif doit remplacer définitivement la théologie et la métaphysique, et même organiser la société et la morale. Les questions sur les causes premières ou sur la fin dernière des choses sont déclarées « inaccessibles » : il faut y renoncer.</p>
+<p id="p-s2sjd">Le scientisme se contredit pourtant. L’affirmation « seule la science connaît » n’est pas elle-même une vérité scientifique : aucune expérience ne pourrait la prouver. C’est une thèse philosophique, et même une croyance.</p>
 
-<h4>Kant : limiter le savoir pour faire place à la croyance</h4>
-<p><a href="auteurs.html#kant">Kant</a> avait proposé une autre voie. Pour lui, la connaissance scientifique est valable, mais seulement dans les limites de l’expérience possible. Sur Dieu, la liberté, l’immortalité de l’âme, la raison ne peut rien savoir, parce qu’aucune expérience ne peut lui en donner l’objet. Elle ne peut ni les prouver ni les réfuter. Il écrit dans la préface de 1787 de la <cite>Critique de la raison pure</cite> : <mark>« j’ai donc dû abolir le savoir afin d’obtenir de la place pour la croyance »</mark> (traduit de l’allemand). Abolir, c’est-à-dire ici limiter la prétention du savoir à tout connaître, pour laisser un espace à la foi morale et religieuse. Les grandes questions ne sont pas de faux problèmes : ce sont des questions que la science ne peut pas trancher.</p>
+<h4 id="p-wtiyj">Kant : limiter le savoir pour faire place à la croyance</h4>
+<p id="p-fkt9g"><a href="auteurs.html#kant">Kant</a> avait proposé une autre voie. Pour lui, la connaissance scientifique est valable, mais seulement dans les limites de l’expérience possible. Sur Dieu, la liberté, l’immortalité de l’âme, la raison ne peut rien savoir, parce qu’aucune expérience ne peut lui en donner l’objet. Elle ne peut ni les prouver ni les réfuter. Il écrit dans la préface de 1787 de la <cite>Critique de la raison pure</cite> : <mark>« j’ai donc dû abolir le savoir afin d’obtenir de la place pour la croyance »</mark> (traduit de l’allemand). Abolir, c’est-à-dire ici limiter la prétention du savoir à tout connaître, pour laisser un espace à la foi morale et religieuse. Les grandes questions ne sont pas de faux problèmes : ce sont des questions que la science ne peut pas trancher.</p>
 
-<h4>Wittgenstein : les problèmes de la vie</h4>
-<p>Le philosophe autrichien <a href="auteurs.html#wittgenstein">Ludwig Wittgenstein</a> (1889-1951), dans le <cite>Tractatus logico-philosophicus</cite> (1921), arrive à une conclusion voisine par un autre chemin. Il remarque d’abord que la science ne fait que décrire : elle dit <em>comment</em> sont les choses, pas <em>pourquoi</em> elles sont. Croire que les lois de la nature expliquent le monde est, selon lui, une illusion moderne : nous nous arrêtons devant elles comme les Anciens devant Dieu ou le destin. Et il ajoute :</p>
-<blockquote class="cle"><q>Nous sentons que, même si toutes les questions scientifiques possibles ont reçu une réponse, les problèmes de la vie n’ont toujours pas été touchés le moins du monde.</q><footer>Wittgenstein, <cite>Tractatus logico-philosophicus</cite>, 6.52 (1921), traduit de l’anglais de la traduction Ogden</footer></blockquote>
-<p>La science peut me dire de quoi je suis fait, d’où je viens, comment je mourrai. Elle ne peut pas me dire comment vivre, ce qui mérite d’être aimé, ce qui donne du prix à une existence. Ces questions ne sont pas mal posées : elles sont d’un autre ordre.</p>
+<h4 id="p-b6brn">Wittgenstein : les problèmes de la vie</h4>
+<p id="p-iku01">Le philosophe autrichien <a href="auteurs.html#wittgenstein">Ludwig Wittgenstein</a> (1889-1951), dans le <cite>Tractatus logico-philosophicus</cite> (1921), arrive à une conclusion voisine par un autre chemin. Il remarque d’abord que la science ne fait que décrire : elle dit <em>comment</em> sont les choses, pas <em>pourquoi</em> elles sont. Croire que les lois de la nature expliquent le monde est, selon lui, une illusion moderne : nous nous arrêtons devant elles comme les Anciens devant Dieu ou le destin. Et il ajoute :</p>
+<blockquote id="p-ria1r" class="cle"><q>Nous sentons que, même si toutes les questions scientifiques possibles ont reçu une réponse, les problèmes de la vie n’ont toujours pas été touchés le moins du monde.</q><footer>Wittgenstein, <cite>Tractatus logico-philosophicus</cite>, 6.52 (1921), traduit de l’anglais de la traduction Ogden</footer></blockquote>
+<p id="p-wvkg9">La science peut me dire de quoi je suis fait, d’où je viens, comment je mourrai. Elle ne peut pas me dire comment vivre, ce qui mérite d’être aimé, ce qui donne du prix à une existence. Ces questions ne sont pas mal posées : elles sont d’un autre ordre.</p>
 
-<h4>Faits et valeurs</h4>
-<p>On peut formuler cette limite avec précision. La science établit des <strong>faits</strong> : ce qui est, ce qui sera si l’on fait ceci ou cela. Elle ne peut pas établir des <strong>valeurs</strong> : ce qui doit être, ce qui est bien. Elle peut dire qu’un médicament prolonge la vie de six mois avec de fortes douleurs ; elle ne peut pas dire si cela vaut la peine. <strong>Max Weber</strong> l’a montré dans une conférence célèbre, <cite>Le Métier et la vocation de savant</cite> (1917) : la science moderne a produit un <strong>désenchantement du monde</strong>. Elle a chassé les dieux et les esprits de la nature, elle nous apprend que tout peut en principe être maîtrisé par le calcul, mais elle ne répond pas à la question : que devons-nous faire, et comment devons-nous vivre ?</p>
-<p>Cela ne veut pas dire que la science est inutile pour réfléchir à ces questions. Elle nous apprend les conséquences de nos choix, et elle détruit des croyances fausses sur lesquelles s’appuyaient parfois nos valeurs. Mais <mark>la science dit ce qui est, pas ce qui doit être : la question du sens et des valeurs lui échappe</mark>.</p>
-<p class="bilan"><strong>Où en sommes-nous ?</strong> La science ne peut pas répondre à toutes nos questions : elle établit des faits, pas des valeurs, et le sens de la vie n’est pas un phénomène à mesurer. Or elle nous donne un pouvoir considérable. Si elle ne dit pas ce que nous devons en faire, qui le dira ?</p>
+<h4 id="p-58bt5">Faits et valeurs</h4>
+<p id="p-tr8e1">On peut formuler cette limite avec précision. La science établit des <strong>faits</strong> : ce qui est, ce qui sera si l’on fait ceci ou cela. Elle ne peut pas établir des <strong>valeurs</strong> : ce qui doit être, ce qui est bien. Elle peut dire qu’un médicament prolonge la vie de six mois avec de fortes douleurs ; elle ne peut pas dire si cela vaut la peine. <strong>Max Weber</strong> l’a montré dans une conférence célèbre, <cite>Le Métier et la vocation de savant</cite> (1917) : la science moderne a produit un <strong>désenchantement du monde</strong>. Elle a chassé les dieux et les esprits de la nature, elle nous apprend que tout peut en principe être maîtrisé par le calcul, mais elle ne répond pas à la question : que devons-nous faire, et comment devons-nous vivre ?</p>
+<p id="p-h9tps">Cela ne veut pas dire que la science est inutile pour réfléchir à ces questions. Elle nous apprend les conséquences de nos choix, et elle détruit des croyances fausses sur lesquelles s’appuyaient parfois nos valeurs. Mais <mark>la science dit ce qui est, pas ce qui doit être : la question du sens et des valeurs lui échappe</mark>.</p>
+<p id="p-y220g" class="bilan"><strong>Où en sommes-nous ?</strong> La science ne peut pas répondre à toutes nos questions : elle établit des faits, pas des valeurs, et le sens de la vie n’est pas un phénomène à mesurer. Or elle nous donne un pouvoir considérable. Si elle ne dit pas ce que nous devons en faire, qui le dira ?</p>
 <aside class="retenir">
-<h4>À retenir</h4>
-<p><strong>La réponse.</strong> La science établit des faits, pas des valeurs. Les questions du sens, du bien et des fins dernières ne sont pas de faux problèmes : elles sont d’un autre ordre.</p>
+<h4 id="p-0k03v">À retenir</h4>
+<p id="p-zn2g3"><strong>La réponse.</strong> La science établit des faits, pas des valeurs. Les questions du sens, du bien et des fins dernières ne sont pas de faux problèmes : elles sont d’un autre ordre.</p>
 <ul>
-<li><strong>Le scientisme</strong> se contredit : « seule la science connaît » n’est pas une vérité scientifique.</li>
-<li><strong>Kant :</strong> « j’ai donc dû abolir le savoir afin d’obtenir de la place pour la croyance ».</li>
-<li><strong>Wittgenstein :</strong> les questions scientifiques résolues, « les problèmes de la vie » restent intacts.</li>
-<li><strong>Weber :</strong> le désenchantement du monde ; la science ne dit pas comment vivre.</li>
+<li id="p-b9wqt"><strong>Le scientisme</strong> se contredit : « seule la science connaît » n’est pas une vérité scientifique.</li>
+<li id="p-23gp2"><strong>Kant :</strong> « j’ai donc dû abolir le savoir afin d’obtenir de la place pour la croyance ».</li>
+<li id="p-mf8cr"><strong>Wittgenstein :</strong> les questions scientifiques résolues, « les problèmes de la vie » restent intacts.</li>
+<li id="p-hxgwd"><strong>Weber :</strong> le désenchantement du monde ; la science ne dit pas comment vivre.</li>
 </ul>
-<p><strong>À savoir définir :</strong> scientisme, positivisme, fait, valeur, désenchantement.</p>
+<p id="p-9yzzj"><strong>À savoir définir :</strong> scientisme, positivisme, fait, valeur, désenchantement.</p>
 <h5>Teste-toi</h5>
-<details><summary>Pourquoi le scientisme se contredit-il ?</summary><p>Parce que la thèse « seule la science connaît » ne peut être prouvée par aucune expérience : c’est une thèse philosophique, et non scientifique.</p></details>
-<details><summary>Que veut dire Kant quand il dit avoir dû « abolir le savoir » ?</summary><p>Qu’il a dû limiter la prétention de la raison à connaître Dieu, la liberté et l’âme, qui dépassent toute expérience, pour laisser place à la croyance morale.</p></details>
-<details><summary>Qu’est-ce que la distinction entre faits et valeurs ?</summary><p>Les faits disent ce qui est ; les valeurs disent ce qui doit être. La science établit les premiers, pas les secondes.</p></details>
+<details id="p-hu4iu"><summary>Pourquoi le scientisme se contredit-il ?</summary><p id="p-ntbqf">Parce que la thèse « seule la science connaît » ne peut être prouvée par aucune expérience : c’est une thèse philosophique, et non scientifique.</p></details>
+<details id="p-9z7r4"><summary>Que veut dire Kant quand il dit avoir dû « abolir le savoir » ?</summary><p id="p-zwaut">Qu’il a dû limiter la prétention de la raison à connaître Dieu, la liberté et l’âme, qui dépassent toute expérience, pour laisser place à la croyance morale.</p></details>
+<details id="p-ijik5"><summary>Qu’est-ce que la distinction entre faits et valeurs ?</summary><p id="p-074ns">Les faits disent ce qui est ; les valeurs disent ce qui doit être. La science établit les premiers, pas les secondes.</p></details>
 </aside>
 </article>
 </section>
 
 <section id="pouvoir" class="mouvement">
-<p class="rang">Quatrième mouvement</p>
+<p id="p-a4mr9" class="rang">Quatrième mouvement</p>
 <h2>IV. Science et pouvoir : que faire de ce que nous savons ?</h2>
-<p class="passage">La science moderne n’a pas seulement voulu connaître la nature : elle a voulu la transformer. Ce projet a réussi au-delà de toute espérance, et il nous a donné les vaccins comme la bombe atomique. Le savoir est-il fait pour dominer ? Et s’il ne dit pas ce qu’il faut faire, faut-il lui fixer des limites ?</p>
+<p id="p-gifir" class="passage">La science moderne n’a pas seulement voulu connaître la nature : elle a voulu la transformer. Ce projet a réussi au-delà de toute espérance, et il nous a donné les vaccins comme la bombe atomique. Le savoir est-il fait pour dominer ? Et s’il ne dit pas ce qu’il faut faire, faut-il lui fixer des limites ?</p>
 
 <article id="ch7" class="chapitre">
 <h3>7. La science nous rend-elle maîtres de la nature ?</h3>
-<h4><span class="repere r-probleme">Le problème</span></h4>
-<p>Pour les Grecs, la science était contemplation : connaître le monde pour le plaisir de comprendre, sans chercher à le changer. La science moderne, au contraire, est inséparable de la technique : elle sert à guérir, à produire, à construire. Ce lien est-il une trahison de la science, ou sa vraie vocation ? Et la maîtrise qu’elle nous donne est-elle réelle, quand le climat se dérègle sous l’effet de nos techniques ?</p>
+<h4 id="p-ftwxy"><span class="repere r-probleme">Le problème</span></h4>
+<p id="p-ci9qf">Pour les Grecs, la science était contemplation : connaître le monde pour le plaisir de comprendre, sans chercher à le changer. La science moderne, au contraire, est inséparable de la technique : elle sert à guérir, à produire, à construire. Ce lien est-il une trahison de la science, ou sa vraie vocation ? Et la maîtrise qu’elle nous donne est-elle réelle, quand le climat se dérègle sous l’effet de nos techniques ?</p>
 
-<h4>Descartes : comme maîtres et possesseurs de la nature</h4>
-<p>Dans la sixième partie du <cite>Discours de la méthode</cite> (1637), <a href="auteurs.html#descartes">Descartes</a> oppose à la philosophie « spéculative » des écoles une philosophie « pratique ». Si nous connaissions les forces du feu, de l’eau, de l’air et des astres aussi bien que nous connaissons les métiers de nos artisans, nous pourrions les employer à tous nos usages,</p>
-<blockquote class="cle"><q>et ainsi nous rendre comme maîtres et possesseurs de la nature.</q><footer>Descartes, <cite>Discours de la méthode</cite>, sixième partie (1637)</footer></blockquote>
-<p>Il faut lire la phrase avec soin. D’abord, il y a un « comme » : l’homme n’est pas le vrai maître de la nature, qui reste Dieu ; il en devient seulement comme le maître. Ensuite, Descartes précise aussitôt le but : il ne s’agit pas seulement de jouir sans peine des fruits de la terre, mais « principalement aussi » de la conservation de la santé. Le projet de maîtrise est d’abord un projet de médecine, au service de l’homme.</p>
+<h4 id="p-5cg9a">Descartes : comme maîtres et possesseurs de la nature</h4>
+<p id="p-tasfe">Dans la sixième partie du <cite>Discours de la méthode</cite> (1637), <a href="auteurs.html#descartes">Descartes</a> oppose à la philosophie « spéculative » des écoles une philosophie « pratique ». Si nous connaissions les forces du feu, de l’eau, de l’air et des astres aussi bien que nous connaissons les métiers de nos artisans, nous pourrions les employer à tous nos usages,</p>
+<blockquote id="p-bv5t0" class="cle"><q>et ainsi nous rendre comme maîtres et possesseurs de la nature.</q><footer>Descartes, <cite>Discours de la méthode</cite>, sixième partie (1637)</footer></blockquote>
+<p id="p-dg3b3">Il faut lire la phrase avec soin. D’abord, il y a un « comme » : l’homme n’est pas le vrai maître de la nature, qui reste Dieu ; il en devient seulement comme le maître. Ensuite, Descartes précise aussitôt le but : il ne s’agit pas seulement de jouir sans peine des fruits de la terre, mais « principalement aussi » de la conservation de la santé. Le projet de maîtrise est d’abord un projet de médecine, au service de l’homme.</p>
 
-<h4>Bacon : savoir, c’est pouvoir</h4>
-<p><a href="auteurs.html#bacon">Bacon</a> avait déjà affirmé que « la science et la puissance humaine se correspondent ». Connaître une cause, c’est pouvoir produire l’effet. Mais il ajoutait une condition : « on ne peut vaincre la nature qu’en lui obéissant ». La maîtrise de la nature n’est pas un caprice : elle suppose de connaître ses lois et de s’y soumettre. On ne vole pas en niant la pesanteur, mais en se servant de ses lois.</p>
+<h4 id="p-s007w">Bacon : savoir, c’est pouvoir</h4>
+<p id="p-8tdgc"><a href="auteurs.html#bacon">Bacon</a> avait déjà affirmé que « la science et la puissance humaine se correspondent ». Connaître une cause, c’est pouvoir produire l’effet. Mais il ajoutait une condition : « on ne peut vaincre la nature qu’en lui obéissant ». La maîtrise de la nature n’est pas un caprice : elle suppose de connaître ses lois et de s’y soumettre. On ne vole pas en niant la pesanteur, mais en se servant de ses lois.</p>
 
-<h4>Les limites de la maîtrise</h4>
-<p>Le projet a réussi : l’espérance de vie a doublé en deux siècles, et la science a transformé la Terre entière. Mais ce succès a révélé deux limites. La première est que la maîtrise produit des effets que personne ne maîtrise : le réchauffement climatique, l’effondrement de la biodiversité, les déchets nucléaires sont les conséquences non voulues de techniques que l’on maîtrisait parfaitement une par une. Nous maîtrisons chaque geste, pas leur somme.</p>
-<p>La seconde limite est que la maîtrise de la nature peut devenir maîtrise des hommes. Les techniques de surveillance, la propagande, la manipulation génétique montrent que l’homme fait aussi partie de la nature que la science apprend à dominer. Le philosophe allemand <a href="auteurs.html#jonas">Hans Jonas</a> (1903-1993) en tire la conclusion dans <cite>Le Principe responsabilité</cite> (1979) : notre pouvoir est devenu si grand qu’il menace les conditions mêmes de la vie humaine future. Il faut donc une éthique nouvelle, qui étende notre responsabilité aux générations à venir, et qui donne, en cas de doute, la priorité au pire scénario sur le meilleur.</p>
-<p>Il faut pourtant éviter de rendre la science seule responsable. Ce n’est pas la connaissance des lois de l’atome qui a détruit Hiroshima, c’est une décision politique. La science donne un pouvoir ; elle ne décide pas de son usage. <mark>La science nous rend capables de maîtriser la nature, mais non de maîtriser cette maîtrise : cela exige un jugement qu’elle ne fournit pas.</mark></p>
-<p class="bilan"><strong>Où en sommes-nous ?</strong> La science moderne est inséparable d’un projet de maîtrise, qui a tenu ses promesses et révélé ses dangers. Si la science ne décide pas de l’usage de son pouvoir, faut-il lui fixer des limites de l’extérieur ? Et qui doit le faire ?</p>
+<h4 id="p-8d8eh">Les limites de la maîtrise</h4>
+<p id="p-zkw8k">Le projet a réussi : l’espérance de vie a doublé en deux siècles, et la science a transformé la Terre entière. Mais ce succès a révélé deux limites. La première est que la maîtrise produit des effets que personne ne maîtrise : le réchauffement climatique, l’effondrement de la biodiversité, les déchets nucléaires sont les conséquences non voulues de techniques que l’on maîtrisait parfaitement une par une. Nous maîtrisons chaque geste, pas leur somme.</p>
+<p id="p-6nzmv">La seconde limite est que la maîtrise de la nature peut devenir maîtrise des hommes. Les techniques de surveillance, la propagande, la manipulation génétique montrent que l’homme fait aussi partie de la nature que la science apprend à dominer. Le philosophe allemand <a href="auteurs.html#jonas">Hans Jonas</a> (1903-1993) en tire la conclusion dans <cite>Le Principe responsabilité</cite> (1979) : notre pouvoir est devenu si grand qu’il menace les conditions mêmes de la vie humaine future. Il faut donc une éthique nouvelle, qui étende notre responsabilité aux générations à venir, et qui donne, en cas de doute, la priorité au pire scénario sur le meilleur.</p>
+<p id="p-vhapf">Il faut pourtant éviter de rendre la science seule responsable. Ce n’est pas la connaissance des lois de l’atome qui a détruit Hiroshima, c’est une décision politique. La science donne un pouvoir ; elle ne décide pas de son usage. <mark>La science nous rend capables de maîtriser la nature, mais non de maîtriser cette maîtrise : cela exige un jugement qu’elle ne fournit pas.</mark></p>
+<p id="p-db0ay" class="bilan"><strong>Où en sommes-nous ?</strong> La science moderne est inséparable d’un projet de maîtrise, qui a tenu ses promesses et révélé ses dangers. Si la science ne décide pas de l’usage de son pouvoir, faut-il lui fixer des limites de l’extérieur ? Et qui doit le faire ?</p>
 <aside class="retenir">
-<h4>À retenir</h4>
-<p><strong>La réponse.</strong> La science moderne donne un pouvoir réel sur la nature, mais pas la maîtrise de ses effets ni de ses usages : la décision appartient à un jugement qu’elle ne fournit pas.</p>
+<h4 id="p-thi07">À retenir</h4>
+<p id="p-0i8tw"><strong>La réponse.</strong> La science moderne donne un pouvoir réel sur la nature, mais pas la maîtrise de ses effets ni de ses usages : la décision appartient à un jugement qu’elle ne fournit pas.</p>
 <ul>
-<li><strong>Descartes :</strong> « nous rendre comme maîtres et possesseurs de la nature », d’abord pour la santé.</li>
-<li><strong>Bacon :</strong> savoir et pouvoir vont ensemble, mais on ne commande à la nature qu’en lui obéissant.</li>
-<li><strong>Jonas :</strong> notre pouvoir menace l’avenir ; il faut une éthique de la responsabilité.</li>
+<li id="p-cs9hu"><strong>Descartes :</strong> « nous rendre comme maîtres et possesseurs de la nature », d’abord pour la santé.</li>
+<li id="p-156cw"><strong>Bacon :</strong> savoir et pouvoir vont ensemble, mais on ne commande à la nature qu’en lui obéissant.</li>
+<li id="p-02wr5"><strong>Jonas :</strong> notre pouvoir menace l’avenir ; il faut une éthique de la responsabilité.</li>
 </ul>
-<p><strong>À savoir définir :</strong> théorie et pratique, maîtrise, responsabilité.</p>
+<p id="p-uarxk"><strong>À savoir définir :</strong> théorie et pratique, maîtrise, responsabilité.</p>
 <h5>Teste-toi</h5>
-<details><summary>Pourquoi le « comme » est-il important dans la phrase de Descartes ?</summary><p>Parce que l’homme ne devient pas le vrai maître de la nature : il en devient seulement comme le maître, la nature restant l’œuvre de Dieu.</p></details>
-<details><summary>Quel est le but principal de la maîtrise selon Descartes ?</summary><p>La conservation de la santé, et non seulement le confort.</p></details>
-<details><summary>Que reproche Jonas à notre pouvoir technique ?</summary><p>Il est devenu si grand qu’il menace les conditions de la vie des générations futures ; il faut étendre notre responsabilité jusqu’à elles.</p></details>
+<details id="p-ibnft"><summary>Pourquoi le « comme » est-il important dans la phrase de Descartes ?</summary><p id="p-cyiud">Parce que l’homme ne devient pas le vrai maître de la nature : il en devient seulement comme le maître, la nature restant l’œuvre de Dieu.</p></details>
+<details id="p-5duhs"><summary>Quel est le but principal de la maîtrise selon Descartes ?</summary><p id="p-bthuf">La conservation de la santé, et non seulement le confort.</p></details>
+<details id="p-x3qw6"><summary>Que reproche Jonas à notre pouvoir technique ?</summary><p id="p-9z9zs">Il est devenu si grand qu’il menace les conditions de la vie des générations futures ; il faut étendre notre responsabilité jusqu’à elles.</p></details>
 </aside>
 </article>
 
 <article id="ch8" class="chapitre">
 <h3>8. Faut-il fixer des limites à la science ?</h3>
-<h4><span class="repere r-probleme">Le problème</span></h4>
-<p>Peut-on interdire à un chercheur de chercher ? Il semble que la connaissance soit un bien en elle-même, et que vouloir la limiter soit le geste des censeurs qui ont condamné Galilée. Mais certaines recherches supposent des expériences sur des êtres humains, d’autres rendent possibles des armes de destruction massive ou la modification génétique de l’espèce. La science est-elle neutre, et la liberté de chercher doit-elle être absolue ?</p>
+<h4 id="p-aju2g"><span class="repere r-probleme">Le problème</span></h4>
+<p id="p-u5wqs">Peut-on interdire à un chercheur de chercher ? Il semble que la connaissance soit un bien en elle-même, et que vouloir la limiter soit le geste des censeurs qui ont condamné Galilée. Mais certaines recherches supposent des expériences sur des êtres humains, d’autres rendent possibles des armes de destruction massive ou la modification génétique de l’espèce. La science est-elle neutre, et la liberté de chercher doit-elle être absolue ?</p>
 
-<h4>La science est-elle neutre ?</h4>
-<p>On répond souvent que la science est <strong>neutre</strong> : elle produit des connaissances, et ce sont les hommes qui en font un bon ou un mauvais usage. La même chimie sert à fabriquer des engrais et des explosifs. Il y a là une part de vérité, que <strong>Max Weber</strong> a défendue sous le nom de <strong>neutralité axiologique</strong> : dans son travail, le savant doit s’abstenir de juger, et dire ce qui est, non ce qu’il souhaite. C’est la condition de son objectivité.</p>
-<p>Mais cette neutralité a des limites. D’abord, la recherche coûte cher, et ce sont des États, des armées et des entreprises qui décident de ce que l’on cherche, et dans quel but. Le projet Manhattan, qui a fabriqué la bombe atomique, n’était pas une curiosité désintéressée. Ensuite, certaines recherches ne sont pas neutres dans leurs moyens : les médecins nazis ont fait des « expériences » sur des déportés, et c’est en réaction qu’a été rédigé le code de Nuremberg (1947), qui exige le consentement libre et éclairé de toute personne qui participe à une recherche. Enfin, une science peut être pervertie par une idéologie : en URSS, la biologie de Lyssenko, imposée par le pouvoir contre la génétique, a conduit à des famines.</p>
+<h4 id="p-4az0m">La science est-elle neutre ?</h4>
+<p id="p-7h8mz">On répond souvent que la science est <strong>neutre</strong> : elle produit des connaissances, et ce sont les hommes qui en font un bon ou un mauvais usage. La même chimie sert à fabriquer des engrais et des explosifs. Il y a là une part de vérité, que <strong>Max Weber</strong> a défendue sous le nom de <strong>neutralité axiologique</strong> : dans son travail, le savant doit s’abstenir de juger, et dire ce qui est, non ce qu’il souhaite. C’est la condition de son objectivité.</p>
+<p id="p-mwv52">Mais cette neutralité a des limites. D’abord, la recherche coûte cher, et ce sont des États, des armées et des entreprises qui décident de ce que l’on cherche, et dans quel but. Le projet Manhattan, qui a fabriqué la bombe atomique, n’était pas une curiosité désintéressée. Ensuite, certaines recherches ne sont pas neutres dans leurs moyens : les médecins nazis ont fait des « expériences » sur des déportés, et c’est en réaction qu’a été rédigé le code de Nuremberg (1947), qui exige le consentement libre et éclairé de toute personne qui participe à une recherche. Enfin, une science peut être pervertie par une idéologie : en URSS, la biologie de Lyssenko, imposée par le pouvoir contre la génétique, a conduit à des famines.</p>
 
-<h4>Rabelais : science sans conscience</h4>
-<p>Dès le XVI<sup>e</sup> siècle, Rabelais avait formulé l’exigence dans une lettre que le géant Gargantua écrit à son fils Pantagruel, pour l’encourager à tout apprendre :</p>
-<blockquote class="cle"><q>Science sans conscience n’est que ruine de l’âme.</q><footer>Rabelais, <cite>Pantagruel</cite>, chapitre VIII (1532), orthographe modernisée</footer></blockquote>
-<p>Le mot « conscience » a ici le sens de conscience morale, et même religieuse : la suite de la phrase demande à Pantagruel de servir et d’aimer Dieu. Rabelais ne demande pas de moins savoir : la même lettre exhorte Pantagruel à tout étudier, les langues, l’histoire, les sciences de la nature, la médecine. Il demande que le savoir soit accompagné d’un jugement sur sa valeur et son usage. Le savoir n’est pas mauvais ; mais il ne rend pas bon.</p>
+<h4 id="p-4ndp0">Rabelais : science sans conscience</h4>
+<p id="p-w126z">Dès le XVI<sup>e</sup> siècle, Rabelais avait formulé l’exigence dans une lettre que le géant Gargantua écrit à son fils Pantagruel, pour l’encourager à tout apprendre :</p>
+<blockquote id="p-9tbqj" class="cle"><q>Science sans conscience n’est que ruine de l’âme.</q><footer>Rabelais, <cite>Pantagruel</cite>, chapitre VIII (1532), orthographe modernisée</footer></blockquote>
+<p id="p-zers9">Le mot « conscience » a ici le sens de conscience morale, et même religieuse : la suite de la phrase demande à Pantagruel de servir et d’aimer Dieu. Rabelais ne demande pas de moins savoir : la même lettre exhorte Pantagruel à tout étudier, les langues, l’histoire, les sciences de la nature, la médecine. Il demande que le savoir soit accompagné d’un jugement sur sa valeur et son usage. Le savoir n’est pas mauvais ; mais il ne rend pas bon.</p>
 
-<h4>Qui doit fixer les limites ?</h4>
-<p>Faut-il donc limiter la science ? Il faut d’abord distinguer. La <strong>connaissance</strong> en elle-même ne peut pas être interdite sans danger : l’histoire de Galilée, condamné en 1633 pour avoir soutenu que la Terre tourne, montre ce que coûte une vérité interdite. Mais les <strong>moyens</strong> de la recherche peuvent l’être : on n’a pas le droit de faire n’importe quoi à un être humain, ou à un animal, pour savoir. Et les <strong>applications</strong> doivent l’être, quand elles menacent la vie ou la dignité humaine : c’est le rôle des lois de bioéthique, qui interdisent par exemple le clonage reproductif humain.</p>
-<p>Il faut ensuite savoir qui décide. Ce ne peut pas être le savant seul, qui n’est pas plus compétent qu’un autre pour juger de ce qui est bien. Ce ne peut pas être non plus le pouvoir seul, qui risque de soumettre la science à ses intérêts, comme avec Lyssenko. C’est à la discussion publique de fixer ces limites, éclairée par les savants mais tranchée par les citoyens et leurs représentants. Jonas ajoute que, face à des risques irréversibles, la prudence doit l’emporter sur l’enthousiasme.</p>
-<p>On retrouve ainsi la conclusion du chapitre 6 : la science dit ce qui est, elle ne dit pas ce qui doit être. <mark>Il ne faut pas limiter la connaissance, mais il faut juger ses moyens et ses usages : c’est une décision morale et politique, qui revient à tous, et non aux seuls savants.</mark></p>
-<p class="bilan"><strong>Où en sommes-nous ?</strong> La science n’est pas neutre dans ses moyens ni dans ses usages, même si le savant doit l’être dans son travail. Limiter la connaissance serait dangereux ; mais juger ses moyens et ses applications est nécessaire, et c’est l’affaire de tous.</p>
+<h4 id="p-qauky">Qui doit fixer les limites ?</h4>
+<p id="p-bt6tw">Faut-il donc limiter la science ? Il faut d’abord distinguer. La <strong>connaissance</strong> en elle-même ne peut pas être interdite sans danger : l’histoire de Galilée, condamné en 1633 pour avoir soutenu que la Terre tourne, montre ce que coûte une vérité interdite. Mais les <strong>moyens</strong> de la recherche peuvent l’être : on n’a pas le droit de faire n’importe quoi à un être humain, ou à un animal, pour savoir. Et les <strong>applications</strong> doivent l’être, quand elles menacent la vie ou la dignité humaine : c’est le rôle des lois de bioéthique, qui interdisent par exemple le clonage reproductif humain.</p>
+<p id="p-hsxgv">Il faut ensuite savoir qui décide. Ce ne peut pas être le savant seul, qui n’est pas plus compétent qu’un autre pour juger de ce qui est bien. Ce ne peut pas être non plus le pouvoir seul, qui risque de soumettre la science à ses intérêts, comme avec Lyssenko. C’est à la discussion publique de fixer ces limites, éclairée par les savants mais tranchée par les citoyens et leurs représentants. Jonas ajoute que, face à des risques irréversibles, la prudence doit l’emporter sur l’enthousiasme.</p>
+<p id="p-f2x4w">On retrouve ainsi la conclusion du chapitre 6 : la science dit ce qui est, elle ne dit pas ce qui doit être. <mark>Il ne faut pas limiter la connaissance, mais il faut juger ses moyens et ses usages : c’est une décision morale et politique, qui revient à tous, et non aux seuls savants.</mark></p>
+<p id="p-hf5mi" class="bilan"><strong>Où en sommes-nous ?</strong> La science n’est pas neutre dans ses moyens ni dans ses usages, même si le savant doit l’être dans son travail. Limiter la connaissance serait dangereux ; mais juger ses moyens et ses applications est nécessaire, et c’est l’affaire de tous.</p>
 <aside class="retenir">
-<h4>À retenir</h4>
-<p><strong>La réponse.</strong> On ne doit pas interdire de connaître, mais on doit juger les moyens et les usages de la science. Ce jugement est moral et politique : il revient aux citoyens, éclairés par les savants.</p>
+<h4 id="p-pe0pa">À retenir</h4>
+<p id="p-jmrmp"><strong>La réponse.</strong> On ne doit pas interdire de connaître, mais on doit juger les moyens et les usages de la science. Ce jugement est moral et politique : il revient aux citoyens, éclairés par les savants.</p>
 <ul>
-<li><strong>Weber :</strong> la neutralité axiologique, condition de l’objectivité du savant.</li>
-<li><strong>Rabelais :</strong> « Science sans conscience n’est que ruine de l’âme. »</li>
-<li><strong>Jonas :</strong> face à l’irréversible, la prudence d’abord.</li>
-<li><strong>Exemples :</strong> Galilée (1633), le code de Nuremberg (1947), Lyssenko, la bioéthique.</li>
+<li id="p-62yrq"><strong>Weber :</strong> la neutralité axiologique, condition de l’objectivité du savant.</li>
+<li id="p-32t2q"><strong>Rabelais :</strong> « Science sans conscience n’est que ruine de l’âme. »</li>
+<li id="p-xsprw"><strong>Jonas :</strong> face à l’irréversible, la prudence d’abord.</li>
+<li id="p-jb5p2"><strong>Exemples :</strong> Galilée (1633), le code de Nuremberg (1947), Lyssenko, la bioéthique.</li>
 </ul>
-<p><strong>À savoir définir :</strong> neutralité, neutralité axiologique, éthique, bioéthique.</p>
+<p id="p-5e7cv"><strong>À savoir définir :</strong> neutralité, neutralité axiologique, éthique, bioéthique.</p>
 <h5>Teste-toi</h5>
-<details><summary>En quel sens la science est-elle neutre, et en quel sens ne l’est-elle pas ?</summary><p>Le savant doit être neutre dans son travail et dire ce qui est. Mais la recherche n’est pas neutre dans ses moyens (expériences), ses financements et ses usages.</p></details>
-<details><summary>Que signifie « conscience » chez Rabelais ?</summary><p>La conscience morale, et même religieuse : le jugement sur la valeur et l’usage du savoir.</p></details>
-<details><summary>Que faut-il limiter : la connaissance, les moyens, ou les applications ?</summary><p>Les moyens et les applications ; interdire la connaissance elle-même est dangereux, comme le montre le procès de Galilée.</p></details>
+<details id="p-ia1ab"><summary>En quel sens la science est-elle neutre, et en quel sens ne l’est-elle pas ?</summary><p id="p-cbz4b">Le savant doit être neutre dans son travail et dire ce qui est. Mais la recherche n’est pas neutre dans ses moyens (expériences), ses financements et ses usages.</p></details>
+<details id="p-ejz2p"><summary>Que signifie « conscience » chez Rabelais ?</summary><p id="p-624a6">La conscience morale, et même religieuse : le jugement sur la valeur et l’usage du savoir.</p></details>
+<details id="p-wbq89"><summary>Que faut-il limiter : la connaissance, les moyens, ou les applications ?</summary><p id="p-gzhy2">Les moyens et les applications ; interdire la connaissance elle-même est dangereux, comme le montre le procès de Galilée.</p></details>
 </aside>
 </article>
 </section>
 
 <section id="famille" class="mouvement">
-<p class="rang">La science et sa famille</p>
+<p id="p-1s2he" class="rang">La science et sa famille</p>
 <h2>Raison, vérité, religion</h2>
-<p>La science appartient à la même famille que trois autres notions du programme. Nous les avons croisées à chaque chapitre. Réfléchir à la science oblige à dire quelle faculté la produit, la raison, ce qu’elle cherche, la vérité, et ce avec quoi elle a si souvent été en conflit, la religion. Reprenons ces liens un par un, dans les deux sens.</p>
+<p id="p-wpp0x">La science appartient à la même famille que trois autres notions du programme. Nous les avons croisées à chaque chapitre. Réfléchir à la science oblige à dire quelle faculté la produit, la raison, ce qu’elle cherche, la vérité, et ce avec quoi elle a si souvent été en conflit, la religion. Reprenons ces liens un par un, dans les deux sens.</p>
 
 <h3 id="avec-raison">La science et la raison</h3>
-<p>La science est l’œuvre la plus rigoureuse de la raison. Galilée et Kant l’ont montré : c’est la raison qui invente les hypothèses, qui choisit la langue mathématique, qui interroge la nature comme un juge. Sans elle, l’expérience ne serait qu’un amas de constatations. Mais la science montre aussi que la raison seule ne suffit pas : elle doit se soumettre à l’expérience, et accepter d’être démentie. Une raison qui ne se confronterait jamais aux faits construirait des systèmes, pas des sciences.</p>
-<p>Inversement, la science ne recouvre pas tout l’usage de la raison. La raison qui juge des fins, qui délibère sur ce qui est bien, qui se demande quel usage faire du savoir, n’est plus la raison scientifique. C’est pourquoi on peut être très savant et très déraisonnable. <mark>La science est la raison qui se soumet à l’expérience ; elle n’est pas toute la raison.</mark></p>
+<p id="p-vuxi7">La science est l’œuvre la plus rigoureuse de la raison. Galilée et Kant l’ont montré : c’est la raison qui invente les hypothèses, qui choisit la langue mathématique, qui interroge la nature comme un juge. Sans elle, l’expérience ne serait qu’un amas de constatations. Mais la science montre aussi que la raison seule ne suffit pas : elle doit se soumettre à l’expérience, et accepter d’être démentie. Une raison qui ne se confronterait jamais aux faits construirait des systèmes, pas des sciences.</p>
+<p id="p-ija11">Inversement, la science ne recouvre pas tout l’usage de la raison. La raison qui juge des fins, qui délibère sur ce qui est bien, qui se demande quel usage faire du savoir, n’est plus la raison scientifique. C’est pourquoi on peut être très savant et très déraisonnable. <mark>La science est la raison qui se soumet à l’expérience ; elle n’est pas toute la raison.</mark></p>
 
 <h3 id="avec-verite">La science et la vérité</h3>
-<p>La science est la recherche méthodique de la vérité sur le monde, et elle est, de loin, la plus efficace que nous ayons. Mais nous avons vu que ses vérités sont provisoires : une théorie n’est jamais prouvée, elle est corroborée tant qu’elle résiste. Faut-il en conclure qu’elle ne dit pas la vérité ? Non : elle s’en approche en rectifiant ses erreurs, et elle sait mieux que toute autre forme de pensée reconnaître qu’elle s’est trompée.</p>
-<p>Le cours sur la vérité avait montré, avec Nietzsche, que la volonté de vérité « à tout prix » qui anime la science repose elle-même sur une valeur qu’elle ne démontre pas. Et la science ne dit pas toute la vérité : elle ne dit rien du sens, ni du bien. <mark>La science ne possède pas la vérité ; elle est la manière la plus sûre de la chercher dans l’ordre des faits.</mark></p>
+<p id="p-0ij7e">La science est la recherche méthodique de la vérité sur le monde, et elle est, de loin, la plus efficace que nous ayons. Mais nous avons vu que ses vérités sont provisoires : une théorie n’est jamais prouvée, elle est corroborée tant qu’elle résiste. Faut-il en conclure qu’elle ne dit pas la vérité ? Non : elle s’en approche en rectifiant ses erreurs, et elle sait mieux que toute autre forme de pensée reconnaître qu’elle s’est trompée.</p>
+<p id="p-xg95q">Le cours sur la vérité avait montré, avec Nietzsche, que la volonté de vérité « à tout prix » qui anime la science repose elle-même sur une valeur qu’elle ne démontre pas. Et la science ne dit pas toute la vérité : elle ne dit rien du sens, ni du bien. <mark>La science ne possède pas la vérité ; elle est la manière la plus sûre de la chercher dans l’ordre des faits.</mark></p>
 
 <h3 id="avec-religion">La science et la religion</h3>
-<p>L’histoire semble les opposer. Galilée a été condamné par l’Église, Darwin a été combattu au nom de la Bible, Comte voyait dans l’âge positif la fin de l’âge théologique. Là où la religion expliquait la foudre par la colère divine, la science l’explique par l’électricité. Chaque progrès de la science paraît retirer un domaine à la religion : c’est le désenchantement du monde dont parle Weber.</p>
-<p>Pourtant, beaucoup de grands savants furent croyants, de Galilée à Pascal et à Newton, et le conflit vient souvent d’une confusion des ordres. Quand la religion prétend dire comment est fait le monde physique, elle entre en concurrence avec la science, et elle perd. Quand la science prétend dire si Dieu existe ou si la vie a un sens, elle sort de son domaine, comme l’ont montré Kant et Wittgenstein. Le cours sur la religion examinera si cette séparation est tenable. Retiens que <mark>la science répond à la question « comment ? », la religion à la question « pourquoi ? » : le conflit naît quand l’une prétend répondre à la question de l’autre</mark>.</p>
+<p id="p-d2xtw">L’histoire semble les opposer. Galilée a été condamné par l’Église, Darwin a été combattu au nom de la Bible, Comte voyait dans l’âge positif la fin de l’âge théologique. Là où la religion expliquait la foudre par la colère divine, la science l’explique par l’électricité. Chaque progrès de la science paraît retirer un domaine à la religion : c’est le désenchantement du monde dont parle Weber.</p>
+<p id="p-xb34h">Pourtant, beaucoup de grands savants furent croyants, de Galilée à Pascal et à Newton, et le conflit vient souvent d’une confusion des ordres. Quand la religion prétend dire comment est fait le monde physique, elle entre en concurrence avec la science, et elle perd. Quand la science prétend dire si Dieu existe ou si la vie a un sens, elle sort de son domaine, comme l’ont montré Kant et Wittgenstein. Le cours sur la religion examinera si cette séparation est tenable. Retiens que <mark>la science répond à la question « comment ? », la religion à la question « pourquoi ? » : le conflit naît quand l’une prétend répondre à la question de l’autre</mark>.</p>
 
 <h3>Ce que ces trois liens ont en commun</h3>
-<p>Chaque fois, la science apparaît comme une forme particulière d’une exigence plus large. Elle est une manière d’user de la raison, une manière de chercher la vérité, une manière d’expliquer le monde qui a remplacé, sur bien des points, l’explication religieuse. Et chaque fois, elle rencontre une limite : elle n’est pas toute la raison, pas toute la vérité, et elle ne répond pas aux questions du sens. Les trois notions la limitent : <mark>une science qui oublie la raison devient technique aveugle, une science qui oublie qu’elle est révisable devient dogme, une science qui prétend répondre à tout devient une nouvelle religion</mark>. Dans une dissertation, c’est souvent en faisant jouer l’une contre l’autre qu’on trouve le problème.</p>
+<p id="p-ei5wy">Chaque fois, la science apparaît comme une forme particulière d’une exigence plus large. Elle est une manière d’user de la raison, une manière de chercher la vérité, une manière d’expliquer le monde qui a remplacé, sur bien des points, l’explication religieuse. Et chaque fois, elle rencontre une limite : elle n’est pas toute la raison, pas toute la vérité, et elle ne répond pas aux questions du sens. Les trois notions la limitent : <mark>une science qui oublie la raison devient technique aveugle, une science qui oublie qu’elle est révisable devient dogme, une science qui prétend répondre à tout devient une nouvelle religion</mark>. Dans une dissertation, c’est souvent en faisant jouer l’une contre l’autre qu’on trouve le problème.</p>
 </section>
 
 <section id="bilan-cours">
 <h2>Ce que nous avons compris</h2>
-<p>Nous étions partis d’un paradoxe : la science est notre savoir le plus sûr, et c’est un savoir toujours révisable. Nous pouvons maintenant retracer le chemin parcouru.</p>
-<p>La science commence par rompre avec l’opinion, qui affirme sans justifier (Platon, Bachelard). Elle ne part pas de l’observation passive, mais d’hypothèses que la raison invente et que l’expérience juge (Galilée, Kant, Claude Bernard). Aucune de ses théories n’est prouvée définitivement, mais elles sont réfutables, et corroborées tant qu’elles résistent (Hume, Popper). Elle progresse, non par accumulation, mais par rectification et par révolutions (Pascal, Comte, Bachelard, Kuhn). Elle peut étudier l’homme, à condition d’unir explication et compréhension (Durkheim, Dilthey, Weber). Elle établit des faits, non des valeurs, et ne répond pas aux questions du sens (Kant, Wittgenstein, Weber). Elle nous rend comme maîtres de la nature, sans nous dire que faire de ce pouvoir (Descartes, Bacon, Jonas). Et ses moyens comme ses usages doivent être jugés par tous (Rabelais, Jonas).</p>
-<p>Le paradoxe de départ change de sens. Que la science soit révisable n’est pas sa faiblesse, c’est sa force : elle est le seul savoir qui organise sa propre critique. Mais cette force a une limite : la science dit ce qui est, et il nous reste à décider de ce qui doit être.</p>
-<p>Pour réviser, relis les huit encadrés <strong>À retenir</strong> dans l’ordre : ils forment à eux seuls le raisonnement complet. Ouvre ensuite <a href="auteurs.html">les fiches d’auteurs</a> pour approfondir un philosophe, et <a href="fiche.html">la fiche essentielle</a> la veille d’un devoir.</p>
+<p id="p-nsb0x">Nous étions partis d’un paradoxe : la science est notre savoir le plus sûr, et c’est un savoir toujours révisable. Nous pouvons maintenant retracer le chemin parcouru.</p>
+<p id="p-h5aei">La science commence par rompre avec l’opinion, qui affirme sans justifier (Platon, Bachelard). Elle ne part pas de l’observation passive, mais d’hypothèses que la raison invente et que l’expérience juge (Galilée, Kant, Claude Bernard). Aucune de ses théories n’est prouvée définitivement, mais elles sont réfutables, et corroborées tant qu’elles résistent (Hume, Popper). Elle progresse, non par accumulation, mais par rectification et par révolutions (Pascal, Comte, Bachelard, Kuhn). Elle peut étudier l’homme, à condition d’unir explication et compréhension (Durkheim, Dilthey, Weber). Elle établit des faits, non des valeurs, et ne répond pas aux questions du sens (Kant, Wittgenstein, Weber). Elle nous rend comme maîtres de la nature, sans nous dire que faire de ce pouvoir (Descartes, Bacon, Jonas). Et ses moyens comme ses usages doivent être jugés par tous (Rabelais, Jonas).</p>
+<p id="p-bv8d6">Le paradoxe de départ change de sens. Que la science soit révisable n’est pas sa faiblesse, c’est sa force : elle est le seul savoir qui organise sa propre critique. Mais cette force a une limite : la science dit ce qui est, et il nous reste à décider de ce qui doit être.</p>
+<p id="p-hmzug">Pour réviser, relis les huit encadrés <strong>À retenir</strong> dans l’ordre : ils forment à eux seuls le raisonnement complet. Ouvre ensuite <a href="auteurs.html">les fiches d’auteurs</a> pour approfondir un philosophe, et <a href="fiche.html">la fiche essentielle</a> la veille d’un devoir.</p>
 </section>
 
 <section id="plans">
 <h2>Plans détaillés</h2>
-<p>Les plans viennent maintenant, parce qu’un plan ne vaut que par la réflexion qu’il organise. Si une étape te paraît obscure, retourne au chapitre indiqué.</p>
-<p>Un bon plan ne dit pas « oui », « non », puis « ça dépend ». La troisième partie doit <strong>résoudre</strong> le problème, en changeant la façon de le poser.</p>
+<p id="p-4p6fb">Les plans viennent maintenant, parce qu’un plan ne vaut que par la réflexion qu’il organise. Si une étape te paraît obscure, retourne au chapitre indiqué.</p>
+<p id="p-hur27">Un bon plan ne dit pas « oui », « non », puis « ça dépend ». La troisième partie doit <strong>résoudre</strong> le problème, en changeant la façon de le poser.</p>
 
 <article class="plan" id="plan-1">
 <h3>La science peut-elle tout connaître ?</h3>
-<p class="oeuvre">À partir des chapitres 4, 5 et 6</p>
-<p><strong>Problème :</strong> la science conquiert sans cesse de nouveaux domaines ; mais certaines questions, comme le sens ou le bien, semblent d’une autre nature que celles qu’elle résout.</p>
+<p id="p-snmv7" class="oeuvre">À partir des chapitres 4, 5 et 6</p>
+<p id="p-7dgsb"><strong>Problème :</strong> la science conquiert sans cesse de nouveaux domaines ; mais certaines questions, comme le sens ou le bien, semblent d’une autre nature que celles qu’elle résout.</p>
 <ol class="parties">
-<li><strong>La science semble pouvoir tout conquérir</strong><ol>
-<li>Elle progresse sans cesse et remplace les explications anciennes. <em>Comte, Discours sur l’esprit positif : la loi des trois états.</em></li>
-<li>Même le vivant et la société lui obéissent. <em>Claude Bernard, le déterminisme ; Durkheim, « les faits sociaux comme des choses ».</em></li></ol></li>
-<li><strong>Mais certains objets lui résistent</strong><ol>
-<li>Le sens d’une action humaine se comprend plus qu’il ne s’explique. <em>Dilthey : expliquer et comprendre.</em></li>
-<li>Dieu, la liberté, l’âme dépassent toute expérience possible. <em>Kant, Critique de la raison pure, B XXX.</em></li></ol></li>
-<li><strong>Elle peut tout étudier, mais pas répondre à tout</strong><ol>
-<li>Elle établit des faits, pas des valeurs. <em>Weber : le désenchantement du monde.</em></li>
-<li>Les problèmes de la vie restent intacts. <em>Wittgenstein, Tractatus, 6.52.</em></li></ol></li>
+<li id="p-gpdqu"><strong>La science semble pouvoir tout conquérir</strong><ol>
+<li id="p-sand6">Elle progresse sans cesse et remplace les explications anciennes. <em>Comte, Discours sur l’esprit positif : la loi des trois états.</em></li>
+<li id="p-xqmtp">Même le vivant et la société lui obéissent. <em>Claude Bernard, le déterminisme ; Durkheim, « les faits sociaux comme des choses ».</em></li></ol></li>
+<li id="p-qbkmk"><strong>Mais certains objets lui résistent</strong><ol>
+<li id="p-zni49">Le sens d’une action humaine se comprend plus qu’il ne s’explique. <em>Dilthey : expliquer et comprendre.</em></li>
+<li id="p-dji2h">Dieu, la liberté, l’âme dépassent toute expérience possible. <em>Kant, Critique de la raison pure, B XXX.</em></li></ol></li>
+<li id="p-qiyae"><strong>Elle peut tout étudier, mais pas répondre à tout</strong><ol>
+<li id="p-g1cnx">Elle établit des faits, pas des valeurs. <em>Weber : le désenchantement du monde.</em></li>
+<li id="p-k6r3h">Les problèmes de la vie restent intacts. <em>Wittgenstein, Tractatus, 6.52.</em></li></ol></li>
 </ol>
-<p><strong>Réponse :</strong> la science peut étendre sa connaissance à tous les phénomènes, mais non à la question du sens et des valeurs, qui n’est pas un phénomène.</p>
+<p id="p-qt7tp"><strong>Réponse :</strong> la science peut étendre sa connaissance à tous les phénomènes, mais non à la question du sens et des valeurs, qui n’est pas un phénomène.</p>
 </article>
 
 <article class="plan" id="plan-2">
 <h3>L’expérience suffit-elle à fonder la science ?</h3>
-<p class="oeuvre">À partir des chapitres 1, 2 et 3</p>
-<p><strong>Problème :</strong> la science se distingue de la spéculation par son recours à l’expérience ; mais les faits ne parlent pas d’eux-mêmes, et aucune expérience ne prouve une loi universelle.</p>
+<p id="p-6n85p" class="oeuvre">À partir des chapitres 1, 2 et 3</p>
+<p id="p-7hif1"><strong>Problème :</strong> la science se distingue de la spéculation par son recours à l’expérience ; mais les faits ne parlent pas d’eux-mêmes, et aucune expérience ne prouve une loi universelle.</p>
 <ol class="parties">
-<li><strong>La science se fonde sur l’expérience</strong><ol>
-<li>Il faut observer la nature au lieu de lire les livres. <em>Bacon, Novum Organum, I, 3.</em></li>
-<li>L’expérience juge les hypothèses. <em>Claude Bernard, Introduction à l’étude de la médecine expérimentale.</em></li></ol></li>
-<li><strong>Mais l’expérience ne suffit pas</strong><ol>
-<li>L’expérience immédiate est un obstacle. <em>Bachelard, La Formation de l’esprit scientifique.</em></li>
-<li>Elle ne répond qu’aux questions que la raison lui pose. <em>Galilée, L’Essayeur ; Kant, B XIII : le juge.</em></li></ol></li>
-<li><strong>L’expérience ne fonde pas, elle met à l’épreuve</strong><ol>
-<li>Aucune expérience ne prouve une loi universelle. <em>Hume, Enquête, IV.</em></li>
-<li>Mais une expérience peut la réfuter. <em>Popper : la réfutabilité.</em></li></ol></li>
+<li id="p-ght8b"><strong>La science se fonde sur l’expérience</strong><ol>
+<li id="p-167bs">Il faut observer la nature au lieu de lire les livres. <em>Bacon, Novum Organum, I, 3.</em></li>
+<li id="p-a5rui">L’expérience juge les hypothèses. <em>Claude Bernard, Introduction à l’étude de la médecine expérimentale.</em></li></ol></li>
+<li id="p-8scax"><strong>Mais l’expérience ne suffit pas</strong><ol>
+<li id="p-hpz3x">L’expérience immédiate est un obstacle. <em>Bachelard, La Formation de l’esprit scientifique.</em></li>
+<li id="p-4ccx4">Elle ne répond qu’aux questions que la raison lui pose. <em>Galilée, L’Essayeur ; Kant, B XIII : le juge.</em></li></ol></li>
+<li id="p-dpx9m"><strong>L’expérience ne fonde pas, elle met à l’épreuve</strong><ol>
+<li id="p-ma659">Aucune expérience ne prouve une loi universelle. <em>Hume, Enquête, IV.</em></li>
+<li id="p-xdg4p">Mais une expérience peut la réfuter. <em>Popper : la réfutabilité.</em></li></ol></li>
 </ol>
-<p><strong>Réponse :</strong> l’expérience ne fonde pas la science à elle seule : elle juge les hypothèses que la raison invente, et c’est ce dialogue qui fait la science.</p>
+<p id="p-16aat"><strong>Réponse :</strong> l’expérience ne fonde pas la science à elle seule : elle juge les hypothèses que la raison invente, et c’est ce dialogue qui fait la science.</p>
 </article>
 
 <article class="plan" id="plan-3">
 <h3>La science progresse-t-elle vers la vérité ?</h3>
-<p class="oeuvre">À partir des chapitres 3 et 4</p>
-<p><strong>Problème :</strong> nous en savons plus que nos ancêtres ; mais si les théories se remplacent les unes les autres, rien ne garantit que les nôtres soient plus proches de la vérité.</p>
+<p id="p-2q8yq" class="oeuvre">À partir des chapitres 3 et 4</p>
+<p id="p-t6zea"><strong>Problème :</strong> nous en savons plus que nos ancêtres ; mais si les théories se remplacent les unes les autres, rien ne garantit que les nôtres soient plus proches de la vérité.</p>
 <ol class="parties">
-<li><strong>La science accumule les connaissances</strong><ol>
-<li>L’humanité est un même homme qui apprend. <em>Pascal, Préface pour le Traité du vide.</em></li>
-<li>L’esprit passe de la théologie à la science positive. <em>Comte.</em></li></ol></li>
-<li><strong>Mais elle progresse par ruptures</strong><ol>
-<li>On connaît contre une connaissance antérieure. <em>Bachelard.</em></li>
-<li>Les paradigmes se remplacent et se comparent mal. <em>Kuhn, La Structure des révolutions scientifiques.</em></li></ol></li>
-<li><strong>Elle progresse en corrigeant ses erreurs</strong><ol>
-<li>Une théorie vaut tant qu’elle résiste. <em>Popper : la corroboration.</em></li>
-<li>La vérité est un horizon, pas une possession. <em>Chapitre 3.</em></li></ol></li>
+<li id="p-m6dcd"><strong>La science accumule les connaissances</strong><ol>
+<li id="p-u03yz">L’humanité est un même homme qui apprend. <em>Pascal, Préface pour le Traité du vide.</em></li>
+<li id="p-m4ksy">L’esprit passe de la théologie à la science positive. <em>Comte.</em></li></ol></li>
+<li id="p-jsicx"><strong>Mais elle progresse par ruptures</strong><ol>
+<li id="p-ji6kw">On connaît contre une connaissance antérieure. <em>Bachelard.</em></li>
+<li id="p-fvwt9">Les paradigmes se remplacent et se comparent mal. <em>Kuhn, La Structure des révolutions scientifiques.</em></li></ol></li>
+<li id="p-qagyq"><strong>Elle progresse en corrigeant ses erreurs</strong><ol>
+<li id="p-2s3br">Une théorie vaut tant qu’elle résiste. <em>Popper : la corroboration.</em></li>
+<li id="p-pgsgp">La vérité est un horizon, pas une possession. <em>Chapitre 3.</em></li></ol></li>
 </ol>
-<p><strong>Réponse :</strong> la science ne possède pas la vérité, mais elle s’en approche en éliminant ses erreurs. Son progrès est réel, mais il n’est jamais achevé.</p>
+<p id="p-ihfjs"><strong>Réponse :</strong> la science ne possède pas la vérité, mais elle s’en approche en éliminant ses erreurs. Son progrès est réel, mais il n’est jamais achevé.</p>
 </article>
 
 <article class="plan" id="plan-4">
 <h3>Faut-il fixer des limites à la science ?</h3>
-<p class="oeuvre">À partir des chapitres 6, 7 et 8</p>
-<p><strong>Problème :</strong> la connaissance semble un bien en elle-même ; mais le pouvoir qu’elle donne peut menacer l’homme, et la science ne dit pas ce qu’il faut en faire.</p>
+<p id="p-55ctk" class="oeuvre">À partir des chapitres 6, 7 et 8</p>
+<p id="p-2wwy1"><strong>Problème :</strong> la connaissance semble un bien en elle-même ; mais le pouvoir qu’elle donne peut menacer l’homme, et la science ne dit pas ce qu’il faut en faire.</p>
 <ol class="parties">
-<li><strong>La connaissance ne doit pas être limitée</strong><ol>
-<li>Elle nous rend comme maîtres de la nature, d’abord pour la santé. <em>Descartes, Discours, VI.</em></li>
-<li>Interdire une vérité, c’est le geste des censeurs de Galilée. <em>Le procès de 1633.</em></li></ol></li>
-<li><strong>Mais la science n’est pas neutre</strong><ol>
-<li>Ses moyens et ses usages peuvent être criminels. <em>Le code de Nuremberg ; le projet Manhattan.</em></li>
-<li>Notre pouvoir menace l’avenir. <em>Jonas, Le Principe responsabilité.</em></li></ol></li>
-<li><strong>Limiter les moyens et les usages, pas la connaissance</strong><ol>
-<li>La science ne dit pas ce qui doit être. <em>Weber : faits et valeurs.</em></li>
-<li>Le savoir doit être accompagné d’un jugement. <em>Rabelais, Pantagruel, VIII.</em></li></ol></li>
+<li id="p-qs6qc"><strong>La connaissance ne doit pas être limitée</strong><ol>
+<li id="p-i1pk7">Elle nous rend comme maîtres de la nature, d’abord pour la santé. <em>Descartes, Discours, VI.</em></li>
+<li id="p-a1xk9">Interdire une vérité, c’est le geste des censeurs de Galilée. <em>Le procès de 1633.</em></li></ol></li>
+<li id="p-f4un0"><strong>Mais la science n’est pas neutre</strong><ol>
+<li id="p-z1y1f">Ses moyens et ses usages peuvent être criminels. <em>Le code de Nuremberg ; le projet Manhattan.</em></li>
+<li id="p-ehs76">Notre pouvoir menace l’avenir. <em>Jonas, Le Principe responsabilité.</em></li></ol></li>
+<li id="p-gimtj"><strong>Limiter les moyens et les usages, pas la connaissance</strong><ol>
+<li id="p-ecg0k">La science ne dit pas ce qui doit être. <em>Weber : faits et valeurs.</em></li>
+<li id="p-dzqw2">Le savoir doit être accompagné d’un jugement. <em>Rabelais, Pantagruel, VIII.</em></li></ol></li>
 </ol>
-<p><strong>Réponse :</strong> il ne faut pas limiter la connaissance, mais juger ses moyens et ses usages. Ce jugement n’appartient pas aux seuls savants, mais à tous.</p>
+<p id="p-sac69"><strong>Réponse :</strong> il ne faut pas limiter la connaissance, mais juger ses moyens et ses usages. Ce jugement n’appartient pas aux seuls savants, mais à tous.</p>
 </article>
 </section>
 
 <section id="redaction">
 <h2>Exemple rédigé</h2>
-<p>Sujet : <strong>Une théorie scientifique peut-elle être prouvée ?</strong> En copie, tu écris tout à la suite, sans les étiquettes de gauche.</p>
-<p class="legende-reperes">Les mêmes couleurs partout sur le site : <span class="repere r-idee">l’idée</span> <span class="repere r-citation">la citation ou la référence</span> <span class="repere r-exemple">l’exemple</span> <span class="repere r-probleme">le problème ou l’objection</span></p>
+<p id="p-yiynd">Sujet : <strong>Une théorie scientifique peut-elle être prouvée ?</strong> En copie, tu écris tout à la suite, sans les étiquettes de gauche.</p>
+<p id="p-jviss" class="legende-reperes">Les mêmes couleurs partout sur le site : <span class="repere r-idee">l’idée</span> <span class="repere r-citation">la citation ou la référence</span> <span class="repere r-exemple">l’exemple</span> <span class="repere r-probleme">le problème ou l’objection</span></p>
 <h3>Une introduction</h3>
 <dl class="distinctions">
-<dt><span class="repere r-exemple">Accroche</span></dt><dd>Pendant plus de deux siècles, la physique de Newton a semblé la vérité même : elle permettait de prévoir le mouvement des planètes avec une précision stupéfiante. Elle a pourtant été corrigée au XX<sup>e</sup> siècle par la théorie de la relativité d’Einstein.</dd>
-<dt><span class="repere r-idee">Définitions</span></dt><dd>Une théorie scientifique est un ensemble organisé de lois qui explique une classe de phénomènes. Prouver, c’est établir qu’une proposition est vraie de manière à ne laisser aucune place au doute, comme le fait une démonstration mathématique.</dd>
-<dt><span class="repere r-probleme">Paradoxe</span></dt><dd>Il semble évident que la science prouve ce qu’elle affirme : c’est même ce qui la distingue de l’opinion. Pourtant, une loi de la nature porte sur tous les cas possibles, alors que nous n’en avons jamais observé qu’un nombre fini.</dd>
-<dt><span class="repere r-probleme">Problématique</span></dt><dd>Si aucune expérience ne peut prouver une loi universelle, la science n’est-elle qu’une opinion mieux informée, ou bien sa valeur repose-t-elle sur autre chose que la preuve ?</dd>
-<dt><span class="repere r-idee">Annonce du plan</span></dt><dd>Nous verrons d’abord que la science semble prouver ses théories par l’expérience. Nous montrerons ensuite qu’aucune expérience ne peut pourtant les établir définitivement. Nous nous demanderons enfin si la valeur d’une théorie ne tient pas plutôt à ce qu’elle pourrait être réfutée.</dd>
+<dt><span class="repere r-exemple">Accroche</span></dt><dd id="p-pk25r">Pendant plus de deux siècles, la physique de Newton a semblé la vérité même : elle permettait de prévoir le mouvement des planètes avec une précision stupéfiante. Elle a pourtant été corrigée au XX<sup>e</sup> siècle par la théorie de la relativité d’Einstein.</dd>
+<dt><span class="repere r-idee">Définitions</span></dt><dd id="p-x5wxe">Une théorie scientifique est un ensemble organisé de lois qui explique une classe de phénomènes. Prouver, c’est établir qu’une proposition est vraie de manière à ne laisser aucune place au doute, comme le fait une démonstration mathématique.</dd>
+<dt><span class="repere r-probleme">Paradoxe</span></dt><dd id="p-nawcz">Il semble évident que la science prouve ce qu’elle affirme : c’est même ce qui la distingue de l’opinion. Pourtant, une loi de la nature porte sur tous les cas possibles, alors que nous n’en avons jamais observé qu’un nombre fini.</dd>
+<dt><span class="repere r-probleme">Problématique</span></dt><dd id="p-nbs64">Si aucune expérience ne peut prouver une loi universelle, la science n’est-elle qu’une opinion mieux informée, ou bien sa valeur repose-t-elle sur autre chose que la preuve ?</dd>
+<dt><span class="repere r-idee">Annonce du plan</span></dt><dd id="p-x7wkh">Nous verrons d’abord que la science semble prouver ses théories par l’expérience. Nous montrerons ensuite qu’aucune expérience ne peut pourtant les établir définitivement. Nous nous demanderons enfin si la valeur d’une théorie ne tient pas plutôt à ce qu’elle pourrait être réfutée.</dd>
 </dl>
 <h3>Un paragraphe (partie II, a)</h3>
 <dl class="distinctions">
-<dt><span class="repere r-idee">Idée</span></dt><dd>Aucune accumulation d’observations ne peut prouver une loi qui porte sur tous les cas, passés et futurs.</dd>
-<dt><span class="repere r-idee">Argument</span></dt><dd>En effet, conclure de ce qui s’est toujours produit à ce qui se produira toujours suppose que la nature est uniforme. Or cette supposition ne peut venir que de l’expérience passée : le raisonnement tourne en rond.</dd>
-<dt><span class="repere r-citation">Référence</span></dt><dd>C’est ce que montre Hume dans l’<cite>Enquête sur l’entendement humain</cite> (section IV) : « que le soleil ne se lèvera pas demain n’est pas une proposition moins intelligible, et n’implique pas plus de contradiction, que l’affirmation qu’il se lèvera ». Ce qui nous fait attendre le lever du soleil n’est pas une preuve, mais l’habitude.</dd>
-<dt><span class="repere r-exemple">Exemple</span></dt><dd>Les Européens ont observé pendant des siècles des milliers de cygnes, tous blancs ; il a suffi d’arriver en Australie pour découvrir des cygnes noirs.</dd>
-<dt><span class="repere r-probleme">Retour au sujet</span></dt><dd>Si l’expérience ne peut jamais épuiser les cas qu’une loi prétend décrire, alors aucune théorie de la nature ne peut être prouvée au sens strict : il faut chercher ailleurs ce qui fait sa valeur.</dd>
+<dt><span class="repere r-idee">Idée</span></dt><dd id="p-3r10t">Aucune accumulation d’observations ne peut prouver une loi qui porte sur tous les cas, passés et futurs.</dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd id="p-74kg7">En effet, conclure de ce qui s’est toujours produit à ce qui se produira toujours suppose que la nature est uniforme. Or cette supposition ne peut venir que de l’expérience passée : le raisonnement tourne en rond.</dd>
+<dt><span class="repere r-citation">Référence</span></dt><dd id="p-ec78i">C’est ce que montre Hume dans l’<cite>Enquête sur l’entendement humain</cite> (section IV) : « que le soleil ne se lèvera pas demain n’est pas une proposition moins intelligible, et n’implique pas plus de contradiction, que l’affirmation qu’il se lèvera ». Ce qui nous fait attendre le lever du soleil n’est pas une preuve, mais l’habitude.</dd>
+<dt><span class="repere r-exemple">Exemple</span></dt><dd id="p-996qw">Les Européens ont observé pendant des siècles des milliers de cygnes, tous blancs ; il a suffi d’arriver en Australie pour découvrir des cygnes noirs.</dd>
+<dt><span class="repere r-probleme">Retour au sujet</span></dt><dd id="p-jvu1i">Si l’expérience ne peut jamais épuiser les cas qu’une loi prétend décrire, alors aucune théorie de la nature ne peut être prouvée au sens strict : il faut chercher ailleurs ce qui fait sa valeur.</dd>
 </dl>
 </section>
 
 <section id="erreurs">
 <h2>Erreurs classiques</h2>
 <dl class="distinctions">
-<dt>Écrire « c’est scientifiquement prouvé » comme une évidence</dt><dd>Les théories des sciences de la nature ne sont jamais prouvées définitivement : elles sont corroborées tant qu’elles résistent aux tentatives de réfutation. Seules les mathématiques démontrent.</dd>
-<dt>Conclure que la science ne vaut pas plus qu’une opinion</dt><dd>Une théorie révisable n’est pas arbitraire : elle a résisté à des épreuves, elle prédit, et elle dit comment on pourrait la contredire. L’opinion ne fait rien de tout cela.</dd>
-<dt>Confondre science et technique</dt><dd>La science cherche à connaître, la technique à produire. Elles se nourrissent l’une l’autre, mais une technique peut exister sans science (l’artisan) et une science sans application (la cosmologie).</dd>
-<dt>Faire de Bacon un simple « empiriste naïf »</dt><dd>Il veut une observation méthodique, organisée en tables, contre les livres et l’autorité. Sa faiblesse est de sous-estimer le rôle des mathématiques et de l’hypothèse.</dd>
-<dt>Lire « maîtres et possesseurs » comme un appel à piller la nature</dt><dd>Descartes écrit « comme » maîtres, et vise d’abord la conservation de la santé. La critique écologique est légitime, mais il faut citer la phrase exactement.</dd>
-<dt>Dire que Kuhn nie le progrès scientifique</dt><dd>Il nie que le progrès soit linéaire et cumulatif ; il reconnaît que les nouveaux paradigmes résolvent plus de problèmes que les anciens.</dd>
-<dt>Opposer simplement science et religion</dt><dd>Beaucoup de savants furent croyants. Le conflit vient de la confusion des domaines, quand l’une prétend répondre aux questions de l’autre.</dd>
-<dt>Réciter les auteurs l’un après l’autre</dt><dd>« Bacon dit que… Popper dit que… » n’est pas une réflexion. Un auteur doit répondre à une question que ta copie vient de poser, et la suivante doit naître de sa limite.</dd>
+<dt>Écrire « c’est scientifiquement prouvé » comme une évidence</dt><dd id="p-snhwc">Les théories des sciences de la nature ne sont jamais prouvées définitivement : elles sont corroborées tant qu’elles résistent aux tentatives de réfutation. Seules les mathématiques démontrent.</dd>
+<dt>Conclure que la science ne vaut pas plus qu’une opinion</dt><dd id="p-ha9np">Une théorie révisable n’est pas arbitraire : elle a résisté à des épreuves, elle prédit, et elle dit comment on pourrait la contredire. L’opinion ne fait rien de tout cela.</dd>
+<dt>Confondre science et technique</dt><dd id="p-895cc">La science cherche à connaître, la technique à produire. Elles se nourrissent l’une l’autre, mais une technique peut exister sans science (l’artisan) et une science sans application (la cosmologie).</dd>
+<dt>Faire de Bacon un simple « empiriste naïf »</dt><dd id="p-nnyc6">Il veut une observation méthodique, organisée en tables, contre les livres et l’autorité. Sa faiblesse est de sous-estimer le rôle des mathématiques et de l’hypothèse.</dd>
+<dt>Lire « maîtres et possesseurs » comme un appel à piller la nature</dt><dd id="p-w8eu5">Descartes écrit « comme » maîtres, et vise d’abord la conservation de la santé. La critique écologique est légitime, mais il faut citer la phrase exactement.</dd>
+<dt>Dire que Kuhn nie le progrès scientifique</dt><dd id="p-divdi">Il nie que le progrès soit linéaire et cumulatif ; il reconnaît que les nouveaux paradigmes résolvent plus de problèmes que les anciens.</dd>
+<dt>Opposer simplement science et religion</dt><dd id="p-q1y2q">Beaucoup de savants furent croyants. Le conflit vient de la confusion des domaines, quand l’une prétend répondre aux questions de l’autre.</dd>
+<dt>Réciter les auteurs l’un après l’autre</dt><dd id="p-6wt2s">« Bacon dit que… Popper dit que… » n’est pas une réflexion. Un auteur doit répondre à une question que ta copie vient de poser, et la suivante doit naître de sa limite.</dd>
 </dl>
 </section>
 
 <section id="videos">
 <h2>En vidéo</h2>
-<p>Ces vidéos ne remplacent pas le cours : regarde-les après avoir lu le chapitre, pour l’entendre expliqué autrement. Elles sont faites par d’autres que nous ; si une explication y diffère du cours, fie-toi aux textes cités dans le cours et demande à ton professeur.</p>
+<p id="p-nfw77">Ces vidéos ne remplacent pas le cours : regarde-les après avoir lu le chapitre, pour l’entendre expliqué autrement. Elles sont faites par d’autres que nous ; si une explication y diffère du cours, fie-toi aux textes cités dans le cours et demande à ton professeur.</p>
 <h3>Pour commencer</h3>
 <ul class="videos">
-<li><a href="https://www.youtube.com/watch?v=fDtYyZdgD0c" target="_blank" rel="noopener">La Science</a> <span>Lumni, « Les Clés de la philo » · 3 min</span><small>Une vue d’ensemble très courte</small></li>
-<li><a href="https://www.youtube.com/watch?v=HFEar52TFig" target="_blank" rel="noopener">La science</a> <span>Les Bons Profs · 8 min</span><small>La notion pour le bac, avec les auteurs principaux</small></li>
-<li><a href="https://www.youtube.com/watch?v=gNfi6c78f7Y" target="_blank" rel="noopener">Révisions bac philo : la science</a> <span>Parle Moi de Philo · 7 min</span><small>Les distinctions essentielles</small></li>
+<li id="p-e6ijm"><a href="https://www.youtube.com/watch?v=fDtYyZdgD0c" target="_blank" rel="noopener">La Science</a> <span>Lumni, « Les Clés de la philo » · 3 min</span><small>Une vue d’ensemble très courte</small></li>
+<li id="p-bqxq1"><a href="https://www.youtube.com/watch?v=HFEar52TFig" target="_blank" rel="noopener">La science</a> <span>Les Bons Profs · 8 min</span><small>La notion pour le bac, avec les auteurs principaux</small></li>
+<li id="p-93ic8"><a href="https://www.youtube.com/watch?v=gNfi6c78f7Y" target="_blank" rel="noopener">Révisions bac philo : la science</a> <span>Parle Moi de Philo · 7 min</span><small>Les distinctions essentielles</small></li>
 </ul>
 <h3>Construire le savoir et le mettre à l’épreuve</h3>
 <ul class="videos">
-<li><a href="https://www.youtube.com/watch?v=315XIsxuX7s" target="_blank" rel="noopener">Bachelard et les obstacles épistémologiques</a> <span>bac2philo · 4 min</span><small>Chapitre 1</small></li>
-<li><a href="https://www.youtube.com/watch?v=PHnukM5aaoY" target="_blank" rel="noopener">Claude Bernard : la méthode expérimentale</a> <span>Cours de philo · 13 min</span><small>Chapitre 2</small></li>
-<li><a href="https://www.youtube.com/watch?v=K3Ecq-n_t90" target="_blank" rel="noopener">Popper : rien ne peut être prouvé</a> <span>Le Précepteur à l’essentiel · 14 min</span><small>Chapitre 3</small></li>
-<li><a href="https://www.youtube.com/watch?v=SXLHijQeYok" target="_blank" rel="noopener">La théorie peut-elle réfuter l’expérience ?</a> <span>Monsieur Phi · 13 min</span><small>Chapitre 3, les limites de la réfutation</small></li>
-<li><a href="https://www.youtube.com/watch?v=ac4lzvWFLNU" target="_blank" rel="noopener">Karl Popper : la réfutabilité</a> <span>Le Précepteur · 50 min</span><small>Chapitre 3, pour aller plus loin</small></li>
-<li><a href="https://www.youtube.com/watch?v=_mBS4YbiYcA" target="_blank" rel="noopener">Kuhn : les paradigmes</a> <span>Le Précepteur · 42 min</span><small>Chapitre 4</small></li>
+<li id="p-hq9z6"><a href="https://www.youtube.com/watch?v=315XIsxuX7s" target="_blank" rel="noopener">Bachelard et les obstacles épistémologiques</a> <span>bac2philo · 4 min</span><small>Chapitre 1</small></li>
+<li id="p-u8k5t"><a href="https://www.youtube.com/watch?v=PHnukM5aaoY" target="_blank" rel="noopener">Claude Bernard : la méthode expérimentale</a> <span>Cours de philo · 13 min</span><small>Chapitre 2</small></li>
+<li id="p-sjmg1"><a href="https://www.youtube.com/watch?v=K3Ecq-n_t90" target="_blank" rel="noopener">Popper : rien ne peut être prouvé</a> <span>Le Précepteur à l’essentiel · 14 min</span><small>Chapitre 3</small></li>
+<li id="p-xwft6"><a href="https://www.youtube.com/watch?v=SXLHijQeYok" target="_blank" rel="noopener">La théorie peut-elle réfuter l’expérience ?</a> <span>Monsieur Phi · 13 min</span><small>Chapitre 3, les limites de la réfutation</small></li>
+<li id="p-vtw7k"><a href="https://www.youtube.com/watch?v=ac4lzvWFLNU" target="_blank" rel="noopener">Karl Popper : la réfutabilité</a> <span>Le Précepteur · 50 min</span><small>Chapitre 3, pour aller plus loin</small></li>
+<li id="p-v59hm"><a href="https://www.youtube.com/watch?v=_mBS4YbiYcA" target="_blank" rel="noopener">Kuhn : les paradigmes</a> <span>Le Précepteur · 42 min</span><small>Chapitre 4</small></li>
 </ul>
 <h3>Science et pouvoir</h3>
 <ul class="videos">
-<li><a href="https://www.youtube.com/watch?v=iaiax4J_lmE" target="_blank" rel="noopener">Explication du texte de Descartes « maîtres et possesseurs de la nature »</a> <span>Philotopia · 5 min</span><small>Chapitre 7</small></li>
+<li id="p-62kri"><a href="https://www.youtube.com/watch?v=iaiax4J_lmE" target="_blank" rel="noopener">Explication du texte de Descartes « maîtres et possesseurs de la nature »</a> <span>Philotopia · 5 min</span><small>Chapitre 7</small></li>
 </ul>
 </section>
 <section id="sources">
 <h2>Sources</h2>
-<p>Les citations ont été contrôlées dans ces textes, et l’orthographe ancienne a été modernisée. Pour Galilée, Hume, Kant et Wittgenstein, la traduction a été faite pour ce cours à partir du texte original (pour Wittgenstein, à partir de la traduction anglaise d’Ogden, publiée avec l’original allemand) : celle de ton manuel peut être un peu différente. La phrase de Bachelard a été contrôlée dans plusieurs reproductions de <cite>La Formation de l’esprit scientifique</cite>, sans accès au texte intégral. Platon (<cite>Ménon</cite>), Popper, Kuhn, Dilthey, Weber, Jonas et l’image du poulet de Russell sont résumés sans citation. Les repères biographiques et historiques viennent de connaissances générales.</p>
+<p id="p-5z4d1">Les citations ont été contrôlées dans ces textes, et l’orthographe ancienne a été modernisée. Pour Galilée, Hume, Kant et Wittgenstein, la traduction a été faite pour ce cours à partir du texte original (pour Wittgenstein, à partir de la traduction anglaise d’Ogden, publiée avec l’original allemand) : celle de ton manuel peut être un peu différente. La phrase de Bachelard a été contrôlée dans plusieurs reproductions de <cite>La Formation de l’esprit scientifique</cite>, sans accès au texte intégral. Platon (<cite>Ménon</cite>), Popper, Kuhn, Dilthey, Weber, Jonas et l’image du poulet de Russell sont résumés sans citation. Les repères biographiques et historiques viennent de connaissances générales.</p>
 <ul class="sources">
-<li>Bacon, <a href="https://fr.wikisource.org/wiki/Nouvel_Organum/Livre_premier_—_Chapitre_unique">Nouvel Organum, livre I</a>, aphorisme 3, traduction Riaux, 1843</li>
-<li>Galilée, <a href="https://it.wikisource.org/wiki/Il_Saggiatore/6">Il Saggiatore, § 6</a>, texte italien de 1623</li>
-<li>Descartes, <a href="https://fr.wikisource.org/wiki/Discours_de_la_méthode_(éd._Cousin)/Sixième_partie">Discours de la méthode</a>, sixième partie, édition Cousin</li>
-<li>Pascal, <a href="https://fr.wikisource.org/wiki/Pensées_(Pascal,_éd._Havet)/Fragment_d’un_traité_du_vide">Fragment de préface pour le Traité du vide</a>, édition Havet</li>
-<li>Hume, <a href="https://en.wikisource.org/wiki/Philosophical_Essays_Concerning_Human_Understanding/Essay_4">Philosophical Essays Concerning Human Understanding</a>, essai IV, texte anglais de 1748</li>
-<li>Kant, <a href="http://www.zeno.org/Philosophie/M/Kant,+Immanuel/Kritik+der+reinen+Vernunft/Vorrede+zur+zweiten+Auflage">Kritik der reinen Vernunft, préface de 1787</a>, B XIII et B XXX, texte allemand</li>
-<li>Comte, <a href="https://fr.wikisource.org/wiki/Discours_sur_l’esprit_positif">Discours sur l’esprit positif</a>, édition Schleicher, 1909</li>
-<li>Claude Bernard, <a href="https://fr.wikisource.org/wiki/Introduction_à_l’étude_de_la_médecine_expérimentale">Introduction à l’étude de la médecine expérimentale</a>, Baillière, 1865 (première partie, chapitres I et II ; deuxième partie, chapitre I)</li>
-<li>Durkheim, <a href="https://fr.wikisource.org/wiki/Les_Règles_de_la_méthode_sociologique">Les Règles de la méthode sociologique</a>, chapitre II, Alcan, 1919</li>
-<li>Poincaré, <a href="https://fr.wikisource.org/wiki/La_Science_et_l’Hypothèse/Chapitre_9">La Science et l’Hypothèse</a>, chapitre IX, Flammarion, 1917</li>
-<li>Rabelais, <a href="https://fr.wikisource.org/wiki/Les_Œuvres_de_François_Rabelais_(Éditions_Marty-Laveaux)/Pantagruel/8">Pantagruel, chapitre VIII</a>, édition Marty-Laveaux</li>
-<li>Wittgenstein, <a href="https://en.wikisource.org/wiki/Tractatus_Logico-Philosophicus/6">Tractatus Logico-Philosophicus, 6</a>, traduction Ogden</li>
+<li id="p-1qst4">Bacon, <a href="https://fr.wikisource.org/wiki/Nouvel_Organum/Livre_premier_—_Chapitre_unique">Nouvel Organum, livre I</a>, aphorisme 3, traduction Riaux, 1843</li>
+<li id="p-w4uih">Galilée, <a href="https://it.wikisource.org/wiki/Il_Saggiatore/6">Il Saggiatore, § 6</a>, texte italien de 1623</li>
+<li id="p-1c2c8">Descartes, <a href="https://fr.wikisource.org/wiki/Discours_de_la_méthode_(éd._Cousin)/Sixième_partie">Discours de la méthode</a>, sixième partie, édition Cousin</li>
+<li id="p-afag3">Pascal, <a href="https://fr.wikisource.org/wiki/Pensées_(Pascal,_éd._Havet)/Fragment_d’un_traité_du_vide">Fragment de préface pour le Traité du vide</a>, édition Havet</li>
+<li id="p-de3jm">Hume, <a href="https://en.wikisource.org/wiki/Philosophical_Essays_Concerning_Human_Understanding/Essay_4">Philosophical Essays Concerning Human Understanding</a>, essai IV, texte anglais de 1748</li>
+<li id="p-37688">Kant, <a href="http://www.zeno.org/Philosophie/M/Kant,+Immanuel/Kritik+der+reinen+Vernunft/Vorrede+zur+zweiten+Auflage">Kritik der reinen Vernunft, préface de 1787</a>, B XIII et B XXX, texte allemand</li>
+<li id="p-jkdir">Comte, <a href="https://fr.wikisource.org/wiki/Discours_sur_l’esprit_positif">Discours sur l’esprit positif</a>, édition Schleicher, 1909</li>
+<li id="p-aqz7k">Claude Bernard, <a href="https://fr.wikisource.org/wiki/Introduction_à_l’étude_de_la_médecine_expérimentale">Introduction à l’étude de la médecine expérimentale</a>, Baillière, 1865 (première partie, chapitres I et II ; deuxième partie, chapitre I)</li>
+<li id="p-mdutb">Durkheim, <a href="https://fr.wikisource.org/wiki/Les_Règles_de_la_méthode_sociologique">Les Règles de la méthode sociologique</a>, chapitre II, Alcan, 1919</li>
+<li id="p-hmwu0">Poincaré, <a href="https://fr.wikisource.org/wiki/La_Science_et_l’Hypothèse/Chapitre_9">La Science et l’Hypothèse</a>, chapitre IX, Flammarion, 1917</li>
+<li id="p-v0vyq">Rabelais, <a href="https://fr.wikisource.org/wiki/Les_Œuvres_de_François_Rabelais_(Éditions_Marty-Laveaux)/Pantagruel/8">Pantagruel, chapitre VIII</a>, édition Marty-Laveaux</li>
+<li id="p-xjwwz">Wittgenstein, <a href="https://en.wikisource.org/wiki/Tractatus_Logico-Philosophicus/6">Tractatus Logico-Philosophicus, 6</a>, traduction Ogden</li>
 </ul>
 </section>
 </main>
