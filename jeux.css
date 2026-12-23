@@ -57,8 +57,8 @@
 .jeton { padding: .75rem .95rem; user-select: none; }
 .jeton strong, .jeton small { display: block; } .jeton small { margin-top: .25rem; color: var(--gris); font-size: .9rem; }
 .jeton[aria-pressed=true] { border-color: var(--encre); box-shadow: inset 0 0 0 1.5px var(--encre); background: color-mix(in srgb, var(--ocre) 22%, var(--carte)); }
-#jeu .bonne { border-color: var(--juste); box-shadow: inset .3rem 0 var(--juste); }
-#jeu .mauvaise { border-color: var(--faux); box-shadow: inset .3rem 0 var(--faux); }
+#jeu .bonne, .page-reperes .bonne { border-color: var(--juste); box-shadow: inset .3rem 0 var(--juste); }
+#jeu .mauvaise, .page-reperes .mauvaise { border-color: var(--faux); box-shadow: inset .3rem 0 var(--faux); }
 .eteinte { opacity: .5; }
 
 /* Comparateur */

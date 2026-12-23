@@ -44,6 +44,8 @@ function elements(donnees) {
   for (const [id, auteur, titre, notions] of SUIVI.textes)
     for (const [etape, nom] of Object.entries(ETAPES.textes))
       liste.push({ c: 'explication', notions, nom: `${auteur}, ${titre} : ${nom}`, etat: jeux(notions[0]).textes?.[`${id}/${etape}`], refaire: `atelier-explication.html#${id}` });
+  for (const [id, titre, notions] of SUIVI.reperes)
+    liste.push({ c: 'definitions', notions, nom: `Repère : ${titre}`, etat: jeux(notions[0]).reperes?.[id], refaire: `reperes.html#${id}` });
   return liste;
 }
 const bilan = liste => ({ su: liste.filter(x => x.etat === 'su').length, revoir: liste.filter(x => x.etat === 'revoir').length, sur: liste.length });

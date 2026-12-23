@@ -18,8 +18,9 @@ def lire():
             continue
         if l.startswith('== '):
             x = {'id': l[3:].strip(), 'phrases': [], 'mouvements': [], 'mots': [], 'contresens': [], 'discuter': [], 'theme': [], 'these': [], 'probleme': [], 'expl': []}
-            assert x['id'] in PHILOSOPHES, l
-            x['auteur'] = PHILOSOPHES[x['id']][0]
+            x['philosophe'] = x['id'] if x['id'] in PHILOSOPHES else x['id'].rpartition('-')[0]  # kant-devoir : un autre texte de Kant
+            assert x['philosophe'] in PHILOSOPHES and x['id'] not in {y['id'] for y in textes}, l
+            x['auteur'] = PHILOSOPHES[x['philosophe']][0]
             textes.append(x)
         elif m := re.match(r'(\d)> (.+)', l):
             x['phrases'].append([int(m[1]), m[2]])
@@ -53,6 +54,7 @@ def lire():
         assert x['phrase'][1:].rstrip('.') in entier, (x['id'], x['phrase'])
         for mot, _ in x['mots']:
             assert mot in entier or mot in x['titre'], (x['id'], mot)
+    assert {n for x in textes for n in x['notions'][:1]} == set(NOTIONS), 'une notion n’a pas de texte'
     return textes
 
 def beau(v):
@@ -60,7 +62,7 @@ def beau(v):
     return html.unescape(joli(v)) if isinstance(v, str) and not v.startswith('https:') else [beau(y) for y in v] if isinstance(v, list) else v
 
 def fabriquer():
-    propres = [{k: v if k in ('id', 'cours', 'notions') else beau(v) for k, v in x.items()} for x in lire()]
+    propres = [{k: v if k in ('id', 'philosophe', 'cours', 'notions') else beau(v) for k, v in x.items()} for x in lire()]
     texte = json.dumps(propres, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     return {SORTIE: f'// Fabriqué par construire/bac.py : ne pas modifier à la main.\nwindow.TEXTES_BAC = {texte};\n'}
 

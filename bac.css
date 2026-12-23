@@ -94,3 +94,18 @@ blockquote.extrait-texte { padding: .2rem 0 .2rem 1.1rem; border-left: .25rem so
 @media print { .encadre-lien, .entrees-bac, #entrainer, #preparer { display: none; } .copie { break-inside: avoid; } }
 
 .methode h1 { font-size: var(--titre); }
+
+/* Les repères du programme. Les couleurs sont celles de tout le site : jaune idée, vert exemple, rose piège, bleu auteur. */
+.distinguer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--trait); }
+.cours .distinguer > h3 { margin: 0 0 1.1rem; font-size: 1.6rem; }
+.distinguer .distinctions { gap: .5rem 1.75rem !important; margin-bottom: 1.4rem; } .distinguer .distinctions dt { font: 700 1.1rem/1.55 var(--serif); }
+.cours .distinguer > p { margin: 0 0 .8rem; } .distinguer > p > strong:first-child { background: linear-gradient(transparent 62%, var(--marque, transparent) 62%, var(--marque, transparent) 94%, transparent 94%); }
+.r-idee { --marque: color-mix(in srgb, var(--ocre) 55%, transparent); } .r-exemple { --marque: color-mix(in srgb, var(--sauge) 60%, transparent); }
+.r-piege { --marque: color-mix(in srgb, var(--brique) 40%, transparent); } .r-auteur { --marque: color-mix(in srgb, var(--ciel) 60%, transparent); }
+.r-copie em { font: italic 1.1rem/1.5 var(--serif); }
+.distinguer .aide { font-size: .97rem; } .jeu-repere .suite { margin-top: 1rem !important; } .page-reperes button.bouton { border: 0; font-family: inherit; font-size: 1rem; cursor: pointer; } .page-reperes button.secondaire { border: 1px solid var(--trait); }
+.question-repere { font: 1.25rem/1.45 var(--serif); outline: none; }
+.page-reperes .reponses { display: flex; flex-wrap: wrap; gap: .6rem; } .page-reperes .jeton { min-width: 7rem; text-align: center; }
+.jeu-repere, #melange { scroll-margin-top: 5rem; }
+.etat-repere { color: var(--gris); } .etat-repere::before { content: "✓ "; color: var(--juste); font-weight: 700; } .etat-repere.revoir::before { content: "↻ "; color: var(--faux); }
+@media print { .jeu-repere, #melange { display: none; } .distinguer { break-inside: avoid; } }

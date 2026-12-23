@@ -409,8 +409,12 @@ def section_cours(n, fiches, allege=False):
                   f'<p id="lien-{m}-4"><strong>Auteurs :</strong> {noms}. <strong>Un sujet :</strong> {joli(f["sujet"])}</p>',
                   f'<p id="lien-{m}-5"><a href="../croisements/{f["id"]}.html">Voir {len(f["sujets"]) + len(f["bac"])} sujets, {EN_LETTRES[len(f["sujets"])].lower()} plans détaillés et les auteurs à citer</a></p>', '</article>']
         s += [f'<h3 id="lien-famille">Dans la même famille</h3>', f'<p id="lien-famille-1">Le cours vient de les expliquer. Chaque page ajoute des sujets de bac, des plans détaillés et les auteurs à citer.</p>', '<ul class="croises">', *map(puce, famille), '</ul>']
-    import bac  # bac.py se sert de ce module : on ne le charge qu'ici
-    textes = [f'<a href="../atelier-explication.html#{x["id"]}">{joli(x["auteur"])}</a>' for x in bac.lire() if n in x['notions']]
+    import bac, reperes_bac  # ils se servent de ce module : on ne les charge qu'ici
+    choisis = [x for x in bac.lire() if n in x['notions']]
+    seul = lambda x: sum(y['auteur'] == x['auteur'] for y in choisis) == 1  # deux textes du même auteur : on ajoute l'œuvre
+    textes = [f'<a href="../atelier-explication.html#{x["id"]}">{joli(x["auteur"] if seul(x) else x["auteur"] + " (" + x["titre"].split(",")[0] + ")")}</a>' for x in choisis]
+    utiles = [f'<a href="../reperes.html#{x["id"]}">{joli(x["titre"][0].lower() + x["titre"][1:])}</a>' for x in reperes_bac.tous() if n in x['notions']]
+    s += [f'<p id="lien-reperes"><strong>Repères utiles :</strong> {", ".join(utiles)}.</p>']
     expliquer = f' Tu peux aussi expliquer un texte : {", ".join(textes)}.' if textes else ''
     s += [f'<p id="lien-epreuve"><strong>Pour s’entraîner à l’écrit :</strong> <a href="../atelier-dissertation.html#{n}">construire une dissertation sur {joli(nom(n, True))}</a>, étape par étape.{expliquer}</p>']
     s += ['</section>', '<!-- fin des notions liées -->']
