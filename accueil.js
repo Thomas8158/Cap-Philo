@@ -2,6 +2,13 @@
 (() => {
 const { NOTIONS, el, lire } = window.Site;
 
+/* ---------- Le menu, replié sur téléphone et tablette ---------- */
+const barre = document.querySelector('.barre'), menu = barre.querySelector('.ouvre-menu');
+const plier = oui => { barre.classList.toggle('ouverte', oui); menu.setAttribute('aria-expanded', String(oui)); };
+menu.onclick = () => plier(!barre.classList.contains('ouverte'));
+barre.addEventListener('click', e => { if (e.target.closest('nav a')) plier(false); });
+barre.addEventListener('keydown', e => { if (e.key === 'Escape' && barre.classList.contains('ouverte')) { plier(false); menu.focus(); } });
+
 /* ---------- Reprendre ma lecture ---------- */
 const VERSIONS = { cours: 'Cours complet', 'cours-allege': 'Cours allégé' };
 function reprendre() {

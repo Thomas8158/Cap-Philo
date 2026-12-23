@@ -37,7 +37,7 @@ function dire(texte, action, faire) {
   minuteur = setTimeout(() => annonce.classList.remove('visible'), action ? 7000 : 3500);
 }
 
-const dock = el('div', { class: 'dock', role: 'group', 'aria-label': 'Outils de lecture' });
+const dock = el('div', { class: 'dock', role: 'region', 'aria-label': 'Outils de lecture' });
 
 /* ---------- Placer un passage dans la page ----------
    Un passage est retenu par la partie qui le contient, sa position en caractères et son texte :

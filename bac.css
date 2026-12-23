@@ -92,3 +92,5 @@ blockquote.extrait-texte { padding: .2rem 0 .2rem 1.1rem; border-left: .25rem so
   .copie { padding: 1rem 1.1rem; } .sur-le-sujet { padding-inline: 1.1rem; }
 }
 @media print { .encadre-lien, .entrees-bac, #entrainer, #preparer { display: none; } .copie { break-inside: avoid; } }
+
+.methode h1 { font-size: var(--titre); }

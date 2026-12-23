@@ -1,7 +1,7 @@
 /* Mon compte, Confidentialité */
-.page-compte { max-width: 66rem; margin: 0 auto; padding: 3.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.page-compte { max-width: var(--page); margin: 0 auto; padding: var(--haut) var(--bord) 6rem; }
 .page-compte > section, .page-compte > header { padding: 0; }
-.page-compte h1 { font-size: clamp(2.1rem, 4.5vw, 3.1rem); }
+.page-compte h1 { font-size: var(--titre); }
 .page-compte h2 { font-size: 1.5rem; }
 .chapeau { max-width: 40rem; margin: .75rem 0 0; font: italic 1.25rem/1.5 var(--serif); color: var(--encre); }
 

@@ -2,8 +2,8 @@
 .fam-brique { --teinte: var(--brique); } .fam-ciel { --teinte: var(--ciel); } .fam-lilas { --teinte: var(--lilas); } .fam-sauge { --teinte: var(--sauge); }
 
 /* La carte et sa liste */
-.page-croiser { max-width: 88rem; margin: auto; padding: 3rem clamp(1.25rem, 4vw, 4rem) 6rem; }
-.page-croiser h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.page-croiser { max-width: 88rem; margin: auto; padding: var(--haut) var(--bord) 6rem; }
+.page-croiser h1 { font-size: var(--titre); }
 .page-croiser .chapeau { max-width: 44rem; margin-bottom: 1.5rem !important; }
 .carte-et-liste { display: grid; grid-template-columns: minmax(0, 44rem) minmax(20rem, 1fr); gap: 1rem 4rem; align-items: start; }
 .cote-carte { position: sticky; top: 4.5rem; }
@@ -30,8 +30,8 @@
 .page-croiser .bande { margin-top: 4rem; padding: 2rem 0 0; border-top: 1px solid var(--trait); } .bande p { max-width: 44rem; }
 
 /* Une page par croisement */
-.croisement { max-width: 54rem; margin: auto; padding: 2.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }
-.croisement h1 { font-size: clamp(2.2rem, 5vw, 3.4rem) !important; } .croisement .chapeau { margin-bottom: 0 !important; }
+.croisement { max-width: var(--page); margin: auto; padding: var(--haut) var(--bord) 6rem; } .notion .croisement > * { max-width: 47rem; }
+.croisement h1 { font-size: var(--titre) !important; } .croisement .chapeau { margin-bottom: 0 !important; }
 .croisement .fil-croisement { margin-bottom: .75rem; color: var(--gris); }
 .croisement > section { margin-top: 3.25rem; } .croisement h2 { font-size: 1.75rem; margin-bottom: 1rem; }
 .regards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; margin: 1.5rem 0; }
@@ -64,10 +64,10 @@
 @media (max-width: 1000px) { .carte-et-liste { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; } .cote-carte { position: static; } #carte-notions { max-height: none; max-width: 40rem; margin: auto; } }
 @media (max-width: 640px) { .regards { grid-template-columns: 1fr; } #carte-notions { font-size: 31px; } .page-croiser { padding-top: 2rem; } }
 .vers-atelier a { font-weight: 600; text-decoration-color: var(--ocre); text-underline-offset: .2em; }
-@media print { .vers-atelier, .suite-croisement, .page-croiser .bande, .choix-notion { display: none; } .croisement { max-width: none; padding: 0; } .suite-sujets { display: none; } }
+@media print { .vers-atelier, .suite-croisement, .page-croiser .bande, .choix-notion { display: none; } .croisement, .notion .croisement > * { max-width: none; } .croisement { padding: 0; } .suite-sujets { display: none; } }
 
 /* Les exercices (avec jeux.css) */
-.page-exercices { max-width: 68rem; margin: auto; padding: 2.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.page-exercices { max-width: var(--page); margin: auto; padding: var(--haut) var(--bord) 6rem; }
 .page-exercices .fil-croisement { margin: 0 0 .5rem; color: var(--gris); }
 .reponses { display: grid; gap: .7rem; max-width: 46rem; margin-bottom: 1.1rem; }
 .page-exercices .puce.bonne, .page-exercices .puce.mauvaise { box-shadow: inset 0 0 0 1px currentColor; }

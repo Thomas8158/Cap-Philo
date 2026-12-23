@@ -1,7 +1,7 @@
 /* Page « Rechercher » */
-.page-recherche { max-width: 60rem; margin: 0 auto; padding: 3rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.page-recherche { max-width: var(--page); margin: 0 auto; padding: var(--haut) var(--bord) 6rem; }
 .page-recherche > section { padding: 0; }
-.page-recherche h1 { margin-bottom: 1.25rem; font-size: clamp(2.1rem, 4.5vw, 3.1rem); }
+.page-recherche h1 { margin-bottom: 1.25rem; font-size: var(--titre); }
 .page-recherche #recherche { max-width: none; margin-bottom: .75rem; }
 .page-recherche #recherche input { padding-block: .95rem; font-size: 1.125rem; }
 .page-recherche .note { min-height: 1.6em; }
@@ -21,7 +21,7 @@
 .t-citation strong { font-weight: 400; font-style: italic; }
 .t-passage { display: flex; flex-direction: column-reverse; }
 .t-passage p { margin: 0; color: var(--encre); } .t-passage strong { color: var(--gris); font: .95rem/1.5 var(--sans); text-decoration: underline; text-underline-offset: .2em; }
-.trouve mark { padding: 0 .1em; border-radius: .15em; background: color-mix(in srgb, var(--ocre) 45%, transparent); }
+.trouve mark { color: var(--encre); padding: 0 .1em; border-radius: .15em; background: color-mix(in srgb, var(--ocre) 45%, transparent); }
 .trouve .aussi { display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
 .trouve .aussi a { padding: .2rem 0; color: var(--encre); font-size: .95rem; text-underline-offset: .2em; }
 .plus { padding: .7rem 0; border: 0; background: none; color: inherit; font: 600 1rem var(--sans); text-decoration: underline; text-decoration-color: var(--ocre); text-underline-offset: .25em; cursor: pointer; }

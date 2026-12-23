@@ -14,27 +14,9 @@ const suivi = () => lire(CLE) || memoire;
 const garder = v => { Object.assign(memoire, v); try { localStorage.setItem(CLE, JSON.stringify({ ...suivi(), ...v })); } catch { /* navigation privée */ } };
 
 /* ---------- La barre de lecture (téléphone, tablette) et l'avancement ---------- */
-const titreIci = el('span', { class: 'ou' }, 'Sommaire'), part = el('span', { class: 'part' });
-const ouvreSommaire = el('button', { type: 'button', class: 'ouvre-sommaire', 'aria-expanded': 'false' }, titreIci, part);
-const barre = el('div', { class: 'fil' }, ouvreSommaire);
-const jauge = el('div', { class: 'jauge-lecture', 'aria-hidden': 'true' }, el('span'));
-barre.append(jauge);
-cadre.before(barre);
+const { barre, titreIci, part, jauge, panneau } = window.Site.barreSommaire(cadre); // site.js
 const avancement = el('p', { class: 'avancement' });
 if (estCours) sommaire.prepend(avancement);
-
-const panneaux = [];
-function panneau(bouton, cible, nom) {
-  cible.id ||= nom; bouton.setAttribute('aria-controls', cible.id);
-  const p = { ouvrir(oui) { if (oui) panneaux.forEach(x => x !== p && x.ouvrir(false)); cible.classList.toggle('ouvert', oui); bouton.setAttribute('aria-expanded', String(oui)); }, cible, bouton };
-  bouton.onclick = () => p.ouvrir(!cible.classList.contains('ouvert'));
-  panneaux.push(p);
-  return p;
-}
-const plan = panneau(ouvreSommaire, sommaire, 'sommaire');
-sommaire.addEventListener('click', e => { if (e.target.closest('a')) plan.ouvrir(false); });
-document.addEventListener('pointerdown', e => panneaux.forEach(p => { if (p.cible.classList.contains('ouvert') && !p.cible.contains(e.target) && !p.bouton.contains(e.target)) p.ouvrir(false); }));
-addEventListener('keydown', e => { if (e.key === 'Escape') panneaux.forEach(p => { if (p.cible.classList.contains('ouvert')) { p.ouvrir(false); p.bouton.focus(); } }); });
 
 /* ---------- Les repères du chapitre : auteurs, mots à savoir, notions liées ---------- */
 const reperes = el('aside', { class: 'reperes-ch', 'aria-label': 'Repères du chapitre' });
@@ -59,6 +41,7 @@ function montrerReperes(ch) {
   const mots = ch ? MOTS[ch.but.id] || [] : [];
   // Dans un chapitre : les croisements qui s'appuient sur lui. Ailleurs : la famille de la notion.
   const liees = ch && MOTS.liens?.[ch.but.id] || famille.map(x => [x.nom, x.a.hash]);
+  reperes.hidden = !auteurs.size && !mots.length && !liees.length;
   reperes.replaceChildren(
     el('h2', {}, ch ? `Chapitre ${chapitres.indexOf(ch) + 1}` : 'Repères'),
     ...(auteurs.size ? [el('h3', {}, 'Auteurs'), el('ul', { class: 'pastilles' }, ...[...auteurs].map(([h, nom]) => el('li', {}, el('a', { href: `auteurs.html${h}` }, nom))))] : []),
@@ -150,7 +133,6 @@ if (estCours && ancien && ancien.part > .03 && ancien.part < .97 && !location.ha
   barre.before(reprise);
 }
 
-document.body.classList.add('avec-lecture');
 let prevu = false;
 const suivre = () => { if (!prevu) { prevu = true; requestAnimationFrame(() => { prevu = false; situer(); }); } };
 addEventListener('scroll', suivre, { passive: true });
