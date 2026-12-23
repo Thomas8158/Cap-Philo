@@ -1,0 +1,435 @@
+# Le répertoire des philosophes. Écrit à la main, lu par construire/repertoire.py.
+# Tout le reste d'une page (thèses, œuvres, concepts, citations, dialogues) vient des fiches d'auteurs des notions.
+#
+# == identifiant | époque du programme (antique, moderne, contemporaine) | * si l'auteur est dans la liste officielle | qui il est, en une ligne
+# P  présentation, seulement si aucune fiche ne dit déjà qui il est
+# F  le fil qui relie ses thèses (auteurs présents dans plusieurs notions)
+# D  ce qu'il ne faut pas confondre ou fondre en une seule thèse
+
+== adorno | contemporaine | | Philosophes allemands de l’École de Francfort
+P Max Horkheimer et Theodor Adorno dirigent l’École de Francfort. Exilés aux États-Unis pendant le nazisme, ils se demandent comment la civilisation des Lumières a pu mener à la barbarie.
+D Ils critiquent une raison réduite au calcul des moyens, non la raison elle-même : leur livre veut sauver les Lumières.
+
+== alain | contemporaine | * | Philosophe français, professeur de lycée et auteur de courts « propos »
+F Dans les deux notions, Alain défend la volonté : on est responsable de sa pensée comme de son humeur.
+D Il refuse qu’un autre moi pense à notre place, mais il ne nie pas les mécanismes du corps, qui expliquent selon lui ce que Freud attribue à l’inconscient.
+D Dire que le bonheur se veut ne signifie pas qu’il suffit de le vouloir pour l’avoir : il faut agir.
+
+== anders | contemporaine | | Philosophe allemand, penseur critique de la technique
+D Son sujet n’est pas la machine en elle-même, mais le décalage entre ce que nous savons fabriquer et ce que nous pouvons imaginer.
+
+== anselme | antique | * | Moine et théologien, archevêque de Cantorbéry
+P Né à Aoste, moine puis abbé en Normandie puis archevêque de Cantorbéry. Il veut comprendre par la raison ce qu’il croit déjà par la foi.
+D Son argument part d’un croyant qui cherche à comprendre. Celui de Descartes, proche dans la forme, part de l’idée claire que j’ai de Dieu.
+
+== arendt | contemporaine | * | Philosophe politique d’origine allemande, exilée aux États-Unis
+F Arendt veut comprendre ce qui détruit un monde commun, et ce qui permet de le refaire : penser, agir, pardonner, promettre, dire les faits.
+D La « banalité du mal » vient de son reportage sur le procès Eichmann. Elle vise l’absence de pensée du criminel, et ne dit pas que le crime est banal ni que chacun est coupable.
+D Condition de l’homme moderne est un autre travail : il distingue le travail, l’œuvre et l’action. Le travail n’y est pas le contraire de la pensée, mais l’activité liée aux besoins de la vie.
+
+== aristote | antique | * | Philosophe grec, élève de Platon, fondateur du Lycée
+F Aristote cherche partout la fin d’une chose, c’est-à-dire ce vers quoi elle tend quand elle s’accomplit : la plante, la cité, la vie humaine.
+D La raison qui démontre (Seconds Analytiques) n’est pas la prudence, qui délibère sur ce qui peut être autrement (Éthique à Nicomaque).
+D « L’art imite la nature » (Physique) parle de tout savoir-faire. L’imitation de la Poétique concerne la tragédie : ce n’est pas la même question.
+D Ses pages sur l’esclavage appartiennent à La Politique. Elles se discutent : ne les fais pas passer pour une conséquence nécessaire de sa morale.
+
+== augustin | antique | * | Évêque d’Hippone et père de l’Église
+F Dans les deux textes, Augustin part de ce que l’homme ne peut pas fonder seul : un État sans justice, un présent qui s’enfuit.
+D Les Confessions interrogent l’âme qui mesure le temps. La Cité de Dieu juge les royaumes de la terre. On ne passe pas de l’une à l’autre sans le dire.
+
+== austin | contemporaine | | Philosophe anglais du langage ordinaire
+P Professeur à Oxford. Il étudie ce que nous faisons quand nous parlons, à partir des phrases de tous les jours.
+D Un énoncé performatif n’est ni vrai ni faux : il réussit ou il échoue, selon les circonstances et la personne qui parle.
+
+== bachelard | contemporaine | * | Philosophe français des sciences
+D Rompre avec l’opinion est une exigence de la science. Ce n’est pas une condamnation de toute opinion dans la vie ou dans la cité.
+
+== bacon | moderne | * | Philosophe et homme d’État anglais, promoteur de la méthode expérimentale
+P Juriste et chancelier d’Angleterre. Il veut remplacer la logique héritée d’Aristote par une méthode qui interroge les faits, et mettre le savoir au service des hommes.
+F Un seul livre, le Novum Organum, sert dans les trois notions : pour agir sur la nature, il faut la connaître ; pour la connaître, il faut d’abord écarter nos idées fausses.
+D « On ne commande à la nature qu’en lui obéissant » ne dit pas que l’on peut tout lui faire : la puissance passe par la connaissance de ses lois.
+
+== baudelaire | contemporaine | | Poète et critique d’art français
+P Auteur des Fleurs du mal, recueil condamné en 1857, et de textes de critique sur les peintres de son temps.
+D Trouver de la beauté dans le mal n’est pas approuver le mal : c’est le travail du poète qui transforme sa matière.
+
+== beauvoir | contemporaine | * | Philosophe et romancière française, existentialiste
+P Agrégée de philosophie, compagne de pensée de Sartre. Elle publie Pour une morale de l’ambiguïté en 1947 et Le Deuxième Sexe en 1949.
+D Elle garde l’idée de Sartre que l’homme se fait lui-même, mais elle insiste sur les situations qui ferment l’avenir de certains.
+
+== beccaria | moderne | | Juriste et philosophe italien des Lumières
+P Marquis milanais, il publie à vingt-six ans Des délits et des peines (1764), qui inspire dans toute l’Europe la critique de la torture et de la peine de mort.
+D Il justifie la peine par son utilité pour l’avenir. Kant la justifie par la faute passée : ne les range pas ensemble.
+
+== benjamin | contemporaine | * | Philosophe et critique allemand
+P Critique littéraire et philosophe, proche de l’École de Francfort. Juif et opposant au nazisme, il s’exile à Paris et meurt à la frontière espagnole en 1940.
+D La perte de l’aura n’est pas seulement un déclin : elle ouvre aussi l’art à un public plus large et à un usage politique.
+
+== bentham | moderne | * | Philosophe et juriste anglais, fondateur de l’utilitarisme
+P Juriste de formation, il veut réformer les lois en leur donnant une mesure unique : leur effet sur le bonheur de tous.
+D Bentham compte la quantité des plaisirs. Mill, son héritier, ajoute une différence de qualité.
+
+== benveniste | contemporaine | | Linguiste français
+P Professeur au Collège de France. Ses Problèmes de linguistique générale étudient la place de celui qui parle dans la langue.
+D Il ne dit pas que les animaux ne communiquent pas. Il dit que leur communication est un code, sans dialogue.
+
+== bergson | contemporaine | * | Philosophe français de la durée et de la création
+F Bergson oppose partout deux regards : l’intelligence, qui découpe et fixe pour agir, et l’intuition, qui suit le mouvement et la durée.
+D Il ne condamne ni l’intelligence ni le langage : ils sont faits pour l’action. L’erreur est de leur demander ce que seule l’expérience intérieure ou l’art peut donner.
+D Homo faber vient de L’Évolution créatrice. La religion statique et la religion dynamique viennent des Deux Sources, vingt-cinq ans plus tard.
+
+== bernard | contemporaine | | Médecin français, théoricien de la méthode expérimentale
+D L’idée vient avant l’expérience, mais elle ne la remplace pas : le savant doit accepter d’être démenti.
+
+== laboetie | moderne | | Magistrat et écrivain français, ami de Montaigne
+P Il écrit très jeune le Discours de la servitude volontaire. Son ami Montaigne lui rendra hommage dans les Essais.
+F Un seul texte sert dans les deux notions. Il répond à une question d’État (d’où vient la force du tyran ?) et à une question de liberté (pourquoi accepte-t-on de servir ?).
+D Il ne dit pas que les opprimés méritent leur sort : il explique le pouvoir par l’habitude, l’intérêt et la peur, et montre qu’il suffirait de ne plus le soutenir.
+
+== bourdieu | contemporaine | | Sociologue français
+P Professeur au Collège de France, il étudie comment les inégalités se transmettent, par l’école, la culture et les goûts.
+F Dans les deux notions, Bourdieu montre du social là où nous croyons voir un choix personnel.
+D L’habitus n’est pas l’inconscient de Freud : il vient de l’éducation et du milieu, non du refoulement d’un désir.
+
+== camus | contemporaine | | Écrivain et philosophe français, prix Nobel de littérature
+P Né en Algérie, journaliste dans la Résistance, auteur de L’Étranger, de La Peste et du Mythe de Sisyphe.
+F L’essai et l’article de journal ont le même fond : le monde ne donne pas de sens tout fait, c’est donc aux hommes de fixer des limites.
+D L’absurde n’est ni dans l’homme ni dans le monde, mais dans leur face-à-face. Et l’article sur Hiroshima est une prise de position, non une théorie de la technique.
+
+== clastres | contemporaine | | Ethnologue français
+P Il a vécu parmi des peuples d’Amérique du Sud, et tire de ce terrain une critique de nos idées sur le pouvoir.
+D Il ne dit pas que ces sociétés n’ont pas de pouvoir, mais que leur chef n’a pas celui de commander.
+
+== comte | contemporaine | * | Philosophe français, fondateur du positivisme
+F Les deux thèses se tiennent : si la science ne cherche que des lois entre des faits observables, regarder en soi-même n’est pas une méthode scientifique.
+D « Positif » veut dire ici réel, certain et précis, et non optimiste.
+
+== constant | contemporaine | | Écrivain et homme politique français, penseur libéral
+P Né à Lausanne, député et romancier, il défend les libertés individuelles sous la Révolution, l’Empire et la Restauration.
+D Il ne défend pas le mensonge en général : il demande à qui la vérité est due. C’est à lui que répond Kant dans Sur un prétendu droit de mentir par humanité.
+
+== danto | contemporaine | | Philosophe et critique d’art américain
+P Professeur à New York, il se demande depuis une exposition d’Andy Warhol, en 1964, pourquoi une boîte identique à celle d’un magasin peut être une œuvre.
+D Il ne dit pas que tout est de l’art : il faut un sens incarné et une histoire de l’art qui permette de le lire.
+
+== darwin | contemporaine | | Naturaliste anglais, auteur de L’Origine des espèces
+P Après un voyage de cinq ans autour du monde, il publie en 1859 L’Origine des espèces.
+D La sélection naturelle décrit ce qui arrive. Elle ne dit pas ce qui doit être : en tirer une morale du plus fort est un contresens.
+
+== descartes | moderne | * | Philosophe et savant français, fondateur de la philosophie moderne
+F Descartes cherche une certitude qui résiste au doute, puis reconstruit tout le reste à partir d’elle, avec ordre.
+D « Je pense, donc je suis » vient du Discours de la méthode. Dans les Méditations, la formule est autre : « je suis, j’existe » est vrai chaque fois que je le pense.
+D Changer ses désirs plutôt que l’ordre du monde est une règle de morale provisoire. Se rendre « comme maîtres et possesseurs de la nature » est le but de la science. Les deux phrases sont dans le même livre, mais ne parlent pas de la même chose.
+D L’erreur est possible parce que la volonté est plus étendue que l’entendement, et non parce que la raison serait mauvaise.
+
+== descola | contemporaine | | Anthropologue français
+P Élève de Lévi-Strauss et professeur au Collège de France, il a vécu chez les Achuar, en Amazonie.
+D Il ne dit pas que la nature n’existe pas, mais que la séparer de la culture est une façon parmi d’autres d’ordonner le monde.
+
+== dilthey | contemporaine | | Philosophe allemand des sciences humaines
+P Professeur à Berlin, il veut donner aux sciences de l’esprit une méthode aussi rigoureuse que celle des sciences de la nature, mais différente.
+D Comprendre n’est pas deviner ce que l’autre ressent : c’est interpréter des signes, des œuvres et des actes.
+
+== duchamp | contemporaine | | Artiste français, inventeur du ready-made
+P Peintre, puis inventeur du ready-made. Il propose en 1917 un urinoir renversé, Fontaine, à une exposition de New York.
+D C’est un artiste, non un théoricien : cite-le comme un exemple qui pose un problème, pas comme une preuve.
+
+== durkheim | contemporaine | * | Sociologue français, fondateur de la sociologie comme science
+F Durkheim explique par la société ce que chacun croit trouver en lui : le devoir, la croyance, la solidarité, et même le suicide.
+D Dire que la religion a une cause sociale n’est pas dire qu’elle est fausse ou inutile : pour lui, elle exprime une réalité, celle du groupe.
+D La solidarité organique (De la division du travail social) concerne les sociétés modernes. Elle s’oppose à la solidarité mécanique, fondée sur la ressemblance.
+
+== ellul | contemporaine | | Juriste et sociologue français, critique de la technique
+D Par « technique », il entend la recherche du moyen le plus efficace dans tous les domaines, et pas seulement les machines.
+
+== epictete | antique | * | Philosophe stoïcien, ancien esclave
+F Une seule distinction fait tout le travail : ce qui dépend de nous et ce qui n’en dépend pas.
+D Accepter ce qui arrive n’est pas renoncer à agir : nos jugements et nos choix restent à nous.
+D « Suivre la nature » veut dire vivre selon la raison, et non céder à ses instincts, comme le veut Calliclès.
+
+== epicure | antique | * | Philosophe grec, fondateur du Jardin
+F Les deux thèses viennent de la même lettre : elle soigne nos craintes, celle de la mort comme celle de manquer.
+D Le plaisir dont il parle est l’absence de trouble, non la recherche des plaisirs les plus vifs. « Épicurien » a pris dans la langue courante un sens presque opposé.
+
+== eschyle | antique | | Poète tragique grec
+P Le plus ancien des trois grands tragiques d’Athènes. L’Orestie raconte le passage de la vengeance familiale au tribunal.
+D C’est une tragédie, non un traité : elle met en scène un problème, à toi d’en tirer l’argument.
+
+== feuerbach | contemporaine | * | Philosophe allemand, critique de la religion
+D Il ne se contente pas de nier Dieu : il veut rendre à l’homme les qualités qu’il a projetées hors de lui.
+
+== foucault | contemporaine | * | Philosophe et historien français
+P Professeur au Collège de France. Il fait l’histoire des institutions qui définissent la folie, la maladie ou la délinquance.
+D Il n’explique pas comment punir mieux : il montre quel pouvoir s’exerce à travers des peines jugées plus douces.
+
+== freud | contemporaine | * | Médecin autrichien, fondateur de la psychanalyse
+F Une même hypothèse sert partout : une part de notre vie psychique nous échappe et agit quand même, dans nos rêves, nos croyances et nos souvenirs.
+D Une illusion n’est pas une erreur : c’est une croyance portée par un désir, et elle peut être vraie (L’Avenir d’une illusion).
+D L’inconscient n’est pas seulement ce que l’on a oublié. Il est maintenu à l’écart par une force, le refoulement.
+D Que le moi ne soit pas « maître dans sa propre maison » ne supprime pas la responsabilité : la cure veut au contraire rendre au moi du terrain.
+
+== galilee | moderne | | Mathématicien et physicien italien
+D Il ne dit pas que la nature n’est faite que de nombres, mais qu’on ne la comprend pas sans la langue des mathématiques.
+
+== gautier | contemporaine | | Écrivain français, défenseur de l’art pour l’art
+P Poète et romancier. La préface de Mademoiselle de Maupin (1835) attaque ceux qui demandent aux livres d’être utiles à la morale.
+D Il défend l’indépendance de l’œuvre. Kant parle du jugement de goût, qui est sans intérêt : les deux idées se ressemblent sans se confondre.
+
+== gorz | contemporaine | | Philosophe et journaliste français
+P Né à Vienne, proche de Sartre, puis pionnier de l’écologie politique. Il critique la place du travail salarié dans nos vies.
+D Il ne veut pas supprimer toute activité, mais réduire le travail contraint pour en libérer d’autres.
+
+== hegel | contemporaine | * | Philosophe allemand, penseur de l’histoire et de la dialectique
+F Pour Hegel, rien ne devient soi-même sans passer par un autre : l’esprit se reconnaît dans son travail, ses œuvres, ses mots et ses institutions.
+D Dans la Phénoménologie de l’esprit, le serviteur se forme par son travail. C’est un moment de l’histoire de la conscience, et non un éloge de la servitude.
+D « Ce qui est rationnel est réel » ne justifie pas tout ce qui existe : le réel dont il parle est ce que la raison accomplit, pas n’importe quel fait.
+
+== heidegger | contemporaine | * | Philosophe allemand de l’existence et de l’être
+F Dans les deux notions, Heidegger demande comment les choses se montrent à nous : à partir de la mort, ou à travers la technique.
+D Être et Temps (1927) analyse l’existence humaine. La conférence sur la technique vient un quart de siècle plus tard et pose une autre question.
+D L’essence de la technique n’est pas l’ensemble des machines : c’est une manière de voir le monde comme un stock.
+
+== hobbes | moderne | * | Philosophe anglais, théoricien du pouvoir souverain
+F Hobbes explique tout par des corps en mouvement et par la crainte. L’État, la justice et même le langage sont des artifices que les hommes fabriquent.
+D L’état de guerre n’est pas une bataille permanente : c’est la menace constante, tant qu’aucun pouvoir ne garantit la paix.
+D Il ne parle pas d’une nature humaine méchante, mais d’hommes égaux qui ont peur les uns des autres.
+
+== hume | moderne | * | Philosophe écossais, empiriste et sceptique
+F Hume demande de quelle expérience vient chaque idée. Quand il n’en trouve pas, il montre l’habitude ou le sentiment qui l’a produite.
+D Il ne nie pas que les choses aient des causes : il nie que nous puissions prouver ce lien par la raison.
+D Dire que la morale repose sur le sentiment n’est pas dire que chacun a la sienne : les hommes partagent des sentiments. De même, il existe pour lui une norme du goût.
+D L’argument sur ce qui est et ce qui doit être vient du livre III du Traité. Il ne porte pas sur les sciences, mais sur la morale.
+
+== husserl | contemporaine | * | Philosophe allemand, fondateur de la phénoménologie
+D L’intentionnalité n’a rien à voir avec le fait d’avoir une intention : elle dit que toute conscience est conscience de quelque chose.
+
+== huxley | contemporaine | | Romancier anglais, auteur du Meilleur des mondes
+P Son roman, paru en 1932, imagine une société où chacun est conditionné dès avant la naissance pour aimer sa place.
+D C’est un roman : il ne prouve rien, il oblige à se demander ce que l’on perdrait dans un bonheur sans liberté.
+
+== james | contemporaine | * | Philosophe et psychologue américain, pragmatiste
+P Professeur à Harvard, l’un des fondateurs de la psychologie scientifique et du pragmatisme.
+D Il ne dit pas qu’est vrai ce qui m’arrange : une idée doit tenir face à l’expérience et s’accorder avec ce que nous savons déjà.
+
+== jonas | contemporaine | * | Philosophe allemand, penseur de la responsabilité
+F Un seul livre, Le Principe responsabilité, sert dans les quatre notions : un pouvoir qui engage l’avenir crée des devoirs nouveaux.
+D Il ne refuse pas la technique. Il demande une prudence à la mesure de ses effets, quand ils sont incertains et irréversibles.
+D Notre devoir envers les générations futures n’est pas un contrat : elles ne peuvent rien nous donner en échange.
+
+== jung | contemporaine | | Psychiatre suisse, d’abord disciple de Freud
+P Longtemps proche de Freud, il se sépare de lui et fonde sa propre école, la psychologie analytique.
+D L’inconscient collectif n’est pas celui de Freud, qui se forme dans l’histoire de chacun. Freud a refusé cette idée.
+
+== kant | moderne | * | Philosophe allemand, auteur des trois Critiques
+F Kant demande à chaque fois ce que la raison peut, et où elle doit s’arrêter : ce que je peux savoir, ce que je dois faire, ce qu’il m’est permis d’espérer.
+D Connaître n’est pas agir. La Critique de la raison pure montre que la liberté, Dieu et l’âme ne peuvent pas être connus. La Critique de la raison pratique les retrouve, mais comme ce que la morale oblige à penser ou permet d’espérer.
+D Le jugement de goût (Critique de la faculté de juger) est une troisième question : il n’est ni une connaissance ni un devoir.
+D Agir par devoir n’est pas agir conformément au devoir : le marchand honnête par intérêt respecte la loi sans mérite moral.
+
+== kierkegaard | contemporaine | * | Philosophe danois, penseur de l’existence
+P Écrivain chrétien de Copenhague, il critique la religion de façade de son temps et les systèmes, comme celui de Hegel, qui oublient l’individu.
+D Le saut de la foi n’est pas un coup de tête : c’est un engagement pris en sachant qu’aucune preuve ne viendra le garantir.
+
+== klee | contemporaine | | Peintre et professeur, né en Suisse
+P Peintre allemand né en Suisse, professeur au Bauhaus. Il réfléchit à son métier dans des conférences et des textes brefs.
+D « Rendre visible » ne veut pas dire illustrer une idée : c’est la forme elle-même qui fait voir autrement.
+
+== kuhn | contemporaine | | Historien et philosophe américain des sciences
+D Il ne dit pas que toutes les théories se valent : il dit que changer de paradigme change aussi les questions et les critères.
+
+== lacan | contemporaine | | Psychiatre et psychanalyste français
+P Il propose un « retour à Freud » en s’appuyant sur la linguistique, notamment celle de Saussure.
+D Sa formule sur l’inconscient et le langage est une interprétation de Freud. Ne l’attribue pas à Freud lui-même.
+
+== lafargue | contemporaine | | Militant socialiste français, gendre de Marx
+P Médecin et militant. Il publie en 1880 Le Droit à la paresse, un pamphlet écrit contre le « droit au travail ».
+D C’est un pamphlet, volontairement excessif : il vise la surproduction et les longues journées d’usine, non toute activité.
+
+== laplace | moderne | | Mathématicien et astronome français
+P Savant de la Révolution et de l’Empire. Il montre comment calculer les mouvements du système solaire et fonde la théorie des probabilités.
+D L’intelligence qu’il imagine est un idéal : c’est parce que nous ne l’avons pas que nous avons besoin des probabilités.
+
+== leibniz | moderne | * | Philosophe, mathématicien et diplomate allemand
+F Pour Leibniz, tout a une raison et rien ne se fait par saut : c’est vrai du monde, de nos vérités et jusque de nos perceptions les plus faibles.
+D Ses petites perceptions sont trop faibles ou trop mêlées pour être remarquées. L’inconscient de Freud est écarté par une force : ce n’est pas la même idée.
+D Les vérités de fait ont aussi une raison, mais nous ne pouvons pas la dérouler jusqu’au bout, comme nous le faisons pour une vérité de raison.
+
+== leopold | contemporaine | | Forestier américain, penseur de l’écologie
+P Forestier puis professeur, il publie ses observations dans l’Almanach d’un comté des sables, paru en 1949 après sa mort.
+D Il n’interdit pas d’utiliser la nature : il demande de compter la terre parmi ceux envers qui l’on a des devoirs.
+
+== leroi-gourhan | contemporaine | | Préhistorien et ethnologue français
+P Professeur au Collège de France, il étudie les outils préhistoriques pour comprendre comment l’homme s’est formé avec eux.
+D L’outil prolonge le corps, mais il ne vient pas après un homme déjà complet : les deux se sont développés ensemble.
+
+== levinas | contemporaine | * | Philosophe français, penseur de l’éthique
+P Né en Lituanie, il fait connaître Husserl et Heidegger en France. Prisonnier pendant la guerre, il perd ses parents et ses frères dans l’extermination des Juifs.
+D Le visage n’est pas ce que je vois d’une figure : c’est la fragilité d’autrui, qui m’oblige avant que j’aie choisi.
+
+== levi-strauss | contemporaine | * | Anthropologue français
+F Dans les deux notions, il cherche ce qui est commun à tous les hommes sous la diversité des cultures.
+D La prohibition de l’inceste est universelle comme la nature et prend la forme d’une règle comme la culture : c’est pour cela qu’elle sert de passage.
+D La « pensée sauvage » n’est pas la pensée des sauvages : c’est une manière de classer le monde qui existe aussi chez nous.
+
+== locke | moderne | * | Philosophe et médecin anglais, penseur du libéralisme politique
+F Locke part de la personne : elle se définit par sa conscience et se possède elle-même. L’État n’est là que pour protéger ce qu’elle a déjà.
+D L’Essai sur l’entendement humain parle de l’identité de la personne. Le Second traité parle de ses droits. L’un ne se déduit pas simplement de l’autre.
+D Sa tolérance a des limites : la Lettre exclut notamment les athées. Il faut le dire quand on la cite.
+
+== lucrece | antique | * | Poète latin, disciple d’Épicure
+P On sait peu de choses de sa vie. Son poème De la nature expose en latin la physique et la morale d’Épicure.
+D Il combat la peur des dieux et les crimes qu’elle inspire. Il ne nie pas que des dieux existent : ils ne s’occupent pas de nous.
+
+== marx | contemporaine | * | Philosophe et économiste allemand, critique du capitalisme
+F Marx explique les idées, le droit, la religion et l’État à partir de la manière dont les hommes produisent leur vie.
+D Les Manuscrits de 1844 parlent d’un travail aliéné, étranger à celui qui le fait. Le Capital, plus tard, analyse l’exploitation : le temps de travail non payé.
+D Il ne dit pas que la machine asservit, mais son usage capitaliste. C’est ce qui le sépare d’Ellul.
+D L’« opium du peuple » n’est pas une insulte : la religion soulage une souffrance réelle, et c’est cette souffrance qu’il faut supprimer.
+
+== merleau-ponty | contemporaine | * | Philosophe français du corps et de la perception
+P Professeur au Collège de France, ami puis critique de Sartre. Il étudie la perception à partir du corps que nous sommes.
+F Les deux thèses viennent de la Phénoménologie de la perception : elles effacent des frontières trop nettes, entre moi et l’autre, entre nature et culture.
+D Dire que tout est à la fois naturel et fabriqué n’est pas dire que tout est culturel : c’est refuser de séparer deux couches.
+
+== mill | contemporaine | * | Philosophe et économiste anglais, utilitariste et libéral
+F Mill juge les actions et les lois à leurs effets sur le bonheur, et pense que la liberté de chacun y contribue.
+D Sur la morale, prends L’Utilitarisme. Sur les limites de la loi, prends De la liberté : l’un donne le critère du bien, l’autre interdit de l’imposer à quelqu’un malgré lui.
+D Tous les plaisirs ne se valent pas : c’est ce qui le distingue de Bentham.
+
+== montaigne | moderne | * | Écrivain et magistrat français, auteur des Essais
+P Magistrat, puis maire de Bordeaux pendant les guerres de Religion. Il écrit et corrige les Essais pendant vingt ans.
+D Il doute des certitudes, non de l’utilité de penser : les Essais exercent le jugement sans prétendre conclure.
+
+== montesquieu | moderne | * | Magistrat et philosophe français des Lumières
+F Les deux notions s’appuient sur De l’esprit des lois : être libre, c’est être protégé par des lois, et ces lois ne tiennent que si les pouvoirs s’arrêtent entre eux.
+D La liberté politique n’est pas le libre arbitre : elle concerne le citoyen et ce que les autres peuvent lui faire.
+D Il parle d’équilibre et de limitation des pouvoirs, plutôt que d’une séparation totale.
+
+== nietzsche | contemporaine | * | Philosophe allemand, critique de la morale et de la vérité
+F Nietzsche demande quel besoin, quelle force ou quelle peur se cache derrière une valeur : la vérité, le devoir, le travail, la foi.
+D L’Origine de la tragédie (1872) est un livre de jeunesse, encore marqué par Schopenhauer. Aurore, Le Gai Savoir et La Généalogie de la morale posent la question autrement.
+D « Dieu est mort » n’est pas une preuve que Dieu n’existe pas : c’est un diagnostic sur une époque qui n’y croit plus sans en voir les conséquences.
+D Faire l’histoire d’une valeur ne suffit pas à la réfuter : c’est l’objection à garder en tête quand on l’utilise.
+
+== nozick | contemporaine | | Philosophe américain, penseur libertarien
+P Professeur à Harvard, collègue de Rawls. Anarchie, État et utopie (1974) répond à la Théorie de la justice.
+F Un seul livre, deux arguments : le bonheur ne se réduit pas à ce que l’on ressent, et la justice ne se réduit pas au résultat d’un partage.
+D La machine à expériences est une fiction qui teste nos désirs. Elle ne dit rien de la justice des échanges : ne lie pas les deux arguments.
+
+== orwell | contemporaine | | Écrivain et journaliste anglais
+P Engagé contre le fascisme en Espagne, puis critique du stalinisme. Il publie 1984 en 1949.
+D La novlangue est une invention de roman : elle montre une possibilité, et non une loi du langage.
+
+== pascal | moderne | * | Mathématicien, physicien et penseur chrétien français
+F Pascal montre un homme entre grandeur et misère : capable de penser, incapable d’atteindre seul le vrai, le juste et le repos.
+D Les Pensées sont les notes d’un livre inachevé, qui devait convaincre des incroyants. Certains fragments font parler l’adversaire.
+D Le « cœur » n’est pas l’émotion : c’est ce qui nous fait saisir sans démonstration les premiers principes, et aussi Dieu.
+D Dans la science, les hommes progressent ensemble (préface au Traité du vide). Sur la justice et le bonheur, il ne voit pas ce progrès.
+
+== platon | antique | * | Philosophe grec, disciple de Socrate, fondateur de l’Académie
+F Platon oppose ce qui paraît à ce qui est, et demande à chaque fois quel savoir permet de bien diriger une âme ou une cité.
+D Ce sont des dialogues : Calliclès, Thrasymaque ou Protagoras y défendent des thèses que Platon combat. Dis toujours qui parle.
+D Le Criton défend l’obéissance aux lois de la cité, l’Apologie un philosophe qui n’arrêtera pas de questionner. Le même Socrate tient les deux : il désobéit à un ordre injuste, sans fuir la peine.
+D La critique de l’imitation (La République) vise les images qui trompent, non toute beauté.
+
+== poincare | contemporaine | | Mathématicien et physicien français
+P L’un des plus grands mathématiciens de son temps. Il écrit aussi pour le public sur la méthode des sciences, dans La Science et l’Hypothèse (1902).
+D Il ne rejette pas les faits : il dit qu’un tas de faits n’est pas encore une science.
+
+== popper | contemporaine | * | Philosophe des sciences, né à Vienne
+F Un seul critère, la réfutabilité, sert dans les deux notions : il dit ce qu’est une théorie scientifique, et pourquoi la psychanalyse n’en est pas une à ses yeux.
+D Non scientifique ne veut pas dire faux ni dépourvu de sens : une théorie peut éclairer sans être une science.
+D Une théorie corroborée n’est pas prouvée : elle a résisté jusqu’ici.
+
+== protagoras | antique | | Sophiste grec, adversaire de Platon
+P Le plus célèbre des sophistes, maîtres itinérants qui enseignaient l’art de parler. De ses livres, il ne reste que quelques phrases.
+D Nous le connaissons surtout par Platon, qui le combat. « L’homme est la mesure de toutes choses » est un fragment, cité par d’autres.
+
+== proust | contemporaine | | Romancier français, auteur d’À la recherche du temps perdu
+D C’est le narrateur d’un roman qui parle : ses réflexions sur l’art sont une pensée d’écrivain, à citer comme telle.
+
+== rabelais | moderne | | Écrivain et médecin français de la Renaissance
+P Moine puis médecin, auteur de Pantagruel et de Gargantua, où le rire sert une critique du savoir et de l’éducation.
+F C’est la même phrase, tirée de la lettre de Gargantua à son fils dans Pantagruel, qui sert dans les deux notions.
+D « Science sans conscience n’est que ruine de l’âme » vise d’abord le salut de l’âme : la « conscience » y a un sens moral et religieux. L’appliquer aux techniques modernes est un prolongement.
+
+== rawls | contemporaine | * | Philosophe politique américain, auteur de Théorie de la justice
+F Le même livre sert dans les deux notions : une règle est juste si on la choisirait sans connaître sa propre place.
+D Le voile d’ignorance est une expérience de pensée, et non un contrat qui aurait eu lieu.
+D Il ne demande pas l’égalité des revenus : il accepte des inégalités à condition qu’elles profitent aux plus défavorisés.
+
+== ricoeur | contemporaine | * | Philosophe français de l’interprétation et du récit
+F Dans les deux notions, Ricœur montre que nous ne nous comprenons pas directement : il faut interpréter des signes, des symboles et des récits.
+D Contre Popper, il ne dit pas que la psychanalyse est une science comme la physique : il la défend comme une interprétation.
+
+== rousseau | moderne | * | Écrivain et philosophe, né à Genève
+F Rousseau cherche ce que la société a ajouté à l’homme, et à quelles conditions elle pourrait le rendre libre au lieu de le corrompre.
+D L’état de nature du Discours sur l’inégalité est une hypothèse pour juger le présent, et non un âge d’or où revenir.
+D Le Discours décrit un pacte injuste, qui profite aux riches. Le Contrat social cherche ce que serait un pacte juste : ce ne sont pas les mêmes contrats.
+D La religion civile (Du contrat social) concerne le citoyen. La conscience, « instinct divin » (Émile), parle à l’homme : les deux textes n’ont pas le même but.
+
+== saint-exupery | contemporaine | | Écrivain et aviateur français
+P Pilote de l’Aéropostale, il disparaît en mission en 1944. Terre des hommes (1939) raconte son métier et ce qu’il lui a appris.
+D C’est un témoignage d’écrivain : utilise-le comme un exemple vécu, face à une analyse comme celle d’Ellul ou de Heidegger.
+
+== sartre | contemporaine | * | Philosophe et écrivain français, existentialiste
+F Pour Sartre, l’homme n’est rien d’avance. Tout ce qui prétend le définir, nature, inconscient ou morale toute faite, est une façon de fuir sa liberté.
+D L’Être et le Néant (1943) est l’ouvrage de fond. L’existentialisme est un humanisme (1946) est une conférence pour le public : ses formules sont plus simples, et moins précises.
+D La mauvaise foi n’est pas un mensonge à autrui : c’est à soi-même que l’on cache ce que l’on sait.
+D L’engagement, dans Qu’est-ce que la littérature ?, concerne l’écrivain de prose. Sartre met à part la poésie, la peinture et la musique.
+
+== saussure | contemporaine | | Linguiste suisse, fondateur de la linguistique moderne
+D « Arbitraire » ne veut pas dire que chacun choisit ses mots : personne ne peut changer seul la langue de sa communauté.
+
+== sceptiques | antique | * | Pyrrhon, Sextus Empiricus et leurs disciples
+P Pyrrhon n’a rien écrit. C’est surtout Sextus Empiricus, médecin et philosophe, qui expose leur méthode près de cinq siècles plus tard.
+D Suspendre son jugement n’est pas affirmer que rien n’est vrai : ce serait encore une affirmation.
+
+== schopenhauer | contemporaine | * | Philosophe allemand, penseur du vouloir-vivre
+D Son pessimisme n’est pas une humeur : il s’appuie sur une analyse du désir, qui est manque et renaît toujours.
+
+== seneque | antique | * | Philosophe stoïcien et homme d’État romain
+D Il ne conseille pas de se presser pour remplir sa vie : ceux qui s’affairent le plus sont, pour lui, ceux qui vivent le moins.
+
+== simondon | contemporaine | * | Philosophe français des techniques
+D Il parle lui aussi d’aliénation, mais pas comme Marx : elle ne vient pas seulement de la propriété des machines, elle vient de l’ignorance de leur fonctionnement.
+
+== smith | moderne | * | Philosophe et économiste écossais
+D Il ne fait pas l’éloge de l’égoïsme : il constate que l’échange n’a pas besoin de la bienveillance. Et il voit aussi que la répétition abrutit l’ouvrier.
+
+== sophocle | antique | | Poète tragique grec
+P Auteur d’Antigone et d’Œdipe roi. Il a aussi exercé des charges publiques à Athènes.
+D Antigone parle pour les lois non écrites, Créon pour celles de la cité. La pièce fait entendre les deux, elle ne se réduit pas à une leçon.
+
+== spinoza | moderne | * | Philosophe hollandais, auteur de l’Éthique
+F Pour Spinoza, l’homme n’est pas « un empire dans un empire » : il fait partie de la nature et suit ses lois. Le comprendre le rend plus libre et plus joyeux.
+D Nier le libre arbitre n’est pas nier la liberté : est libre celui qui agit par la nécessité de sa propre nature.
+D L’Éthique démontre ce qu’est la béatitude du sage. Le Traité théologico-politique demande ce que l’État doit permettre à tous, sages ou non.
+D Les causes que nous ignorons ne forment pas un inconscient au sens de Freud : il n’est pas question chez lui de refoulement.
+
+== thoreau | contemporaine | | Écrivain américain, théoricien de la désobéissance civile
+P Il passe une nuit en prison pour avoir refusé un impôt, par opposition à l’esclavage et à la guerre du Mexique, puis en tire un essai (1849).
+D Il désobéit au grand jour et accepte la peine : ce n’est pas échapper à la loi.
+
+== tocqueville | contemporaine | * | Penseur politique français, auteur de De la démocratie en Amérique
+D Il n’est pas l’ennemi de la démocratie : il cherche ce qui peut la protéger de ses propres dangers.
+
+== voltaire | moderne | | Écrivain et philosophe français des Lumières
+P Poète, historien et conteur, plusieurs fois exilé. Il s’engage dans l’affaire Calas pour faire réhabiliter un protestant condamné à tort.
+F Voltaire se méfie des systèmes. Il combat ce qui fait accepter le malheur, le fanatisme ou l’oisiveté, et préfère agir.
+D Candide se moque d’un disciple caricatural de Leibniz, et non de la démonstration de Leibniz lui-même.
+D Il combat la superstition et le fanatisme, mais il croit à un Dieu : il n’est pas athée.
+
+== weber | contemporaine | * | Sociologue allemand, penseur de la modernité
+F Weber décrit un monde de plus en plus rationnel dans ses moyens, et qui ne sait plus quelles fins choisir.
+D Le savant (Le Métier et la vocation de savant) établit des faits. Le politique (Le Métier et la vocation d’homme politique) choisit et répond de ses actes. Ce sont deux conférences distinctes.
+D Il ne dit pas que le protestantisme a créé le capitalisme : il a contribué à former l’état d’esprit qui l’a favorisé.
+D Définir l’État par la violence légitime n’est pas la justifier : c’est une description.
+
+== weil | contemporaine | * | Philosophe française, engagée auprès des ouvriers
+D Elle ne veut pas supprimer l’effort, mais l’humiliation : un travail difficile peut rester humain si l’on comprend ce que l’on fait.
+
+== wittgenstein | contemporaine | * | Philosophe né à Vienne, professeur à Cambridge
+F Dans les deux notions, le Tractatus trace une limite : ce que l’on peut dire clairement, et ce qui compte peut-être plus et ne se dit pas.
+D Il y a deux Wittgenstein. Le Tractatus cherche la structure de tout langage qui décrit. Les Recherches philosophiques, plus tard, étudient la diversité des usages.
+D Se taire sur les problèmes de la vie n’est pas les mépriser : la science ne peut simplement pas y répondre.

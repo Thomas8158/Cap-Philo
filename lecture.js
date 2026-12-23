@@ -76,6 +76,10 @@ if (estCours) chapitres.forEach((c, i) => {
     ...(apres ? [lien(apres, 'apres', chapitres[i + 1] ? 'Chapitre suivant' : 'La suite')] : [])));
 });
 
+/* ---------- D'une fiche d'auteur à sa page du répertoire ---------- */
+const MEME_AUTEUR = { boetie: 'laboetie' };
+main.querySelectorAll('article.auteur').forEach(a => a.append(el('p', { class: 'vers-repertoire' }, el('a', { href: `../philosophes/${MEME_AUTEUR[a.id] || a.id}.html` }, 'Ses autres thèses, ses œuvres et ses dialogues'))));
+
 /* ---------- Suivre la lecture ---------- */
 const haut = x => x.getBoundingClientRect().top;
 function dernierAuDessus(liste, y, el_ = x => x) { // recherche par moitiés : la page compte plusieurs centaines de passages

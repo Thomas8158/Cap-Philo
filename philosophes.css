@@ -1,0 +1,52 @@
+/* Le répertoire des philosophes : la liste et une page par auteur */
+.fam-brique { --teinte: var(--brique); } .fam-ciel { --teinte: var(--ciel); } .fam-lilas { --teinte: var(--lilas); } .fam-sauge { --teinte: var(--sauge); }
+
+/* La liste */
+.page-philosophes { max-width: 80rem; margin: auto; padding: 3rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.page-philosophes h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); } .page-philosophes .chapeau { max-width: 44rem; }
+.filtres { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem 1.5rem; margin-bottom: 1.5rem; }
+.filtres label:not(.case) { display: grid; gap: .3rem; color: var(--gris); font-size: .95rem; }
+.filtres input[type=search], .filtres select { min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--carte); color: var(--encre); font: 1rem var(--sans); }
+.filtres input[type=search] { width: min(22rem, 80vw); }
+.case { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; cursor: pointer; } .case input { width: 1.15rem; height: 1.15rem; accent-color: var(--ocre); }
+#combien { margin-bottom: 1rem; color: var(--gris); }
+#philosophes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 0 2.5rem; }
+#philosophes li { border-top: 1px solid var(--trait); }
+#philosophes a { display: block; height: 100%; padding: 1rem 0 1.2rem; text-decoration: none; }
+#philosophes strong { display: block; font: 700 1.25rem/1.3 var(--serif); } #philosophes span { display: block; margin: .15rem 0 .3rem; line-height: 1.45; }
+#philosophes small { display: block; color: var(--gris); font-size: .9rem; line-height: 1.5; }
+#philosophes a:hover strong { text-decoration: underline; text-decoration-color: var(--ocre); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+#effacer { padding: .4rem .2rem; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+
+/* Une page par auteur */
+.philosophe { max-width: 54rem; margin: auto; padding: 2.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.philosophe h1 { font-size: clamp(2.2rem, 5vw, 3.4rem) !important; } .philosophe .chapeau { margin: .75rem 0 !important; }
+.fil-philo { margin-bottom: .75rem; color: var(--gris); }
+.carte-identite { display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; color: var(--gris); } .officiel { color: var(--encre); font-weight: 600; }
+.philosophe > section { margin-top: 3.25rem; } .philosophe > header + section { margin-top: 2rem; }
+.philosophe h2 { font-size: 1.75rem; margin-bottom: 1rem; } .philosophe #presentation p + .definition { margin-top: 1.25rem; }
+.philosophe .coup-d-oeil { width: 100%; table-layout: auto; border-collapse: collapse; } .coup-d-oeil thead { color: var(--gris); font-size: .95rem; }
+.coup-d-oeil th, .coup-d-oeil td { padding: .8rem 0; border-bottom: 1px solid var(--trait); text-align: left; vertical-align: top; line-height: 1.5; }
+.coup-d-oeil thead th { padding-top: 0; font-weight: 500; } .philosophe .coup-d-oeil th:first-child { width: 11rem; padding-right: 1.5rem; } .coup-d-oeil tbody th { font: 700 1.1rem/1.45 var(--serif); }
+.philosophe :is(.coup-d-oeil, .oeuvres, .liens-philo, .suite-these) a { text-decoration-color: var(--ocre); text-underline-offset: .2em; }
+.confondre { display: grid; gap: .8rem; padding-left: 1.2rem; list-style: disc; }
+.oeuvres li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .1rem 2rem; padding: .6rem 0; border-top: 1px solid var(--trait); } .oeuvres span { color: var(--gris); }
+.these-notion { padding: 1.5rem 0 2rem; border-top: .35rem solid var(--teinte); scroll-margin-top: 5rem; } .these-notion + .these-notion { margin-top: 1rem; }
+.philosophe .these-notion h3 { margin: 0 0 .5rem; font-size: 1.5rem; }
+.probleme-philo { color: var(--gris); } .these-notion .these { margin: .5rem 0 .9rem !important; }
+.these-notion summary, .suite-philo summary { width: fit-content; padding: .5rem 0; cursor: pointer; font-weight: 600; }
+.these-notion dl { padding: 1rem 0; gap: 1.2rem 1.75rem !important; } .these-notion dd > :last-child { margin-bottom: 0; }
+.these-notion dd ul { padding-left: 1.2rem; list-style: disc; display: grid; gap: .4rem; }
+.suite-these { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin-top: .5rem; font-size: .98rem; }
+.philosophe #dialogues h3 { margin: 1.75rem 0 .6rem; font-size: 1.2rem; } .philosophe #dialogues h2 + h3 { margin-top: 0; }
+.liens-philo > li { padding: .85rem 0; border-top: 1px solid var(--trait); line-height: 1.55; } .liens-philo h4 { margin: 0 0 .2rem; font: 700 1.12rem/1.35 var(--serif); } .liens-philo p { margin: .3rem 0 0; }
+#croisements .liens-philo a { display: block; }
+.ou-philo { color: var(--gris); } .ou-philo::after { content: " :"; }
+.etiquette-notion { color: var(--gris); font-size: .92rem; } .etiquette-notion::before { content: "("; } .etiquette-notion::after { content: ")"; }
+
+@media (max-width: 640px) {
+  .page-philosophes { padding-top: 2rem; } .filtres label:not(.case), .filtres input[type=search], .filtres select { width: 100%; }
+  .coup-d-oeil thead { display: none; } .coup-d-oeil :is(tbody, tr, th, td) { display: block; width: auto; } .coup-d-oeil tr { padding: .8rem 0; border-bottom: 1px solid var(--trait); } .coup-d-oeil :is(tbody th, td) { padding: 0; border: 0; }
+  .oeuvres li { grid-template-columns: 1fr; }
+}
+@media print { .filtres, .these-notion summary, .suite-these, .suite-philo { display: none; } .philosophe { max-width: none; padding: 0; } }

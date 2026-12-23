@@ -200,19 +200,19 @@ TETE = '''<!DOCTYPE html>
 <link rel="stylesheet" href="{r}notion.css">
 {styles}</head>
 <body class="notion">
-<!-- Fabriqué par construire/croiser.py : ne pas modifier à la main. -->
+<!-- Fabriqué par construire/{fabrique}.py : ne pas modifier à la main. -->
 <header class="entete">
   <a class="retour" href="{r}index.html">Bac Philo</a>
-  <nav aria-label="Croiser les notions">
-    <a href="{r}croiser.html"{ici_carte}>Croiser les notions</a>
-    <a href="{r}croiser-exercices.html"{ici_exercices}>S’exercer</a>
+  <nav aria-label="{rubrique}">
+{liens}
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
 '''
-def tete(titre, description, r='', styles=(), ici=''):
-    return TETE.format(titre=joli(titre), description=html.escape(description), r=r, styles=''.join(f'<link rel="stylesheet" href="{r}{s}">\n' if s.endswith('css') else f'<script src="{r}{s}" defer></script>\n' for s in styles),
-        ici_carte=' aria-current="page"' if ici == 'carte' else '', ici_exercices=' aria-current="page"' if ici == 'exercices' else '')
+RUBRIQUE = ('Croiser les notions', [('croiser.html', 'Croiser les notions'), ('croiser-exercices.html', 'S’exercer')])
+def tete(titre, description, r='', styles=(), ici='', rubrique=RUBRIQUE, fabrique='croiser'):
+    liens = '\n'.join(f'    <a href="{r}{page}"{" aria-current=" + chr(34) + "page" + chr(34) if page == ici else ""}>{texte}</a>' for page, texte in rubrique[1])
+    return TETE.format(rubrique=rubrique[0], liens=liens, fabrique=fabrique, titre=joli(titre), description=html.escape(description), r=r, styles=''.join(f'<link rel="stylesheet" href="{r}{s}">\n' if s.endswith('css') else f'<script src="{r}{s}" defer></script>\n' for s in styles))
 
 ROMAINS = ['I', 'II', 'III']
 EN_LETTRES = {3: 'Trois', 4: 'Quatre'}
@@ -357,7 +357,7 @@ def page_centrale(fiches):
     items = '\n'.join(f'''<li data-de="{f['a']} {f['b']}"><a href="croisements/{f['id']}.html"><strong>{joli(titre(f))}</strong><span>{joli(f['question'])}</span> <small>{len(f['sujets']) + len(f['bac'])} sujets</small></a></li>''' for f in fiches)
     legende = ''.join(f'<li class="fam-{teinte}">{joli(x)}</li>' for teinte, x, _ in FAMILLES)
     options = ''.join(f'<option value="{n}">{nom(n)}</option>' for n in NOTIONS)
-    return tete('Croiser les notions', f'{len(fiches)} croisements entre les 17 notions du programme de philosophie : sujets de bac, plans détaillés et auteurs à citer.', '', ['croiser.css', 'croiser.js'], 'carte') + f'''<main class="page-croiser">
+    return tete('Croiser les notions', f'{len(fiches)} croisements entre les 17 notions du programme de philosophie : sujets de bac, plans détaillés et auteurs à citer.', '', ['croiser.css', 'croiser.js'], 'croiser.html') + f'''<main class="page-croiser">
 <header>
   <h1>Croiser les notions</h1>
   <p class="chapeau">Un sujet de bac nomme rarement une seule notion. Choisis-en une sur la carte pour trouver les sujets qui la relient aux autres, des plans détaillés et les auteurs à citer.</p>

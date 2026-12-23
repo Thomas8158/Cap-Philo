@@ -344,3 +344,5 @@ html:has(.notion) { scroll-behavior: auto; } /* un saut de dix chapitres ne se f
 /* La section « Notions liées » des cours */
 .croise { margin-top: 2.25rem; } .cours .croise h3 { margin: 0 0 .5rem; } .croise p { margin-bottom: .6rem; }
 .cours .croises { display: grid; gap: .7rem; } .croises a { text-decoration-color: var(--ocre); text-underline-offset: .2em; }
+.vers-repertoire { margin: 1.25rem 0 0; } .vers-repertoire a { text-decoration-color: var(--ocre); text-underline-offset: .2em; }
+@media print { .vers-repertoire { display: none; } }

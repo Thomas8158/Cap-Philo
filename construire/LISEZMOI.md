@@ -7,7 +7,8 @@ Les cours, les auteurs, les fiches et les cartes s'écrivent à la main dans `<n
 3. `python3 construire/generer.py` : refait `donnees.js` et `entrainement.html` de chaque notion.
 4. `python3 construire/croiser.py` : refait la carte des croisements, leurs pages, la section « Notions liées » des cours et les données des exercices.
 5. `python3 construire/index.py` : refait la recherche (`donnees/`) et les définitions des cours (`<notion>/mots.js`).
-6. `python3 construire/verifier.py` : liens, repères, fraîcheur des données, et texte de cours perdu par rapport à `origin/main`.
-7. `node construire/essais.js` : ouvre toutes les pages en trois largeurs et rejoue les gestes d'un élève (demande Playwright).
+6. `python3 construire/repertoire.py` : refait `philosophes.html` et une page par auteur dans `philosophes/`.
+7. `python3 construire/verifier.py` : liens, repères, fraîcheur des données, et texte de cours perdu par rapport à `origin/main`.
+8. `node construire/essais.js` : ouvre toutes les pages en trois largeurs et rejoue les gestes d'un élève (demande Playwright).
 
-Fichiers écrits à la main : `questions/` (exercices), `glossaire.txt` (définitions absentes des fiches), `philosophes.txt` (noms et autres écritures), `themes.txt` (mots qui mènent à une notion), `croisements.txt` (liens entre notions, une problématique et un plan), `plans.txt` (plans détaillés et autres sujets), `sujets-bac.txt` (sujets tombés au bac, avec leur source) et `sujets.txt` (exercice de repérage).
+Fichiers écrits à la main : `questions/` (exercices), `glossaire.txt` (définitions absentes des fiches), `philosophes.txt` (noms et autres écritures), `repertoire.txt` (qui est l’auteur, le fil de sa pensée, ce qu’il ne faut pas confondre), `themes.txt` (mots qui mènent à une notion), `croisements.txt` (liens entre notions, une problématique et un plan), `plans.txt` (plans détaillés et autres sujets), `sujets-bac.txt` (sujets tombés au bac, avec leur source) et `sujets.txt` (exercice de repérage).
