@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Croiser les notions – Bac Philo</title>
+<meta name="description" content="50 croisements entre les 17 notions du programme de philosophie : lien, auteurs, problématique et plan.">
+<script src="theme.js"></script>
+<script src="compte.js" defer></script>
+<script src="site.js" defer></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="notion.css">
+<link rel="stylesheet" href="croiser.css">
+<script src="croiser.js" defer></script>
+</head>
+<body class="notion">
+<!-- Fabriqué par construire/croiser.py : ne pas modifier à la main. -->
+<header class="entete">
+  <a class="retour" href="index.html">Bac Philo</a>
+  <nav aria-label="Croiser les notions">
+    <a href="croiser.html" aria-current="page">Croiser les notions</a>
+    <a href="croiser-exercices.html">S’exercer</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+<main class="page-croiser">
+<header>
+  <h1>Croiser les notions</h1>
+  <p class="chapeau">Un sujet de bac nomme rarement une seule notion. Choisis-en une sur la carte pour voir ce qui la relie aux autres.</p>
+</header>
+<div class="carte-et-liste">
+<section class="cote-carte" aria-label="Carte des notions">
+<svg id="carte-notions" viewBox="-440 -455 880 890" role="group" aria-label="Les 17 notions et leurs croisements">
+<a href="croisements/liberte-devoir.html" class="trait fam-brique" data-de="liberte devoir" tabindex="-1" aria-hidden="true"><title>La liberté et le devoir. Le devoir est-il le contraire de la liberté ?</title><path class="prise" d="M0 -385Q18 -165 80 -365"/><path class="vu" d="M0 -385Q18 -165 80 -365"/></a>
+<a href="croisements/liberte-justice.html" class="trait fam-brique" data-de="liberte justice" tabindex="-1" aria-hidden="true"><title>La liberté et la justice. Peut-il y avoir une liberté juste sans limites ?</title><path class="prise" d="M0 -385Q33 -152 152 -305"/><path class="vu" d="M0 -385Q33 -152 152 -305"/></a>
+<a href="croisements/liberte-etat.html" class="trait fam-brique" data-de="liberte etat" tabindex="-1" aria-hidden="true"><title>La liberté et l’État. L’État est-il l’ennemi ou la condition de la liberté ?</title><path class="prise" d="M0 -385Q46 -132 208 -214"/><path class="vu" d="M0 -385Q46 -132 208 -214"/></a>
+<a href="croisements/liberte-bonheur.html" class="trait fam-brique" data-de="liberte bonheur" tabindex="-1" aria-hidden="true"><title>La liberté et le bonheur. Faut-il être libre pour être heureux ?</title><path class="prise" d="M0 -385Q53 -107 241 -100"/><path class="vu" d="M0 -385Q53 -107 241 -100"/></a>
+<a href="croisements/liberte-conscience.html" class="trait" data-de="liberte conscience" tabindex="-1" aria-hidden="true"><title>La liberté et la conscience. Avoir conscience de ses actes, est-ce en être l’auteur ?</title><path class="prise" d="M0 -385Q-9 -1 -41 380"/><path class="vu" d="M0 -385Q-9 -1 -41 380"/></a>
+<a href="croisements/liberte-inconscient.html" class="trait" data-de="liberte inconscient" tabindex="-1" aria-hidden="true"><title>La liberté et l’inconscient. Suis-je libre si j’ignore ce qui me fait agir ?</title><path class="prise" d="M0 -385Q-26 -10 -118 340"/><path class="vu" d="M0 -385Q-26 -10 -118 340"/></a>
+<a href="croisements/liberte-nature.html" class="trait" data-de="liberte nature" tabindex="-1" aria-hidden="true"><title>La liberté et la nature. Ma nature décide-t-elle de ce que je suis ?</title><path class="prise" d="M0 -385Q-55 -92 -249 -31"/><path class="vu" d="M0 -385Q-55 -92 -249 -31"/></a>
+<a href="croisements/liberte-technique.html" class="trait" data-de="liberte technique" tabindex="-1" aria-hidden="true"><title>La liberté et la technique. Ce qui nous délivre peut-il nous asservir ?</title><path class="prise" d="M0 -385Q-50 -118 -229 -153"/><path class="vu" d="M0 -385Q-50 -118 -229 -153"/></a>
+<a href="croisements/liberte-travail.html" class="trait" data-de="liberte travail" tabindex="-1" aria-hidden="true"><title>La liberté et le travail. Le travail est-il ce qui m’empêche d’être libre, ou ce qui me permet de l’être ?</title><path class="prise" d="M0 -385Q-41 -142 -185 -259"/><path class="vu" d="M0 -385Q-41 -142 -185 -259"/></a>
+<a href="croisements/devoir-justice.html" class="trait fam-brique" data-de="devoir justice" tabindex="-1" aria-hidden="true"><title>Le devoir et la justice. Suffit-il d’être juste pour faire son devoir ?</title><path class="prise" d="M80 -365Q51 -147 152 -305"/><path class="vu" d="M80 -365Q51 -147 152 -305"/></a>
+<a href="croisements/devoir-etat.html" class="trait fam-brique" data-de="devoir etat" tabindex="-1" aria-hidden="true"><title>Le devoir et l’État. Ai-je le devoir d’obéir à l’État ?</title><path class="prise" d="M80 -365Q63 -127 208 -214"/><path class="vu" d="M80 -365Q63 -127 208 -214"/></a>
+<a href="croisements/devoir-bonheur.html" class="trait fam-brique" data-de="devoir bonheur" tabindex="-1" aria-hidden="true"><title>Le devoir et le bonheur. Faut-il choisir entre être heureux et faire son devoir ?</title><path class="prise" d="M80 -365Q71 -102 241 -100"/><path class="vu" d="M80 -365Q71 -102 241 -100"/></a>
+<a href="croisements/devoir-raison.html" class="trait" data-de="devoir raison" tabindex="-1" aria-hidden="true"><title>Le devoir et la raison. Le devoir se démontre-t-il ou se ressent-il ?</title><path class="prise" d="M80 -365Q71 -60 243 94"/><path class="vu" d="M80 -365Q71 -60 243 94"/></a>
+<a href="croisements/devoir-verite.html" class="trait" data-de="devoir verite" tabindex="-1" aria-hidden="true"><title>Le devoir et la vérité. Un mensonge peut-il être un devoir ?</title><path class="prise" d="M80 -365Q64 -34 210 209"/><path class="vu" d="M80 -365Q64 -34 210 209"/></a>
+<a href="croisements/devoir-conscience.html" class="trait" data-de="devoir conscience" tabindex="-1" aria-hidden="true"><title>Le devoir et la conscience. Peut-on se fier à sa conscience pour savoir quoi faire ?</title><path class="prise" d="M80 -365Q9 3 -41 380"/><path class="vu" d="M80 -365Q9 3 -41 380"/></a>
+<a href="croisements/devoir-nature.html" class="trait" data-de="devoir nature" tabindex="-1" aria-hidden="true"><title>Le devoir et la nature. Avons-nous des devoirs envers ce qui n’en a pas envers nous ?</title><path class="prise" d="M80 -365Q-37 -87 -249 -31"/><path class="vu" d="M80 -365Q-37 -87 -249 -31"/></a>
+<a href="croisements/justice-etat.html" class="trait fam-brique" data-de="justice etat" tabindex="-1" aria-hidden="true"><title>La justice et l’État. L’État rend-il la justice, ou décide-t-il de ce qu’on appelle juste ?</title><path class="prise" d="M152 -305Q79 -114 208 -214"/><path class="vu" d="M152 -305Q79 -114 208 -214"/></a>
+<a href="croisements/justice-bonheur.html" class="trait fam-brique" data-de="justice bonheur" tabindex="-1" aria-hidden="true"><title>La justice et le bonheur. Le juste est-il plus heureux que l’injuste ?</title><path class="prise" d="M152 -305Q87 -89 241 -100"/><path class="vu" d="M152 -305Q87 -89 241 -100"/></a>
+<a href="croisements/justice-nature.html" class="trait" data-de="justice nature" tabindex="-1" aria-hidden="true"><title>La justice et la nature. Le juste est-il inscrit dans la nature ?</title><path class="prise" d="M152 -305Q-21 -74 -249 -31"/><path class="vu" d="M152 -305Q-21 -74 -249 -31"/></a>
+<a href="croisements/etat-bonheur.html" class="trait fam-brique" data-de="etat bonheur" tabindex="-1" aria-hidden="true"><title>L’État et le bonheur. L’État doit-il nous rendre heureux ?</title><path class="prise" d="M208 -214Q99 -69 241 -100"/><path class="vu" d="M208 -214Q99 -69 241 -100"/></a>
+<a href="croisements/etat-religion.html" class="trait" data-de="etat religion" tabindex="-1" aria-hidden="true"><title>L’État et la religion. L’État peut-il se mêler de ce que l’on croit ?</title><path class="prise" d="M208 -214Q64 33 84 362"/><path class="vu" d="M208 -214Q64 33 84 362"/></a>
+<a href="croisements/etat-nature.html" class="trait" data-de="etat nature" tabindex="-1" aria-hidden="true"><title>L’État et la nature. L’État corrige-t-il ou accomplit-il la nature humaine ?</title><path class="prise" d="M208 -214Q-9 -54 -249 -31"/><path class="vu" d="M208 -214Q-9 -54 -249 -31"/></a>
+<a href="croisements/bonheur-temps.html" class="trait" data-de="bonheur temps" tabindex="-1" aria-hidden="true"><title>Le bonheur et le temps. Peut-on être heureux au présent ?</title><path class="prise" d="M241 -100Q3 13 -228 159"/><path class="vu" d="M241 -100Q3 13 -228 159"/></a>
+<a href="croisements/bonheur-travail.html" class="trait" data-de="bonheur travail" tabindex="-1" aria-hidden="true"><title>Le bonheur et le travail. Peut-on s’épanouir dans ce qui nous coûte ?</title><path class="prise" d="M241 -100Q12 -79 -185 -259"/><path class="vu" d="M241 -100Q12 -79 -185 -259"/></a>
+<a href="croisements/raison-verite.html" class="trait fam-ciel" data-de="raison verite" tabindex="-1" aria-hidden="true"><title>La raison et la vérité. La raison suffit-elle à trouver la vérité ?</title><path class="prise" d="M243 94Q100 66 210 209"/><path class="vu" d="M243 94Q100 66 210 209"/></a>
+<a href="croisements/raison-science.html" class="trait fam-ciel" data-de="raison science" tabindex="-1" aria-hidden="true"><title>La raison et la science. La science est-elle toute la raison ?</title><path class="prise" d="M243 94Q88 87 155 302"/><path class="vu" d="M243 94Q88 87 155 302"/></a>
+<a href="croisements/raison-religion.html" class="trait fam-ciel" data-de="raison religion" tabindex="-1" aria-hidden="true"><title>La raison et la religion. Croire, est-ce renoncer à sa raison ?</title><path class="prise" d="M243 94Q72 100 84 362"/><path class="vu" d="M243 94Q72 100 84 362"/></a>
+<a href="croisements/verite-science.html" class="trait fam-ciel" data-de="verite science" tabindex="-1" aria-hidden="true"><title>La vérité et la science. La science dit-elle la vérité ?</title><path class="prise" d="M210 209Q80 112 155 302"/><path class="vu" d="M210 209Q80 112 155 302"/></a>
+<a href="croisements/verite-religion.html" class="trait fam-ciel" data-de="verite religion" tabindex="-1" aria-hidden="true"><title>La vérité et la religion. Y a-t-il une vérité de la religion ?</title><path class="prise" d="M210 209Q65 126 84 362"/><path class="vu" d="M210 209Q65 126 84 362"/></a>
+<a href="croisements/verite-langage.html" class="trait" data-de="verite langage" tabindex="-1" aria-hidden="true"><title>La vérité et le langage. Peut-on convaincre sans dire vrai ?</title><path class="prise" d="M210 209Q6 104 -182 263"/><path class="vu" d="M210 209Q6 104 -182 263"/></a>
+<a href="croisements/verite-art.html" class="trait" data-de="verite art" tabindex="-1" aria-hidden="true"><title>La vérité et l’art. Une fiction peut-elle dire vrai ?</title><path class="prise" d="M210 209Q20 -28 -121 -337"/><path class="vu" d="M210 209Q20 -28 -121 -337"/></a>
+<a href="croisements/science-religion.html" class="trait fam-ciel" data-de="science religion" tabindex="-1" aria-hidden="true"><title>La science et la religion. La science rend-elle la religion inutile ?</title><path class="prise" d="M155 302Q53 146 84 362"/><path class="vu" d="M155 302Q53 146 84 362"/></a>
+<a href="croisements/science-inconscient.html" class="trait" data-de="science inconscient" tabindex="-1" aria-hidden="true"><title>La science et l’inconscient. Peut-on faire la science de ce qui se cache ?</title><path class="prise" d="M155 302Q8 141 -118 340"/><path class="vu" d="M155 302Q8 141 -118 340"/></a>
+<a href="croisements/science-nature.html" class="trait" data-de="science nature" tabindex="-1" aria-hidden="true"><title>La science et la nature. Connaître la nature, est-ce déjà la dominer ?</title><path class="prise" d="M155 302Q-21 59 -249 -31"/><path class="vu" d="M155 302Q-21 59 -249 -31"/></a>
+<a href="croisements/science-technique.html" class="trait" data-de="science technique" tabindex="-1" aria-hidden="true"><title>La science et la technique. La science doit-elle être utile ?</title><path class="prise" d="M155 302Q-16 33 -229 -153"/><path class="vu" d="M155 302Q-16 33 -229 -153"/></a>
+<a href="croisements/conscience-inconscient.html" class="trait fam-lilas" data-de="conscience inconscient" tabindex="-1" aria-hidden="true"><title>La conscience et l’inconscient. Suis-je encore moi si une part de moi m’échappe ?</title><path class="prise" d="M-41 380Q-35 158 -118 340"/><path class="vu" d="M-41 380Q-35 158 -118 340"/></a>
+<a href="croisements/conscience-langage.html" class="trait fam-lilas" data-de="conscience langage" tabindex="-1" aria-hidden="true"><title>La conscience et le langage. A-t-on besoin des mots pour prendre conscience de soi ?</title><path class="prise" d="M-41 380Q-49 141 -182 263"/><path class="vu" d="M-41 380Q-49 141 -182 263"/></a>
+<a href="croisements/conscience-temps.html" class="trait fam-lilas" data-de="conscience temps" tabindex="-1" aria-hidden="true"><title>La conscience et le temps. Que serais-je sans passé ni avenir ?</title><path class="prise" d="M-41 380Q-59 119 -228 159"/><path class="vu" d="M-41 380Q-59 119 -228 159"/></a>
+<a href="croisements/conscience-travail.html" class="trait" data-de="conscience travail" tabindex="-1" aria-hidden="true"><title>La conscience et le travail. A-t-on besoin d’agir sur le monde pour se connaître ?</title><path class="prise" d="M-41 380Q-50 27 -185 -259"/><path class="vu" d="M-41 380Q-50 27 -185 -259"/></a>
+<a href="croisements/conscience-art.html" class="trait" data-de="conscience art" tabindex="-1" aria-hidden="true"><title>La conscience et l’art. L’artiste sait-il ce qu’il fait ?</title><path class="prise" d="M-41 380Q-36 10 -121 -337"/><path class="vu" d="M-41 380Q-36 10 -121 -337"/></a>
+<a href="croisements/inconscient-langage.html" class="trait fam-lilas" data-de="inconscient langage" tabindex="-1" aria-hidden="true"><title>L’inconscient et le langage. Parlons-nous toujours pour dire ce que nous voulons dire ?</title><path class="prise" d="M-118 340Q-66 133 -182 263"/><path class="vu" d="M-118 340Q-66 133 -182 263"/></a>
+<a href="croisements/inconscient-temps.html" class="trait fam-lilas" data-de="inconscient temps" tabindex="-1" aria-hidden="true"><title>L’inconscient et le temps. Le passé est-il jamais passé ?</title><path class="prise" d="M-118 340Q-76 110 -228 159"/><path class="vu" d="M-118 340Q-76 110 -228 159"/></a>
+<a href="croisements/langage-temps.html" class="trait fam-lilas" data-de="langage temps" tabindex="-1" aria-hidden="true"><title>Le langage et le temps. Les mots peuvent-ils retenir ce qui passe ?</title><path class="prise" d="M-182 263Q-90 93 -228 159"/><path class="vu" d="M-182 263Q-90 93 -228 159"/></a>
+<a href="croisements/temps-travail.html" class="trait" data-de="temps travail" tabindex="-1" aria-hidden="true"><title>Le temps et le travail. Que faire du temps que l’on ne travaille pas ?</title><path class="prise" d="M-228 159Q-91 -22 -185 -259"/><path class="vu" d="M-228 159Q-91 -22 -185 -259"/></a>
+<a href="croisements/nature-technique.html" class="trait fam-sauge" data-de="nature technique" tabindex="-1" aria-hidden="true"><title>La nature et la technique. La technique s’oppose-t-elle à la nature ?</title><path class="prise" d="M-249 -31Q-105 -41 -229 -153"/><path class="vu" d="M-249 -31Q-105 -41 -229 -153"/></a>
+<a href="croisements/nature-travail.html" class="trait fam-sauge" data-de="nature travail" tabindex="-1" aria-hidden="true"><title>La nature et le travail. Le travail nous éloigne-t-il de la nature ?</title><path class="prise" d="M-249 -31Q-96 -64 -185 -259"/><path class="vu" d="M-249 -31Q-96 -64 -185 -259"/></a>
+<a href="croisements/nature-art.html" class="trait fam-sauge" data-de="nature art" tabindex="-1" aria-hidden="true"><title>La nature et l’art. L’art a-t-il quelque chose à apprendre de la nature ?</title><path class="prise" d="M-249 -31Q-82 -81 -121 -337"/><path class="vu" d="M-249 -31Q-82 -81 -121 -337"/></a>
+<a href="croisements/technique-travail.html" class="trait fam-sauge" data-de="technique travail" tabindex="-1" aria-hidden="true"><title>La technique et le travail. La machine nous délivre-t-elle du travail ?</title><path class="prise" d="M-229 -153Q-91 -91 -185 -259"/><path class="vu" d="M-229 -153Q-91 -91 -185 -259"/></a>
+<a href="croisements/technique-art.html" class="trait fam-sauge" data-de="technique art" tabindex="-1" aria-hidden="true"><title>La technique et l’art. Une machine peut-elle être artiste ?</title><path class="prise" d="M-229 -153Q-77 -108 -121 -337"/><path class="vu" d="M-229 -153Q-77 -108 -121 -337"/></a>
+<a href="croisements/travail-art.html" class="trait fam-sauge" data-de="travail art" tabindex="-1" aria-hidden="true"><title>Le travail et l’art. Créer, est-ce travailler ?</title><path class="prise" d="M-185 -259Q-67 -131 -121 -337"/><path class="vu" d="M-185 -259Q-67 -131 -121 -337"/></a>
+<a href="#liberte" class="noeud fam-brique" data-notion="liberte"><rect x="-79" y="-443" width="159" height="76" rx="14"/><circle cx="0" cy="-385" r="11"/><text x="0" y="-409" text-anchor="middle">Liberté</text></a>
+<a href="#devoir" class="noeud fam-brique" data-notion="devoir"><rect x="58" y="-397" width="142" height="64" rx="14"/><circle cx="80" cy="-365" r="11"/><text x="100" y="-356" text-anchor="start">Devoir</text></a>
+<a href="#justice" class="noeud fam-brique" data-notion="justice"><rect x="130" y="-337" width="159" height="64" rx="14"/><circle cx="152" cy="-305" r="11"/><text x="172" y="-296" text-anchor="start">Justice</text></a>
+<a href="#etat" class="noeud fam-brique" data-notion="etat"><rect x="186" y="-246" width="108" height="64" rx="14"/><circle cx="208" cy="-214" r="11"/><text x="228" y="-205" text-anchor="start">État</text></a>
+<a href="#bonheur" class="noeud fam-brique" data-notion="bonheur"><rect x="219" y="-132" width="159" height="64" rx="14"/><circle cx="241" cy="-100" r="11"/><text x="261" y="-91" text-anchor="start">Bonheur</text></a>
+<a href="#raison" class="noeud fam-ciel" data-notion="raison"><rect x="221" y="62" width="142" height="64" rx="14"/><circle cx="243" cy="94" r="11"/><text x="263" y="103" text-anchor="start">Raison</text></a>
+<a href="#verite" class="noeud fam-ciel" data-notion="verite"><rect x="188" y="177" width="142" height="64" rx="14"/><circle cx="210" cy="209" r="11"/><text x="230" y="218" text-anchor="start">Vérité</text></a>
+<a href="#science" class="noeud fam-ciel" data-notion="science"><rect x="133" y="270" width="159" height="64" rx="14"/><circle cx="155" cy="302" r="11"/><text x="175" y="311" text-anchor="start">Science</text></a>
+<a href="#religion" class="noeud fam-ciel" data-notion="religion"><rect x="62" y="330" width="176" height="64" rx="14"/><circle cx="84" cy="362" r="11"/><text x="104" y="371" text-anchor="start">Religion</text></a>
+<a href="#conscience" class="noeud fam-lilas" data-notion="conscience"><rect x="-229" y="348" width="210" height="64" rx="14"/><circle cx="-41" cy="380" r="11"/><text x="-61" y="389" text-anchor="end">Conscience</text></a>
+<a href="#inconscient" class="noeud fam-lilas" data-notion="inconscient"><rect x="-323" y="308" width="227" height="64" rx="14"/><circle cx="-118" cy="340" r="11"/><text x="-138" y="349" text-anchor="end">Inconscient</text></a>
+<a href="#langage" class="noeud fam-lilas" data-notion="langage"><rect x="-319" y="231" width="159" height="64" rx="14"/><circle cx="-182" cy="263" r="11"/><text x="-202" y="272" text-anchor="end">Langage</text></a>
+<a href="#temps" class="noeud fam-lilas" data-notion="temps"><rect x="-331" y="127" width="125" height="64" rx="14"/><circle cx="-228" cy="159" r="11"/><text x="-248" y="168" text-anchor="end">Temps</text></a>
+<a href="#nature" class="noeud fam-sauge" data-notion="nature"><rect x="-369" y="-63" width="142" height="64" rx="14"/><circle cx="-249" cy="-31" r="11"/><text x="-269" y="-22" text-anchor="end">Nature</text></a>
+<a href="#technique" class="noeud fam-sauge" data-notion="technique"><rect x="-400" y="-185" width="193" height="64" rx="14"/><circle cx="-229" cy="-153" r="11"/><text x="-249" y="-144" text-anchor="end">Technique</text></a>
+<a href="#travail" class="noeud fam-sauge" data-notion="travail"><rect x="-322" y="-291" width="159" height="64" rx="14"/><circle cx="-185" cy="-259" r="11"/><text x="-205" y="-250" text-anchor="end">Travail</text></a>
+<a href="#art" class="noeud fam-sauge" data-notion="art"><rect x="-190" y="-369" width="91" height="64" rx="14"/><circle cx="-121" cy="-337" r="11"/><text x="-141" y="-328" text-anchor="end">Art</text></a>
+</svg>
+<ul class="legende-familles"><li class="fam-brique">Agir et vivre ensemble</li><li class="fam-ciel">Connaître et croire</li><li class="fam-lilas">Être conscient, parler, durer</li><li class="fam-sauge">Transformer et créer</li></ul>
+</section>
+<section class="cote-liste" aria-labelledby="titre-liste">
+  <div class="tete-liste">
+    <h2 id="titre-liste" role="status" tabindex="-1">Les 50 croisements</h2>
+    <label class="choix-notion" hidden>Notion <select id="choix-notion"><option value="">Toutes</option><option value="art">L’art</option><option value="bonheur">Le bonheur</option><option value="conscience">La conscience</option><option value="devoir">Le devoir</option><option value="etat">L’État</option><option value="inconscient">L’inconscient</option><option value="justice">La justice</option><option value="langage">Le langage</option><option value="liberte">La liberté</option><option value="nature">La nature</option><option value="raison">La raison</option><option value="religion">La religion</option><option value="science">La science</option><option value="technique">La technique</option><option value="temps">Le temps</option><option value="travail">Le travail</option><option value="verite">La vérité</option></select></label>
+  </div>
+  <ul id="croisements">
+<li data-de="liberte devoir"><a href="croisements/liberte-devoir.html"><strong>La liberté et le devoir</strong><span>Le devoir est-il le contraire de la liberté ?</span></a></li>
+<li data-de="liberte justice"><a href="croisements/liberte-justice.html"><strong>La liberté et la justice</strong><span>Peut-il y avoir une liberté juste sans limites ?</span></a></li>
+<li data-de="liberte etat"><a href="croisements/liberte-etat.html"><strong>La liberté et l’État</strong><span>L’État est-il l’ennemi ou la condition de la liberté ?</span></a></li>
+<li data-de="liberte bonheur"><a href="croisements/liberte-bonheur.html"><strong>La liberté et le bonheur</strong><span>Faut-il être libre pour être heureux ?</span></a></li>
+<li data-de="liberte conscience"><a href="croisements/liberte-conscience.html"><strong>La liberté et la conscience</strong><span>Avoir conscience de ses actes, est-ce en être l’auteur ?</span></a></li>
+<li data-de="liberte inconscient"><a href="croisements/liberte-inconscient.html"><strong>La liberté et l’inconscient</strong><span>Suis-je libre si j’ignore ce qui me fait agir ?</span></a></li>
+<li data-de="liberte nature"><a href="croisements/liberte-nature.html"><strong>La liberté et la nature</strong><span>Ma nature décide-t-elle de ce que je suis ?</span></a></li>
+<li data-de="liberte technique"><a href="croisements/liberte-technique.html"><strong>La liberté et la technique</strong><span>Ce qui nous délivre peut-il nous asservir ?</span></a></li>
+<li data-de="liberte travail"><a href="croisements/liberte-travail.html"><strong>La liberté et le travail</strong><span>Le travail est-il ce qui m’empêche d’être libre, ou ce qui me permet de l’être ?</span></a></li>
+<li data-de="devoir justice"><a href="croisements/devoir-justice.html"><strong>Le devoir et la justice</strong><span>Suffit-il d’être juste pour faire son devoir ?</span></a></li>
+<li data-de="devoir etat"><a href="croisements/devoir-etat.html"><strong>Le devoir et l’État</strong><span>Ai-je le devoir d’obéir à l’État ?</span></a></li>
+<li data-de="devoir bonheur"><a href="croisements/devoir-bonheur.html"><strong>Le devoir et le bonheur</strong><span>Faut-il choisir entre être heureux et faire son devoir ?</span></a></li>
+<li data-de="devoir raison"><a href="croisements/devoir-raison.html"><strong>Le devoir et la raison</strong><span>Le devoir se démontre-t-il ou se ressent-il ?</span></a></li>
+<li data-de="devoir verite"><a href="croisements/devoir-verite.html"><strong>Le devoir et la vérité</strong><span>Un mensonge peut-il être un devoir ?</span></a></li>
+<li data-de="devoir conscience"><a href="croisements/devoir-conscience.html"><strong>Le devoir et la conscience</strong><span>Peut-on se fier à sa conscience pour savoir quoi faire ?</span></a></li>
+<li data-de="devoir nature"><a href="croisements/devoir-nature.html"><strong>Le devoir et la nature</strong><span>Avons-nous des devoirs envers ce qui n’en a pas envers nous ?</span></a></li>
+<li data-de="justice etat"><a href="croisements/justice-etat.html"><strong>La justice et l’État</strong><span>L’État rend-il la justice, ou décide-t-il de ce qu’on appelle juste ?</span></a></li>
+<li data-de="justice bonheur"><a href="croisements/justice-bonheur.html"><strong>La justice et le bonheur</strong><span>Le juste est-il plus heureux que l’injuste ?</span></a></li>
+<li data-de="justice nature"><a href="croisements/justice-nature.html"><strong>La justice et la nature</strong><span>Le juste est-il inscrit dans la nature ?</span></a></li>
+<li data-de="etat bonheur"><a href="croisements/etat-bonheur.html"><strong>L’État et le bonheur</strong><span>L’État doit-il nous rendre heureux ?</span></a></li>
+<li data-de="etat religion"><a href="croisements/etat-religion.html"><strong>L’État et la religion</strong><span>L’État peut-il se mêler de ce que l’on croit ?</span></a></li>
+<li data-de="etat nature"><a href="croisements/etat-nature.html"><strong>L’État et la nature</strong><span>L’État corrige-t-il ou accomplit-il la nature humaine ?</span></a></li>
+<li data-de="bonheur temps"><a href="croisements/bonheur-temps.html"><strong>Le bonheur et le temps</strong><span>Peut-on être heureux au présent ?</span></a></li>
+<li data-de="bonheur travail"><a href="croisements/bonheur-travail.html"><strong>Le bonheur et le travail</strong><span>Peut-on s’épanouir dans ce qui nous coûte ?</span></a></li>
+<li data-de="raison verite"><a href="croisements/raison-verite.html"><strong>La raison et la vérité</strong><span>La raison suffit-elle à trouver la vérité ?</span></a></li>
+<li data-de="raison science"><a href="croisements/raison-science.html"><strong>La raison et la science</strong><span>La science est-elle toute la raison ?</span></a></li>
+<li data-de="raison religion"><a href="croisements/raison-religion.html"><strong>La raison et la religion</strong><span>Croire, est-ce renoncer à sa raison ?</span></a></li>
+<li data-de="verite science"><a href="croisements/verite-science.html"><strong>La vérité et la science</strong><span>La science dit-elle la vérité ?</span></a></li>
+<li data-de="verite religion"><a href="croisements/verite-religion.html"><strong>La vérité et la religion</strong><span>Y a-t-il une vérité de la religion ?</span></a></li>
+<li data-de="verite langage"><a href="croisements/verite-langage.html"><strong>La vérité et le langage</strong><span>Peut-on convaincre sans dire vrai ?</span></a></li>
+<li data-de="verite art"><a href="croisements/verite-art.html"><strong>La vérité et l’art</strong><span>Une fiction peut-elle dire vrai ?</span></a></li>
+<li data-de="science religion"><a href="croisements/science-religion.html"><strong>La science et la religion</strong><span>La science rend-elle la religion inutile ?</span></a></li>
+<li data-de="science inconscient"><a href="croisements/science-inconscient.html"><strong>La science et l’inconscient</strong><span>Peut-on faire la science de ce qui se cache ?</span></a></li>
+<li data-de="science nature"><a href="croisements/science-nature.html"><strong>La science et la nature</strong><span>Connaître la nature, est-ce déjà la dominer ?</span></a></li>
+<li data-de="science technique"><a href="croisements/science-technique.html"><strong>La science et la technique</strong><span>La science doit-elle être utile ?</span></a></li>
+<li data-de="conscience inconscient"><a href="croisements/conscience-inconscient.html"><strong>La conscience et l’inconscient</strong><span>Suis-je encore moi si une part de moi m’échappe ?</span></a></li>
+<li data-de="conscience langage"><a href="croisements/conscience-langage.html"><strong>La conscience et le langage</strong><span>A-t-on besoin des mots pour prendre conscience de soi ?</span></a></li>
+<li data-de="conscience temps"><a href="croisements/conscience-temps.html"><strong>La conscience et le temps</strong><span>Que serais-je sans passé ni avenir ?</span></a></li>
+<li data-de="conscience travail"><a href="croisements/conscience-travail.html"><strong>La conscience et le travail</strong><span>A-t-on besoin d’agir sur le monde pour se connaître ?</span></a></li>
+<li data-de="conscience art"><a href="croisements/conscience-art.html"><strong>La conscience et l’art</strong><span>L’artiste sait-il ce qu’il fait ?</span></a></li>
+<li data-de="inconscient langage"><a href="croisements/inconscient-langage.html"><strong>L’inconscient et le langage</strong><span>Parlons-nous toujours pour dire ce que nous voulons dire ?</span></a></li>
+<li data-de="inconscient temps"><a href="croisements/inconscient-temps.html"><strong>L’inconscient et le temps</strong><span>Le passé est-il jamais passé ?</span></a></li>
+<li data-de="langage temps"><a href="croisements/langage-temps.html"><strong>Le langage et le temps</strong><span>Les mots peuvent-ils retenir ce qui passe ?</span></a></li>
+<li data-de="temps travail"><a href="croisements/temps-travail.html"><strong>Le temps et le travail</strong><span>Que faire du temps que l’on ne travaille pas ?</span></a></li>
+<li data-de="nature technique"><a href="croisements/nature-technique.html"><strong>La nature et la technique</strong><span>La technique s’oppose-t-elle à la nature ?</span></a></li>
+<li data-de="nature travail"><a href="croisements/nature-travail.html"><strong>La nature et le travail</strong><span>Le travail nous éloigne-t-il de la nature ?</span></a></li>
+<li data-de="nature art"><a href="croisements/nature-art.html"><strong>La nature et l’art</strong><span>L’art a-t-il quelque chose à apprendre de la nature ?</span></a></li>
+<li data-de="technique travail"><a href="croisements/technique-travail.html"><strong>La technique et le travail</strong><span>La machine nous délivre-t-elle du travail ?</span></a></li>
+<li data-de="technique art"><a href="croisements/technique-art.html"><strong>La technique et l’art</strong><span>Une machine peut-elle être artiste ?</span></a></li>
+<li data-de="travail art"><a href="croisements/travail-art.html"><strong>Le travail et l’art</strong><span>Créer, est-ce travailler ?</span></a></li>
+  </ul>
+</section>
+</div>
+<section class="bande">
+  <h2>S’exercer</h2>
+  <p>Repérer les notions d’un sujet, trouver le lien, poser le problème, choisir ses auteurs et bâtir le plan. Chaque réponse est expliquée.</p>
+  <p><a class="bouton" href="croiser-exercices.html">Commencer</a></p>
+</section>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@ const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const RACINE = path.resolve(__dirname, '..'), url = p => `file://${RACINE}/${p}`;
 const seul = process.argv[2]; // node construire/essais.js recherche : un seul groupe
-const erreurs = []; let faits = 0;
+const erreurs = []; let faits = 0; // « node construire/essais.js croiser » : un seul groupe
 const verifier = (nom, ok, detail = '') => { faits++; if (!ok) erreurs.push(`${nom} ${detail}`); console.log(ok ? '  ok  ' : 'ÉCHEC ', nom, ok ? '' : detail); };
 
 const pages = fs.readdirSync(RACINE, { recursive: true }).filter(f => f.endsWith('.html') && !f.startsWith('construire') && !f.startsWith('.git')).sort();
@@ -50,7 +50,7 @@ const GROUPES = {
     for (const [q, type, attendu] of [
       ['Kant', 'auteur', 'Emmanuel Kant'], ['rouseau', 'auteur', 'Jean-Jacques Rousseau'], ['nietsche', 'auteur', 'Friedrich Nietzsche'], ['l’etat', 'notion', 'L’État'],
       ['robots', 'notion', 'La technique'], ['mort', 'notion', 'Le temps'], ['contrat social', 'oeuvre', 'Du contrat social'], ['libre arbitre', 'concept', 'Libre arbitre'],
-      ['animal politique', 'citation', 'animal politique'], ['peut-on désobéir', 'chapitre', 'désobéir'], ['mensonge', 'plan', 'vérité'], ['flashcards travail', 'outil', 'Flashcards'], ['anneau de Gygès', 'passage', 'La justice']]) {
+      ['animal politique', 'citation', 'animal politique'], ['peut-on désobéir', 'chapitre', 'désobéir'], ['mensonge', 'plan', 'vérité'], ['peut-on être libre en travaillant', 'plan', 'Peut-on être libre en travaillant'], ['art et nature', 'croisement', 'La nature et l’art'], ['flashcards travail', 'outil', 'Flashcards'], ['anneau de Gygès', 'passage', 'La justice']]) {
       const r = await premier(q, type);
       verifier(`« ${q} » trouve ${attendu}`, r.some(x => x.includes(attendu)), JSON.stringify(r.slice(0, 3)));
     }
@@ -117,6 +117,53 @@ const GROUPES = {
     await p.tap('.fil .ouvre-reperes');
     verifier('téléphone : les repères s’ouvrent', await p.isVisible('.reperes-ch'));
     verifier('aucune erreur sur téléphone', !p.soucis.length, p.soucis[0]);
+  },
+
+  async croiser(nav) {
+    const p = await onglet(nav, 'ordinateur');
+    await p.aller('croiser.html');
+    verifier('la carte montre 17 notions et 50 liens', await p.locator('.noeud').count() === 17 && await p.locator('.trait').count() === 50 && await p.locator('#croisements li:visible').count() === 50);
+    await p.click('.noeud[data-notion=liberte]'); await p.waitForTimeout(100);
+    verifier('choisir une notion ne garde que ses croisements', await p.locator('#croisements li:visible').count() === 9 && /9 croisements avec la liberté/.test(await p.textContent('#titre-liste')));
+    await p.click('.noeud[data-notion=liberte]'); await p.waitForTimeout(100);
+    verifier('un second clic rend toute la carte', await p.locator('#croisements li:visible').count() === 50);
+    await p.selectOption('#choix-notion', 'justice');
+    verifier('la liste déroulante suit la carte', await p.getAttribute('.noeud[aria-current]', 'data-notion') === 'justice');
+    await p.click('#croisements li:visible a >> nth=0'); await p.waitForURL(/croisements\/.*justice/);
+    await p.click('.lieux a >> nth=0'); await p.waitForURL(/cours\.html#p-/);
+    verifier('d’un croisement au passage exact du cours', await p.evaluate(() => { const r = document.querySelector(':target').getBoundingClientRect(); return r.top >= 50 && r.top < innerHeight; }));
+    await p.aller('travail/cours.html#ch4'); await p.waitForTimeout(150);
+    verifier('les repères d’un chapitre mènent à ses croisements', await p.locator('.reperes-ch a[href*="croisements/liberte-travail"]').count() === 1);
+
+    await p.aller('croiser-exercices.html');
+    const D = await p.evaluate(() => window.CROISER);
+    // Tous les exercices, menés jusqu'au bout en répondant juste.
+    const juste = {
+      reperer: async () => { const s = D.sujets.find(x => x[0] === p.q); for (const n of s[1]) await p.locator('.puce', { hasText: new RegExp(`^${D.notions[n]}$`) }).click(); await p.click('.suite .bouton'); },
+      relier: async () => { const c = D.croisements.find(x => p.q === `${D.notions[x.a]} et ${D.notions[x.b][0].toLowerCase()}${D.notions[x.b].slice(1)}`); await p.locator('.jeton', { hasText: c.question }).click(); },
+      problematiser: async () => { const c = D.croisements.find(x => x.sujet === p.q); await p.locator('.jeton', { hasText: c.probleme }).click(); },
+      appeler: async () => { const c = D.croisements.find(x => x.sujet === p.q); for (const a of c.auteurs) await p.locator('.puce', { hasText: new RegExp(`^${a[0].replace('.', '\\.')}$`) }).click(); await p.click('.suite .bouton'); },
+      batir: async () => {
+        const c = D.croisements.find(x => x.sujet === p.q);
+        for (let i = 0; i < 2; i++) for (let k = 0; k < 2 && (await p.locator('.puzzle li .piece').allTextContents())[i] !== c.plan[i][0]; k++) await p.locator('.puzzle li', { hasText: c.plan[i][0] }).locator('.fleche').first().click();
+        await p.click('.suite .bouton');
+        for (const x of c.plan) await p.locator('.reponses .jeton', { hasText: x[2] }).click();
+      },
+    };
+    const mener = async (nom, gestes, total) => {
+      for (let i = 0; i < total; i++) { p.q = await p.textContent('.question'); await gestes[i % gestes.length](); await p.locator('.suite .bouton').click(); }
+      verifier(`exercice « ${nom} » : ${total} bonnes réponses sur ${total}`, await p.textContent('.score') === `${total} / ${total}`, await p.textContent('.score'));
+    };
+    for (const [nom, total] of [['reperer', 8], ['relier', 8], ['problematiser', 6], ['appeler', 5], ['batir', 3]]) { await p.aller(`croiser-exercices.html#${nom}`); await mener(nom, [juste[nom]], total); }
+    await p.aller('croiser-exercices.html#liberte-travail'); await mener('liberté et travail', [juste.relier, juste.problematiser, juste.appeler, juste.batir], 4);
+    verifier('les étapes réussies sont retenues', await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('jeux:liberte/croiser'))).filter(k => k.startsWith('travail/')).length) === 4);
+    await p.click('text=Tous les exercices');
+    verifier('et affichées dans la liste', /Tout est réussi/.test(await p.textContent('a[href="#liberte-travail"]')));
+    await p.aller('croiser-exercices.html#problematiser');
+    p.q = await p.textContent('.question');
+    await p.locator('.jeton', { hasText: D.croisements.find(x => x.sujet === p.q).faux[0][0] }).click();
+    verifier('une erreur est expliquée', (await p.locator('.raisons dt').count()) === 3 && !/object/.test(await p.textContent('.retour.faux')));
+    verifier('aucune erreur', !p.soucis.length, p.soucis[0]);
   },
 
   async notes(nav) {

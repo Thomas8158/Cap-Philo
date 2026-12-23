@@ -46,7 +46,7 @@
 #jeu textarea { width: 100%; padding: .9rem 1rem; border: 1px solid var(--trait); border-radius: .6rem; background: var(--carte); color: inherit; font: 1.05rem/1.6 var(--sans); resize: vertical; }
 #jeu input[type=checkbox] { width: 1.15rem; height: 1.15rem; flex: none; margin: .25rem 0 0; accent-color: var(--ocre); }
 .definition[class*=coul-] { background: linear-gradient(var(--coul) 0 0) 0 0 / .45rem 100% no-repeat, var(--carte); padding-left: 1.75rem; font-size: 1.05rem; }
-.retour { max-width: 46rem; margin-top: 1.25rem; padding: 1rem 1.25rem; border-radius: .6rem; background: color-mix(in srgb, var(--teinte) 13%, var(--carte)); }
+.retour:not(a) { max-width: 46rem; margin-top: 1.25rem; padding: 1rem 1.25rem; border-radius: .6rem; background: color-mix(in srgb, var(--teinte) 13%, var(--carte)); }
 .retour p { margin: .4rem 0 0; } .retour > strong { color: var(--teinte); } .juste { --teinte: var(--juste); } .faux { --teinte: var(--faux); }
 .etiquette { display: inline-block; margin: .75rem 0 0 !important; padding: .1rem .7rem; border-radius: 1rem; background: var(--ocre); color: #1b2444; font-size: .9rem; font-weight: 600; }
 .score { margin: 0; font: 4rem/1.1 var(--serif); }

@@ -191,3 +191,8 @@ footer p { max-width: 38rem; margin: .75rem 0 0; color: var(--gris); }
 .reprendre i { display: block; height: .35rem; border-radius: 1rem; background: linear-gradient(var(--ocre) 0 0) 0 0 / var(--part) 100% no-repeat, var(--trait); }
 h3 { margin: 0; font: 700 1.35rem/1.25 var(--serif); }
 #outils > .duo { margin-top: 1.5rem; }
+
+/* Croiser les notions, sur l'accueil */
+.croiser { display: grid; grid-template-columns: repeat(auto-fit, minmax(max(15rem, 35%), 1fr)); gap: 0 2.5rem; margin: 1.25rem 0 1.75rem; }
+.croiser a { display: block; height: 100%; padding: .9rem 0; border-top: 3px solid var(--trait); color: var(--gris); text-decoration: none; }
+.croiser a:hover { border-color: var(--ocre); } .croiser strong { display: block; color: var(--encre); font: 700 1.15rem/1.3 var(--serif); }

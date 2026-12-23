@@ -57,11 +57,13 @@ if (estCours) {
 function montrerReperes(ch) {
   const auteurs = new Map([...(ch ? ch.but.querySelectorAll('a[href^="auteurs.html#"]') : [])].map(a => [a.hash, a.textContent.replace(/[’']s$/, '')]));
   const mots = ch ? MOTS[ch.but.id] || [] : [];
+  // Dans un chapitre : les croisements qui s'appuient sur lui. Ailleurs : la famille de la notion.
+  const liees = ch && MOTS.liens?.[ch.but.id] || famille.map(x => [x.nom, x.a.hash]);
   reperes.replaceChildren(
     el('h2', {}, ch ? `Chapitre ${chapitres.indexOf(ch) + 1}` : 'Repères'),
     ...(auteurs.size ? [el('h3', {}, 'Auteurs'), el('ul', { class: 'pastilles' }, ...[...auteurs].map(([h, nom]) => el('li', {}, el('a', { href: `auteurs.html${h}` }, nom))))] : []),
     ...(mots.length ? [el('h3', {}, 'À savoir définir'), ...mots.map(([mot, sens, lien]) => el('details', {}, el('summary', {}, mot), el('p', {}, sens, ...(lien ? [' ', el('a', { href: lien }, 'En savoir plus')] : []))))] : []),
-    ...(famille.length ? [el('h3', {}, 'Notions liées'), el('ul', { class: 'pastilles' }, ...famille.map(x => el('li', {}, el('a', { href: x.a.hash }, x.nom))))] : []));
+    ...(liees.length ? [el('h3', {}, 'Notions liées'), el('ul', { class: 'pastilles' }, ...liees.map(([nom, href, question]) => el('li', {}, el('a', { href, title: question }, nom))))] : []));
 }
 
 /* ---------- D'un chapitre au suivant ----------

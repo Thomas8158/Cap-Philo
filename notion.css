@@ -330,6 +330,17 @@ html:has(.notion) { scroll-behavior: auto; } /* un saut de dix chapitres ne se f
   .reperes-ch { top: 3.7rem; left: auto; right: .75rem; max-height: calc(100vh - 8.5rem); }
   .avec-lecture .page-cours { padding-top: 2rem; }
 }
+/* Sur téléphone, tout l'en-tête tient sur une ligne : le nom du site devient une maison. */
+@media screen and (max-width: 560px) {
+  .entete { gap: .35rem .4rem; padding-inline: 1rem; }
+  .entete .retour { flex: none; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; font-size: 0; }
+  .entete .retour::before { content: ""; width: 1.5rem; height: 1.5rem; background: currentColor; --maison: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11 12 4l9 7M6 9.5V20h12V9.5M10 20v-5h4v5'/%3E%3C/svg%3E"); -webkit-mask: var(--maison) center / contain no-repeat; mask: var(--maison) center / contain no-repeat; }
+  .entete .ouvre-notions { margin-right: auto; }
+}
 @media screen and (max-width: 560px) { .suite-chapitre { grid-template-columns: 1fr; } .suite-chapitre .apres { grid-column: 1; } }
 @media print { .fil, .reprise, .reperes-ch, .suite-chapitre { display: none !important; } }
 @media (prefers-reduced-motion: reduce) { .notion main [id^="p-"]:target { animation-timing-function: step-end; } }
+
+/* La section « Notions liées » des cours */
+.croise { margin-top: 2.25rem; } .cours .croise h3 { margin: 0 0 .5rem; } .croise p { margin-bottom: .6rem; }
+.cours .croises { display: grid; gap: .7rem; } .croises a { text-decoration-color: var(--ocre); text-underline-offset: .2em; }

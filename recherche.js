@@ -38,7 +38,7 @@ function distance(a, b, max) {
 /* ---------- Ce que l'on peut trouver ---------- */
 const GROUPES = {
   notion: ['Notions', 1.5], auteur: ['Philosophes', 1.4], concept: ['Définitions', 1.1], oeuvre: ['Œuvres', 1.15], citation: ['Citations', 1],
-  chapitre: ['Chapitres des cours', 1], plan: ['Plans et sujets de dissertation', 1.05], outil: ['Fiches, cartes et exercices', .8], video: ['Vidéos', .7], passage: ['Dans le texte des cours', .6],
+  croisement: ['Croisements', 1.2], chapitre: ['Chapitres des cours', 1], plan: ['Plans et sujets de dissertation', 1.05], outil: ['Fiches, cartes et exercices', .8], video: ['Vidéos', .7], passage: ['Dans le texte des cours', .6],
 };
 const OUTILS = [
   ['cours-allege.html', 'Cours allégé', 'Les mêmes chapitres, en plus court', 'résumé court'],
@@ -75,6 +75,8 @@ async function preparer() {
     ...I.concepts.map(([mot, sens, i, page]) => entree('concept', mot, sens, u(i, page), { note: NOMS[i] })),
     ...I.oeuvres.map(([titre, auteur, l]) => entree('oeuvre', titre, auteur, u(...l[0]), { liens: liens(l) })),
     ...I.citations.map(([texte, source, l]) => entree('citation', `« ${texte} »`, source, u(...l[0]), { note: l.map(x => NOMS[x[0]]).join(', ') })),
+    ...I.croisements.map(([id, titre, question, sujet]) => entree('croisement', titre, question, `croisements/${id}.html`, { mots: sujet })),
+    ...I.croisements.map(([id, titre, , sujet, probleme]) => entree('plan', sujet, probleme, `croisements/${id}.html#dissertation`, { note: `${titre} · plan` })),
     ...I.chapitres.map(([titre, texte, i, page, n]) => entree('chapitre', n ? `${n}. ${titre}` : titre, texte, u(i, page), { note: NOMS[i], poids: n ? 1 : .75 })),
     ...I.plans.map(([sujet, probleme, i, page, detail]) => entree('plan', sujet, probleme, u(i, page), { note: `${NOMS[i]} · ${detail ? 'plan détaillé' : 'sujet'}`, poids: detail ? 1 : .8 })),
     ...I.notions.flatMap(([id, nom]) => OUTILS.map(([page, titre, texte, mots]) => entree('outil', titre, texte, `${id}/${page}`, { note: nom, mots }))),
