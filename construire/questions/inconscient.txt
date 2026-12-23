@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|Freud a découvert l'inconscient comme on découvre une planète.|C'est une hypothèse, faite pour expliquer des faits. L'idée de pensées inconscientes existait déjà chez Leibniz ou Nietzsche.
+P|Freud parle du subconscient.|Il refuse ce mot, qui fait croire à une conscience affaiblie. L'inconscient est séparé de la conscience par une censure.
+P|Lacer ses chaussures sans y penser, c'est l'inconscient de Freud.|C'est une habitude : elle est non consciente, mais pas refoulée.
+P|L'inconscient est un second moi caché qui pense à ma place.|C'est ce que critique Alain. Freud parle de processus et d'instances, pas d'un petit personnage.
+P|Pour Freud, si l'inconscient me fait agir, je ne suis responsable de rien.|Freud tient chacun pour responsable, même de ses rêves.
+P|Avec la psychanalyse, on peut écrire un dictionnaire des symboles des rêves.|Un rêve s'interprète à partir des associations du rêveur, donc de son histoire.
+P|« L'inconscient est structuré comme un langage » est une phrase de Freud.|C'est la formule qui résume la thèse de Lacan, un lecteur de Freud.
+V|Pour Descartes, penser, c'est toujours avoir conscience de penser.|Ce qui se fait en nous sans conscience relève alors du corps.
+V|Pour Sartre, la censure doit connaître ce qu'elle refoule.|C'est son objection à Freud : il s'agirait alors d'une conscience qui se ment, la mauvaise foi.
+F|Pour Popper, la psychanalyse est une science parce qu'elle explique tout.|C'est le contraire : une théorie qui explique une conduite et son opposé ne peut pas être réfutée.
+V|Le contenu latent d'un rêve, ce sont les pensées qu'il déguise.|Le contenu manifeste est le rêve dont on se souvient.
+F|Le surmoi désigne nos pulsions.|Les pulsions relèvent du ça. Le surmoi désigne les interdits intériorisés.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Descartes|Je ne peux pas penser sans le savoir.|Leibniz|Il y a en nous à tout moment une infinité de perceptions que nous ne remarquons pas.
+> Freud|Il faut supposer un inconscient pour expliquer les symptômes, les rêves et les lapsus.|Sartre|Ce que tu appelles inconscient est une conscience qui se ment à elle-même.
+> Popper|La psychanalyse n'est pas une science : aucun fait ne pourrait la réfuter.|Ricœur|Elle n'est pas une science de la nature, mais une interprétation, qui cherche un sens et a ses propres critères.
+> Freud|Ce qui nous détermine à notre insu, ce sont nos désirs refoulés.|Marx|C'est surtout la place que nous occupons dans la société qui façonne notre conscience.
+> Leibniz|Si une perception reste inconsciente, c'est qu'elle est trop petite pour être remarquée.|Freud|Certaines pensées sont très fortes au contraire, et c'est une force qui les empêche de devenir conscientes.
+> Freud|Le moi n'est pas maître dans sa propre maison.|Alain|Il n'y a pas d'autre moi en moi : ce qui n'est pas pensé vient du corps, et c'est à moi de me gouverner.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Si une part de moi agit à mon insu, je ne suis plus l'auteur de tous mes actes.|Nous continuons à nous juger responsables, et connaître ce qui nous détermine peut nous libérer.|Freud était médecin à Vienne.=>C'est un repère biographique, pas une intuition sur la liberté.|On oublie presque tous ses rêves.=>C'est un fait sur les rêves : il ne pose pas la question de la liberté.
+? L'inconscient est, par définition, ce qui échappe à ma conscience.|Des lapsus, des rêves et des symptômes semblent bien nous en apprendre quelque chose.|La psychanalyse coûte du temps et de l'argent.=>C'est une remarque pratique, pas un problème philosophique.|Certains se souviennent mieux de leurs rêves que d'autres.=>C'est une différence entre les personnes, sans contradiction.
+? Pour mentir, il faut connaître la vérité que l'on cache.|Il nous arrive de croire à ce qui nous arrange, comme si nous nous trompions nous-mêmes.|Mentir aux autres est souvent mal vu.=>Cela porte sur le mensonge à autrui et sur la morale, pas sur le mensonge à soi.|Certains mensonges sont vite découverts.=>C'est vrai, mais cela ne montre aucune contradiction.
+? Je suis le mieux placé pour savoir qui je suis.|Ma conscience ne voit peut-être qu'une petite partie de ce que je suis.|Les autres ont des caractères différents.=>C'est vrai, mais il est question de l'idée que j'ai de moi.|On change de goûts en grandissant.=>Cela parle du changement, pas de l'illusion sur soi.

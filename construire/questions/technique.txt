@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|La technique commence avec les machines modernes.|Le silex taillé, l'écriture et la cuisine sont déjà des techniques.
+P|Marx est contre les machines.|Il critique leur usage capitaliste. Elles pourraient, selon lui, réduire la peine des hommes.
+P|Heidegger veut revenir au temps d'avant la technique.|Il cherche à penser son essence. Il ne propose pas de retour en arrière.
+P|« Une technique n'est ni bonne ni mauvaise, tout dépend de l'usage » : la question est réglée.|Il faut encore se demander si la technique ne transforme pas nos fins et nos besoins eux-mêmes.
+P|Descartes affirme que nous sommes maîtres et possesseurs de la nature.|Il écrit « comme maîtres et possesseurs », et vise d'abord la santé.
+P|Outil et machine, est-ce la même chose ?|L'outil suit le mouvement de la main. La machine impose le sien.
+V|Pour Aristote, la main est un instrument qui peut remplacer tous les autres.|L'homme n'est donc pas démuni : il a des mains parce qu'il est le plus intelligent des animaux.
+F|Dans le Protagoras, la technique suffit à sauver les hommes.|Sans la justice, distribuée à tous, ils se détruisent entre eux.
+V|Pour Bergson, on devrait appeler l'homme Homo faber.|Son intelligence se reconnaît à la fabrication d'outils, et surtout d'outils à faire des outils.
+F|Pour Rousseau, chaque commodité nouvelle nous rend plus heureux.|Elle devient vite un besoin : sa perte fait souffrir, sans que sa possession rende heureux.
+V|Pour Simondon, nous sommes aliénés parce que nous ne comprenons pas les objets techniques.|Il faut donc faire entrer la technique dans la culture.
+F|Pour Ellul, nous restons toujours maîtres des fins de la technique.|Elle est devenue un système autonome, guidé par la seule efficacité.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Le mythe de Prométhée|L'homme naît nu et démuni : il doit tout fabriquer.|Aristote|Il est au contraire le mieux pourvu, car il a la main, qui peut tenir tous les outils.
+> Descartes|La technique soulagera la condition humaine.|Rousseau|Elle crée des commodités qui deviennent des besoins : nous en devenons dépendants.
+> Marx|Ce qui asservit l'ouvrier, c'est l'usage capitaliste des machines.|Ellul|Change de régime, et l'efficacité commandera toujours : c'est la technique elle-même qui est devenue autonome.
+> Heidegger|La technique moderne réduit le monde à un stock d'énergie disponible.|Simondon|Notre malaise vient de notre ignorance : il faut comprendre les machines, pas s'en défendre.
+> Platon, dans le Phèdre|L'écriture affaiblira la mémoire des hommes.|Leroi-Gourhan|L'homme s'est fait en confiant ses facultés à des outils : l'écriture prolonge la mémoire.
+> Celui qui croit au progrès|Tout ce que nous pouvons faire, nous finirons par le faire.|Jonas|Pouvoir n'est pas devoir : agis de façon qu'une vie humaine reste possible sur terre.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? La technique nous délivre de la peine, de la maladie et de la faim.|Nous devenons dépendants des objets que nous avons créés pour nous servir.|Certaines techniques sont très anciennes.=>L'âge des techniques ne dit pas si elles libèrent.|Une machine peut tomber en panne.=>C'est un incident. Il faudrait en tirer l'idée de dépendance.
+? Un marteau peut construire ou blesser : tout semble dépendre de l'usage.|Une technique change aussi nos habitudes, nos besoins et nos relations.|Il y a des techniques manuelles et des techniques industrielles.=>C'est une distinction utile, sans contradiction.|Les objets techniques se vendent partout.=>C'est un fait économique, pas une thèse sur la neutralité.
+? Chaque progrès possible semble bon à réaliser, puisqu'il augmente notre pouvoir.|Ce que l'on peut faire n'est pas toujours ce que l'on doit vouloir.|Certaines inventions échouent.=>Cela concerne ce qui est possible, pas ce qui est souhaitable.|Les chercheurs déposent des brevets.=>C'est une question de droit, pas de valeur.
+? L'homme fabrique des outils et les perfectionne sans cesse.|Des animaux utilisent et même fabriquent des outils.|L'homme a deux mains.=>Il faut dire ce que la main change, sinon c'est un simple fait.|Les outils se cassent.=>C'est vrai, mais sans rapport avec le propre de l'homme.

@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|« Le cœur a ses raisons » est une phrase de Pascal sur l'amour.|Le cœur désigne d'abord une connaissance immédiate, celle des premiers principes et de Dieu.
+P|Rationnel et raisonnable, est-ce pareil ?|Le rationnel concerne la logique et les moyens. Le raisonnable concerne aussi les fins : un plan criminel peut être rationnel.
+P|Hume méprise la raison.|Il délimite son rôle : elle découvre le vrai et le faux, mais elle ne fixe pas nos fins.
+P|Pour Hegel, tout ce qui existe est rationnel, donc justifié.|Il parle de ce qui est « effectif ». Ce qui existe par la force ou l'habitude ne l'est pas forcément.
+P|Descartes est un sceptique, puisqu'il doute de tout.|Son doute est une méthode pour trouver une certitude. Le sceptique, lui, s'arrête au doute.
+P|Horkheimer et Adorno veulent abandonner la raison.|Ils critiquent une raison réduite au calcul et à la domination, au nom d'une raison plus complète.
+V|Pour Pascal, on ne peut pas tout démontrer.|Toute démonstration part de premiers principes, que l'on sent sans pouvoir les prouver.
+V|Un raisonnement peut être valide et avoir une conclusion fausse.|Valide veut dire que la conclusion suit des prémisses. Si une prémisse est fausse, la conclusion peut l'être.
+F|Pour Kant, la raison peut démontrer l'existence de Dieu et l'immortalité de l'âme.|Elle ne connaît rien au-delà de l'expérience : elle peut penser ces idées, pas les connaître.
+V|Pour Spinoza, comprendre une passion aide à s'en libérer.|Une passion dont on forme une idée claire cesse d'être une passion.
+F|Pour Hume, la causalité se voit dans les choses.|Nous voyons un fait suivre un autre. C'est l'habitude qui nous fait attendre le second.
+F|Pour Descartes, seuls quelques hommes possèdent la raison.|« Le bon sens est la chose du monde la mieux partagée. » Ce qui manque, c'est la méthode.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Descartes|Certaines idées sont en nous avant toute expérience.|Hume|Cherche l'origine d'une idée : tu trouveras toujours une impression, donc une expérience.
+> Hume|La causalité n'est qu'une habitude de notre esprit.|Kant|C'est plus que cela : c'est une forme que l'esprit impose à toute expérience, et sans elle il n'y aurait pas de science.
+> Leibniz|Rien n'arrive sans raison, même si nous l'ignorons.|Camus|L'homme réclame un sens, et le monde reste muet : c'est cela, l'absurde.
+> Leibniz|Même le mal a sa raison dans l'ordre du monde.|Voltaire|Une raison qui justifie tout, même le malheur, n'explique plus rien.
+> Hume|La raison est l'esclave des passions : elle ne fait que choisir les moyens.|Kant|Elle peut aussi commander : le devoir est une loi qu'elle se donne à elle-même.
+> Kant|Le courage de se servir de sa raison libère les hommes.|Horkheimer et Adorno|Quand elle n'est plus qu'un calcul pour tout maîtriser, la raison se retourne en domination.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? La raison exige que toute chose ait une raison.|Elle ne peut pas démontrer ses propres principes, ni prouver que le réel s'y plie.|Certaines explications sont très longues.=>La longueur d'une explication ne dit pas s'il y a des limites.|On apprend à raisonner à l'école.=>C'est un fait sur l'éducation, sans lien avec le problème.
+? Nous pouvons réfléchir avant d'agir et résister à une colère.|Il nous arrive de voir le bien, de l'approuver, et de faire le contraire.|Il existe plusieurs passions.=>C'est une précision, elle ne dit pas qui commande.|Les animaux ont aussi des émotions.=>C'est un autre sujet, celui de l'homme et de l'animal.
+? La raison nous a délivrés de beaucoup de superstitions.|Des projets inhumains ont été organisés de façon très rationnelle.|Certaines personnes se méfient de tout.=>C'est un trait de caractère, pas une thèse.|Le mot « raison » a plusieurs sens.=>À dire dans les définitions, mais ce n'est pas un paradoxe.
+? Tous les hommes sont capables de juger et de reconnaître une démonstration.|Les hommes sont sans cesse en désaccord et se trompent souvent.|Les enfants grandissent à des rythmes différents.=>Cela explique des différences, sans poser le problème.|Certains préfèrent les lettres aux sciences.=>C'est une question de goût, pas de raison.

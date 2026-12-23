@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|« C'est scientifiquement prouvé » : une loi de la nature est prouvée une fois pour toutes.|Elle est corroborée tant qu'elle résiste aux tentatives de réfutation. Seules les mathématiques démontrent.
+P|Puisqu'une théorie peut changer, elle ne vaut pas mieux qu'une opinion.|Elle a résisté à des épreuves, elle prédit, et elle dit comment on pourrait la contredire.
+P|Science et technique, est-ce la même chose ?|La science cherche à connaître, la technique à produire. L'artisan avait une technique sans science.
+P|Kuhn nie tout progrès scientifique.|Il nie que ce progrès soit continu. Les nouveaux paradigmes résolvent plus de problèmes que les anciens.
+P|Descartes invite à piller la nature.|Il écrit « comme maîtres et possesseurs », et vise d'abord la conservation de la santé.
+P|Observation et expérimentation, est-ce pareil ?|Observer, c'est constater. Expérimenter, c'est provoquer un phénomène pour tester une hypothèse.
+V|Pour Popper, un seul cygne noir suffit à réfuter « tous les cygnes sont blancs ».|Alors que mille cygnes blancs ne suffisent pas à le prouver.
+V|Pour Bachelard, la science doit rompre avec l'opinion.|« L'opinion pense mal ; elle ne pense pas. » On connaît contre une connaissance antérieure.
+F|Pour Claude Bernard, le savant doit observer sans avoir d'idée en tête.|Il part d'une idée, mais il la pose comme une question et accepte la réponse de l'expérience.
+F|Pour Galilée, la nature se comprend sans mathématiques.|Le livre de la nature « est écrit dans la langue mathématique ».
+V|Pour Kant, la raison interroge la nature comme un juge, et non comme un élève.|Elle l'oblige à répondre aux questions qu'elle lui pose par l'expérience.
+F|Pour Comte, l'esprit positif cherche la cause première des choses.|Il y renonce : il cherche les lois, c'est-à-dire les relations constantes entre les phénomènes.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Bacon|La science commence par rassembler méthodiquement des faits.|Claude Bernard|Un fait ne dit rien sans une idée : il faut une hypothèse, que l'expérience jugera.
+> Comte|L'esprit positif établit des lois solides et sûres.|Popper|Une loi n'est jamais établie pour toujours : c'est une conjecture qui a résisté jusqu'ici.
+> Popper|La science avance en réfutant ses théories.|Kuhn|En temps normal, les savants gardent leur cadre malgré les anomalies. Il faut une crise pour en changer.
+> Durkheim|Il faut étudier les faits sociaux comme des choses.|Dilthey|La nature, on l'explique. L'homme, on doit le comprendre, en saisissant le sens de ce qu'il fait.
+> Le scientisme|La science finira par répondre à toutes les questions.|Kant|Elle ne connaît que ce qui peut être donné dans l'expérience : au-delà, il n'y a plus de savoir.
+> Descartes|La science nous rendra comme maîtres et possesseurs de la nature.|Jonas|Un tel pouvoir oblige : nous devons répondre de ses effets sur les générations futures.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? La science conquiert sans cesse de nouveaux domaines.|Elle ne semble pas pouvoir dire quel est le sens de la vie, ni ce qui est bien.|Les savants se spécialisent de plus en plus.=>C'est un fait sur l'organisation de la recherche, pas sur ses limites.|La science demande de longues études.=>Vrai, mais cela ne dit pas ce qu'elle peut connaître.
+? La science se distingue des spéculations parce qu'elle se soumet à l'expérience.|Les faits ne parlent pas tout seuls, et aucun nombre d'expériences ne prouve une loi.|Certaines expériences sont dangereuses.=>C'est un problème moral ou pratique, pas une question de fondement.|Les laboratoires coûtent cher.=>C'est une remarque sur les moyens.
+? Nous en savons beaucoup plus que nos ancêtres.|Les théories se remplacent : rien ne garantit que les nôtres soient définitives.|Certaines découvertes sont dues au hasard.=>Intéressant, mais cela ne dit pas si l'on se rapproche du vrai.|Il y a aujourd'hui plus de savants qu'autrefois.=>Le nombre de savants ne mesure pas la vérité.
+? Connaître est un bien : on ne devrait pas interdire de chercher.|Le pouvoir que donne la science peut menacer l'homme.|La science n'intéresse pas tout le monde.=>C'est une question de goût, pas de limites.|Les revues scientifiques sont en anglais.=>C'est un fait sans lien avec le problème.

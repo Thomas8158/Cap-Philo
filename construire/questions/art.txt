@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+V|Pour Aristote, imiter est une façon d'apprendre.|Reconnaître ce qui est représenté, c'est déjà apprendre, et apprendre est agréable (Poétique, ch. 4).
+P|« Des goûts et des couleurs, on ne discute pas » résume bien la pensée de Kant sur le beau.|C'est presque l'inverse. Ce proverbe vaut pour l'agréable ; le jugement sur le beau, lui, demande l'accord des autres.
+P|Beau et agréable, chez Kant, c'est la même chose.|L'agréable plaît aux sens de chacun. Le beau plaît sans intérêt et prétend à l'accord de tous.
+P|Une œuvre qui montre la laideur ou la mort ne peut pas être belle.|C'est confondre le beau et le joli. Baudelaire tire de la beauté du mal et de la boue.
+P|Platon condamne toute forme d'art.|Il critique l'imitation des apparences, mais il garde les hymnes aux dieux et les éloges des gens de bien.
+V|Pour Platon, le lit peint est plus éloigné de la vérité que le lit du menuisier.|Le peintre copie le lit du menuisier, qui s'inspire lui-même de l'Idée : c'est la copie d'une copie.
+F|Pour Hume, comme la beauté est dans l'esprit, tous les goûts se valent.|Il cherche au contraire une norme du goût : celle des bons juges, exercés et sans préjugés.
+V|Pour Bergson, l'artiste voit mieux la réalité que nous dans la vie courante.|Nous ne voyons des choses que leur utilité, comme des étiquettes. L'art écarte ce voile.
+F|La catharsis désigne l'inspiration du génie.|Chez Aristote, c'est la purification des passions, comme la pitié et la crainte, par la tragédie.
+V|Duchamp montre qu'un objet ordinaire peut devenir une œuvre parce qu'un artiste l'a choisi.|C'est le principe du ready-made. Il reste à dire ce qui change alors : c'est la question de Danto.
+P|« Mon petit frère pourrait le faire » suffit à refuser le nom d'art à une œuvre.|La vraie question est philosophique : qu'est-ce qui fait qu'un objet est une œuvre ? Le savoir-faire n'est qu'une réponse possible.
+F|Bourdieu démontre qu'aucun jugement de beauté ne peut être juste.|Il décrit nos goûts et montre leur origine sociale. Il ne tranche pas la valeur du jugement lui-même.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Platon|L'art ne nous apprend rien : il n'imite que des apparences.|Aristote|En reconnaissant ce qui est imité, on apprend, et c'est même l'un de nos plus grands plaisirs.
+> Kant|Quand je dis « c'est beau », je demande à tous d'être d'accord avec moi.|Bourdieu|Ce que tu crois universel reflète surtout ton milieu : le goût sert à se distinguer des autres.
+> Gautier|Une œuvre n'a pas à être utile : elle vaut par elle-même.|Sartre|L'écrivain est toujours engagé : dévoiler le monde, c'est déjà vouloir le changer.
+> Kant|Il n'y a pas de grande œuvre sans génie, ce talent qui invente ses propres règles.|Duchamp|Il suffit qu'un artiste choisisse un objet tout fait pour que notre regard sur lui change.
+> Platon|L'artiste nous éloigne du réel.|Bergson|C'est notre perception de tous les jours qui nous en éloigne, parce qu'elle ne retient que l'utile.
+> Hume|Pour savoir ce qui est beau, il faut se fier aux bons juges.|Kant|Aucun expert ne peut prouver le beau : je dois l'éprouver moi-même, sans intérêt et sans concept.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? On admire souvent une œuvre parce qu'elle ressemble à ce qu'elle montre.|Si l'art ne faisait que copier, l'original vaudrait toujours mieux que l'œuvre.|Certains tableaux coûtent très cher.=>Le prix ne dit rien du rapport entre l'art et la nature.|La nature est parfois dangereuse.=>C'est vrai, mais le sujet porte sur l'imitation, pas sur la nature en général.
+? Chacun trouve beau ce qui lui plaît, et les goûts varient.|Quand je dis « c'est beau », j'attends que les autres soient d'accord, et j'en discute.|Certains préfèrent la musique à la peinture.=>C'est un exemple de la variété des goûts : il ne s'oppose à rien.|Les musées sont de plus en plus visités.=>C'est un fait sur le public, pas sur la nature du beau.
+? L'art crée des fictions et des apparences où l'on peut oublier le monde.|Une œuvre nous fait parfois voir ce que nous n'avions jamais remarqué dans la réalité.|L'art demande beaucoup de travail.=>Vrai, mais cela ne dit rien de son rapport à la réalité.|Tout le monde ne va pas au théâtre.=>C'est une remarque sur les habitudes, pas une thèse sur l'art.
+? Un objet ordinaire exposé dans un musée peut être reconnu comme une œuvre.|Si tout est de l'art, le mot « art » ne distingue plus rien.|L'art existe depuis la préhistoire.=>L'ancienneté de l'art ne dit pas où passe sa limite.|Un artiste peut vivre de ses œuvres.=>La question du métier n'est pas celle de la définition de l'art.

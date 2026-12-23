@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|Ce qui est légal est toujours juste.|Une loi peut être injuste, et une action juste peut être illégale.
+P|Égalité et équité, est-ce la même chose ?|L'égalité donne la même chose à tous. L'équité tient compte des situations particulières.
+P|Punir, c'est se venger au nom de la société.|La peine est prononcée par un tiers impartial, selon une procédure, et mesurée par la loi.
+P|Pour Rawls, tout le monde doit avoir la même chose.|Il accepte des inégalités, si elles profitent aux plus défavorisés et si les places sont ouvertes à tous.
+P|Pascal pense que la justice n'existe pas.|Il pense que nous ne savons plus la reconnaître. Faute de cela, on a rendu juste ce qui est fort.
+P|Pour Platon, la justice est l'intérêt du plus fort.|C'est Thrasymaque qui le soutient, dans La République, et Socrate le réfute.
+V|Pour Hobbes, rien n'est injuste tant qu'il n'y a pas de loi.|Le juste et l'injuste naissent avec le pouvoir commun.
+F|Pour Aristote, il faut toujours partager à parts égales.|C'est vrai dans les échanges. Dans les partages, la justice distributive suit une proportion, selon le mérite.
+V|Pour Kant, on ne doit pas punir quelqu'un seulement pour faire un exemple.|Ce serait se servir de lui comme d'un simple moyen. On ne punit que le coupable.
+V|Derrière le voile d'ignorance de Rawls, je ne sais pas quelle place j'aurai dans la société.|C'est ce qui m'oblige à choisir des règles justes pour tous.
+F|Pour Marx, l'égalité devant la loi suffit à faire une société juste.|Cette égalité est formelle : elle peut masquer l'exploitation et des conditions de vie très inégales.
+V|Pour Socrate, mieux vaut subir l'injustice que la commettre.|C'est ce qu'il dit dans le Gorgias : l'injuste abîme sa propre âme.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Thrasymaque|La justice n'est que l'intérêt du plus fort.|Socrate|La justice est la santé de l'âme : l'homme injuste est l'esclave de ses désirs.
+> Beccaria|On punit pour empêcher de nouveaux crimes, pas pour faire souffrir.|Kant|Si seule l'utilité comptait, on pourrait punir un innocent pour l'exemple. Il faut d'abord être coupable.
+> Rawls|Les inégalités ne sont justes que si elles profitent aux plus défavorisés.|Nozick|Si chacun a acquis ses biens honnêtement, les lui reprendre pour les redistribuer est une injustice.
+> La Déclaration de 1789|Les hommes sont égaux en droits : voilà la justice.|Marx|Cette égalité reste formelle, si les uns possèdent tout et les autres rien.
+> Hobbes|Avant la loi, il n'y a ni juste ni injuste.|Les défenseurs du droit naturel|L'homme a des droits que toute loi doit respecter : sinon, on ne pourrait jamais dire qu'une loi est injuste.
+> Celui qui se venge|Je rends le mal qu'on m'a fait : c'est justice.|Hegel|Ta vengeance vient de ta seule volonté : elle en appellera une autre. Il faut un juge impartial.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Les lois varient d'un pays à l'autre, et servent souvent les puissants.|Nous sommes certains que certaines choses sont injustes, quelle que soit la loi.|Les juges font de longues études.=>C'est vrai, mais cela ne dit pas d'où vient la justice.|Il y a des tribunaux dans toutes les grandes villes.=>C'est la justice comme institution, vue de l'extérieur.
+? C'est la loi qui dit ce qui est permis et ce qui est défendu.|On peut juger une loi injuste et vouloir la changer.|Certaines lois sont très anciennes.=>L'âge d'une loi ne dit pas si elle est juste.|Un avocat défend parfois un coupable.=>C'est un autre problème, celui du droit à la défense.
+? L'égalité semble être au cœur de la justice.|Traiter de la même façon des personnes différentes peut être injuste.|Personne ne ressemble exactement à un autre.=>C'est un fait. Il faut encore dire ce qu'il change pour la justice.|On apprend l'égalité à l'école.=>C'est une remarque sur l'éducation, pas une objection.
+? Un crime ne peut pas rester sans réponse.|Infliger exprès une souffrance ressemble au mal que l'on condamne.|Il existe plusieurs sortes de peines.=>C'est une information, il manque le problème.|Les prisons sont souvent pleines.=>C'est un fait à discuter, mais il ne dit pas pourquoi on punit.

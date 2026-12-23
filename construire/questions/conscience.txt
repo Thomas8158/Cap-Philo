@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|« Je pense, donc je suis » est une phrase des Méditations métaphysiques.|Elle se trouve dans le Discours de la méthode (1637). Les Méditations disent : « je suis, j'existe ».
+P|Avoir conscience de ce que je fais, est-ce déjà savoir si c'est bien ?|La conscience psychologique accompagne mes actes. La conscience morale les juge.
+P|Les petites perceptions de Leibniz sont l'inconscient de Freud.|Elles sont seulement inaperçues. L'inconscient de Freud est refoulé : une force l'empêche de devenir conscient.
+P|Hume affirme que le moi n'existe pas du tout.|Il dit que nous n'avons pas d'idée d'un moi simple et permanent. Il ne nie pas nos perceptions.
+P|Pour Spinoza, l'homme ne peut jamais être libre.|Il nie le libre arbitre, mais il défend une autre liberté : comprendre les causes qui nous déterminent.
+P|Le cogito est un raisonnement : tout ce qui pense existe, or je pense, donc j'existe.|Descartes ne part pas d'une règle générale. La certitude est vécue chaque fois que je pense.
+V|Pour Pascal, l'homme est plus noble que l'univers qui l'écrase.|Parce qu'il sait qu'il meurt, alors que l'univers n'en sait rien.
+V|Pour Locke, c'est la conscience, et non le corps, qui fait que je reste la même personne.|Elle s'étend aussi loin que ma mémoire. D'où la difficulté : que dire de ce que j'ai oublié ?
+V|Pour Bergson, la conscience s'endort quand un geste devient une habitude.|Elle s'allume quand il faut choisir et hésiter, et s'éteint quand tout est automatique.
+F|Pour Nietzsche, la conscience révèle ce que chacun a de plus personnel.|Née du besoin de communiquer, elle ne saisit de nous que ce qui est commun à tous.
+V|Dire que la conscience est « intentionnelle », chez Husserl, c'est dire qu'elle vise toujours quelque chose.|Elle n'est pas une boîte fermée, elle est ouverte sur le monde. Cela ne veut pas dire « faite exprès ».
+F|Pour Comte, l'introspection est la meilleure méthode pour se connaître.|Il la juge impossible : on ne peut pas penser et se regarder penser en même temps.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Descartes|Je suis une chose qui pense, et de cela je suis certain.|Hume|Quand je regarde en moi, je ne trouve que des perceptions qui passent, jamais un moi qui demeure.
+> Descartes|Rien ne se passe dans mon esprit sans que j'en aie conscience.|Leibniz|Entends-tu chaque vague dans le bruit de la mer ? Il y a en nous mille perceptions que nous ne remarquons pas.
+> Pascal|Penser fait toute la dignité de l'homme.|Rousseau|À force de méditer, l'homme s'éloigne de la nature et se rend malheureux.
+> Rousseau|La conscience est un instinct divin, qui juge sans se tromper du bien et du mal.|Nietzsche|Elle vient de la société, qui a forcé nos instincts à se retourner contre nous.
+> Spinoza|Avoir conscience de ses actes ne prouve pas qu'on soit libre : on ignore leurs causes.|Sartre|Invoquer des causes, c'est se chercher une excuse. L'homme est libre, et il le fuit par la mauvaise foi.
+> Freud|Une part de notre vie psychique est refoulée, et agit sans que nous le sachions.|Sartre|Pour repousser une pensée, la censure doit bien la connaître : c'est donc une conscience qui se ment.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Personne n'a un accès plus direct que moi à mes pensées.|On se trompe souvent sur soi-même, et les autres nous voient parfois mieux que nous.|Certaines personnes tiennent un journal intime.=>C'est un exemple possible, pas une intuition qui s'oppose à une autre.|Les animaux dorment et rêvent.=>C'est un autre sujet : ici, on parle de la connaissance de soi.
+? C'est ma conscience qui me permet de dire « je ».|L'image que j'ai de moi peut être fausse, incomplète ou flatteuse.|Mon corps change avec le temps.=>Cela concerne l'identité, mais ne contredit pas l'idée que je suis ce que j'ai conscience d'être.|Il y a plusieurs langues pour dire « je ».=>C'est un fait de langue, sans rapport avec le problème.
+? La conscience de soi semble propre à l'homme et fonder sa dignité.|Les animaux montrent des signes de conscience, et la nôtre a des degrés.|L'homme a inventé l'écriture.=>C'est une autre différence avec l'animal : elle ne met pas la conscience en question.|Certains animaux vivent plus longtemps que nous.=>La durée de vie ne dit rien de la conscience.
+? Ma conscience est ce qui m'avertit quand j'agis mal.|Des crimes ont été commis en toute bonne conscience.|Il arrive qu'on ait des remords.=>Cela illustre la première idée, sans s'y opposer.|Les lois changent d'un pays à l'autre.=>La loi n'est pas la conscience : c'est un autre problème.

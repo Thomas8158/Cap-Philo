@@ -28,8 +28,9 @@ def plans(cours):
         ps = [x for x in p.find_all('p', recursive=False)]
         def debut(mot):
             for x in ps:
-                if t(x).startswith(mot):
-                    return re.sub(rf'^{mot}\s*:\s*', '', t(x))
+                m = re.match(rf'(?:Le |La )?{mot}\s*:\s*(.*)', t(x), re.I)
+                if m:
+                    return m[1]
             return ''
         parties = []
         for li in p.select('ol.parties > li'):
@@ -46,6 +47,15 @@ def redaction(cours):
     return {'sujet': t(s.p.strong), 'introduction': morceaux[0], 'paragraphe': morceaux[1],
             'titreParagraphe': t(s.select('h3')[1])}
 
+def these_argument(td):
+    brut, reste = t(td.b), sans(td, 'b')
+    these = brut.rstrip('. ,')
+    m = re.match(r'[,:;a-zà-ÿ]', reste)  # la phrase en gras continue après le gras
+    if m:
+        debut, _, reste = reste.partition('. ')
+        these += ('' if m[0] in ',:;' else ', ' if ',' in brut[-2:] else ' ') + (' ' if m[0] in ':;' else '') + debut.rstrip('.')
+    return {'these': these + '.', 'argument': reste}
+
 def auteurs(notion):
     a, f = page(notion, 'auteurs'), page(notion, 'fiche')
     legende = {c: t(s) for s in f.select('.legende .pos') for c in s['class'] if c != 'pos'}
@@ -54,8 +64,7 @@ def auteurs(notion):
         th = tr.th
         nom = sans(th, 'cite')
         tds = tr.find_all('td')
-        fiches[nom] = {'oeuvre': t(th.cite), 'position': tr['class'][0], 'these': t(tds[0].b).rstrip('.') + '.',
-                       'argument': sans(tds[0], 'b'), 'citation': t(tds[1]), 'limite': t(tds[2])}
+        fiches[nom] = {'oeuvre': t(th.cite), 'position': tr['class'][0], **these_argument(tds[0]), 'citation': t(tds[1]), 'limite': t(tds[2])}
     sortie = []
     for art in a.select('article.auteur'):
         nom = t(art.h3)

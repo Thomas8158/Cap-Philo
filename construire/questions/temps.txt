@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|L'éternité, c'est un temps qui ne finit jamais.|Ce qui dure toujours est perpétuel. L'éternel est hors du temps : il n'a ni avant ni après.
+P|Pour Augustin, le temps n'existe pas.|Le passé et l'avenir n'existent pas comme des choses, mais ils existent dans l'esprit, par la mémoire et l'attente.
+P|Pour Kant, chacun a son propre temps.|Le temps vient de notre sensibilité, mais cette forme est commune à tous les hommes.
+P|Bergson dit seulement que le temps passe plus ou moins vite selon notre humeur.|Sa thèse est plus forte : le temps des horloges est de l'espace, et la durée vécue n'est pas une quantité.
+P|Pour Épicure, puisque nous allons mourir, il faut tout essayer.|Il faut se délivrer de la crainte et des désirs vains : c'est autre chose que l'excès.
+P|Nietzsche demande d'oublier le passé.|Il cherche la juste dose : trop de mémoire paralyse, mais une force saine se nourrit aussi du passé.
+P|L'éternel retour est une forme de réincarnation.|Ce n'est pas une autre vie, c'est exactement la même. Cette pensée sert à éprouver nos actes.
+V|Pour Aristote, sans changement, il n'y aurait pas de temps.|Le temps est « le nombre du mouvement » : il le mesure, mais il n'est pas le mouvement lui-même.
+F|Pour Sénèque, la vie est trop courte.|Elle est assez longue, mais nous la gaspillons.
+V|Pour Pascal, nous ne vivons presque jamais au présent.|Nous en faisons un moyen pour l'avenir : « nous ne vivons jamais, mais nous espérons de vivre ».
+V|Pardonner, ce n'est pas oublier.|Celui qui pardonne sait ce qui a été fait, et délie l'autre de son acte. Oublier, c'est ne plus savoir.
+F|Pour Épicure, il faut penser sans cesse à la mort avec crainte.|Elle n'est rien pour nous : quand nous sommes là, elle n'est pas, et quand elle est là, nous ne sommes plus.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Newton|Le temps coule de lui-même, même s'il n'arrive rien.|Augustin|Où est donc le passé, qui n'est plus, et l'avenir, qui n'est pas encore ? Dans un esprit qui se souvient et attend.
+> Kant|Le temps est une forme, la même pour tous les hommes.|Bergson|Ce temps-là ressemble à de l'espace. Le vrai temps est une durée vécue, comme une mélodie.
+> Pascal|Nous fuyons toujours le présent.|Rousseau|Il y a pourtant des moments de rêverie où le présent se suffit à lui-même.
+> Épicure|La mort n'est rien pour nous : inutile de s'en occuper.|Heidegger|C'est en me sachant mortel que je découvre que ma vie est à moi, et que personne ne peut la vivre à ma place.
+> Nietzsche|Il est impossible de vivre sans oublier.|Ricœur|Il ne faut ni tout oublier ni tout ressasser, mais chercher une juste mémoire.
+> Aristote|Le temps est plutôt cause de ruine : tout vieillit et se défait.|Bergson|Il est aussi invention : sans lui, rien de nouveau ne pourrait naître.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Le temps use et emporte tout ce que nous aimons.|Sans le temps, rien ne pourrait naître, grandir ni s'accomplir.|Il y a soixante minutes dans une heure.=>C'est une convention de mesure, pas une thèse.|Certains arrivent toujours en retard.=>C'est une question d'organisation, pas de philosophie du temps.
+? Les choses changent sans nous demander notre avis.|Le passé n'est plus, l'avenir n'est pas encore : ils semblent n'exister que pour un esprit.|Les horloges ne sont pas toutes à l'heure.=>Cela concerne l'instrument, pas le temps lui-même.|Il existe plusieurs calendriers.=>C'est une différence de mesure, elle ne dit pas où est le temps.
+? Le présent est le seul temps qui nous appartienne.|Une vie sans projets ni souvenirs serait à peine une vie humaine.|Le présent est aussi un temps de conjugaison.=>C'est un autre sens du mot.|Certains aiment improviser leurs vacances.=>C'est un exemple possible, pas encore une idée générale.
+? Ce qui a été fait ne peut plus être défait.|Nous pouvons donner un nouveau sens à ce que nous avons vécu, et pardonner.|On oublie beaucoup de choses.=>Oublier n'est pas encore se libérer.|L'histoire est une matière scolaire.=>C'est un autre sujet, celui de la connaissance du passé.

@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|Épicure conseille de profiter de tous les plaisirs.|Il vise l'absence de douleur et de trouble. Il recommande la sobriété et le tri des désirs.
+P|Bonheur et plaisir, est-ce la même chose ?|Le plaisir est partiel et passager ; le bonheur concerne la vie entière et dure.
+P|Pour Kant, il est mal de chercher le bonheur.|Il dit seulement que le bonheur ne peut pas fonder la morale. Elle nous en rend dignes.
+P|Chez Pascal, le divertissement désigne les jeux et les loisirs.|C'est tout ce qui nous détourne de penser à notre condition : le travail, la guerre et la carrière en font partie.
+P|Le stoïcien reste les bras croisés, puisque rien ne dépend de lui.|Il agit, mais sans faire dépendre son bonheur du résultat.
+V|Pour Aristote, le bonheur est une activité, et non un état dans lequel on se repose.|C'est l'exercice de la raison selon la vertu, tout au long d'une vie complète.
+V|Pour Épictète, ce sont nos jugements sur les choses qui nous troublent, plus que les choses.|C'est pourquoi il faut travailler sur ses opinions, qui dépendent de nous.
+F|Pour Aristote, le sage n'a besoin d'aucun bien extérieur pour être heureux.|La vertu compte surtout, mais de grands malheurs, comme ceux de Priam, peuvent empêcher le bonheur.
+V|Pour Schopenhauer, le désir satisfait laisse place à l'ennui.|La vie oscille ainsi entre la souffrance du manque et l'ennui.
+F|Pour Spinoza, la béatitude est la récompense que reçoit l'homme vertueux.|Elle n'est pas le prix de la vertu : elle est la vertu elle-même.
+V|Pour Alain, être heureux demande de la volonté.|Le pessimisme est d'humeur, l'optimisme est de volonté : c'est même un devoir envers les autres.
+F|Pour Mill, tous les plaisirs se valent, seule compte leur quantité.|C'était l'idée de Bentham. Mill distingue des plaisirs de qualité supérieure, ceux de l'esprit.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Calliclès|Vivre vraiment, c'est laisser grandir ses désirs et les satisfaire tous.|Socrate|C'est vouloir remplir des tonneaux percés : on n'aura jamais fini.
+> Épictète|Le bonheur dépend entièrement de moi, si je ne désire que ce qui est en mon pouvoir.|Aristote|La vertu ne suffit pas toujours : il faut aussi un minimum de biens extérieurs et de chance.
+> Schopenhauer|Désirer, c'est manquer, donc souffrir.|Spinoza|Le désir n'est pas un manque, mais une puissance, et la joie est le signe qu'elle grandit.
+> Schopenhauer|Tant qu'un désir n'est pas comblé, il nous rend malheureux.|Rousseau|On jouit souvent plus de ce qu'on espère que de ce qu'on obtient.
+> Aristote|Le bonheur est la fin ultime de toutes nos actions, y compris de la morale.|Kant|La morale ne nous dit pas comment être heureux, mais comment être dignes de l'être.
+> L'hédonisme|Une vie heureuse est une vie remplie de sensations agréables.|Nozick|Si une machine te les donnait toutes, accepterais-tu de t'y brancher ? Nous voulons aussi vivre dans le réel.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Nous cherchons le plaisir, et une vie sans plaisir ne semble pas heureuse.|Certains plaisirs nous rendent malheureux, et aucun ne dure.|Il existe des plaisirs très différents, comme lire ou manger.=>C'est une précision utile, mais elle ne contredit pas l'idée que le plaisir fait le bonheur.|Le mot « bonheur » est très employé dans la publicité.=>C'est une remarque sur l'usage du mot, pas un problème.
+? Le mot « bonheur » évoque la bonne chance, qui ne se commande pas.|Si le bonheur n'était que du hasard, il serait inutile de le chercher et de réfléchir pour l'atteindre.|Tout le monde veut être heureux.=>C'est sans doute vrai, mais cela ne dit pas de quoi le bonheur dépend.|Certains pays se disent plus heureux que d'autres.=>C'est un fait à expliquer, pas une intuition qui en contredit une autre.
+? Le désir nous fait souffrir de ce qui nous manque.|Une vie sans aucun désir semble éteinte plutôt qu'heureuse.|Les désirs changent avec l'âge.=>Vrai, mais cela ne dit pas s'il faut y renoncer.|On désire souvent ce que les autres possèdent.=>Cela explique d'où viennent certains désirs, sans poser de contradiction sur le bonheur.
+? Une société qui ne se soucie pas du bonheur de ses membres paraît inhumaine.|Un État qui veut nous rendre heureux doit nous imposer son idée du bonheur.|L'État emploie beaucoup de fonctionnaires.=>Cela décrit l'État, sans lien avec le bonheur.|Les citoyens votent pour des programmes différents.=>Cela pourrait servir d'exemple, mais ce n'est pas encore un paradoxe.

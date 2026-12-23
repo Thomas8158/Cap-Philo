@@ -193,8 +193,8 @@ mark { background: var(--surligne); color: inherit; padding: .1em 0; box-decorat
   .entete { flex-wrap: wrap; position: static; }
   .entete .retour { flex: 1; }
   .entete nav { order: 3; width: 100%; gap: 0; }
-  .entete nav a { padding-inline: .7rem; }
-  .entete nav a:first-child { margin-left: -.7rem; }
+  .entete nav a { padding-inline: .45rem; font-size: .94rem; }
+  .entete nav a:first-child { margin-left: -.45rem; }
   .cours dl, .distinctions { grid-template-columns: 1fr !important; gap: .3rem; }
   .cours dd { margin-bottom: 1.25rem; }
   .plan { padding: 1.25rem 1.25rem .5rem; }
