@@ -137,7 +137,8 @@ footer p { max-width: 38rem; margin: .75rem 0 0; color: var(--gris); }
 
 /* Espaces des élèves (dissertations, commentaires) */
 .eleves { grid-template-columns: 1fr 1fr; }
-.copies-eleves { grid-template-columns: 1fr; margin: 1rem 0 0; } .copies-eleves a::after { content: " ↗"; }
+.copies-eleves { grid-template-columns: 1fr; margin: 1rem 0 0; } .copies-eleves a::after { content: "\00a0↗"; }
+.autres-copies summary { width: fit-content; padding: .8rem 0; font-weight: 700; cursor: pointer; } .autres-copies .copies-eleves { margin-top: .25rem; }
 .source-copies { grid-column: 1 / -1; max-width: 62rem; margin: 0; }
 @media (max-width: 60rem) { .eleves { grid-template-columns: 1fr; } }
 
