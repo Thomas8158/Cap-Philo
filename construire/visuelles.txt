@@ -1,0 +1,498 @@
+# Fiches visuelles (une page A4 par notion), mises en page par visuelles.py. Tout vient des cours du site.
+# == notion | couleur
+# > un paragraphe de « L’idée de départ » : *mots forts*, _mots au marqueur_ (deux paragraphes)
+# + titre d'une idée (six par notion)      - une phrase : *nom ou mot à retenir*
+# mots: les mots d'un sujet qui annoncent la notion. Une citation d’auteur (« *Kant* : « … » ») doit se trouver mot pour mot dans les pages de la notion.
+
+== art | #a23b6b
+> Un tableau ne nourrit pas, une chanson ne répare rien. *L’art ne sert à rien*, et pourtant aucune société ne s’en passe. Que nous apporte-t-il que rien d’autre ne donne ?
+> L’artiste ne recopie pas le monde, il _nous le fait voir autrement_. Et dire « c’est beau », ce n’est pas dire « ça me plaît » : _on attend que les autres soient d’accord_.
++ Copier le réel ?
+- Pour *Platon*, l’image est loin de la vérité : elle copie une apparence.
+- *Aristote* défend l’imitation : elle nous plaît et nous apprend quelque chose.
+- Pour *Hegel*, l’art ne vise pas la copie fidèle, mais une vérité rendue sensible.
++ Artiste ou artisan ?
+- L’artisan suit des règles pour fabriquer un objet *utile*.
+- *Kant* : « Le génie est le talent (don naturel) qui donne à l’art sa règle ».
+- L’artiste invente donc sa règle, et son œuvre devient un modèle.
++ À chacun son goût ?
+- Pour l’*agréable*, oui : le café plaît ou ne plaît pas.
+- Le beau, lui, « plaît universellement sans concept » (*Kant*).
+- *Bourdieu* répond que nos goûts dépendent aussi de notre milieu social.
++ Voir enfin les choses
+- Au quotidien, nous lisons des *étiquettes* sur les choses, dit *Bergson*.
+- L’art écarte ce voile et nous rend la réalité.
+- *Proust* : « Par l’art seulement, nous pouvons sortir de nous ».
++ Beau, utile, moral ?
+- *Guernica* n’est pas joli : une œuvre peut montrer l’horreur.
+- *Aristote* : la tragédie purge les passions, c’est la *catharsis*.
+- *Gautier* refuse que l’art serve ; *Sartre* veut un écrivain engagé.
++ Tout peut-il être de l’art ?
+- En 1917, *Duchamp* présente un urinoir comme une œuvre : choisir suffit.
+- *Danto* : c’est le sens donné à l’objet qui en fait une œuvre.
+- *Benjamin* : copiée partout, l’œuvre perd son « aura », mais touche tout le monde.
+mots: beau, œuvre, artiste, créer, goût, talent, génie, imiter, émotion, musée
+
+== bonheur | #b0611c
+> Tout le monde le cherche, personne ne le définit de la même façon. Le mot vient de « bon heur », *la chance*. Mais peut-on compter sur elle pour réussir sa vie ?
+> Un plaisir s’arrête, _le bonheur concerne la vie entière_. Une part ne dépend pas de nous. L’autre se joue dans _nos désirs et nos jugements_, et c’est sur elle que l’on peut agir.
++ Plaisir sans fin ?
+- *Calliclès* veut laisser grandir toutes ses passions.
+- Socrate lui répond par l’image des *tonneaux percés*, jamais remplis.
+- *Épicure* garde les désirs naturels et nécessaires, et écarte les vains.
++ Le but de tout
+- Pour *Aristote*, on veut tout le reste en vue du bonheur.
+- Il tient dans une activité excellente, pas dans un coup de chance.
+- Pour *Kant*, c’est un idéal de l’*imagination* : nul ne sait dire ce qu’il veut.
++ Ce qui dépend de moi
+- *Épictète* sépare ce qui dépend de nous et ce qui n’en dépend pas.
+- Ce sont nos *opinions* sur les choses qui nous troublent.
+- *Alain* : « Le pessimisme est d’humeur ; l’optimisme est de volonté. »
++ Le désir, un piège ?
+- *Schopenhauer* : la vie va de la souffrance à l’ennui, comme un pendule.
+- *Pascal* : « nous ne vivons jamais, mais nous espérons de vivre ».
+- *Rousseau* : « Malheur à qui n’a plus rien à désirer ! »
++ Se fuir ou se comprendre
+- Le *divertissement* de Pascal : s’agiter pour ne pas penser à soi.
+- Pour *Spinoza*, la joie est le passage à une perfection plus grande.
+- Comprendre ce qui nous arrive augmente notre puissance d’agir.
++ Bonheur, morale, État
+- *Kant* : la morale ne rend pas heureux, elle rend digne de l’être.
+- Un État qui impose le bonheur traite les citoyens en *enfants*.
+- *Huxley* imagine ce bonheur sans liberté : un cauchemar.
+mots: heureux, plaisir, désir, satisfaction, souffrir, joie, sagesse, ennui, chance, réussir sa vie
+
+== conscience | #6a4bb0
+> Je sais que je lis, et je sais que c’est moi qui lis. Rien ne semble *plus proche de moi que moi-même*. Et pourtant, suis-je le mieux placé pour me connaître ?
+> La conscience me rend certain d’exister, mais _être présent à soi n’est pas se connaître_. Elle me permet aussi de _juger ce que je fais_, et j’ai besoin des autres pour me voir.
++ La première certitude
+- Je peux douter de tout, sauf du fait que je doute.
+- *Descartes* : « je suis, j’existe » résiste à tous les doutes.
+- *Locke* : je reste la même personne aussi loin que va ma *mémoire*.
++ Se connaître soi-même
+- *Hume* cherche son moi et ne trouve que des perceptions qui défilent.
+- *Comte* : on ne peut pas penser et se regarder penser en même temps.
+- La *connaissance de soi* demande donc un détour.
++ Tournée vers le monde
+- *Husserl* : la conscience vise toujours quelque chose, c’est l’*intentionnalité*.
+- Pour *Sartre*, elle n’a pas de « dedans ».
+- *Bergson* : elle est un pont jeté entre le passé et l’avenir.
++ Le regard des autres
+- *Hegel* : l’enfant qui fait des ronds dans l’eau se reconnaît dans son œuvre.
+- *Sartre* : la *honte* me montre ce que je suis pour autrui.
+- Je prends conscience de moi parce que d’autres me reconnaissent.
++ La grandeur de l’homme
+- *Pascal* : l’homme est un *roseau pensant*, faible, mais il sait qu’il meurt.
+- *Kant* : pouvoir dire « je » fait de moi une personne, avec une *dignité* et non un prix.
+- *Nietzsche* rappelle que réfléchir peut aussi peser.
++ La voix de la morale
+- *Rousseau* y entend un « instinct divin ».
+- *Kant* la compare à un *tribunal intérieur*.
+- *Arendt* : des gens ordinaires font le mal quand ils cessent de penser.
+mots: moi, je, soi-même, sujet, identité, penser, se connaître, autrui, remords, savoir ce qu’on fait
+
+== devoir | #2f7a6b
+> Rendre l’argent trouvé, tenir sa promesse : personne ne m’y force, et pourtant *je sens que je dois*. D’où vient cette voix, et pourquoi l’écouter quand elle me coûte ?
+> Une contrainte m’enlève le choix, _un devoir s’adresse à quelqu’un de libre_. Reste à savoir ce qui le fonde : l’habitude, le cœur, ou _une raison que tous peuvent comprendre_.
++ Forcé ou obligé ?
+- Sous la menace, je cède : c’est une *contrainte*.
+- L’*obligation* suppose que je puisse dire non.
+- *Rousseau* : céder à la force est un acte de nécessité, non de volonté.
++ D’où vient-il ?
+- *Durkheim* : de la société, qui m’a appris ses règles.
+- *Nietzsche* : d’instincts retournés contre soi.
+- *Kant* : de la *raison*, la même en chacun de nous.
++ L’intention d’abord
+- Un marchand honnête pour garder ses clients n’agit pas *par devoir*.
+- *Kant* : ce qui compte, c’est la bonne volonté.
+- Test : et si tout le monde faisait comme moi ?
++ Et les conséquences ?
+- *Mill* : une action est bonne si elle accroît le bonheur de tous.
+- *Weber* distingue la *conviction* et la *responsabilité*.
+- Mais une personne n’est jamais un simple moyen (*Kant*).
++ Quand deux devoirs s’opposent
+- *Antigone* : la loi de la cité ou celle des dieux ?
+- L’élève de *Sartre* : rester près de sa mère ou partir se battre ?
+- Aucune règle ne choisit à ma place : il faut juger et assumer.
++ Obéir ou refuser
+- Pour *Arendt*, Eichmann a obéi sans penser : c’est la *banalité du mal*.
+- *Socrate* préfère obéir au dieu plutôt qu’à ses juges.
+- *Jonas* ajoute un devoir envers ceux qui ne sont pas encore nés.
+mots: doit-on, faut-il, morale, bien, mal, obligation, responsabilité, vertu, promesse, respect
+
+== etat | #8a3a34
+> Une école, un tribunal, un impôt : l’État est partout, et nous n’avons pas signé pour y vivre. *Pourquoi un pouvoir plus fort que nous* ? Et qui nous protège de lui ?
+> L’État met la force au service de règles communes. Il n’est juste que s’il peut _se justifier devant ceux qui obéissent_. Le même pouvoir _garantit la liberté ou la détruit_, selon ses limites.
++ Naturel ou construit ?
+- *Aristote* : la cité est naturelle, l’homme ne se suffit pas à lui-même.
+- *Hobbes* : l’accord entre les hommes est artificiel.
+- *Kant* : nous voulons à la fois vivre ensemble et rester seuls.
++ Sans État, la guerre ?
+- L’*état de nature* est une hypothèse, pas un souvenir.
+- *Hobbes* y voit la guerre de chacun contre chacun.
+- *Locke* y trouve déjà des droits, mais aucun juge pour les défendre.
++ La force et le droit
+- *Weber* : l’État a le *monopole de la violence légitime*.
+- Pour lui, légitime veut dire reconnue, pas seulement subie.
+- *Rousseau* : céder à la force n’est jamais un devoir.
++ Trois contrats
+- *Hobbes* : un maître, en échange de la sécurité.
+- *Locke* : une mission, protéger la vie, la liberté et les biens.
+- *Rousseau* : le peuple fait la loi, donc il n’obéit qu’à lui-même.
++ Libres grâce à lui ?
+- *Montesquieu* : la loi me protège de la volonté des autres.
+- *Spinoza* : l’État règle les actes, jamais les pensées.
+- *Marx* : il sert surtout la *classe dominante*.
++ Jusqu’où obéir ?
+- *Thoreau* : on enfreint la loi qui nous rend complices d’une injustice.
+- *Mill* : on ne contraint quelqu’un que pour l’empêcher de nuire.
+- *Tocqueville* craint un pouvoir doux, qui s’occupe de tout.
+mots: pouvoir, loi, gouverner, citoyen, peuple, politique, société, obéir, sécurité, démocratie
+
+== inconscient | #3f4a94
+> Un prénom oublié, un mot dit pour un autre, un rêve étrange : *quelque chose en moi agit sans me prévenir*. Est-ce encore moi ? Et comment connaître ce que j’ignore ?
+> Pour Freud, _l’inconscient n’est pas un simple oubli_ : il est refoulé, et il continue d’agir. C’est _une hypothèse_, que l’on juge à ce qu’elle explique et que l’on peut discuter.
++ Penser sans le savoir
+- *Descartes* : impossible, penser c’est avoir conscience de penser.
+- *Leibniz* : j’entends la mer sans remarquer chaque vague.
+- Ces *petites perceptions* sont faibles, elles ne sont pas refoulées.
++ L’hypothèse de Freud
+- Des symptômes disparaissent quand le souvenir oublié est retrouvé.
+- Le *refoulement* écarte ce qui fait mal.
+- La *résistance* l’empêche de revenir.
++ Rêves et lapsus
+- Le rêve accomplit un désir, sous un *déguisement*.
+- Le rêve que je raconte cache un sens *latent*.
+- Oublis et lapsus ont aussi leurs raisons.
++ Un moi sous pression
+- Le *ça* réclame, sans logique ni morale.
+- Le *surmoi* interdit et fait naître la culpabilité.
+- Le *moi* négocie, et il n’est pas maître chez lui.
++ Une excuse facile ?
+- *Sartre* : pour censurer, il faut savoir ce que l’on censure.
+- *Alain* : il n’y a pas un autre moi caché en moi.
+- *Freud* : mes désirs inconscients sont les miens, j’en réponds.
++ Est-ce une science ?
+- *Popper* : non, car aucun fait ne pourrait la démentir.
+- *Ricœur* : c’est un art d’*interpréter*.
+- *Bourdieu* : la société aussi agit en nous, à travers nos goûts.
+mots: rêve, désir, lapsus, pulsion, refouler, à son insu, maîtrise de soi, passé, folie, excuse
+
+== justice | #3b55b5
+> « C’est pas juste ! » : un enfant le crie avant de savoir l’expliquer. Nous *reconnaissons l’injustice* tout de suite, mais dès qu’il faut définir le juste, plus personne n’est d’accord.
+> Être juste, c’est rendre à chacun ce qui lui est dû. Mais _la loi peut être injuste_, et _traiter tout le monde pareil ne suffit pas_ : il faut une règle que chacun pourrait accepter.
++ La loi du plus fort ?
+- *Thrasymaque* : le juste n’est que l’intérêt du plus fort.
+- *Glaucon* : invisible comme *Gygès*, qui resterait juste ?
+- *Platon* : mieux vaut subir l’injustice que la commettre.
++ Légal, donc juste ?
+- Le droit *positif*, ce sont les lois écrites d’un pays.
+- Le droit *naturel* permet de les juger.
+- *Pascal* : « Plaisante justice qu’une rivière borne ! »
++ Égaux ou équitables ?
+- Dans un échange : la même chose pour tous.
+- Dans un partage : à proportion, selon *Aristote*.
+- L’*équité* corrige une loi trop générale pour un cas particulier.
++ Inégalités justes ?
+- *Rousseau* : certaines viennent de la nature, d’autres des hommes.
+- *Marx* : des droits égaux peuvent cacher des vies très inégales.
+- *Rawls* : une inégalité doit profiter aux plus défavorisés.
++ Juger, pas se venger
+- La vengeance répond à la vengeance, sans fin.
+- La justice passe par un *tiers* qui n’a rien à y gagner.
+- *Locke* : nul n’est juge dans sa propre cause.
++ Pourquoi punir ?
+- *Kant* : parce qu’il est coupable, et seulement pour cela.
+- *Beccaria* : pour empêcher de nuire et *dissuader*.
+- *Platon* : pour guérir l’âme de celui qui a mal agi.
+mots: droit, loi, juste, égalité, mérite, punir, juge, équité, vengeance, partage
+
+== langage | #3a78b0
+> Les mots servent à tout dire, et pourtant on cherche souvent les siens. *Parler, est-ce traduire une pensée* déjà prête, ou est-ce en parlant que l’on découvre ce que l’on pense ?
+> _Nous pensons avec des mots_ que nous n’avons pas choisis et que tout le monde partage. C’est leur force, et leur limite : _ils disent le commun mieux que l’unique_.
++ Les animaux parlent-ils ?
+- *Descartes* : le perroquet dit des mots, il ne dit pas ce qu’il pense.
+- *Benveniste* : la danse des *abeilles* n’attend pas de réponse.
+- *Aristote* : la parole sert à discuter du juste et de l’injuste.
++ Une faculté, des langues
+- Le *langage* est commun aux hommes, la *langue* à un peuple.
+- La *parole*, c’est ce que chacun en fait.
+- *Saussure* : aucun lien naturel entre le son « arbre » et l’idée, le signe est *arbitraire*.
++ Penser sans mots ?
+- *Platon* : penser, c’est se parler à soi-même.
+- *Hegel* : ce que je n’arrive pas à dire est encore confus.
+- *Saussure* : pensée et son sont le recto et le verso d’une feuille.
++ Des mots trop larges
+- « Amour », « tristesse » : le même mot pour des millions de gens.
+- *Bergson* : ce sont des *étiquettes* collées sur les choses.
+- Le poète tord les mots pour retrouver ce qui est unique.
++ Dire, c’est faire
+- « Je promets » ne décrit rien : le dire, c’est le faire.
+- *Austin* parle d’énoncés *performatifs*.
+- On répond donc de ses paroles comme de ses actes.
++ Manipuler ou dialoguer
+- *Platon* : l’orateur fait croire, il ne fait pas savoir.
+- *Orwell* : moins de mots, moins de pensées pour se révolter.
+- Le remède est le *dialogue*, où l’autre peut répondre.
+mots: parler, dire, mots, communiquer, signe, discours, silence, se comprendre, convaincre, traduire
+
+== liberte | #b8453a
+> Je peux lever la main ou la garder baissée : *je me sens libre*. Mais ce sentiment est-il une preuve ? Mes goûts, mes peurs et mes idées ont tous une histoire que je n’ai pas choisie.
+> Être libre n’est pas échapper à toutes les causes, ni céder à toutes ses envies. C’est _agir par soi-même_ : comprendre ce qui nous pousse, et _se donner ses propres règles_.
++ L’envie comme maître
+- *Hobbes* : être libre, c’est ne rencontrer aucun obstacle.
+- Oui, mais celui qui cède à tous ses désirs leur obéit (*Socrate*).
+- *Rousseau* : obéir à la loi qu’on s’est donnée, c’est être libre.
++ Se croire libre
+- *Descartes* : je sens en moi le pouvoir de dire oui ou non.
+- *Spinoza* : je connais mes actes, pas leurs *causes*.
+- Choisir sans raison est « le plus bas degré » de la liberté (*Descartes*).
++ Si tout a une cause
+- Le *déterminisme* : chaque chose a une cause.
+- Le *fatalisme* : quoi que je fasse, c’était écrit. Ce n’est pas pareil !
+- *Kant* : si je dois, c’est que je peux.
++ Condamnés à choisir
+- *Sartre* : l’homme existe d’abord, il se définit ensuite.
+- Ne pas choisir, c’est encore choisir.
+- *Beauvoir* : « On ne naît pas femme : on le devient. »
++ Penser par soi-même
+- *Kant* : la *paresse* et la *lâcheté* nous gardent mineurs.
+- *Épictète* : mes jugements dépendent de moi, pas les événements.
+- *Bergson* : un acte est libre quand il me ressemble tout entier.
++ La loi, amie ou ennemie ?
+- Sans loi, le plus fort décide pour les autres.
+- 1789 : faire tout ce qui *ne nuit pas* à autrui.
+- *La Boétie* : le tyran n’a que le pouvoir qu’on lui donne.
+mots: choisir, vouloir, volonté, contrainte, obéir, destin, esclave, indépendance, peut-on, être maître de
+
+== nature | #4c7a30
+> On la cherche en forêt, on l’invoque pour dire « c’est normal ». La nature, c’est *ce qui existe sans nous*, et aussi ce que nous sommes au fond. L’homme en fait-il encore partie ?
+> En l’homme, _le naturel et l’appris ne se séparent pas_. Et attention au piège : _« c’est naturel » ne veut pas dire « c’est bien »_. La nature montre ce qui est, pas ce qui doit être.
++ Ce qui se fait seul
+- *Aristote* : un être naturel a en lui le principe de son mouvement.
+- L’arbre pousse, le lit doit être fabriqué.
+- L’*artificiel* reçoit sa forme de quelqu’un d’autre.
++ La nature a-t-elle un but ?
+- *Aristote* : elle ne fait rien en vain.
+- *Darwin* : la sélection naturelle explique l’adaptation *sans projet*.
+- *Spinoza* : nous prêtons nos intentions au monde.
++ Une nature humaine ?
+- *Rousseau* : le propre de l’homme est la *perfectibilité*.
+- *Pascal* : la coutume est une seconde nature.
+- *Sartre* : pas de nature humaine, une condition humaine.
++ Nature et culture
+- *Kant* : on ne devient homme que par l’*éducation*.
+- *Lévi-Strauss* : ce qui est universel est naturel, la règle est culturelle.
+- *Merleau-Ponty* : chez l’homme, tout est fabriqué et tout est naturel.
++ Un modèle à suivre ?
+- Les *stoïciens* : vivre selon la nature, c’est vivre selon la raison.
+- *Mill* : la nature tue tous les jours, faut-il l’imiter ?
+- *Hume* : ce qui est ne dit pas ce qui doit être.
++ Maîtres et responsables
+- *Descartes* : « comme maîtres et possesseurs de la nature », pour la santé.
+- *Bacon* : on ne la vainc qu’en lui *obéissant*.
+- *Jonas* : plus notre puissance grandit, plus nous devons répondre d’elle.
+mots: naturel, inné, instinct, animal, culture, vivant, normal, artificiel, environnement, corps
+
+== raison | #365f8c
+> « Sois raisonnable », « tu as raison », « donne-moi une raison » : trois sens pour un mot. *La raison relie, juge et justifie.* Mais qui jugera la raison, sinon elle-même ?
+> _Tout le monde a la même raison_, mais pas la même façon de s’en servir. Elle peut tout examiner, _elle ne peut pas tout connaître_, et l’admettre est encore un acte de raison.
++ La même pour tous
+- *Descartes* : le *bon sens* est égal en tous, il faut bien l’appliquer.
+- *Platon* : guidé par des questions, un esclave trouve une vérité de géométrie.
+- *Lévi-Strauss* : il n’y a pas de peuple sans logique.
++ Raison et expérience
+- *Hume* : nos idées viennent de ce que nous avons senti.
+- La *causalité* n’est pour lui qu’une habitude.
+- *Kant* : « des pensées sans contenu sont vides ».
++ Tout démontrer ?
+- Une preuve part toujours d’un point qu’on ne prouve pas.
+- *Pascal* : ces *premiers principes* se sentent par le cœur.
+- *Aristote* : nier la non-contradiction, c’est déjà s’en servir.
++ Face aux passions
+- *Platon* : la raison est le *cocher* qui tient les chevaux.
+- *Hume* : elle cherche les moyens, les passions donnent les buts.
+- *Spinoza* : une passion bien comprise cesse de nous dominer.
++ Rationnel, raisonnable
+- *Rationnel* : le bon moyen pour atteindre un but.
+- *Raisonnable* : le but est-il bon ?
+- *Adorno* et Horkheimer : réduite au calcul, la raison sert la barbarie.
++ Connaître ses limites
+- *Montaigne* : « Que sais-je ? »
+- *Kant* : la raison doit faire sa propre *critique*.
+- *Pascal* : « Deux excès : exclure la raison, n’admettre que la raison ».
+mots: raisonner, démontrer, preuve, logique, savoir, convaincre, passion, croire, raisonnable, juger
+
+== religion | #8a6f21
+> Des temples, des fêtes, des prières : partout, des hommes ont mis *certaines choses à part*. Que cherche celui qui croit : une explication, une communauté, un espoir ?
+> _Croire n’est pas savoir_ : la raison ne prouve ni que Dieu existe, ni qu’il n’existe pas. Et _expliquer pourquoi on croit ne montre pas que l’on a tort_.
++ Le sacré
+- *Durkheim* : toute religion sépare le *sacré* et le *profane*.
+- Croyances et pratiques unissent une communauté.
+- Le mot évoque *relier*, ou recueillir avec soin.
++ Pourquoi croire ?
+- *Hume* : à cause de nos espoirs, et surtout de nos craintes.
+- *Spinoza* : dire « Dieu l’a voulu », c’est l’« asile de l’ignorance ».
+- *Bergson* : pour résister à l’idée de la mort.
++ Prouver Dieu ?
+- *Descartes* : un être parfait ne peut pas ne pas exister.
+- *Kant* : l’idée de cent *thalers* ne remplit pas ma poche.
+- *Pascal* : « C’est le cœur qui sent Dieu, et non la raison. »
++ Foi et raison
+- Le *pari* de Pascal ne prouve rien : il montre que croire vaut le risque.
+- *Kierkegaard* : la foi est un *saut*, sans garantie.
+- *Spinoza* : la philosophie cherche le vrai, la foi l’obéissance.
++ Une illusion ?
+- *Feuerbach* : l’homme adore en Dieu ses propres qualités.
+- *Marx* : « l’opium du peuple », mais aussi son *soupir*.
+- *Freud* : on y croit parce qu’on le désire.
++ Unir ou diviser
+- *Voltaire* : le *fanatisme* est une fièvre.
+- *Locke* : la force ne produit pas la foi.
+- La *laïcité* n’est pas l’athéisme : elle protège la liberté de conscience.
+mots: croire, foi, Dieu, sacré, espérer, prier, rite, fanatisme, tolérance, laïcité
+
+== science | #2c7a8c
+> Elle soigne, elle prévoit, elle calcule : la science est *notre savoir le plus solide*. Pourtant, elle change d’avis. Comment faire confiance à un savoir qui se corrige sans cesse ?
+> C’est justement là sa force : _elle accepte d’être mise à l’épreuve_. Une théorie n’est pas prouvée pour toujours, _elle tient tant que rien ne la réfute_. Provisoire ne veut pas dire arbitraire.
++ Rompre avec l’opinion
+- L’opinion affirme, la science *justifie*.
+- *Bachelard* : « L’opinion pense mal ; elle ne pense pas ».
+- *Platon* : même vraie, l’opinion ignore pourquoi elle l’est.
++ Interroger la nature
+- On n’observe pas au hasard : on part d’une *hypothèse*.
+- *Kant* : la raison questionne la nature « comme un juge ».
+- *Galilée* : l’univers « est écrit dans la langue mathématique ».
++ Prouver ou réfuter
+- Mille cas favorables ne prouvent pas une loi (*Hume*).
+- *Popper* : une théorie scientifique prend le risque d’être *réfutée*.
+- Une théorie que rien ne peut démentir n’est pas scientifique.
++ Avancer par ruptures
+- *Bachelard* : on progresse en rectifiant ses erreurs.
+- *Kuhn* : une *révolution* remplace un paradigme par un autre.
+- *Comte* : chercher les lois plutôt que les causes cachées.
++ Étudier l’homme
+- *Durkheim* : traiter les faits sociaux « comme des choses ».
+- *Dilthey* : la nature s’*explique*, l’esprit se *comprend*.
+- *Weber* tient ensemble les causes et le sens.
++ Ce qu’elle ne dit pas
+- Elle établit des *faits*, elle ne choisit pas nos *valeurs*.
+- *Rabelais* : « Science sans conscience n’est que ruine de l’âme. »
+- *Jonas* : quand c’est irréversible, la prudence d’abord.
+mots: savoir, connaître, théorie, expérience, preuve, vérifier, fait, progrès, loi, expliquer
+
+== technique | #596273
+> Un silex taillé, un vaccin, un téléphone : nous vivons entourés d’objets que nous avons inventés. *Ils devaient nous servir.* Est-ce encore nous qui décidons ?
+> La technique est un moyen, mais _pas un moyen neutre_ : elle change nos gestes, nos besoins et notre regard. Et _pouvoir le faire ne dit pas s’il faut le faire_.
++ Le propre de l’homme ?
+- *Prométhée* vole le feu pour l’homme, oublié par la nature.
+- *Aristote* : la main est l’instrument des instruments.
+- *Bergson* : l’homme est *Homo faber*, il fait des outils à faire des outils.
++ Technique et science
+- L’une *produit*, l’autre *connaît*.
+- La machine à vapeur est venue avant sa théorie.
+- Aujourd’hui, elles avancent ensemble : c’est la *technoscience*.
++ Elle libère
+- *Descartes* : elle doit soulager les hommes, d’abord par la médecine.
+- *Aristote* rêve de navettes qui tisseraient seules.
+- *Bergson* : notre corps agrandi attend un *supplément d’âme*.
++ Elle asservit
+- *Rousseau* : une commodité devient vite un besoin.
+- *Marx* : l’artisan se sert de l’outil, l’ouvrier sert la *machine*.
+- *Ellul* : la technique avance toute seule, vers l’efficacité.
++ Un simple outil ?
+- On dit : tout dépend de l’usage. C’est trop court.
+- *Heidegger* : elle somme la nature de livrer son *énergie*.
+- *Simondon* : ce qui nous aliène, c’est de ne pas la comprendre.
++ Peut-on tout faire ?
+- *Anders* : nous fabriquons plus que nous ne pouvons imaginer.
+- *Jonas* : imaginer le pire aide à être *responsable*.
+- *Platon* : l’inventeur n’est pas le meilleur juge de son invention.
+mots: outil, machine, progrès, robot, fabriquer, efficace, maîtriser, inventer, numérique, utile
+
+== temps | #9a5636
+> « Je n’ai pas le temps » : on en parle comme d’une chose que l’on possède. Mais *où est-il* ? Hier a disparu, demain n’est pas là, et maintenant est déjà passé.
+> L’horloge découpe des minutes égales, _la conscience vit une durée qui s’étire_. Le temps ne revient pas, et c’est pour cela que _nos choix ont du poids_.
++ Existe-t-il ?
+- *Augustin* : je sais ce que c’est, sauf si on me le demande.
+- *Aristote* : il est le *nombre du mouvement*, selon l’avant et l’après.
+- *Platon* : une image mobile de l’éternité.
++ Dans l’esprit ?
+- *Augustin* : le passé est mémoire, l’avenir attente.
+- *Kant* : le temps est la *forme* de toute notre expérience.
+- *Einstein* : deux horloges en mouvement ne marquent pas la même durée.
++ L’horloge et la durée
+- *Bergson* : mesurer le temps, c’est le changer en espace.
+- Une *mélodie* ne se vit pas note par note.
+- Il faut attendre que le sucre fonde : ce temps-là est vécu.
++ Vivre au présent
+- *Pascal* : nous sommes toujours dans l’avenir ou dans le passé.
+- *Rousseau* : dans la rêverie, le présent dure toujours.
+- Un vrai présent réunit la *mémoire* et le *projet*.
++ Se souvenir, oublier
+- *Nietzsche* : on ne peut pas vivre sans oublier.
+- *Freud* : ce qu’on refoule n’est pas oublié, on le répète.
+- *Arendt* : le *pardon* répond à ce qu’on ne peut pas défaire.
++ Une vie limitée
+- *Épicure* : quand nous sommes là, la mort n’y est pas.
+- *Heidegger* : personne ne peut mourir à ma place.
+- *Sénèque* : la vie est assez longue pour qui sait l’*employer*.
+mots: passé, avenir, présent, instant, mémoire, oublier, mort, attendre, durer, éternité
+
+== travail | #7a5a35
+> On le fuit le dimanche, on le réclame quand il manque. *Le travail fatigue et il fait vivre.* Est-il seulement le prix à payer, ou l’une des façons de devenir quelqu’un ?
+> En changeant les choses, _celui qui travaille se change lui-même_. Encore faut-il qu’il s’y reconnaisse : quand le but, le rythme et le produit lui échappent, _il devient étranger à ce qu’il fait_.
++ Une malédiction ?
+- La *Genèse* : gagner son pain « à la sueur de ton visage ».
+- *Aristote* : on travaille pour avoir du *loisir*.
+- *Kant* : ne rien faire serait un tourment.
++ Le travail fait l’homme
+- *Marx* : l’architecte construit d’abord dans sa *tête*, pas l’abeille.
+- En modifiant la nature, l’homme modifie la sienne.
+- *Hegel* : l’esclave se forme, le maître ne fait que profiter.
++ Il rend indépendant
+- *Voltaire* : il éloigne l’ennui, le vice et le besoin.
+- *Rousseau* : on ne peut pas enlever à l’artisan son *savoir-faire*.
+- *Locke* : ce que j’ai travaillé devient ma propriété.
++ Il peut aliéner
+- *Smith* : diviser le travail produit plus, mais le morcelle.
+- *Marx* : l’ouvrier « ne s’affirme pas mais se nie ».
+- *Simone Weil* : à l’usine, il faut « tuer son âme ».
++ Il nous relie
+- *Smith* : le boucher me nourrit par intérêt, et l’échange nous lie.
+- *Durkheim* : des métiers différents nous rendent *solidaires*.
+- Un métier donne aussi une place et une reconnaissance.
++ Une valeur à discuter
+- *Nietzsche* : le travail est « la meilleure police ».
+- *Arendt* distingue le *travail*, l’*œuvre* et l’*action*.
+- *Marx* : la liberté commence où cesse le travail imposé.
+mots: métier, emploi, effort, produire, salaire, loisir, gagner sa vie, utile, paresse, exploiter
+
+== verite | #3d7f55
+> Une rumeur circule, chacun la répète de bonne foi, et elle est fausse. *Être sincère ne suffit donc pas pour dire vrai.* Mais alors, comment savoir que l’on ne se trompe pas ?
+> La vérité ne dépend pas de nous, et pourtant _nous ne l’atteignons que par nous_ : nos sens, nos idées, nos preuves. Chacun a son point de vue, _personne n’a sa vérité_.
++ Dire ce qui est
+- Une pierre n’est ni vraie ni fausse : seul un *jugement* peut l’être.
+- *Aristote* : est vrai ce qui s’accorde avec ce qui est.
+- *Kant* : mais on ne peut pas sortir de sa pensée pour vérifier.
++ Deux sortes de vérités
+- De *raison* : 2 + 2 = 4, le contraire est impossible.
+- De *fait* : il pleut, il faut aller voir.
+- *Arendt* : un fait effacé peut être perdu pour toujours.
++ Chacun la sienne ?
+- *Protagoras* : le même vent est froid pour l’un, doux pour l’autre.
+- *Platon* : si toute opinion est vraie, celle qui dit le contraire aussi.
+- « Chacun ses goûts » vaut pour le café, pas pour les *faits*.
++ Douter pour trouver
+- Les *sceptiques* doutent et suspendent leur jugement.
+- *Descartes* doute pour trouver ce qui résiste : j’existe.
+- Un doute qui refuse toute réponse n’est qu’un *soupçon*.
++ Erreur et illusion
+- *Descartes* : je me trompe quand je juge trop vite.
+- *Bacon* : nous retenons ce qui nous donne raison.
+- *Freud* : l’*illusion* résiste, car elle vient d’un désir.
++ Que vaut-elle ?
+- *Kant* : mentir ruine la confiance en toute parole.
+- *Constant* : nul n’a droit à une vérité qui *nuit*.
+- *Arendt* : sans faits partagés, plus de monde commun.
+mots: vrai, faux, erreur, mensonge, opinion, preuve, certitude, douter, illusion, apparence

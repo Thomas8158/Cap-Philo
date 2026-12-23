@@ -354,3 +354,12 @@ html:has(.notion) { scroll-behavior: auto; } /* un saut de dix chapitres ne se f
 .cours .croises { display: grid; gap: .7rem; } .croises a { text-decoration-color: var(--ocre); text-underline-offset: .2em; }
 .vers-repertoire { margin: 1.25rem 0 0; } .vers-repertoire a { text-decoration-color: var(--ocre); text-underline-offset: .2em; }
 @media print { .vers-repertoire { display: none; } }
+
+/* ---------- La fiche visuelle, en haut de la fiche (visuelles.py) ---------- */
+.visuelle { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 30rem); align-items: center; gap: 1.5rem 2.5rem; margin-bottom: 2.5rem; }
+.visuelle img { display: block; width: 100%; height: auto; border: 1px solid var(--trait); border-radius: .4rem; box-shadow: 0 4px 16px #0002; }
+[data-theme=dark] .visuelle img { filter: brightness(.88); }
+.fiche .visuelle h2 { margin: 0 0 .75rem; }
+.visuelle .bouton { display: inline-block; margin-top: .5rem; }
+@media (max-width: 700px) { .visuelle { grid-template-columns: 1fr; } }
+@media print { .visuelle { display: none; } }
