@@ -158,6 +158,17 @@ mark { background: var(--surligne); color: inherit; padding: .1em 0; box-decorat
 .feuilles blockquote { font-size: 1rem; line-height: 1.45; }
 .feuilles cite { display: block; color: var(--gris); font-size: .875rem; }
 
+.branche h2:has(button) { padding: 0; }
+.branche h2 button { display: flex; align-items: center; justify-content: center; gap: .5rem; width: 100%; min-height: 2.75rem; padding: .7rem .6rem; border: 0; border-radius: inherit; background: none; color: inherit; font: inherit; cursor: pointer; }
+.branche h2 button:hover { background: #ffffff40; }
+.branche h2 small { min-width: 1.5rem; padding: 0 .3rem; border-radius: 1rem; background: #1b244422; font: 600 .85rem/1.5rem var(--sans); }
+.branche h2 [aria-expanded=true] small { display: none; }
+.fermee .feuilles { display: none; }
+.feuilles .extrait { display: block; width: fit-content; padding: .2rem 0; color: var(--gris); font-size: .9rem; text-underline-offset: .2em; }
+.feuilles .extrait::after { content: " →"; }
+.gauche .fermee h2 { grid-column: 2; }
+.large .extrait, .large h2 small { display: none; } /* pas sur papier */
+
 .mentale.large { width: 88rem; }
 /* .large : ajoutée par carte.js pendant l'impression, pour garder la vraie carte même depuis un téléphone */
 @media screen and (max-width: 1280px) {
@@ -166,7 +177,9 @@ mark { background: var(--surligne); color: inherit; padding: .1em 0; box-decorat
   .mentale:not(.large) h1 { margin-bottom: 1.5rem; }
   .mentale:not(.large) .cote { display: block; }
   .mentale:not(.large) .branche { display: block; margin-bottom: 2rem; }
-  .mentale:not(.large) .branche h2 { margin-bottom: .75rem; text-align: left; padding-inline: 1rem; }
+  .mentale:not(.large) .branche h2 { margin-bottom: .75rem; }
+  .mentale:not(.large) .branche { margin-bottom: 1rem; }
+  .mentale:not(.large) .branche h2 button { justify-content: space-between; padding-inline: 1rem; }
   .mentale:not(.large) .feuilles { margin-left: .9rem; padding-left: 1rem; border-left: 3px solid var(--pos); }
 }
 @media screen and (max-width: 960px) {
