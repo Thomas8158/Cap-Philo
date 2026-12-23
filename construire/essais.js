@@ -169,6 +169,39 @@ const GROUPES = {
     verifier('aucune erreur', !p.soucis.length, p.soucis[0]);
   },
 
+  async philosophes(nav) {
+    const p = await onglet(nav, 'ordinateur');
+    await p.aller('philosophes.html');
+    const visibles = () => p.locator('#philosophes li:visible').count(), total = await visibles();
+    verifier('la liste montre tous les auteurs', total === 98);
+    await p.fill('#chercher', 'épicure');
+    verifier('chercher un nom sans se soucier des accents', await visibles() >= 1 && /Épicure/.test(await p.textContent('#philosophes li:visible')));
+    await p.fill('#chercher', 'théorie de la justice');
+    verifier('chercher une œuvre mène à son auteur', await visibles() === 1 && /Rawls/.test(await p.textContent('#philosophes li:visible')));
+    await p.fill('#chercher', 'zzz');
+    verifier('une recherche vaine propose de tout afficher', await p.isVisible('#aucun'));
+    await p.click('#effacer');
+    verifier('tout afficher rend la liste entière', await visibles() === total);
+    await p.selectOption('#par-notion', 'art'); await p.selectOption('#par-epoque', 'antique'); await p.check('#officiels');
+    const noms = await p.locator('#philosophes li:visible strong').allTextContents();
+    verifier('les filtres se combinent', noms.length === 2 && noms.join() === 'Aristote,Platon', noms.join());
+    await p.click('#philosophes li:visible a >> nth=0');
+    verifier('une carte ouvre la page de l’auteur', (await p.textContent('h1')) === 'Aristote');
+    await p.goBack();
+    verifier('le retour garde les filtres', await visibles() === 2);
+    await p.aller('philosophes/kant.html');
+    await p.click('.coup-d-oeil a >> nth=2');
+    verifier('le tableau mène à la thèse de la notion', await p.evaluate(() => document.querySelector(':target')?.matches('.these-notion')));
+    verifier('chaque thèse garde sa notion, son œuvre et sa fiche', await p.evaluate(() => [...document.querySelectorAll('.these-notion')].every(x => x.querySelector('h3') && x.querySelector('.these').textContent && x.querySelector('.suite-these a[href*="auteurs.html#"]') && [...x.querySelectorAll('dt')].some(d => /Œuvre|textes/.test(d.textContent)))));
+    await p.click('.suite-these a >> nth=0');
+    verifier('la fiche complète s’ouvre au bon auteur', await p.waitForSelector('#kant:target', { timeout: 5000 }).then(() => true, () => false));
+    await p.click('#kant .vers-repertoire a');
+    verifier('et la fiche ramène à la page de l’auteur', (await p.textContent('h1')) === 'Emmanuel Kant');
+    await p.click('#dialogues h4 a >> nth=0');
+    verifier('un dialogue mène à l’autre philosophe', /philosophes\/(?!kant)[a-z-]+\.html/.test(p.url()));
+    verifier('aucune erreur', !p.soucis.length, p.soucis.join(' | '));
+    await p.context().close();
+  },
   async notes(nav) {
     const p = await onglet(nav, 'ordinateur');
     await p.aller('etat/cours.html');

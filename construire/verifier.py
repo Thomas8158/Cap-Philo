@@ -14,6 +14,7 @@ from extraire import RACINE, NOTIONS
 import croiser
 import index
 import pages
+import repertoire
 import reperes
 
 REFERENCE = sys.argv[1] if len(sys.argv) > 1 else 'origin/main'
@@ -90,6 +91,9 @@ if not pareil(d['index'], contenu(RACINE / 'donnees' / 'index.js')) or not parei
 for chemin, attendu in croiser.fabriquer().items():
     if not chemin.exists() or chemin.read_text('utf8') != attendu:
         erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer croiser.py)')
+for chemin, attendu in repertoire.fabriquer().items():
+    if not chemin.exists() or chemin.read_text('utf8') != attendu:
+        erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer repertoire.py)')
 for f in croiser.donnees(croiser.lire())['croisements']:
     for _, _, lien in f['auteurs']:
         n_liens += 1; existe(RACINE / 'croiser-exercices.html', lien, 'donnees/croisements.js')

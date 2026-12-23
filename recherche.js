@@ -72,7 +72,7 @@ async function preparer() {
   const u = (i, page) => `${I.notions[i][0]}/${page}`, liens = l => l.map(([i, page]) => [u(i, page), NOMS[i]]);
   entrees = [
     ...I.notions.map(([id, nom, def, themes]) => entree('notion', nom, def, `${id}/cours.html`, { mots: themes, liens: [[`${id}/cours-allege.html`, 'Cours allégé'], [`${id}/fiche.html`, 'Fiche'], [`${id}/carte.html`, 'Carte mentale'], [`${id}/entrainement.html`, 'Exercices']] })),
-    ...I.auteurs.map(([, nom, autres, l]) => entree('auteur', nom, l[0][2], u(l[0][0], `auteurs.html#${l[0][1]}`), { mots: autres, large: l.length, liens: l.map(([i, a]) => [u(i, `auteurs.html#${a}`), NOMS[i]]) })),
+    ...I.auteurs.map(([id, nom, autres, l]) => entree('auteur', nom, l[0][2], `philosophes/${id}.html`, { mots: autres, large: l.length, liens: l.map(([i, a]) => [u(i, `auteurs.html#${a}`), NOMS[i]]) })),
     ...I.concepts.map(([mot, sens, i, page]) => entree('concept', mot, sens, u(i, page), { note: NOMS[i] })),
     ...I.oeuvres.map(([titre, auteur, l]) => entree('oeuvre', titre, auteur, u(...l[0]), { liens: liens(l) })),
     ...I.citations.map(([texte, source, l]) => entree('citation', `« ${texte} »`, source, u(...l[0]), { note: l.map(x => NOMS[x[0]]).join(', ') })),
@@ -172,7 +172,7 @@ function ligne(e, mots) {
   return el('li', { class: `trouve t-${e.type}` },
     el('a', { href: RACINE + e.url }, el('strong', {}, eclairer(e.titre, mots, e.type === 'citation' ? 260 : 400)), e.note ? el('small', {}, e.note) : ''),
     e.texte ? el('p', {}, eclairer(e.texte, mots, 230)) : '',
-    e.liens?.length > 1 || e.type === 'oeuvre' ? el('p', { class: 'aussi' }, e.type === 'notion' ? '' : el('span', {}, 'Dans : '), e.liens.map(([u, nom]) => el('a', { href: RACINE + u }, nom))) : '');
+    e.liens?.length > 1 || e.type === 'oeuvre' || e.type === 'auteur' ? el('p', { class: 'aussi' }, e.type === 'notion' ? '' : el('span', {}, 'Dans : '), e.liens.map(([u, nom]) => el('a', { href: RACINE + u }, nom))) : '');
 }
 
 window.Recherche = { preparer, preparerTextes, chercher, simple, el, eclairer, RACINE };
