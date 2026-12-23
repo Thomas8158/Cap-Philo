@@ -41,7 +41,7 @@ let nettoyer = null; // arrête minuteur ou voix quand on quitte un exercice
 const poser = (...noeuds) => { corps.replaceChildren(...noeuds.flat().filter(Boolean)); };
 const retour = (ok, texte, plus) => el('div', { class: `retour ${ok ? 'juste' : 'faux'}`, role: 'status' }, el('strong', {}, ok ? 'Exact.' : 'Pas tout à fait.'), ' ', texte, plus);
 const choixDe = (nom, options, valeur, change) => el('div', { class: 'choix-jeu', role: 'group', 'aria-label': nom }, options.map(([v, t]) => bouton(t, () => change(v), 'puce', { 'aria-pressed': String(v === valeur) })));
-const voirAvant = noeud => { const r = noeud.getBoundingClientRect(); if (r.bottom > innerHeight || r.top < 60) noeud.scrollIntoView({ block: 'nearest' }); };
+const voirAvant = noeud => { const r = noeud.getBoundingClientRect(); if (r.height > innerHeight - 160) noeud.scrollIntoView({ block: 'start' }); else if (r.bottom > innerHeight || r.top < 100) noeud.scrollIntoView({ block: 'nearest' }); };
 const lien = (href, texte) => el('a', { href }, texte);
 let corps;
 
@@ -135,7 +135,7 @@ function vraiFaux() {
   function questions() {
     // Des attributions justes ou fausses s'ajoutent aux affirmations écrites, pour que « vrai » et « faux » soient équilibrés.
     const attribuer = a => { const vrai = Math.random() < .8, autre = melanger(CENTRAUX.filter(x => x !== a))[0];
-      return { texte: `C’est ${(vrai ? a : autre).court} qui soutient cette idée : « ${a.resume.replace(/\.$/, '')} »`, vrai, pourquoi: `${vrai ? 'C’est bien' : 'C’est'} ${a.court}. ${a.fiche.argument}` }; };
+      return { texte: `${a.resume.replace(/\.?$/, '.')} C’est ${(vrai ? a : autre).court} qui soutient cette idée.`, vrai, pourquoi: `${vrai ? 'C’est bien' : 'C’est'} ${a.court}. ${a.fiche.argument}` }; };
     const vrais = melanger(N.vraiFaux.filter(q => q.vrai)), autres = melanger(N.vraiFaux.filter(q => !q.vrai));
     return melanger([...vrais.slice(0, 3), ...autres.slice(0, 5), ...melanger(CENTRAUX).slice(0, 2).map(attribuer)]);
   }
@@ -232,7 +232,7 @@ function repliques() {
       e.currentTarget.classList.add(ok ? 'bonne' : 'mauvaise');
       options.find(b => b.dataset.ok)?.classList.add('bonne');
       const suite = bouton(i + 1 < liste.length ? 'Duel suivant' : 'Voir mon score', () => { i++; poserQuestion(); });
-      const bloc = el('div', {}, retour(ok, ok ? `${r.a} répond bien sur le même point que ${r.de}.` : `La réplique de ${o.a} est une vraie idée, mais elle vise un autre problème. C’est ${r.a} qui répond ici.`), el('p', { class: 'suite' }, suite));
+      const bloc = el('div', {}, retour(ok, ok ? 'Cette réplique vise bien l’argument de départ.' : `Cette idée se défend, mais elle vise un autre problème. La bonne réplique : ${r.a}.`), el('p', { class: 'suite' }, suite));
       corps.append(bloc); suite.focus({ preventScroll: true }); voirAvant(bloc);
     }, 'replique', { 'data-ok': o === r }));
     poser(el('p', { class: 'avancement' }, `Duel ${i + 1} sur ${liste.length} · ${pluriel(points, 'point')}`),
@@ -411,7 +411,9 @@ function puzzle() {
         const autre = [...ol.children].find(x => { const r = x.getBoundingClientRect(); return x !== li && e.clientY > r.top && e.clientY < r.bottom; });
         if (!autre) return;
         const r = autre.getBoundingClientRect(), descend = li.compareDocumentPosition(autre) & 4;
-        if (descend ? e.clientY > r.top + r.height / 2 : e.clientY < r.top + r.height / 2) { descend ? autre.after(li) : autre.before(li); propre(); }
+        if (descend ? e.clientY > r.top + r.height / 2 : e.clientY < r.top + r.height / 2) { // On déplace les voisins, pas la carte tenue : sinon le navigateur lâche le glissement.
+          while (descend ? li.nextElementSibling && li.previousElementSibling !== autre : li.nextElementSibling !== autre) descend ? li.before(li.nextElementSibling) : li.after(li.previousElementSibling);
+          propre(); }
       });
       const lacher = () => li.classList.remove('glisse');
       poignee.addEventListener('pointerup', lacher); poignee.addEventListener('pointercancel', lacher);

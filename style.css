@@ -128,3 +128,6 @@ footer p { max-width: 38rem; margin: .75rem 0 0; color: var(--gris); }
 .a-venir p { margin: 0; }
 .a-venir strong { display: block; color: var(--encre); font: 1.125rem/1.4 var(--serif); }
 @media (max-width: 60rem) { .eleves { grid-template-columns: 1fr; } }
+
+.choix-notion { display: flex; align-items: center; gap: .75rem; margin-block: 1rem; }
+.choix-notion select { min-height: 2.6rem; padding: .4rem .7rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--carte); color: inherit; font: inherit; }

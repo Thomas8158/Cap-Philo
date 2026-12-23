@@ -1,14 +1,14 @@
 /* Pages d'une notion : cours, fiche, carte mentale */
 body.notion { display: block; }
 .notion main > section { max-width: none; padding: 0; }
-.notion main { --surligne: #f3b95f66; }
-[data-theme=dark] .notion main { --surligne: #b57a2280; }
+.notion main { --surligne: #f3b95f66; --surligne-cite: #b5d8fab8; }
+[data-theme=dark] .notion main { --surligne: #b57a2280; --surligne-cite: #29609ba0; }
 .justifie { --pos: var(--sauge); } .decrit { --pos: var(--ciel); } .critique { --pos: var(--brique); }
 
 .entete { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: .5rem 2.5rem; padding: .6rem clamp(1.25rem, 4vw, 4rem); background: var(--barre); color: #fff; }
 .entete .retour { font: 1.25rem var(--serif); text-decoration: none; }
 .entete nav { display: flex; gap: .25rem; }
-.entete nav a { padding: .5rem .9rem; }
+.entete nav a { padding: .5rem .9rem; white-space: nowrap; }
 .entete nav [aria-current] { background: #ffffff1f; color: #fff; font-weight: 600; }
 .entete #theme { margin: 0 0 0 auto; padding: .4rem 0; gap: .75rem; }
 
@@ -72,7 +72,7 @@ body.notion { display: block; }
 .oeuvre { margin-top: .75rem !important; color: var(--gris); }
 .these { margin-bottom: 1.75rem !important; font: 1.3rem/1.5 var(--serif); }
 blockquote { margin: 0 0 1rem; font: italic 1.2rem/1.75 var(--serif); }
-blockquote.cle q, .feuilles blockquote q { background: var(--surligne); }
+blockquote.cle q, .feuilles blockquote q, mark.r-citation { background: var(--surligne-cite); }
 blockquote q { padding: .15rem .25rem; box-decoration-break: clone; -webkit-box-decoration-break: clone; quotes: "«\00a0" "\00a0»"; }
 blockquote footer { padding: .4rem 0 0; color: var(--gris); font: .925rem/1.5 var(--sans); }
 .pos { display: inline-block; padding: .1rem .7rem; border-radius: 1rem; background: var(--pos); color: #1b2444; font-size: .95rem; }
@@ -86,12 +86,18 @@ blockquote footer { padding: .4rem 0 0; color: var(--gris); font: .925rem/1.5 va
 .parties em { display: block; color: var(--gris); font-style: normal; }
 .sources { display: grid; gap: .35rem; }
 
+/* Étiquettes : jaune l'idée, bleu la citation, vert l'exemple, rose le problème (mêmes couleurs que le surligneur) */
+.r-idee { --rep: #ffe066; } .r-citation { --rep: #b5d8fa; } .r-exemple { --rep: #b9e4b6; } .r-probleme { --rep: #fbbcd2; }
+.repere { padding: .08em .4em; border-radius: .25em; background: var(--rep); color: #1b2444; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.legende-reperes { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; }
+
 /* Fiche */
 .fiche { max-width: 74rem; margin: auto; padding: 3rem clamp(1.25rem, 4vw, 4rem) 5rem; line-height: 1.5; }
 .fiche > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
 .fiche h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; }
 .fiche p { margin: 0 0 .75rem; }
-mark { background: var(--surligne); color: inherit; padding: .1em 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+mark:not(.r-citation) { background: var(--surligne); }
+mark { color: inherit; padding: .1em 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .paires { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .paires strong { display: block; }
 .fiche table { width: 100%; border-collapse: collapse; }
@@ -183,6 +189,9 @@ mark { background: var(--surligne); color: inherit; padding: .1em 0; box-decorat
   .mentale:not(.large) .feuilles { margin-left: .9rem; padding-left: 1rem; border-left: 3px solid var(--pos); }
 }
 @media screen and (max-width: 960px) {
+  .entete { gap: .5rem 1rem; }
+  .entete nav a { padding-inline: .5rem; font-size: .95rem; }
+  .entete .retour, .entete #theme { white-space: nowrap; }
   .page-cours { display: block; padding-top: 2rem; }
   .sommaire { position: static; max-height: none; flex-wrap: wrap; gap: 0 1.1rem; margin-bottom: 2.5rem; }
   .sommaire .sous { display: none; }
@@ -193,8 +202,9 @@ mark { background: var(--surligne); color: inherit; padding: .1em 0; box-decorat
   .entete { flex-wrap: wrap; position: static; }
   .entete .retour { flex: 1; }
   .entete nav { order: 3; width: 100%; gap: 0; }
-  .entete nav a { padding-inline: .45rem; font-size: .94rem; }
-  .entete nav a:first-child { margin-left: -.45rem; }
+  .entete nav { justify-content: space-between; }
+  .entete nav a { padding-inline: .35rem; font-size: .875rem; white-space: nowrap; }
+  .entete nav a:first-child { margin-left: -.35rem; }
   .cours dl, .distinctions { grid-template-columns: 1fr !important; gap: .3rem; }
   .cours dd { margin-bottom: 1.25rem; }
   .plan { padding: 1.25rem 1.25rem .5rem; }
@@ -238,7 +248,7 @@ mark { background: var(--surligne); color: inherit; padding: .1em 0; box-decorat
   h1, h2, h3, h4, .rang, .oeuvre, .these { break-after: avoid; }
   blockquote, .plan, dd li, .distinctions dt, .distinctions dd { break-inside: avoid; }
   .cours h1 { font-size: 2.5rem; } .fiche h1 { font-size: 1.9rem; }
-  .notion main { --surligne: #ffe29e !important; }
+  .notion main { --surligne: #ffe29e !important; --surligne-cite: #cfe5fb !important; }
   .fiche { font-size: 8.4pt; line-height: 1.34; }
   .fiche > header { margin-bottom: .3rem; }
   .fiche h2 { margin: .7rem 0 .3rem; font-size: 1.1rem; }
