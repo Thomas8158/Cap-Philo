@@ -11,6 +11,7 @@ import sys
 from collections import Counter
 from bs4 import BeautifulSoup
 from extraire import RACINE, NOTIONS
+import bac
 import croiser
 import index
 import pages
@@ -23,6 +24,8 @@ fichiers = sorted(p for p in RACINE.rglob('*.html') if 'construire' not in p.par
 soupes = {p: BeautifulSoup(p.read_text('utf8'), 'html.parser') for p in fichiers}
 ids = {p: Counter(e['id'] for e in s.select('[id]')) for p, s in soupes.items()}
 EXERCICES = set(re.findall(r"^    \['([a-z-]+)', '", (RACINE / 'jeux.js').read_text('utf8'), re.M))
+TEXTES = {x['id'] for x in bac.lire()}
+SUJETS = {f"{f['id']}/{i}" for f in croiser.lire() for i, _ in enumerate(f['sujets'], 1)}
 
 def existe(base, lien, ou):
     adresse, _, ancre = lien.partition('#')
@@ -37,6 +40,12 @@ def existe(base, lien, ou):
         elif cible.name == 'croiser-exercices.html':  # un exercice ou un croisement, choisi par la page elle-même
             if not (RACINE / 'croisements' / f'{ancre}.html').exists():
                 erreurs.append(f'croisement inconnu dans {ou} : {lien}')
+        elif cible.name == 'atelier-explication.html':
+            if ancre not in TEXTES:
+                erreurs.append(f'texte inconnu dans {ou} : {lien}')
+        elif cible.name == 'atelier-dissertation.html':  # une notion, ou le plan d'un croisement
+            if ancre not in NOTIONS and ancre not in SUJETS:
+                erreurs.append(f'sujet inconnu dans {ou} : {lien}')
         elif ancre not in ids[cible] and not (cible.name == 'croiser.html' and ancre in NOTIONS):
             erreurs.append(f'passage introuvable dans {ou} : {lien}')
 
@@ -94,6 +103,12 @@ for chemin, attendu in croiser.fabriquer().items():
 for chemin, attendu in repertoire.fabriquer().items():
     if not chemin.exists() or chemin.read_text('utf8') != attendu:
         erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer repertoire.py)')
+for chemin, attendu in bac.fabriquer().items():
+    if not chemin.exists() or chemin.read_text('utf8') != attendu:
+        erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer bac.py)')
+for x in bac.lire():
+    n_liens += 1; existe(RACINE / 'atelier-explication.html', x['cours'], 'construire/textes-bac.txt')
+    existe(RACINE / 'atelier-explication.html', f"philosophes/{x['id']}.html", 'construire/textes-bac.txt')
 for f in croiser.donnees(croiser.lire())['croisements']:
     for _, _, lien in f['auteurs']:
         n_liens += 1; existe(RACINE / 'croiser-exercices.html', lien, 'donnees/croisements.js')

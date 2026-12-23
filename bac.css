@@ -1,0 +1,94 @@
+/* Réussir le bac : méthodes, copies comparées et ateliers (avec notion.css ; les ateliers chargent aussi jeux.css et croiser.css) */
+.hors-vue { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Les ateliers */
+.etapes-atelier { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0 0 1.75rem; padding: 0; list-style: none; counter-reset: etape; }
+.etapes-atelier li { counter-increment: etape; }
+.etapes-atelier button { display: flex; align-items: center; gap: .5rem; min-height: 2.6rem; padding: .3rem .9rem .3rem .4rem; border: 1px solid var(--trait); border-radius: 1.4rem; background: var(--carte); color: inherit; font: .97rem var(--sans); cursor: pointer; }
+.etapes-atelier button::before { content: counter(etape); display: grid; place-items: center; flex: none; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--fond); font-weight: 600; }
+.etapes-atelier .fait::before { content: "✓"; background: var(--sauge); color: #1b2444; }
+.etapes-atelier button:hover { border-color: var(--gris); }
+.etapes-atelier [aria-current] { border-color: var(--bouton); background: var(--bouton); color: var(--bouton-texte); font-weight: 600; }
+.etapes-atelier [aria-current]::before { color: var(--encre); }
+.panneau h2 { width: fit-content; margin: 0 0 1rem; outline: none; scroll-margin-top: 5rem; }
+.panneau h3, .mon-travail h3 { margin: 2rem 0 .6rem; font: 700 1.25rem/1.3 var(--serif); }
+.panneau > * { max-width: 46rem; }
+.panneau p { margin: 0 0 1rem; } .panneau .retour > :last-child { margin-bottom: 0; }
+.deux-volets { display: grid; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); gap: 1rem 3.5rem; align-items: start; }
+.deux-volets.seul { grid-template-columns: minmax(0, 1fr); } .seul .volet-texte { display: none; }
+.volet-texte { position: sticky; top: 5rem; max-height: calc(100vh - 6.5rem); overflow: auto; padding: 1rem 1.5rem; border: 1px solid var(--trait); border-radius: .6rem; background: var(--carte); }
+.volet-texte summary { cursor: pointer; font-weight: 600; }
+.extrait-texte { margin: 1rem 0; font: 1.12rem/1.65 var(--serif); } .extrait-texte p { margin: 0 0 .8rem; }
+blockquote.extrait-texte { padding: .2rem 0 .2rem 1.1rem; border-left: .25rem solid var(--ocre); font-style: normal; }
+.reference-texte { margin: 0 0 .5rem; color: var(--gris); }
+.a-couper { line-height: 1.9; } .a-couper .phrase { padding: .15rem .1rem; border-radius: .2rem; cursor: pointer; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.a-couper .phrase:hover { background: var(--surligne); }
+.a-couper .phrase[aria-pressed=true] { background: var(--surligne); } .a-couper .phrase[aria-pressed=true]::before { content: "✂"; display: block; margin-top: .9rem; border-top: 2px dashed var(--ocre); color: var(--gris); font: .9rem/1.6 var(--sans); }
+.mots-texte { max-width: 40rem; margin-bottom: 1.25rem; border-top: 1px solid var(--trait); }
+.mots-texte details { border-bottom: 1px solid var(--trait); } .mots-texte summary { padding: .7rem 0; cursor: pointer; font: 700 1.1rem var(--serif); }
+.mouvements-texte { display: grid; gap: 1.1rem; margin: 1.25rem 0; padding-left: 1.75rem; list-style: upper-roman; } .mouvements-texte::marker, .mouvements-texte li::marker { font: 700 1.1rem var(--serif); }
+.mouvements-texte strong { font: 700 1.15rem/1.35 var(--serif); } .mouvements-texte p { margin: .25rem 0 0; }
+.exemple-redige { padding: 1.1rem 1.4rem; border-radius: .6rem; background: var(--carte); border: 1px solid var(--trait); line-height: 1.7; }
+.consignes { display: grid; gap: .35rem; margin: 1rem 0 1.25rem; padding-left: 1.2rem; list-style: disc; }
+.resume-texte { display: grid; gap: .8rem 1.5rem; margin: 1rem 0; grid-template-columns: 7rem minmax(0, 1fr) !important; } .resume-texte dt { font-weight: 600; } .resume-texte dd { margin: 0; }
+.suites-texte { display: grid; gap: .4rem; }
+.champ { display: block; margin-bottom: 1.4rem; } .champ > strong { display: block; } .champ > .aide { display: block; margin-bottom: .4rem; } .champ .compte { font-size: .92rem; }
+.liste-textes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0 2.5rem; margin-bottom: 2rem; }
+.liste-textes li { border-top: 1px solid var(--trait); }
+.liste-textes a { display: block; height: 100%; padding: 1rem 0 1.3rem; text-decoration: none; }
+.liste-textes strong { display: block; font: 700 1.3rem/1.3 var(--serif); } .liste-textes cite { display: block; color: var(--gris); } .liste-textes span { display: block; margin: .4rem 0 .3rem; line-height: 1.45; } .liste-textes small { color: var(--gris); font-size: .9rem; }
+.liste-textes em { display: block; margin-top: .3rem; font: 600 .92rem var(--sans); }
+.liste-textes a:hover strong { text-decoration: underline; text-decoration-color: var(--ocre); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+
+@media screen and (max-width: 960px) {
+  .deux-volets { grid-template-columns: minmax(0, 1fr); } .volet-texte { position: static; max-height: none; }
+  .etapes-atelier button:not([aria-current]) { padding: .3rem; } .etapes-atelier button:not([aria-current]) span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+@media screen and (max-width: 700px) { .resume-texte { gap: .2rem !important; } .resume-texte dd { margin-bottom: .8rem; } }
+
+/* L'atelier de dissertation */
+#jeu .titre-sujet { width: auto; font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
+.page-exercices > section { margin-top: 2.75rem; } .page-exercices > .panneau { margin-top: 0; } .page-exercices > section > h2 { margin-bottom: .9rem; }
+.liste-sujets { max-width: 50rem; margin: 1rem 0; } .liste-sujets li { padding: .65rem 0; border-top: 1px solid var(--trait); } .liste-sujets a { font: 1.12rem/1.4 var(--serif); text-decoration-color: var(--ocre); text-underline-offset: .2em; } .liste-sujets small { margin-left: .4rem; color: var(--gris); }
+.sujet-libre { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5rem; max-width: 46rem; } .sujet-libre .champ:first-child { grid-column: 1 / -1; } .sujet-libre .bouton { justify-self: start; }
+.sujet-libre input { width: 100%; min-height: 2.75rem; padding: .5rem .8rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--carte); color: inherit; font: 1.05rem var(--sans); } .sujet-libre select { width: 100%; }
+.aide-atelier { margin-bottom: 1rem; border: 1px solid var(--trait); border-radius: .6rem; background: var(--carte); } .aide-atelier summary { padding: .7rem 1.1rem; cursor: pointer; font-weight: 600; } .aide-atelier > :not(summary) { margin-inline: 1.1rem; }
+.aide-atelier .raisons { margin-bottom: 1rem; } .panneau .aide-atelier h3 { margin-top: .6rem; }
+.rappel { margin: 0 0 1.25rem; padding: .9rem 1.2rem; border-left: .25rem solid var(--ocre); background: color-mix(in srgb, var(--ocre) 10%, transparent); } .rappel dt { font-weight: 600; } .rappel dd { margin: 0 0 .6rem; white-space: pre-line; } .rappel dd:last-child { margin: 0; }
+.remarques { margin-top: 1.25rem; padding: 1rem 1.25rem; border-radius: .6rem; background: color-mix(in srgb, var(--ciel) 20%, var(--carte)); } .remarques ul { display: grid; gap: .45rem; margin: .5rem 0 0; padding-left: 1.2rem; list-style: disc; } .remarques p { margin: .3rem 0 0; } .remarques em { font-style: normal; font-weight: 600; } .remarques em::after { content: " :"; }
+.partie-atelier { margin-top: 1.75rem; padding-top: .25rem; border-top: .3rem solid var(--ocre); } .partie-atelier + .partie-atelier { border-color: var(--ciel); } .partie-atelier + .partie-atelier + .partie-atelier { border-color: var(--sauge); }
+.panneau .partie-atelier h3 { margin-top: .8rem; font-size: 1.4rem; }
+.argument { margin: 0 0 .9rem; padding-left: 1.1rem; border-left: 2px solid var(--trait); } .argument summary { padding: .3rem 0 .6rem; cursor: pointer; font-weight: 600; }
+.these-auteur { margin: .4rem 0 0 !important; } .argument .champ { margin-bottom: 1rem; }
+.mon-travail { margin-bottom: 1.25rem; padding: 1.5rem 1.75rem; border: 1px solid var(--trait); border-radius: .6rem; background: var(--carte); } .mon-travail .rappel { margin-top: 1.25rem; }
+@media screen and (max-width: 700px) { .sujet-libre { grid-template-columns: 1fr; } .mon-travail { padding: 1rem 1.1rem; } }
+@media print { .page-exercices { padding: 0; } .page-exercices > header, .etapes-atelier, .panneau > :not(.mon-travail) { display: none !important; } .mon-travail { border: 0; padding: 0; } }
+
+/* Les pages de méthode */
+.methode section { margin-top: 3.75rem; } .methode h2 { font-size: 1.9rem; }
+.methode :is(dl, ul, ol, table, .defile, .plan) + p { margin-top: 1.1rem; } .methode .plan em { margin-top: .4rem; }
+.methode .rang a { text-underline-offset: .2em; }
+.methode .aide { color: var(--gris); } .methode dd .aide { display: block; }
+.methode .consignes { margin: 0 0 1rem; }
+.sur-le-sujet { margin: 1.5rem 0; padding: 1.1rem 1.5rem .4rem; border-left: .3rem solid var(--ocre); background: color-mix(in srgb, var(--ocre) 10%, transparent); }
+.cours .sur-le-sujet h3 { margin: 0 0 .6rem; font-size: 1.15rem; } .sur-le-sujet dl { margin-bottom: 1rem; }
+.etapes-redaction { display: grid; gap: .5rem; margin: 0 0 1.25rem; padding-left: 1.4rem; } .etapes-redaction ::marker { font-weight: 600; }
+.methode .plan .parties ol { list-style: lower-alpha; }
+.encadre-lien { display: flex; flex-wrap: wrap; gap: .4rem 1.75rem; } .encadre-lien a { font-weight: 600; }
+.copies { display: grid; gap: 1.25rem; margin: 1rem 0 2.5rem; }
+.copie { padding: 1.1rem 1.5rem 1.2rem; border: 1px solid var(--trait); border-left: .4rem solid var(--niveau); border-radius: .4rem; background: var(--carte); }
+.faible { --niveau: var(--brique); } .moyen { --niveau: var(--ocre); } .bon { --niveau: var(--sauge); }
+.cours .copie h4 { width: fit-content; margin: 0 0 .7rem; padding: .1rem .7rem; border-radius: 1rem; background: var(--niveau); color: #1b2444; font: 600 .95rem/1.6 var(--sans); }
+.copie > p { font: 1.08rem/1.65 var(--serif); } .cours .copie .avis { margin: 1rem 0 0; padding-top: .8rem; border-top: 1px solid var(--trait); font: 1rem/1.6 var(--sans); } .avis::before { content: "Pourquoi. "; font-weight: 600; }
+.niveaux tbody th { width: 6.5rem; white-space: nowrap; } .comparer tbody th { font: 700 1.05rem/1.45 var(--serif); }
+.paraphrases td:first-child { width: 30%; font-family: var(--serif); font-style: italic; } .paraphrases td:nth-child(2) { width: 27%; color: var(--gris); }
+.entrees-bac { display: grid; } .entrees-bac li { border-top: 1px solid var(--trait); } .entrees-bac li:last-child { border-bottom: 1px solid var(--trait); }
+.entrees-bac a { display: block; padding: .9rem 0; text-decoration: none; } .entrees-bac strong { display: block; font: 700 1.2rem/1.35 var(--serif); } .entrees-bac span { color: var(--gris); }
+.entrees-bac a:hover strong { text-decoration: underline; text-decoration-color: var(--ocre); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+@media screen and (max-width: 700px) {
+  /* Les tableaux se lisent ligne par ligne */
+  .methode .comparer { min-width: 0; } .methode .comparer thead { display: none; } .methode .comparer :is(tbody, tr, th, td) { display: block; width: auto; padding: 0; } .methode .comparer tr { padding: .8rem 0; }
+  .methode .comparer td { margin-top: .35rem; } .methode .comparer:is(.niveaux, .paraphrases, .temps-epreuve) td:not([colspan])::before { content: attr(data-nom) " : "; color: var(--gris); font: 600 .95rem var(--sans); font-style: normal; }
+  .copie { padding: 1rem 1.1rem; } .sur-le-sujet { padding-inline: 1.1rem; }
+}
+@media print { .encadre-lien, .entrees-bac, #entrainer, #preparer { display: none; } .copie { break-inside: avoid; } }

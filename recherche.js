@@ -38,7 +38,7 @@ function distance(a, b, max) {
 /* ---------- Ce que l'on peut trouver ---------- */
 const GROUPES = {
   notion: ['Notions', 1.5], auteur: ['Philosophes', 1.4], concept: ['Définitions', 1.1], oeuvre: ['Œuvres', 1.15], citation: ['Citations', 1],
-  croisement: ['Croisements', 1.2], chapitre: ['Chapitres des cours', 1], plan: ['Plans et sujets de dissertation', 1.05], outil: ['Fiches, cartes et exercices', .8], video: ['Vidéos', .7], passage: ['Dans le texte des cours', .6],
+  methode: ['Réussir l’épreuve', 1.3], croisement: ['Croisements', 1.2], chapitre: ['Chapitres des cours', 1], plan: ['Plans et sujets de dissertation', 1.05], outil: ['Fiches, cartes et exercices', .8], video: ['Vidéos', .7], passage: ['Dans le texte des cours', .6],
 };
 const OUTILS = [
   ['cours-allege.html', 'Cours allégé', 'Les mêmes chapitres, en plus court', 'résumé court'],
@@ -55,6 +55,17 @@ const OUTILS = [
   ['entrainement.html#ecrire', 'Bac à sable', 'Écrire une introduction ou un paragraphe', 'dissertation rédiger rédaction introduction'],
   ['entrainement.html#repliques', 'Qui répond à qui ?', 'Trouver l’objection qui vise le bon argument', 'duel débat'],
   ['entrainement.html#expliquer', 'Explique-le en 60 secondes', 'À voix haute ou en cinq phrases', 'oral réciter'],
+];
+const METHODES = [
+  ['bac.html', 'L’épreuve du bac', 'Durée, coefficient, sujets, notation, conseils pour choisir son sujet', 'bac épreuve examen barème note coefficient durée date oral rattrapage'],
+  ['dissertation.html', 'La méthode de la dissertation', 'De l’analyse du sujet à la conclusion, en huit étapes', 'dissertation méthode analyser problématique problématiser plan introduction transition conclusion paragraphe présupposé rédiger'],
+  ['dissertation.html#comparer', 'Copies comparées : dissertation', 'Une introduction, un paragraphe et une conclusion à trois niveaux', 'exemple copie corrigé dissertation niveau'],
+  ['dissertation-exemple.html', 'Une dissertation entière, annotée', 'Serions-nous plus libres sans l’État ?', 'exemple copie corrigé dissertation rédigée'],
+  ['atelier-dissertation.html', 'L’atelier de dissertation', 'Construire sa copie pas à pas, sur 280 sujets ou sur le sien', 'dissertation entraînement brouillon construire plan problématique'],
+  ['explication.html', 'La méthode de l’explication de texte', 'Lire, trouver la thèse, découper, expliquer', 'explication commentaire texte méthode thèse thème mouvements rédiger'],
+  ['explication.html#paraphrase', 'Paraphrase ou explication ?', 'Trois phrases, redites puis expliquées', 'paraphrase paraphraser'],
+  ['explication-exemple.html', 'Une explication de texte entière, annotée', 'Épicure, « la mort n’est rien pour nous »', 'exemple copie corrigé explication commentaire rédigé'],
+  ['atelier-explication.html', 'L’atelier d’explication de texte', 'Huit textes d’auteurs à travailler, avec leur correction', 'explication commentaire texte entraînement'],
 ];
 let entrees, vocabulaire, passages, NOMS;
 
@@ -76,6 +87,8 @@ async function preparer() {
     ...I.concepts.map(([mot, sens, i, page]) => entree('concept', mot, sens, u(i, page), { note: NOMS[i] })),
     ...I.oeuvres.map(([titre, auteur, l]) => entree('oeuvre', titre, auteur, u(...l[0]), { liens: liens(l) })),
     ...I.citations.map(([texte, source, l]) => entree('citation', `« ${texte} »`, source, u(...l[0]), { note: l.map(x => NOMS[x[0]]).join(', ') })),
+    ...METHODES.map(([page, titre, texte, mots]) => entree('methode', titre, texte, page, { mots })),
+    ...I.extraits.map(([id, auteur, titre, theme, l]) => entree('methode', `Expliquer un texte : ${auteur}`, titre, `atelier-explication.html#${id}`, { mots: 'explication texte commentaire', note: `${theme} · ${l.map(i => NOMS[i]).join(', ')}` })),
     ...I.croisements.map(([id, titre, question, rediges]) => entree('croisement', titre, question, `croisements/${id}.html`, { mots: rediges[0][0] })),
     ...I.croisements.flatMap(([id, titre, , rediges, bac]) => [
       ...rediges.map(([sujet, probleme, annee], i) => entree('plan', sujet, probleme, `croisements/${id}.html#sujet-${i + 1}`, { note: `${titre} · plan détaillé${origine(annee)}` })),

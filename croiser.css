@@ -63,7 +63,8 @@
 
 @media (max-width: 1000px) { .carte-et-liste { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; } .cote-carte { position: static; } #carte-notions { max-height: none; max-width: 40rem; margin: auto; } }
 @media (max-width: 640px) { .regards { grid-template-columns: 1fr; } #carte-notions { font-size: 31px; } .page-croiser { padding-top: 2rem; } }
-@media print { .suite-croisement, .page-croiser .bande, .choix-notion { display: none; } .croisement { max-width: none; padding: 0; } .suite-sujets { display: none; } }
+.vers-atelier a { font-weight: 600; text-decoration-color: var(--ocre); text-underline-offset: .2em; }
+@media print { .vers-atelier, .suite-croisement, .page-croiser .bande, .choix-notion { display: none; } .croisement { max-width: none; padding: 0; } .suite-sujets { display: none; } }
 
 /* Les exercices (avec jeux.css) */
 .page-exercices { max-width: 68rem; margin: auto; padding: 2.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }

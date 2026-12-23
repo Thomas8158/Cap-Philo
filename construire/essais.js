@@ -50,7 +50,7 @@ const GROUPES = {
     for (const [q, type, attendu] of [
       ['Kant', 'auteur', 'Emmanuel Kant'], ['rouseau', 'auteur', 'Jean-Jacques Rousseau'], ['nietsche', 'auteur', 'Friedrich Nietzsche'], ['l’etat', 'notion', 'L’État'],
       ['robots', 'notion', 'La technique'], ['mort', 'notion', 'Le temps'], ['contrat social', 'oeuvre', 'Du contrat social'], ['libre arbitre', 'concept', 'Libre arbitre'],
-      ['animal politique', 'citation', 'animal politique'], ['peut-on désobéir', 'chapitre', 'désobéir'], ['mensonge', 'plan', 'vérité'], ['peut-on être libre en travaillant', 'plan', 'Peut-on être libre en travaillant'], ['art et nature', 'croisement', 'La nature et l’art'], ['l’état doit-il nous rendre heureux', 'plan', 'L’État doit-il nous rendre heureux'], ['peut-on opposer le loisir au travail', 'plan', 'Peut-on opposer le loisir au travail'], ['flashcards travail', 'outil', 'Flashcards'], ['anneau de Gygès', 'passage', 'La justice']]) {
+      ['animal politique', 'citation', 'animal politique'], ['peut-on désobéir', 'chapitre', 'désobéir'], ['mensonge', 'plan', 'vérité'], ['problématique', 'methode', 'méthode de la dissertation'], ['paraphrase', 'methode', 'Paraphrase'], ['texte Bergson', 'methode', 'Henri Bergson'], ['peut-on être libre en travaillant', 'plan', 'Peut-on être libre en travaillant'], ['art et nature', 'croisement', 'La nature et l’art'], ['l’état doit-il nous rendre heureux', 'plan', 'L’État doit-il nous rendre heureux'], ['peut-on opposer le loisir au travail', 'plan', 'Peut-on opposer le loisir au travail'], ['flashcards travail', 'outil', 'Flashcards'], ['anneau de Gygès', 'passage', 'La justice']]) {
       const r = await premier(q, type);
       verifier(`« ${q} » trouve ${attendu}`, r.some(x => x.includes(attendu)), JSON.stringify(r.slice(0, 3)));
     }
@@ -199,6 +199,77 @@ const GROUPES = {
     verifier('et la fiche ramène à la page de l’auteur', (await p.textContent('h1')) === 'Emmanuel Kant');
     await p.click('#dialogues h4 a >> nth=0');
     verifier('un dialogue mène à l’autre philosophe', /philosophes\/(?!kant)[a-z-]+\.html/.test(p.url()));
+    verifier('aucune erreur', !p.soucis.length, p.soucis.join(' | '));
+    await p.context().close();
+  },
+  async bac(nav) {
+    const p = await onglet(nav, 'ordinateur');
+    await p.aller('atelier-explication.html');
+    const T = await p.evaluate(() => window.TEXTES_BAC);
+    verifier('l’atelier d’explication propose huit textes', T.length === 8 && await p.locator('.liste-textes li').count() === 8);
+    const etape = async nom => { await p.locator('.etapes-atelier button', { hasText: nom }).click(); return p.textContent('#etape'); };
+    const rates = [];
+    for (const x of T) {
+      await p.aller(`atelier-explication.html#${x.id}`);
+      if (await p.locator('.volet-texte .extrait-texte p').count() !== 1) rates.push(`${x.id} : le découpage est montré d’avance`);
+      for (const [nom, cle] of [['Le thème', 'theme'], ['Le problème', 'probleme'], ['La thèse', 'these'], ['Expliquer', 'expl']]) {
+        await etape(nom); await p.locator('.reponses .jeton').filter({ hasText: x[cle][0][0] }).click();
+        if (!await p.locator('.retour.juste').count() || await p.locator('.raisons dd').count() !== 2) rates.push(`${x.id} : ${nom}`);
+      }
+      await etape('Les mouvements');
+      const coupures = x.phrases.flatMap(([k], i) => i && k !== x.phrases[i - 1][0] ? [i] : []);
+      for (const i of coupures) await p.locator('.a-couper p > span').nth(i).click();
+      await p.click('.panneau .suite .bouton:visible');
+      if (!await p.locator('.retour.juste').count() || await p.locator('.panneau .mouvements-texte > li').count() !== x.mouvements.length) rates.push(`${x.id} : mouvements`);
+      await etape('La correction');
+      if (await p.locator('.panneau .exemple-redige').count() !== 2 || await p.locator('.volet-texte .extrait-texte p').count() !== x.mouvements.length) rates.push(`${x.id} : correction`);
+    }
+    verifier('les huit textes se travaillent jusqu’au bout', !rates.length, rates.slice(0, 4).join(' | '));
+    await etape('Rédiger');
+    verifier('l’exemple rédigé attend que l’élève ait écrit', await p.locator('text=Comparer avec un exemple').isDisabled());
+    await p.fill('.panneau textarea', 'Un texte assez long pour comparer. '.repeat(6)); await p.click('text=Comparer avec un exemple');
+    verifier('puis il s’ouvre', await p.locator('.panneau .exemple-redige').count() === 1);
+    await p.reload(); await etape('Rédiger');
+    verifier('le texte écrit est gardé', /assez long/.test(await p.inputValue('.panneau textarea')));
+    await p.aller('atelier-explication.html');
+    verifier('la liste montre ce qui est fait', await p.locator('.liste-textes em').count() === 8);
+
+    await p.aller('atelier-dissertation.html');
+    await p.selectOption('#filtre-notion', 'devoir');
+    const nombre = parseInt(await p.textContent('.page-exercices .aide'), 10);
+    verifier('les sujets se filtrent par notion', nombre > 20 && nombre < 80, String(nombre));
+    await p.aller('croisements/liberte-etat.html'); await p.click('.vers-atelier a >> nth=0');
+    verifier('un plan du site mène à l’atelier, sur le même sujet', (await p.textContent('h1')).includes('L’État nous rend-il plus libres') && /Les mots/.test(await p.textContent('#etape')));
+    await p.click('text=Relire cette étape');
+    verifier('une étape vide n’est pas dite bonne', /Rien n’est encore écrit/.test(await p.textContent('.remarques')));
+    const ecrire = (i, t) => p.locator('.panneau textarea').nth(i).fill(t);
+    await ecrire(0, 'Libre : ne pas être empêché'); await etape('La contradiction'); await ecrire(0, 'Non, car il interdit'); await ecrire(1, 'Oui, car il protège du plus fort');
+    await etape('La problématique'); await ecrire(0, 'L’État nous rend-il plus libres'); await p.click('text=Relire cette étape');
+    verifier('une problématique qui recopie le sujet est signalée', /reprend presque/.test(await p.textContent('.remarques')) && /forme de question/.test(await p.textContent('.remarques')));
+    await etape('Ma copie');
+    verifier('le plan du site reste caché avant le plan de l’élève', await p.locator('.panneau a[href*="#sujet-"]').count() === 0);
+    await etape('Le plan');
+    await p.locator('.partie-atelier').nth(0).locator('textarea').first().fill('L’État limite d’abord ce que nous pouvons faire'); await p.locator('.partie-atelier').nth(1).locator('textarea').first().fill('Mais il nous délivre de la loi du plus fort');
+    await p.locator('.partie-atelier select').first().selectOption('hobbes');
+    verifier('choisir un auteur rappelle sa thèse', (await p.locator('.these-auteur').first().textContent()).length > 30);
+    await etape('L’introduction'); await p.click('text=Partir de ce que j’ai déjà écrit');
+    verifier('l’introduction repart de ce qui est écrit', /protège du plus fort[^]*Nous verrons d’abord/.test(await p.inputValue('.panneau textarea')));
+    await p.reload(); await etape('Ma copie');
+    verifier('le brouillon est gardé et réuni', /délivre de la loi/.test(await p.textContent('.mon-travail')) && /Thomas Hobbes/.test(await p.textContent('.mon-travail')));
+    await p.click('.panneau a[href*="#sujet-"]');
+    verifier('on compare alors avec le plan du même sujet', (await p.textContent('.plan:target h3')).includes('L’État nous rend-il plus libres'));
+    await p.aller('atelier-dissertation.html');
+    await p.fill('[name=sujet]', 'Peut-on <b>tout</b> dire ?'); await p.selectOption('[name=notion]', 'langage'); await p.selectOption('[name=notion2]', 'liberte'); await p.click('text=Commencer');
+    await ecrire(0, 'Dire : affirmer'); await p.reload(); await etape('Les mots');
+    verifier('un sujet à soi se retrouve, écrit tel quel', await p.textContent('h1') === 'Peut-on <b>tout</b> dire ?' && await p.inputValue('.panneau textarea') === 'Dire : affirmer');
+    await p.aller('atelier-dissertation.html');
+    verifier('les deux brouillons sont dans la liste', await p.locator('.mes-brouillons li').count() === 2);
+    await p.click('.mes-brouillons a:has-text("tout")'); await etape('Ma copie'); await p.click('text=Effacer ce brouillon'); await p.click('text=Effacer pour de bon'); await p.waitForSelector('.mes-brouillons');
+    verifier('un brouillon s’efface après confirmation', await p.locator('.mes-brouillons li').count() === 1);
+    await p.aller('compte.html');
+    verifier('la page du compte compte la dissertation', /1 dissertation commencée/.test(await p.textContent('#progres')));
+    await p.aller('index.html'); await p.click('#bac .bouton');
+    verifier('l’accueil mène à l’épreuve', /L’épreuve du bac/.test(await p.textContent('h1')));
     verifier('aucune erreur', !p.soucis.length, p.soucis.join(' | '));
     await p.context().close();
   },

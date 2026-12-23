@@ -12,6 +12,7 @@ import json
 import re
 import unicodedata
 from extraire import RACINE, NOTIONS, page, t, sans
+import bac
 import croiser
 
 ICI = RACINE / 'construire'
@@ -190,6 +191,7 @@ def fabriquer():
             'concepts': list(concepts.values()), 'citations': list(citations.values()),
             'chapitres': chapitres, 'plans': plans, 'videos': videos,
             'croisements': [[f['id'], croiser.titre(f), f['question'], [[x['sujet'], x['probleme'], x['annee']] for x in f['sujets']], f['bac']] for f in croiser.ordonner(fiches)],
+            'extraits': [[x['id'], x['auteur'], x['titre'], x['theme'][0][0], [NOTIONS.index(n) for n in x['notions']]] for x in bac.lire()],
         }, 'textes': textes, 'mots': mots, 'manquants': sans_definition,
     }
 
