@@ -67,14 +67,19 @@ function questions(N) {
 function composer(reserve, combien) {
   const genres = new Map(), pris = [], cartes = new Set();
   for (const q of melanger(reserve)) { if (!genres.has(q.genre)) genres.set(q.genre, []); genres.get(q.genre).push(q); }
+  const libre = x => !pris.includes(x) && !(x.carte && cartes.has(`${x.notion}/${x.carte}`)), prendre = q => { pris.push(q); if (q.carte) cartes.add(`${q.notion}/${q.carte}`); };
   while (pris.length < combien) {
     const avant = pris.length;
     for (const g of melanger([...genres.keys()])) {
       if (pris.length === combien || (g === pris.at(-1)?.genre && genres.size > 1)) continue;
-      const q = genres.get(g).find(x => !pris.includes(x) && !(x.carte && cartes.has(`${x.notion}/${x.carte}`)));
-      if (q) { pris.push(q); if (q.carte) cartes.add(`${q.notion}/${q.carte}`); }
+      const q = genres.get(g).find(libre);
+      if (q) prendre(q);
     }
-    if (pris.length === avant) break;
+    if (pris.length === avant) { // il ne reste que des questions du même genre que la dernière : mieux vaut deux de suite qu'un quiz trop court
+      const q = [...genres.values()].flat().find(libre);
+      if (!q) break;
+      prendre(q);
+    }
   }
   return pris;
 }

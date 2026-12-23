@@ -144,8 +144,8 @@ const GROUPES = {
     const juste = {
       reperer: async () => { const s = D.sujets.find(x => x[0] === p.q); for (const n of s[1]) await p.locator('.puce', { hasText: new RegExp(`^${D.notions[n]}$`) }).click(); await p.click('.suite .bouton'); },
       relier: async () => { const c = D.croisements.find(x => p.q === `${D.notions[x.a]} et ${D.notions[x.b][0].toLowerCase()}${D.notions[x.b].slice(1)}`); await p.locator('.jeton', { hasText: c.question }).click(); },
-      problematiser: async () => { const c = D.croisements.find(x => x.sujet === p.q); await p.locator('.jeton', { hasText: c.probleme }).click(); },
-      appeler: async () => { const c = D.croisements.find(x => x.sujet === p.q); for (const a of c.auteurs) await p.locator('.puce', { hasText: new RegExp(`^${a[0].replace('.', '\\.')}$`) }).click(); await p.click('.suite .bouton'); },
+      problematiser: async () => { const vus = await p.locator('.jeton').allTextContents(), c = D.croisements.find(x => x.sujet === p.q && vus.includes(x.probleme)); await p.locator('.jeton', { hasText: c.probleme }).click(); },
+      appeler: async () => { const vus = await p.locator('.puce').allTextContents(), combien = +(await p.locator('.aide', { hasText: 'Coche les' }).textContent()).match(/\d+/)[0], c = D.croisements.find(x => x.sujet === p.q && x.auteurs.length === combien && x.auteurs.every(a => vus.includes(a[0]))); for (const a of c.auteurs) await p.locator('.puce', { hasText: new RegExp(`^${a[0].replace('.', '\\.')}$`) }).click(); await p.click('.suite .bouton'); },
       batir: async () => {
         const pieces = await p.locator('.puzzle li .piece').allTextContents(), plan = D.croisements.flatMap(x => x.plans).find(x => x[0] === p.q && pieces.includes(x[2][0][0]))[2];
         for (let i = 0; i < 2; i++) for (let k = 0; k < 2 && (await p.locator('.puzzle li .piece').allTextContents())[i] !== plan[i][0]; k++) await p.locator('.puzzle li', { hasText: plan[i][0] }).locator('.fleche').first().click();
@@ -206,7 +206,7 @@ const GROUPES = {
     const p = await onglet(nav, 'ordinateur');
     await p.aller('atelier-explication.html');
     const T = await p.evaluate(() => window.TEXTES_BAC);
-    verifier('l’atelier d’explication propose huit textes', T.length === 8 && await p.locator('.liste-textes li').count() === 8);
+    verifier('l’atelier d’explication propose un texte au moins par notion', T.length === 17 && new Set(T.map(x => x.notions[0])).size === 17 && await p.locator('.liste-textes li').count() === 17);
     const etape = async nom => { await p.locator('.etapes-atelier button', { hasText: nom }).click(); return p.textContent('#etape'); };
     const rates = [];
     for (const x of T) {
@@ -224,7 +224,7 @@ const GROUPES = {
       await etape('La correction');
       if (await p.locator('.panneau .exemple-redige').count() !== 2 || await p.locator('.volet-texte .extrait-texte p').count() !== x.mouvements.length) rates.push(`${x.id} : correction`);
     }
-    verifier('les huit textes se travaillent jusqu’au bout', !rates.length, rates.slice(0, 4).join(' | '));
+    verifier('les dix-sept textes se travaillent jusqu’au bout', !rates.length, rates.slice(0, 4).join(' | '));
     await etape('Rédiger');
     verifier('l’exemple rédigé attend que l’élève ait écrit', await p.locator('text=Comparer avec un exemple').isDisabled());
     await p.fill('.panneau textarea', 'Un texte assez long pour comparer. '.repeat(6)); await p.click('text=Comparer avec un exemple');
@@ -232,7 +232,7 @@ const GROUPES = {
     await p.reload(); await etape('Rédiger');
     verifier('le texte écrit est gardé', /assez long/.test(await p.inputValue('.panneau textarea')));
     await p.aller('atelier-explication.html');
-    verifier('la liste montre ce qui est fait', await p.locator('.liste-textes em').count() === 8);
+    verifier('la liste montre ce qui est fait', await p.locator('.liste-textes em').count() === 17);
 
     await p.aller('atelier-dissertation.html');
     await p.selectOption('#filtre-notion', 'devoir');
@@ -463,6 +463,7 @@ const GROUPES = {
     // Le quiz mélangé, sur plusieurs notions.
     await p.click('.entete nav >> text=Quiz mélangé'); await p.waitForSelector('text=Commencer le quiz');
     await p.click('text=Toutes'); await p.click('text=Commencer le quiz'); await p.waitForSelector('.quiz .jeton');
+    verifier('un quiz a toujours douze questions', await p.evaluate(() => { for (let i = 0; i < 400; i++) { const r = Array.from({ length: 12 }, (_, k) => ({ genre: k < 3 + i % 6 ? 'a' : k < 9 ? 'b' : 'c', notion: 'art', carte: `q${k}` })); if (window.Cartes.composer(r, 12).length !== 12) return false; } return true; }));
     const genres = new Set(), notions = new Set(); let justes = 0, expliquees = 0;
     for (let i = 0; i < 12; i++) {
       const [, notion, genre] = (await p.textContent('.avancement')).split(' · '); genres.add(genre); notions.add(notion);
@@ -615,12 +616,55 @@ const GROUPES = {
     verifier('elle ne s’ajoute pas à la fiche imprimée', await p.isHidden('.visuelle'));
     verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
   },
+
+  async reperes(nav) {
+    const p = await onglet(nav, 'telephone');
+    await p.aller('reperes.html');
+    const R = await p.evaluate(() => window.REPERES);
+    verifier('les 31 repères ont définitions, exemple, piège, auteur et exercice', R.length === 31 && await p.evaluate(() => [...document.querySelectorAll('.distinguer')].every(x => x.querySelectorAll('dt').length >= 2 && ['idee', 'exemple', 'piege', 'copie', 'auteur'].every(k => x.querySelector(`.r-${k}`)) && x.querySelector('.jeu-repere button'))));
+    const jouer = async (r, juste) => {
+      const lieu = p.locator(`#${r[0]} .jeu-repere`);
+      await lieu.locator('.bouton').click();
+      for (let i = 0; i < r[4].length; i++) {
+        const phrase = await lieu.locator('.question-repere').textContent(), bon = r[4].find(x => x[0] === phrase)[1];
+        await lieu.locator('.jeton').nth(juste ? bon : (bon + 1) % r[3].length).click();
+        if (await lieu.locator('.retour.juste').count() !== (juste ? 1 : 0)) return 'mauvais verdict';
+        await lieu.locator('.suite .bouton').click();
+      }
+      return lieu.locator('.etat-repere').textContent();
+    };
+    const rates = [];
+    for (const r of R) { const e = await jouer(r, true); if (e !== 'Réussi') rates.push(`${r[0]} : ${e}`); }
+    verifier('chaque exercice se fait jusqu’au bout', !rates.length, rates.join(' | '));
+    verifier('une série ratée est à revoir', await jouer(R[0], false) === 'À revoir');
+    await p.reload();
+    verifier('le résultat est gardé', await p.locator('.etat-repere').count() === 31 && await p.locator('.etat-repere.revoir').count() === 1);
+    await p.locator('#melange .bouton').click();
+    const vus = new Set();
+    for (let i = 0; i < 10; i++) { vus.add(await p.locator('#melange .question-repere').textContent()); await p.locator('#melange .jeton').first().click(); await p.locator('#melange .suite .bouton').click(); }
+    verifier('dix phrases au hasard, puis un résultat avec les repères à relire', vus.size === 10 && /sur 10/.test(await p.textContent('#melange .retour')));
+    await p.aller('mon-espace.html');
+    const suivi = await p.evaluate(() => JSON.parse(localStorage.getItem('jeux:religion/reperes')));
+    verifier('« Mon espace » compte les repères', suivi['croire-savoir'] === 'revoir' && /Repère : Croire/.test(await p.evaluate(() => document.querySelector('main').textContent)));
+    await p.aller('recherche.html?q=l%C3%A9gitime');
+    await p.waitForSelector('#resultats a[href*="reperes.html#legal-legitime"]', { timeout: 5000 }).then(() => verifier('la recherche trouve un repère', true), () => verifier('la recherche trouve un repère', false));
+    await p.aller('devoir/cours.html');
+    verifier('le cours renvoie aux repères utiles et à son texte', await p.locator('#lien-reperes a').count() >= 4 && await p.locator('#lien-epreuve a[href$="#kant-devoir"]').count() === 1);
+    await p.aller('index.html');
+    verifier('l’accueil mène aux copies d’élèves, dans un nouvel onglet', await p.locator('.copies-eleves a[href^="https://"][target=_blank][rel=noopener]').count() === 9);
+    verifier('aucune erreur', !p.soucis.length, p.soucis.join(' | '));
+    await p.context().close();
+  },
 };
 
 (async () => {
   const nav = await chromium.launch();
-  await Promise.all(Object.entries(GROUPES).filter(([n]) => !seul || n === seul).map(async ([nom, f]) => {
-    try { await f(nav); } catch (e) { verifier(`${nom} : essai interrompu`, false, e.message.split('\n').slice(0, 3).join(' ')); }
+  // Quatre groupes à la fois : au-delà, un ordinateur lent n'a pas toujours fini d'écrire dans le navigateur quand l'essai recharge la page.
+  const reste = Object.entries(GROUPES).filter(([n]) => !seul || n === seul);
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    for (let g; (g = reste.shift());) {
+      try { await g[1](nav); } catch (e) { verifier(`${g[0]} : essai interrompu`, false, e.message.split('\n').slice(0, 3).join(' ')); }
+    }
   }));
   await nav.close();
   console.log(`\n${faits - erreurs.length} essais réussis sur ${faits}.`);

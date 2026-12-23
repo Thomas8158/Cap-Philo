@@ -14,6 +14,7 @@ import unicodedata
 from extraire import RACINE, NOTIONS, page, t, sans
 import bac
 import croiser
+import reperes_bac
 
 ICI = RACINE / 'construire'
 DONNEES = RACINE / 'donnees'
@@ -192,6 +193,7 @@ def fabriquer():
             'chapitres': chapitres, 'plans': plans, 'videos': videos,
             'croisements': [[f['id'], croiser.titre(f), f['question'], [[x['sujet'], x['probleme'], x['annee']] for x in f['sujets']], f['bac']] for f in croiser.ordonner(fiches)],
             'extraits': [[x['id'], x['auteur'], x['titre'], x['theme'][0][0], [NOTIONS.index(n) for n in x['notions']]] for x in bac.lire()],
+            'reperes': [[x['id'], x['titre'], ' '.join(f'{a} : {b[0].lower()}{b[1:]}' for a, b in x['definitions'])] for x in reperes_bac.tous()],
         }, 'textes': textes, 'mots': mots, 'manquants': sans_definition,
     }
 

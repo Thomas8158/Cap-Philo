@@ -104,7 +104,7 @@ function corriger(x) {
     rubrique('L’intérêt du texte et ses limites', x.discuter.map(d => el('p', {}, d)), el('p', { class: 'aide' }, 'Discuter le texte n’est utile que si tu l’as d’abord expliqué en entier.')),
     rubrique('Une introduction rédigée', el('p', { class: 'exemple-redige' }, x.intro)),
     rubrique(`Le mouvement ${ROMAINS[x.redige[0] - 1]} expliqué`, el('p', { class: 'exemple-redige' }, x.redige[1])),
-    rubrique('Pour aller plus loin', el('ul', { class: 'suites-texte' }, el('li', {}, el('a', { href: x.cours }, 'Le chapitre du cours')), el('li', {}, el('a', { href: `philosophes/${x.id}.html` }, x.auteur)), el('li', {}, el('a', { href: x.source[0], target: '_blank', rel: 'noopener' }, 'Le texte dans son œuvre, sur Wikisource'))))];
+    rubrique('Pour aller plus loin', el('ul', { class: 'suites-texte' }, el('li', {}, el('a', { href: x.cours }, 'Le chapitre du cours')), el('li', {}, el('a', { href: `philosophes/${x.philosophe}.html` }, x.auteur)), el('li', {}, el('a', { href: x.source[0], target: '_blank', rel: 'noopener' }, 'Le texte dans son œuvre, sur Wikisource'))))];
 }
 
 /* ---------- Un texte, étape par étape ---------- */
@@ -132,7 +132,7 @@ function ouvrirTexte(x) {
 
 function accueil() {
   const n = x => Object.values(NOTEES).filter(e => resultat(x, e) === 'su').length;
-  zone.replaceChildren(el('header', {}, el('h1', { tabindex: '-1' }, 'L’atelier d’explication'), el('p', { class: 'note' }, 'Huit textes d’auteurs du programme, à travailler comme le jour du bac : du premier regard à la rédaction. Chaque réponse est expliquée.')),
+  zone.replaceChildren(el('header', {}, el('h1', { tabindex: '-1' }, 'L’atelier d’explication'), el('p', { class: 'note' }, 'Dix-sept textes d’auteurs du programme, à travailler comme le jour du bac : du premier regard à la rédaction. Chaque réponse est expliquée.')),
     el('ul', { class: 'liste-textes' }, TEXTES.map(x => el('li', {}, el('a', { href: `#${x.id}` }, el('strong', {}, x.auteur), el('cite', {}, x.titre), el('span', {}, x.theme[0][0]), el('small', {}, x.notions.map(y => NOTIONS[y]).join(' · ')), n(x) ? el('em', {}, n(x) === 5 ? 'Toutes les étapes réussies' : `${n(x)} étape${n(x) > 1 ? 's' : ''} réussie${n(x) > 1 ? 's' : ''} sur 5`) : null)))),
     el('p', { class: 'aide' }, 'Première fois ? Commence par ', el('a', { href: 'explication.html' }, 'la méthode de l’explication de texte'), '.'));
   document.title = 'L’atelier d’explication de texte – Bac Philo';

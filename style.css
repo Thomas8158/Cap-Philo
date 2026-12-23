@@ -137,10 +137,8 @@ footer p { max-width: 38rem; margin: .75rem 0 0; color: var(--gris); }
 
 /* Espaces des élèves (dissertations, commentaires) */
 .eleves { grid-template-columns: 1fr 1fr; }
-.a-venir { display: flex; align-items: center; gap: 1.1rem; margin-top: 1.25rem; padding: 1.25rem 1.4rem; border: 1px dashed var(--trait); border-radius: .8rem; color: var(--gris); }
-.a-venir .ico { flex: none; width: 2.5rem; height: 2.5rem; }
-.a-venir p { margin: 0; }
-.a-venir strong { display: block; color: var(--encre); font: 1.125rem/1.4 var(--serif); }
+.copies-eleves { grid-template-columns: 1fr; margin: 1rem 0 0; } .copies-eleves a::after { content: " ↗"; }
+.source-copies { grid-column: 1 / -1; max-width: 62rem; margin: 0; }
 @media (max-width: 60rem) { .eleves { grid-template-columns: 1fr; } }
 
 .choix-notion { display: flex; align-items: center; gap: .75rem; margin-block: 1rem; }

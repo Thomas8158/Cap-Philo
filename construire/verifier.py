@@ -17,6 +17,7 @@ import index
 import pages
 import repertoire
 import reperes
+import reperes_bac
 import suivi
 
 REFERENCE = sys.argv[1] if len(sys.argv) > 1 else 'origin/main'
@@ -113,6 +114,9 @@ for chemin, attendu in repertoire.fabriquer().items():
 for chemin, attendu in bac.fabriquer().items():
     if not chemin.exists() or chemin.read_text('utf8') != attendu:
         erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer bac.py)')
+for chemin, attendu in reperes_bac.fabriquer().items():
+    if not chemin.exists() or chemin.read_text('utf8') != attendu:
+        erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer reperes_bac.py)')
 for chemin, attendu in suivi.fabriquer().items():
     if not chemin.exists() or chemin.read_text('utf8') != attendu:
         erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer suivi.py)')
@@ -121,7 +125,7 @@ for n, x in contenu(suivi.SORTIE)['notions'].items():
         n_liens += 1; existe(RACINE / n / 'cours.html', lien, 'donnees/suivi.js')
 for x in bac.lire():
     n_liens += 1; existe(RACINE / 'atelier-explication.html', x['cours'], 'construire/textes-bac.txt')
-    existe(RACINE / 'atelier-explication.html', f"philosophes/{x['id']}.html", 'construire/textes-bac.txt')
+    existe(RACINE / 'atelier-explication.html', f"philosophes/{x['philosophe']}.html", 'construire/textes-bac.txt')
 for f in croiser.donnees(croiser.lire())['croisements']:
     for _, _, lien in f['auteurs']:
         n_liens += 1; existe(RACINE / 'croiser-exercices.html', lien, 'donnees/croisements.js')

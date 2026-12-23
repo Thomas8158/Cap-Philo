@@ -65,7 +65,8 @@ const METHODES = [
   ['explication.html', 'La méthode de l’explication de texte', 'Lire, trouver la thèse, découper, expliquer', 'explication commentaire texte méthode thèse thème mouvements rédiger'],
   ['explication.html#paraphrase', 'Paraphrase ou explication ?', 'Trois phrases, redites puis expliquées', 'paraphrase paraphraser'],
   ['explication-exemple.html', 'Une explication de texte entière, annotée', 'Épicure, « la mort n’est rien pour nous »', 'exemple copie corrigé explication commentaire rédigé'],
-  ['atelier-explication.html', 'L’atelier d’explication de texte', 'Huit textes d’auteurs à travailler, avec leur correction', 'explication commentaire texte entraînement'],
+  ['atelier-explication.html', 'L’atelier d’explication de texte', 'Dix-sept textes d’auteurs à travailler, avec leur correction', 'explication commentaire texte entraînement'],
+  ['reperes.html', 'Les 31 repères du programme', 'Les distinctions à connaître, avec un exemple et un exercice pour chacune', 'repère repères distinction distinctions vocabulaire'],
 ];
 let entrees, vocabulaire, passages, NOMS;
 
@@ -89,6 +90,7 @@ async function preparer() {
     ...I.citations.map(([texte, source, l]) => entree('citation', `« ${texte} »`, source, u(...l[0]), { note: l.map(x => NOMS[x[0]]).join(', ') })),
     ...METHODES.map(([page, titre, texte, mots]) => entree('methode', titre, texte, page, { mots })),
     ...I.extraits.map(([id, auteur, titre, theme, l]) => entree('methode', `Expliquer un texte : ${auteur}`, titre, `atelier-explication.html#${id}`, { mots: 'explication texte commentaire', note: `${theme} · ${l.map(i => NOMS[i]).join(', ')}` })),
+    ...I.reperes.map(([id, titre, sens]) => entree('concept', titre, sens, `reperes.html#${id}`, { mots: 'repère', note: 'Repère du programme' })),
     ...I.croisements.map(([id, titre, question, rediges]) => entree('croisement', titre, question, `croisements/${id}.html`, { mots: rediges[0][0] })),
     ...I.croisements.flatMap(([id, titre, , rediges, bac]) => [
       ...rediges.map(([sujet, probleme, annee], i) => entree('plan', sujet, probleme, `croisements/${id}.html#sujet-${i + 1}`, { note: `${titre} · plan détaillé${origine(annee)}` })),

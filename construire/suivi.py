@@ -7,6 +7,7 @@ import re
 from extraire import RACINE, NOTIONS
 import bac
 import croiser
+import reperes_bac
 
 SORTIE = RACINE / 'donnees' / 'suivi.js'
 
@@ -31,7 +32,8 @@ def fabriquer():
         d = json.loads(source[source.index('= ') + 2:source.rindex(';')])
         notions[n] = {'chapitres': [[c['id'], c['titre']] for c in d['chapitres']], 'cartes': cartes(d)}
     x = {'notions': notions, 'croisements': [[f['id'], f['a'], f['b']] for f in croiser.donnees(croiser.lire())['croisements']],
-         'textes': [[t['id'], t['auteur'], t['titre'], t['notions']] for t in bac.lire()]}
+         'textes': [[t['id'], t['auteur'], t['titre'], t['notions']] for t in bac.lire()],
+         'reperes': [[r['id'], r['titre'], r['notions']] for r in reperes_bac.tous()]}
     return {SORTIE: '// Fabriqué par construire/suivi.py : ne pas modifier à la main.\nwindow.SUIVI = ' + json.dumps(x, ensure_ascii=False, separators=(',', ':')) + ';\n'}
 
 if __name__ == '__main__':
