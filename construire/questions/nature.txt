@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|« C'est naturel, donc c'est bien » : ce raisonnement est valable.|On passe d'un fait à une norme sans le justifier. Hume et Mill dénoncent cette erreur.
+P|Pour Platon, la nature veut que le plus fort ait davantage.|C'est la thèse de Calliclès, que Socrate combat dans le Gorgias.
+P|Descartes dit que l'homme est le maître et le possesseur de la nature.|Il écrit « comme maîtres et possesseurs », et vise d'abord la santé.
+P|Rousseau veut que nous retournions vivre dans la forêt.|L'état de nature est une hypothèse pour comprendre l'homme. Rousseau dit lui-même qu'on ne peut pas revenir en arrière.
+P|Nature humaine et condition humaine, chez Sartre, est-ce la même chose ?|Il nie toute essence fixée d'avance, mais il admet une condition commune : être au monde, parmi d'autres, et mortel.
+P|Victor de l'Aveyron prouve ce que serait un homme sans culture.|On ignore ce qu'il avait vécu avant d'être trouvé. C'est un exemple qui fait réfléchir, pas une démonstration.
+V|Pour Aristote, un être naturel a en lui-même le principe de son mouvement.|Un arbre pousse tout seul ; un lit ne pousse pas, il faut un artisan.
+F|Pour Spinoza, la nature agit en vue de fins, comme nous.|Les causes finales sont des fictions : nous projetons nos désirs sur la nature, faute de connaître les causes.
+V|Pour Lévi-Strauss, là où il y a une règle, il y a de la culture.|Ce qui est universel relève de la nature, ce qui est soumis à une norme relève de la culture.
+F|Darwin montre que les espèces s'adaptent parce qu'elles suivent un plan.|La sélection naturelle explique l'adaptation sans aucun projet.
+V|Pour Rousseau, ce qui distingue l'homme, c'est qu'il peut se perfectionner.|Et cette perfectibilité peut le mener au meilleur comme au pire.
+F|Descola montre que tous les peuples séparent la nature et la culture.|Cette opposition est une manière de voir née en Europe, qu'il appelle le naturalisme.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Aristote|La nature ne fait rien en vain : chaque organe a une fin.|Spinoza|Ces fins n'existent que dans notre esprit : faute de connaître les causes, nous imaginons des buts.
+> Descartes|Le corps vivant est une machine, seulement plus fine que les nôtres.|Kant|Une montre ne se répare pas et ne fabrique pas d'autres montres. Un vivant se produit lui-même.
+> Rousseau|Il y a une nature humaine : c'est de pouvoir changer.|Sartre|Il n'y a pas de nature humaine : l'homme n'est rien d'autre que ce qu'il se fait.
+> Lévi-Strauss|La règle permet de séparer ce qui est culturel de ce qui est naturel.|Merleau-Ponty|En l'homme, tout est à la fois naturel et fabriqué : on ne peut pas y découper deux couches.
+> Calliclès|La nature elle-même donne raison au plus fort : suivons-la.|Mill|La nature tue et détruit chaque jour : ce qu'elle fait, nous le punissons chez les hommes.
+> Descartes|Connaître les forces de la nature nous permettra d'améliorer la vie des hommes.|Jonas|Notre pouvoir est devenu si grand que nous devons répondre de ses effets sur les générations futures.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? L'homme construit un monde de règles, de techniques et de langues que la nature n'a pas donné.|L'homme est un être vivant : en lui, tout est à la fois naturel et appris.|Il y a plus d'habitants en ville qu'à la campagne.=>C'est réduire la nature à la campagne.|Les cultures sont très diverses.=>C'est vrai, et utile, mais cela ne s'oppose pas à la distinction.
+? On juge souvent « contre nature » ce qui nous choque, comme si la nature donnait une règle.|La nature est ce qui est : elle ne dit pas ce qui doit être.|Les produits naturels se vendent bien.=>C'est un exemple de notre goût pour le naturel, pas un paradoxe.|Certains animaux vivent en groupe.=>C'est un fait, dont il faudrait encore tirer une idée.
+? Maîtriser la nature nous a libérés de la faim et de beaucoup de maladies.|Cette maîtrise peut se retourner contre nous et contre ceux qui viendront.|La nature offre de beaux paysages.=>La beauté de la nature est un autre sujet.|Les saisons changent selon les pays.=>C'est un fait de géographie, sans lien avec le devoir de maîtriser.
+? Tous les hommes ont un corps, un langage et des besoins semblables.|Les hommes sont si différents selon les époques et les sociétés qu'aucun modèle ne semble les définir.|Les hommes sont de plus en plus nombreux.=>Le nombre ne dit rien d'une nature commune.|Chacun a un prénom.=>C'est une habitude sociale, trop particulière pour le sujet.

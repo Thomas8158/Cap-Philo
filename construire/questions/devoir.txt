@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|Un devoir est une contrainte.|Une contrainte me force. Un devoir m'oblige : je peux m'y soustraire, ce qui suppose que je suis libre.
+P|Pour Kant, prendre plaisir à aider quelqu'un rend l'action immorale.|Il dit seulement que le plaisir ne suffit pas à lui donner une valeur morale.
+P|L'impératif catégorique revient à dire : ne fais pas aux autres ce que tu n'aimerais pas subir.|Cette règle dépend de mes goûts. Kant demande si ma maxime peut devenir une loi pour tous.
+P|Pour Kant, il ne faut jamais se servir des autres.|Il ne faut jamais les traiter simplement comme des moyens : on peut demander un service en respectant la personne.
+P|L'utilitarisme est une forme d'égoïsme.|Il vise le bonheur de tous, où chacun compte pour un, et non mon bonheur personnel.
+P|Arendt présente Eichmann comme un monstre sadique.|Elle soutient l'inverse : son mal vient de l'absence de pensée, pas d'une méchanceté hors du commun.
+V|Un commerçant honnête par intérêt agit conformément au devoir, mais pas par devoir.|Son action est correcte de l'extérieur. Pour Kant, elle n'a pas de valeur morale, à cause de son motif.
+V|Pour Aristote, on devient juste en pratiquant la justice.|La vertu s'acquiert par l'habitude, comme on apprend un métier en le faisant.
+F|Pour Hume, c'est la raison qui nous fait agir moralement.|La raison seule ne fait jamais agir : la morale repose sur le sentiment.
+V|Pour Rousseau, céder à la force n'est pas un devoir.|C'est « un acte de nécessité, non de volonté » : la prudence n'est pas une obligation.
+F|Antigone désobéit parce qu'elle refuse toute loi.|Elle obéit à une loi qu'elle juge supérieure, « les lois non écrites et immuables des Dieux ».
+V|Pour Jonas, nous avons des devoirs envers des hommes qui ne sont pas encore nés.|La technique nous donne un pouvoir sur l'avenir, donc une responsabilité nouvelle.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Kant|C'est l'intention qui fait la valeur morale d'une action.|Mill|Une action est bonne si elle rend les hommes plus heureux : il faut donc regarder ses conséquences.
+> Hume|C'est le sentiment, et non la raison, qui nous fait agir moralement.|Kant|Un sentiment varie. Le devoir, lui, est une loi que ma raison se donne, et qui vaut pour tous.
+> Kant|Que j'aie ou non du plaisir à bien agir ne fonde pas la valeur de mon acte.|Aristote|Celui qui ne prend aucun plaisir à être juste n'est pas encore vraiment juste.
+> Rousseau|Notre conscience est un guide naturel vers le bien.|Nietzsche|La mauvaise conscience est une violence : ce sont nos instincts qui se sont retournés contre nous.
+> Créon|Si chacun choisit les lois qu'il respecte, la cité s'effondre.|Antigone|Aucun décret humain ne peut effacer les lois non écrites.
+> Eichmann|Je n'ai fait que mon devoir : j'ai obéi aux ordres.|Socrate|Il ne faut jamais commettre l'injustice, même quand on me l'ordonne.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Le devoir m'empêche souvent de faire ce que je veux.|Seul un être libre peut avoir des devoirs, et suivre tous ses désirs, c'est en être l'esclave.|Il y a des devoirs différents selon les métiers.=>C'est une précision sur les devoirs, pas sur leur rapport à la liberté.|Les élèves ont aussi des devoirs à la maison.=>C'est un autre sens du mot : attention à ne pas changer de sujet.
+? Une bonne intention peut produire un désastre.|Un bon résultat obtenu par un crime ne paraît pas moral.|On ne connaît jamais toutes les conséquences.=>C'est un bon argument pour plus tard, mais il ne s'oppose pas encore à une autre idée.|Certaines actions prennent du temps.=>La durée d'une action ne dit rien de sa valeur.
+? Faire son devoir, c'est suivre une règle, même quand elle me coûte.|Celui qui obéit sans juger peut commettre le pire.|Il existe des ordres écrits et des ordres oraux.=>Cette différence ne change rien au problème moral.|L'armée a une hiérarchie.=>C'est un exemple d'obéissance, pas une objection.
+? Le devoir commande souvent contre nos désirs.|Une vie sans aucun devoir ne semble pas plus heureuse, et trahir ses principes rend malheureux.|Certains devoirs sont plus faciles que d'autres.=>Vrai, mais cela ne met pas en rapport devoir et bonheur.|Le bonheur est difficile à définir.=>Il faudra le dire dans l'introduction, mais ce n'est pas une contradiction.

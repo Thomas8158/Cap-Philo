@@ -8,6 +8,10 @@
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../outils.css">
+<script src="../notes.js" defer></script>
+<script src="../trous.js" defer></script>
+<script src="../ecoute.js" defer></script>
 </head>
 <body class="notion">
 <header class="entete">
@@ -17,6 +21,7 @@
     <a href="auteurs.html">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
@@ -83,7 +88,7 @@
 
 <article id="ch1" class="chapitre">
 <h3>1. Les animaux parlent-ils ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Ton chien comprend « assis » et « promenade » ; il aboie quand quelqu’un sonne, et tu sais ce qu’il veut quand il gratte à la porte. Les perroquets répètent des phrases entières. On a appris à des chimpanzés des centaines de signes. Il semble difficile de dire que les animaux n’ont aucun langage. Et pourtant, aucun animal n’a jamais raconté une histoire, posé une question sur le passé ou discuté une règle. Où passe la frontière, et est-ce une différence de degré ou de nature ?</p>
 
 <h4>Aristote : la voix et la parole</h4>
@@ -122,7 +127,7 @@
 
 <article id="ch2" class="chapitre">
 <h3>2. D’où vient le langage ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Si le langage est le propre de l’homme, il a bien fallu qu’il apparaisse un jour. Mais comment imaginer ce commencement ? Les premiers hommes se sont-ils réunis pour décider du sens des mots ? Pour se mettre d’accord, il leur aurait fallu… parler. Et pourquoi se sont-ils mis à parler : pour s’entraider dans le travail et la chasse, ou pour exprimer ce qu’ils ressentaient ?</p>
 
 <h4>Rousseau : un cercle vicieux</h4>
@@ -163,7 +168,7 @@
 
 <article id="ch3" class="chapitre">
 <h3>3. Peut-on penser sans les mots ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Il semble évident que nous pensons parfois sans mots : quand nous imaginons le chemin pour aller chez un ami, quand un musicien compose, quand un joueur d’échecs voit le coup à jouer. Le « mot sur le bout de la langue » suggère aussi que l’idée est là avant le mot. Et pourtant, essaie de penser à « la justice », à « demain » ou à « l’infini » sans aucun mot : il ne reste pas grand-chose. Les mots ne sont-ils que l’emballage de la pensée, ou sa matière même ?</p>
 
 <h4>Platon : la pensée est un dialogue intérieur</h4>
@@ -202,7 +207,7 @@
 
 <article id="ch4" class="chapitre">
 <h3>4. Les mots trahissent-ils la pensée ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Quand tu dis « je suis triste », ton ami comprend. Mais comprend-il <em>ta</em> tristesse, celle d’aujourd’hui, avec sa couleur particulière, ses souvenirs, son mélange de colère et de fatigue ? Le mot « triste » est le même pour tout le monde. Si nous pensons avec des mots communs, ce que nous avons de singulier ne peut-il jamais être dit ? Les mots ne seraient-ils pas des approximations, voire des déformations, de ce que nous vivons ?</p>
 
 <h4>Bergson : des étiquettes collées sur les choses</h4>
@@ -249,7 +254,7 @@
 
 <article id="ch5" class="chapitre">
 <h3>5. Parler, est-ce agir ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>On oppose souvent les paroles et les actes : « ce ne sont que des mots », « assez parlé, agissons ». Parler serait le contraire d’agir. Et pourtant, une insulte peut blesser plus qu’un coup, une promesse engage pour des années, un verdict envoie en prison, une déclaration de guerre change la vie de millions de personnes. Les mots ne sont-ils que du vent, ou sont-ils des actes ?</p>
 
 <h4>Austin : quand dire, c’est faire</h4>
@@ -282,7 +287,7 @@
 
 <article id="ch6" class="chapitre">
 <h3>6. Le langage peut-il manipuler ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>La publicité, la propagande, les discours politiques, les influenceurs : nous vivons entourés de paroles qui cherchent à nous faire croire, acheter ou voter. Persuader n’est pas mal en soi : un professeur, un avocat, un ami qui te convainc de ne pas faire une bêtise te persuadent aussi. Mais où passe la limite entre convaincre et manipuler ? Et le langage peut-il aller jusqu’à transformer notre manière de penser ?</p>
 
 <h4>Platon contre la rhétorique</h4>
@@ -322,7 +327,7 @@
 
 <article id="ch7" class="chapitre">
 <h3>7. Peut-on tout dire ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Certaines expériences semblent échapper aux mots : un deuil, un amour, l’émerveillement devant un paysage, la souffrance extrême. On dit alors que « les mots manquent ». Mais nous avons vu avec Hegel que ce qui ne trouve pas ses mots n’est peut-être qu’une pensée confuse. L’indicible est-il une limite réelle du langage, ou seulement une paresse ou une impuissance de celui qui parle ?</p>
 
 <h4>Wittgenstein : les limites de mon langage</h4>
@@ -357,7 +362,7 @@
 
 <article id="ch8" class="chapitre">
 <h3>8. Le langage nous permet-il de nous comprendre ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Le langage est fait pour communiquer, et pourtant les malentendus sont partout : entre amis, entre parents et enfants, entre peuples qui ne parlent pas la même langue. Il y a quelque 7 000 langues dans le monde, et toute traduction perd quelque chose. Chacun met aussi dans les mots sa propre histoire. Si les mots ne sont pas les mêmes pour tous, ou ne veulent pas dire la même chose pour chacun, le langage ne nous sépare-t-il pas autant qu’il nous relie ?</p>
 
 <h4>Ce qui sépare : Babel et les malentendus</h4>
@@ -422,7 +427,7 @@
 <p>Les plans viennent maintenant, parce qu’un plan ne vaut que par la réflexion qu’il organise. Si une étape te paraît obscure, retourne au chapitre indiqué.</p>
 <p>Un bon plan ne dit pas « oui », « non », puis « ça dépend ». La troisième partie doit <strong>résoudre</strong> le problème, en changeant la façon de le poser.</p>
 
-<article class="plan">
+<article class="plan" id="plan-1">
 <h3>Le langage n’est-il qu’un instrument de communication ?</h3>
 <p class="oeuvre">À partir des chapitres 1, 3, 5 et 8</p>
 <p><strong>Problème :</strong> un instrument est extérieur à celui qui s’en sert ; mais pouvons-nous poser le langage comme on pose un outil, alors que nous pensons avec lui ?</p>
@@ -440,7 +445,7 @@
 <p><strong>Réponse :</strong> le langage communique, mais il n’est pas un simple instrument : il est le milieu dans lequel nous pensons, agissons et nous lions aux autres.</p>
 </article>
 
-<article class="plan">
+<article class="plan" id="plan-2">
 <h3>Les mots trahissent-ils la pensée ?</h3>
 <p class="oeuvre">À partir des chapitres 3, 4 et 7</p>
 <p><strong>Problème :</strong> nous pensons avec des mots, mais ces mots sont communs à tous ; peuvent-ils dire ce que j’ai de singulier ?</p>
@@ -458,7 +463,7 @@
 <p><strong>Réponse :</strong> les mots ne trahissent pas la pensée par nature ; ils la trahissent quand on se contente des mots tout faits.</p>
 </article>
 
-<article class="plan">
+<article class="plan" id="plan-3">
 <h3>Peut-on tout dire ?</h3>
 <p class="oeuvre">À partir des chapitres 3, 6 et 7</p>
 <p><strong>Problème :</strong> tout ce qui se pense semble pouvoir se dire ; mais certaines expériences échappent aux mots, et certaines paroles sont interdites.</p>
@@ -476,7 +481,7 @@
 <p><strong>Réponse :</strong> on ne peut pas tout dire, mais la question est moins ce qu’on peut dire que ce qu’on doit dire, et comment.</p>
 </article>
 
-<article class="plan">
+<article class="plan" id="plan-4">
 <h3>Le langage nous rapproche-t-il des autres ?</h3>
 <p class="oeuvre">À partir des chapitres 1, 6 et 8</p>
 <p><strong>Problème :</strong> le langage est fait pour communiquer, mais il peut aussi séparer, tromper et dominer.</p>
@@ -498,21 +503,22 @@
 <section id="redaction">
 <h2>Exemple rédigé</h2>
 <p>Sujet : <strong>Les mots trahissent-ils la pensée ?</strong> En copie, tu écris tout à la suite, sans les étiquettes de gauche.</p>
+<p class="legende-reperes">Les mêmes couleurs partout sur le site : <span class="repere r-idee">l’idée</span> <span class="repere r-citation">la citation ou la référence</span> <span class="repere r-exemple">l’exemple</span> <span class="repere r-probleme">le problème ou l’objection</span></p>
 <h3>Une introduction</h3>
 <dl class="distinctions">
-<dt>Accroche</dt><dd>« Je n’ai pas les mots » : nous le disons quand une émotion nous submerge, comme si notre pensée était trop riche pour la langue dont nous disposons.</dd>
-<dt>Définitions</dt><dd>Les mots sont les signes d’une langue, qui associent un son et un sens et qui sont communs à tous ceux qui la parlent. La pensée est l’activité par laquelle l’esprit se représente, juge et raisonne. Trahir, c’est à la fois livrer à l’ennemi et déformer : les mots trahiraient la pensée s’ils la déformaient en prétendant l’exprimer.</dd>
-<dt>Paradoxe</dt><dd>Nous ne pensons pas sans mots : c’est en les cherchant que nos idées deviennent claires. Et pourtant, ces mots, faits pour tout le monde, semblent incapables de dire ce que nous avons de singulier.</dd>
-<dt>Problématique</dt><dd>Les mots sont-ils un écran entre notre pensée et les autres, ou ce par quoi notre pensée devient vraiment pensée ?</dd>
-<dt>Annonce du plan</dt><dd>Nous verrons d’abord que les mots, généraux et conventionnels, semblent trahir ce que nous pensons de singulier. Nous montrerons ensuite qu’il n’y a pas de pensée claire en dehors des mots. Nous nous demanderons enfin si la trahison ne vient pas moins des mots eux-mêmes que de l’usage paresseux que nous en faisons.</dd>
+<dt><span class="repere r-exemple">Accroche</span></dt><dd>« Je n’ai pas les mots » : nous le disons quand une émotion nous submerge, comme si notre pensée était trop riche pour la langue dont nous disposons.</dd>
+<dt><span class="repere r-idee">Définitions</span></dt><dd>Les mots sont les signes d’une langue, qui associent un son et un sens et qui sont communs à tous ceux qui la parlent. La pensée est l’activité par laquelle l’esprit se représente, juge et raisonne. Trahir, c’est à la fois livrer à l’ennemi et déformer : les mots trahiraient la pensée s’ils la déformaient en prétendant l’exprimer.</dd>
+<dt><span class="repere r-probleme">Paradoxe</span></dt><dd>Nous ne pensons pas sans mots : c’est en les cherchant que nos idées deviennent claires. Et pourtant, ces mots, faits pour tout le monde, semblent incapables de dire ce que nous avons de singulier.</dd>
+<dt><span class="repere r-probleme">Problématique</span></dt><dd>Les mots sont-ils un écran entre notre pensée et les autres, ou ce par quoi notre pensée devient vraiment pensée ?</dd>
+<dt><span class="repere r-idee">Annonce du plan</span></dt><dd>Nous verrons d’abord que les mots, généraux et conventionnels, semblent trahir ce que nous pensons de singulier. Nous montrerons ensuite qu’il n’y a pas de pensée claire en dehors des mots. Nous nous demanderons enfin si la trahison ne vient pas moins des mots eux-mêmes que de l’usage paresseux que nous en faisons.</dd>
 </dl>
 <h3>Un paragraphe (partie I, a)</h3>
 <dl class="distinctions">
-<dt>Idée</dt><dd>Les mots semblent trahir la pensée parce qu’ils sont généraux, alors que ce que nous vivons est singulier.</dd>
-<dt>Argument</dt><dd>En effet, un mot ne désigne jamais une chose unique : il vaut pour toute une classe de choses. Il retient ce qu’elles ont de commun et laisse de côté ce qui fait la particularité de chacune.</dd>
-<dt>Référence</dt><dd>C’est ce que montre Bergson dans <cite>Le Rire</cite>. Selon lui, notre perception et notre langage sont faits pour l’action, et non pour la connaissance : « nous ne voyons pas les choses mêmes ; nous nous bornons, le plus souvent, à lire des étiquettes collées sur elles ». Il en va de même pour nos sentiments, dont nous ne saisissons que l’aspect impersonnel, celui que le langage a pu noter une fois pour toutes.</dd>
-<dt>Exemple</dt><dd>Quand je dis « je suis triste », celui qui m’écoute comprend une tristesse en général, et non la mienne, avec sa couleur propre, mêlée d’une fatigue et d’un souvenir que lui ne connaît pas.</dd>
-<dt>Retour au sujet</dt><dd>Les mots semblent donc trahir la pensée, non parce qu’ils mentent, mais parce qu’ils la rendent commune en prétendant l’exprimer.</dd>
+<dt><span class="repere r-idee">Idée</span></dt><dd>Les mots semblent trahir la pensée parce qu’ils sont généraux, alors que ce que nous vivons est singulier.</dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd>En effet, un mot ne désigne jamais une chose unique : il vaut pour toute une classe de choses. Il retient ce qu’elles ont de commun et laisse de côté ce qui fait la particularité de chacune.</dd>
+<dt><span class="repere r-citation">Référence</span></dt><dd>C’est ce que montre Bergson dans <cite>Le Rire</cite>. Selon lui, notre perception et notre langage sont faits pour l’action, et non pour la connaissance : « nous ne voyons pas les choses mêmes ; nous nous bornons, le plus souvent, à lire des étiquettes collées sur elles ». Il en va de même pour nos sentiments, dont nous ne saisissons que l’aspect impersonnel, celui que le langage a pu noter une fois pour toutes.</dd>
+<dt><span class="repere r-exemple">Exemple</span></dt><dd>Quand je dis « je suis triste », celui qui m’écoute comprend une tristesse en général, et non la mienne, avec sa couleur propre, mêlée d’une fatigue et d’un souvenir que lui ne connaît pas.</dd>
+<dt><span class="repere r-probleme">Retour au sujet</span></dt><dd>Les mots semblent donc trahir la pensée, non parce qu’ils mentent, mais parce qu’ils la rendent commune en prétendant l’exprimer.</dd>
 </dl>
 </section>
 

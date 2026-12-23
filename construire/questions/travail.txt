@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|Travail et emploi, est-ce la même chose ?|Le travail est une activité, l'emploi un statut rémunéré. L'élève qui révise travaille sans avoir d'emploi.
+P|Chez Aristote, le loisir, c'est ne rien faire.|C'est le temps des activités les plus hautes, comme la pensée. L'absence d'activité, c'est l'oisiveté.
+P|Marx est un ennemi du travail.|Il y voit ce qui fait l'homme. Il critique le travail aliéné.
+P|Chez Hegel, l'esclave finit par prendre la place du maître.|Hegel ne décrit pas une révolution : il montre que l'esclave se forme et prend conscience de lui-même en travaillant.
+P|Lafargue pense sérieusement qu'il ne faut rien faire de sa vie.|Le Droit à la paresse est un pamphlet ironique, qui critique la sacralisation du travail.
+V|Pour Locke, c'est mon travail qui rend une chose mienne.|En mêlant mon travail à une chose commune, j'en fais ma propriété.
+V|Pour Kant, l'homme s'ennuierait même au paradis s'il n'avait rien à faire.|Il a besoin d'occupations : l'oisiveté serait pour lui un tourment.
+F|Pour Nietzsche, l'éloge du travail sert à libérer les hommes.|Il y voit « la meilleure police » : le travail épuise la force qui servirait à penser.
+V|Pour Marx, l'architecte se distingue de l'abeille parce qu'il imagine d'abord ce qu'il fait.|Il a construit la cellule « dans sa tête avant de la construire dans la ruche ».
+F|Arendt se réjouit d'une société sans travail.|Une société de travailleurs privés de travail ne saurait que faire de sa liberté.
+V|Chez Arendt, l'œuvre produit un monde durable, alors que le travail répond aux besoins de la vie.|L'action, elle, se fait avec les autres, en parlant et en agissant ensemble.
+F|Pour Simone Weil, le travail à la chaîne développe l'esprit.|Il est inhumain parce qu'il exclut la pensée : il faut un travail que l'ouvrier puisse comprendre.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Aristote|Nous ne travaillons que pour avoir du loisir : c'est là qu'est le bonheur.|Kant|Sans occupation, l'homme s'ennuierait au paradis même.
+> Hegel|En travaillant, l'esclave se forme et prend conscience de lui-même.|Marx|Pas quand son travail est aliéné : l'ouvrier ne se sent lui-même qu'en dehors de l'usine.
+> Rousseau|L'artisan est libre : il ne dépend que de son travail.|Simone Weil|À la chaîne, on ne peut pas penser : il faut « tuer son âme » pour tenir.
+> Smith|La division du travail multiplie la richesse.|Marx|Elle morcelle aussi l'ouvrier, réduit à répéter un seul geste.
+> Rousseau|Tout citoyen oisif vole les autres.|Lafargue|C'est l'amour du travail qui est une folie : réclamons plutôt le droit à la paresse.
+> Gorz|Il faut réduire le travail contraint, pour libérer du temps.|Arendt|Encore faut-il savoir quoi faire de ce temps : une société qui ne connaît que le travail ne le sait plus.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Le travail est une contrainte : on préférerait souvent ne pas avoir à travailler.|C'est en travaillant que l'on se forme et que l'on devient indépendant.|Certains métiers se font la nuit.=>C'est une différence entre les métiers, pas un problème.|Le mot « travail » a une longue histoire.=>L'origine du mot peut servir dans l'accroche, mais elle n'est pas une contradiction.
+? On travaille d'abord parce qu'il faut gagner sa vie.|Beaucoup de gens seraient malheureux sans travail, même avec assez d'argent.|Les salaires sont très inégaux.=>C'est un problème de justice, pas celui du sujet.|On peut travailler chez soi.=>Le lieu de travail ne dit pas à quoi sert le travail.
+? On félicite celui qui travaille et l'on méprise le paresseux.|Le travail peut épuiser, abîmer et empêcher de penser : il ne semble pas bon en lui-même.|Le travail a un prix.=>C'est jouer sur le mot « valeur » : à distinguer dans l'introduction.|Les fourmis travaillent aussi.=>C'est une image. Il faudrait se demander si c'est vraiment du travail.
+? On rêve d'être délivré des tâches pénibles.|Sans travail, nous risquerions de ne plus savoir quoi faire de notre liberté.|Il y a de plus en plus de robots.=>C'est un fait qui rend la question actuelle, mais il ne dit pas si c'est souhaitable.|La retraite existe déjà.=>C'est un exemple possible, pas encore une idée.

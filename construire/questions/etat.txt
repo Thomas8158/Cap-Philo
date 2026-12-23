@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|« L'homme est un loup pour l'homme » se trouve dans le Léviathan.|La formule est dans la dédicace d'un autre livre de Hobbes, Du citoyen (1642), et elle vient de l'auteur latin Plaute.
+P|Légal et légitime, est-ce pareil ?|Légal : conforme à la loi. Légitime : juste, fondé en droit. Les lois de ségrégation étaient légales, pas légitimes.
+P|Hobbes parle de l'état de nature comme d'un fait historique.|C'est d'abord une hypothèse : que se passerait-il sans pouvoir commun ?
+P|La volonté générale, c'est l'avis de la majorité.|Chez Rousseau, elle vise l'intérêt commun. Une majorité peut se tromper si elle ne suit que des intérêts particuliers.
+P|Pour Platon, la justice est l'intérêt du plus fort.|C'est la thèse de Thrasymaque, un personnage que Socrate réfute dans La République.
+P|Weber pense que la violence de l'État est juste.|Il constate qu'elle est reconnue comme légitime. Il ne dit pas qu'elle est moralement bonne.
+P|Chez Locke, les « propriétés » à protéger sont seulement les biens matériels.|Le mot désigne la vie, la liberté et les biens (§ 123).
+V|Pour Locke, il existe des droits avant même qu'il y ait un État.|Une loi naturelle interdit déjà de nuire. L'État sert à garantir ces droits.
+F|Le souverain de Hobbes a signé le contrat avec ses sujets.|Le contrat est passé entre les sujets. Le souverain n'a rien promis : il ne peut donc pas le violer.
+V|On peut changer de gouvernement sans changer d'État.|Le gouvernement est l'équipe qui passe, l'État l'institution qui dure.
+F|Pour Kant, l'État doit rendre les citoyens heureux.|Il doit garantir leur liberté. Chacun cherche le bonheur à sa façon ; l'imposer, c'est nous traiter en enfants.
+V|Pour Rousseau, on peut rester libre en obéissant à la loi.|À condition d'en être l'auteur : « l'obéissance à la loi qu'on s'est prescrite est liberté ».
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Hobbes|Pour échapper à la guerre, il faut se soumettre à un pouvoir absolu.|Locke|C'est fuir des renards pour se livrer à des lions : le pouvoir doit rester limité par nos droits.
+> Aristote|L'homme est fait par nature pour vivre dans une cité.|Hobbes|L'accord des abeilles est naturel ; celui des hommes est artificiel, car ils se comparent et se méfient.
+> Rousseau|La loi exprime la volonté générale : elle vise l'intérêt de tous.|Marx|Tant qu'il y a des classes, la loi sert surtout ceux qui dominent.
+> Les théoriciens du contrat|Nous devons obéir, parce que nous avons consenti à l'État.|Hume|Personne n'a rien signé ! Rester dans son pays n'est pas plus un accord que rester sur un navire en pleine mer.
+> Locke|Si le pouvoir trahit sa mission, le peuple peut lui résister.|Kant|Si le peuple se révolte, qui jugera entre lui et le souverain ? Il n'y a plus de droit du tout.
+> Montesquieu|Pour rester libres, il faut que « le pouvoir arrête le pouvoir ».|Tocqueville|De bonnes institutions ne suffisent pas, si des citoyens repliés sur leur vie privée laissent l'État tout faire.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? L'État peut me contraindre par la force.|Sans État, les plus forts feraient la loi, et ma liberté ne serait plus protégée.|Il y a près de deux cents États dans le monde.=>C'est un fait, il ne dit rien du rapport entre État et liberté.|Les impôts servent à payer les écoles.=>C'est un exemple de service rendu. Il pourra servir, mais il ne crée pas de paradoxe à lui seul.
+? Des sociétés ont vécu sans État pendant très longtemps.|Entre des millions d'inconnus, il faut bien un arbitre commun.|Certains États sont très petits.=>La taille des États ne dit pas si l'on peut s'en passer.|Les gouvernements changent souvent.=>C'est confondre l'État et le gouvernement.
+? Si chacun choisit les lois qu'il respecte, il n'y a plus de vie commune.|Obéir à tout peut nous rendre complices d'une injustice.|Peu de gens connaissent toutes les lois.=>C'est vrai, mais le sujet porte sur le devoir d'obéir, pas sur la connaissance des lois.|Les lois sont votées par le Parlement.=>Cela décrit une procédure. Il manque l'idée qui s'y oppose.
+? On attend de l'État une vie meilleure, et pas seulement la survie.|Si l'État décide de ce qui me rend heureux, je ne suis plus libre.|Le bonheur ne dure pas toujours.=>Vrai, mais cela ne concerne pas le rôle de l'État.|L'État possède des bâtiments et des entreprises.=>C'est une description, sans lien avec notre bonheur.

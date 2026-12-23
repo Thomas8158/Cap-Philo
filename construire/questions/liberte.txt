@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|« Ma liberté s'arrête là où commence celle des autres » est une phrase de Sartre.|C'est un proverbe moderne sans auteur sûr. Cite plutôt l'article 4 de la Déclaration de 1789.
+P|Déterminisme et fatalisme, est-ce la même chose ?|Le déterminisme dit que tout a une cause, nos actes compris. Le fatalisme dit que tout arrivera quoi que nous fassions.
+P|Pour Spinoza, l'homme n'est jamais libre.|Il nie le libre arbitre. Mais on devient libre en comprenant, et en agissant par sa propre nature.
+P|Pour Descartes, être libre, c'est choisir au hasard entre deux options équivalentes.|Cette indifférence est « le plus bas degré de la liberté ». On est plus libre quand on voit clairement le bien.
+P|« Condamné à être libre » veut dire que l'on peut tout faire.|Sartre dit que nous ne pouvons pas ne pas choisir, et que nous en sommes responsables.
+P|La loi est toujours l'ennemie de la liberté.|Elle limite l'indépendance. Pour Montesquieu et Rousseau, elle est la condition de la liberté de tous.
+P|« Sapere aude » est une expression inventée par Kant.|Kant en fait la devise des Lumières, mais elle vient du poète latin Horace.
+V|Pour Épictète, je peux rester libre même si mon corps est enchaîné.|Mes jugements et mes désirs dépendent de moi. Le corps, les biens et la réputation n'en dépendent pas.
+V|Pour Kant, le devoir me fait découvrir que je suis libre.|Je juge que je peux faire quelque chose parce que j'ai conscience de le devoir.
+F|Pour La Boétie, le tyran tient surtout par sa force personnelle.|Il n'a que le pouvoir que le peuple lui donne : il suffirait de ne plus servir.
+V|Obéir à ses désirs, pour Kant, c'est de l'hétéronomie.|La loi vient alors d'ailleurs que de ma raison. L'autonomie, c'est se donner sa loi.
+F|Pour Hobbes, la liberté est l'obéissance à la loi qu'on s'est donnée.|C'est Rousseau. Pour Hobbes, elle est l'absence d'obstacle extérieur.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Hobbes|Être libre, c'est ne pas être empêché : la liberté est dans le silence de la loi.|Montesquieu|Si chacun faisait ce que les lois défendent, les autres le pourraient aussi : il n'y aurait plus de liberté.
+> Descartes|Je sens que je suis libre : c'est une évidence.|Spinoza|Tu sens tes désirs, mais tu ignores leurs causes. De là vient ton sentiment de liberté.
+> Spinoza|Le libre arbitre est une illusion : tout ce que nous faisons a des causes.|Sartre|Se dire déterminé, c'est se chercher des excuses. Ne pas choisir, c'est encore choisir.
+> Calliclès|La vraie liberté, c'est de laisser grandir ses passions et de les satisfaire.|Socrate|Tu passeras ta vie à remplir un tonneau percé : tu seras l'esclave de tes désirs.
+> Épictète|Pour être libre, change tes désirs plutôt que le monde.|Ses critiques|Quand le monde est injuste, c'est lui qu'il faut changer. Sinon, la sagesse devient résignation.
+> Sartre|L'homme se fait lui-même par ses choix : aucune situation ne décide à sa place.|Beauvoir|Certaines situations entravent la liberté dès l'enfance : il faut les transformer ensemble.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Être libre, c'est d'abord ne pas être empêché de faire ce que je veux.|Si mes désirs me gouvernent, je suis leur esclave plutôt que leur maître.|Certains ont plus de temps libre que d'autres.=>C'est un autre sens du mot « libre », celui du temps disponible.|On ne peut pas voler comme un oiseau.=>C'est une limite de notre corps, pas un problème sur la liberté.
+? Quand je choisis, je sens que j'aurais pu faire autrement.|Tout ce qui arrive a une cause, et mes choix aussi.|Il est parfois difficile de se décider.=>L'hésitation ne prouve ni la liberté ni l'illusion.|Les illusions d'optique trompent la vue.=>C'est une comparaison possible, pas une idée sur la liberté.
+? Toute loi interdit ou oblige : elle réduit ce que je peux faire.|Sans loi, je serais à la merci de la volonté des plus forts.|Il y a de plus en plus de lois.=>C'est un constat. Il pourrait appuyer la première idée, mais il ne s'y oppose pas.|Les lois sont écrites dans des codes.=>C'est une description, sans rapport avec la liberté.
+? Il semble qu'on ne puisse pas être heureux sans être libre.|La liberté rend responsable et angoisse, alors qu'obéir peut rassurer.|Le bonheur est souvent représenté par le soleil.=>C'est une image, pas une idée à discuter.|Chacun a sa définition du bonheur.=>À dire dans l'introduction, mais cela ne met pas en tension liberté et bonheur.

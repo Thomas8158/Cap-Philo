@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|Une religion, c'est toujours la croyance en un Dieu créateur.|Certaines religions n'en ont pas. La religion comprend aussi des rites et une communauté.
+P|Laïcité et athéisme, est-ce la même chose ?|La laïcité est la neutralité de l'État, qui protège la liberté de croire et de ne pas croire.
+P|Pour Marx, la religion n'est qu'une drogue pour endormir le peuple.|Elle est aussi « le soupir de la créature opprimée » : une protestation contre la misère autant qu'un calmant.
+P|Le pari de Pascal prouve que Dieu existe.|Il montre seulement qu'il est raisonnable de parier qu'il existe.
+P|« Dieu est mort » : Nietzsche se réjouit de la victoire des athées.|Il annonce une catastrophe que les incroyants n'ont pas mesurée : la perte du fondement des valeurs.
+P|Si une croyance vient de la peur ou du désir, elle est fausse.|L'origine d'une croyance ne dit pas si elle est vraie. Freud le reconnaît lui-même.
+P|La science et la religion sont forcément ennemies.|Beaucoup de savants furent croyants. Le conflit naît quand l'une prétend répondre aux questions de l'autre.
+V|Pour Kant, on ne peut ni prouver ni réfuter l'existence de Dieu.|Dieu dépasse toute expérience possible. Kant en fait un postulat de la morale.
+V|Pour Durkheim, en célébrant ses dieux, la société se célèbre elle-même.|La religion repose sur le sacré, le profane et la communauté qu'ils forment.
+F|Pour Feuerbach, Dieu a créé l'homme à son image.|C'est l'inverse : l'homme projette hors de lui ses propres qualités et les appelle Dieu.
+F|Pour Spinoza, la superstition vient de la joie.|Elle naît de la crainte : nous cherchons des signes quand nous avons peur de l'avenir.
+V|Bergson distingue une religion qui ferme le groupe et une religion qui s'ouvre à tous.|La religion statique protège la société close ; la religion dynamique est celle des mystiques.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Descartes|Un être parfait à qui il manquerait l'existence ne serait pas parfait : Dieu existe donc.|Kant|L'existence n'est pas une qualité qu'on ajoute à un concept : on ne peut pas l'en déduire.
+> Pascal|C'est le cœur qui sent Dieu, et non la raison.|Freud|Ce que tu sens est peut-être ton désir d'être protégé par un père tout-puissant.
+> Marx|La religion console les hommes d'un monde injuste au lieu de le changer.|Durkheim|Elle est bien plus qu'une consolation : elle est le lien qui fait vivre une communauté.
+> Rousseau|L'État a besoin d'une religion civile, pour que les citoyens aiment leurs devoirs.|Locke|L'État s'occupe des biens civils, pas du salut des âmes : il faut séparer les deux.
+> Anselme|Dieu se démontre, à partir de la seule idée que nous en avons.|Kierkegaard|La foi n'est pas la conclusion d'un raisonnement : c'est un saut, sans garantie.
+> Lucrèce|La religion a poussé les hommes aux crimes.|Voltaire|C'est le fanatisme qu'il faut combattre : la vraie religion devrait unir les hommes comme des frères.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? La foi affirme ce qu'elle ne peut pas prouver.|La raison ne peut pas non plus démontrer que Dieu n'existe pas.|Il existe des textes sacrés très anciens.=>L'ancienneté d'un texte ne règle pas la question de la raison.|On peut changer de religion.=>C'est un droit important, mais un autre problème.
+? On peut expliquer la religion par la peur, l'espoir ou le désir d'être protégé.|Expliquer d'où vient une croyance ne dit pas si elle est fausse.|Certaines religions ont disparu.=>C'est un fait historique. Il manque l'idée qu'il soutient.|Il y a des illusions d'optique.=>C'est un autre sens du mot « illusion ».
+? La religion relie : elle rassemble une communauté autour de croyances et de rites.|Des hommes se sont fait la guerre au nom de leur religion.|Les fêtes religieuses sont souvent des jours de repos.=>C'est un détail de la vie sociale, pas une thèse.|Il y a plusieurs religions dans le monde.=>Cela prépare la seconde idée, mais la pluralité n'est pas encore la division.
+? Des sociétés entières ne s'organisent plus autour de la religion.|La religion donne un sens, des rites et une communauté, difficiles à remplacer.|Certains édifices religieux sont très beaux.=>C'est une question d'art, pas de besoin.|On étudie les religions en histoire.=>Cela ne dit pas si l'on peut s'en passer.

@@ -8,6 +8,10 @@
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../outils.css">
+<script src="../notes.js" defer></script>
+<script src="../trous.js" defer></script>
+<script src="../ecoute.js" defer></script>
 </head>
 <body class="notion">
 <header class="entete">
@@ -17,6 +21,7 @@
     <a href="auteurs.html" aria-current="page">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
@@ -56,6 +61,7 @@
 <section id="mode-emploi">
 <p>Les huit auteurs centraux ont une fiche complète, en onze rubriques. Les neuf auteurs complémentaires ont une fiche courte : un argument bien placé suffit dans une copie, à condition de l’expliquer.</p>
 <p>Les citations sont celles du cours, vérifiées dans les textes indiqués dans les <a href="cours.html#sources">sources</a>. Quand une phrase n’est pas entre guillemets, c’est un résumé : ne la présente jamais comme une citation. Pour Duchamp, Benjamin, Sartre, Danto et Bourdieu, le cours ne donne que des résumés.</p>
+<p class="legende-reperes">Les mêmes couleurs partout sur le site : <span class="repere r-idee">l’idée</span> <span class="repere r-citation">la citation ou la référence</span> <span class="repere r-exemple">l’exemple</span> <span class="repere r-probleme">le problème ou l’objection</span></p>
 </section>
 
 <section id="comparer">
@@ -99,20 +105,20 @@
 <p class="these">L’art imite des apparences : il nous éloigne de la vérité et flatte nos passions, il doit donc être surveillé.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe athénien, disciple de Socrate, fondateur de l’Académie. Il écrit des dialogues où Socrate cherche la vérité, et pense que le vrai se trouve dans les Idées, que seule la raison saisit, et non dans les choses sensibles.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>République</cite>, livre X : le lit, le menuisier et le peintre (596a-598d) ; les poètes chassés de la cité (607a).</li></ul></dd>
-<dt>Le problème</dt><dd><p>L’art nous fait-il connaître ce qu’il représente, et peut-on lui confier l’éducation des citoyens ?</p></dd>
-<dt>Sa thèse</dt><dd><p>L’artiste imitateur copie des apparences sans connaître ce qu’il imite. Son œuvre est éloignée de trois degrés de la vérité, et elle agit sur la partie la moins raisonnable de l’âme.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Il y a trois lits : l’Idée du lit, le lit du menuisier, le lit du peintre.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>République</cite>, livre X : le lit, le menuisier et le peintre (596a-598d) ; les poètes chassés de la cité (607a).</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>L’art nous fait-il connaître ce qu’il représente, et peut-on lui confier l’éducation des citoyens ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>L’artiste imitateur copie des apparences sans connaître ce qu’il imite. Son œuvre est éloignée de trois degrés de la vérité, et elle agit sur la partie la moins raisonnable de l’âme.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Il y a trois lits : l’Idée du lit, le lit du menuisier, le lit du peintre.</li>
 <li>Le menuisier regarde l’Idée ; le peintre ne copie que l’apparence du lit fabriqué.</li>
 <li>L’imitation n’est donc qu’une copie de copie, un « fantôme ».</li>
 <li>Elle peut tout représenter justement parce qu’elle ne connaît rien : elle trompe les enfants et les ignorants.</li>
 <li>Comme elle excite les passions, la cité ne doit garder que les hymnes aux dieux et les éloges des gens de bien.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Imitation (<i lang="grc-Latn">mimèsis</i>) :</strong> reproduction de l’apparence d’une chose.</li>
 <li><strong>Idée :</strong> l’essence d’une chose, ce qu’elle est vraiment, que saisit la raison.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>L’art d’imiter est donc bien éloigné du vrai, et, s’il peut tout exécuter, c’est, semble-t-il, qu’il ne touche qu’une petite partie de chaque chose, et cette partie n’est qu’un fantôme.</q><footer><cite>République</cite>, X, 598b, traduction Chambry</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>L’art d’imiter est donc bien éloigné du vrai, et, s’il peut tout exécuter, c’est, semble-t-il, qu’il ne touche qu’une petite partie de chaque chose, et cette partie n’est qu’un fantôme.</q><footer><cite>République</cite>, X, 598b, traduction Chambry</footer></blockquote>
 <blockquote><q>en fait de poésie il ne faut admettre dans la cité que des hymnes aux dieux et des éloges des gens de bien.</q><footer><cite>République</cite>, X, 607a, traduction Chambry</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Les siens : le lit, le peintre qui représente un cordonnier sans rien connaître du métier. Un exemple actuel : les images retouchées ou les fausses images qui trompent ceux qui ne savent pas les décoder.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>L’imitation instruit.</strong> C’est l’objection d’Aristote : on apprend en reconnaissant.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Les siens : le lit, le peintre qui représente un cordonnier sans rien connaître du métier. Un exemple actuel : les images retouchées ou les fausses images qui trompent ceux qui ne savent pas les décoder.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>L’imitation instruit.</strong> C’est l’objection d’Aristote : on apprend en reconnaissant.</li>
 <li><strong>L’art ne copie pas, il crée.</strong> Hegel et Klee : l’art dégage le sens au lieu de reproduire l’apparence. Platon visait surtout l’art imitatif de son temps.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Aristote :</strong> réhabilite l’imitation et la tragédie.</li>
 <li><strong>Bergson :</strong> renverse la perspective : c’est la perception ordinaire qui nous éloigne du réel.</li>
@@ -127,20 +133,20 @@
 <p class="these">L’imitation est naturelle à l’homme et source de connaissance ; la tragédie purifie les passions qu’elle met en scène.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe grec, élève de Platon pendant vingt ans, précepteur d’Alexandre le Grand, fondateur du Lycée. Il s’intéresse à tout ce qui existe, y compris aux œuvres des poètes, qu’il étudie au lieu de les condamner.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Poétique</cite>, chapitre 4 : l’origine de la poésie et le plaisir d’apprendre ; chapitre 6 : la définition de la tragédie et la catharsis.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Pourquoi prenons-nous plaisir aux imitations, même de choses pénibles, et que fait la tragédie au spectateur ?</p></dd>
-<dt>Sa thèse</dt><dd><p>L’homme aime imiter et regarder des imitations parce qu’il aime apprendre. La tragédie, en suscitant la pitié et la crainte, opère une purgation de ces passions.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Imiter est naturel à l’homme dès l’enfance, et c’est ainsi qu’il acquiert ses premières connaissances.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Poétique</cite>, chapitre 4 : l’origine de la poésie et le plaisir d’apprendre ; chapitre 6 : la définition de la tragédie et la catharsis.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Pourquoi prenons-nous plaisir aux imitations, même de choses pénibles, et que fait la tragédie au spectateur ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>L’homme aime imiter et regarder des imitations parce qu’il aime apprendre. La tragédie, en suscitant la pitié et la crainte, opère une purgation de ces passions.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Imiter est naturel à l’homme dès l’enfance, et c’est ainsi qu’il acquiert ses premières connaissances.</li>
 <li>Nous aimons contempler l’image exacte de choses que nous voyons avec peine, comme les cadavres.</li>
 <li>Ce plaisir vient de ce que nous apprenons en reconnaissant ce qui est représenté.</li>
 <li>La tragédie représente des actions qui suscitent la pitié et la crainte.</li>
 <li>En les éprouvant au théâtre, le spectateur s’en purifie : c’est la catharsis.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Imitation (<i lang="grc-Latn">mimèsis</i>) :</strong> représentation qui permet de connaître.</li>
 <li><strong>Catharsis :</strong> purgation ou purification des passions par la tragédie.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>les mêmes choses que nous voyons avec peine, nous nous plaisons à en contempler l’exacte représentation, telles, par exemple, que les formes des bêtes les plus viles et celles des cadavres.</q><footer><cite>Poétique</cite>, chapitre 4, traduction Ruelle</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>les mêmes choses que nous voyons avec peine, nous nous plaisons à en contempler l’exacte représentation, telles, par exemple, que les formes des bêtes les plus viles et celles des cadavres.</q><footer><cite>Poétique</cite>, chapitre 4, traduction Ruelle</footer></blockquote>
 <blockquote><q>opérant par la pitié et la terreur la purgation des passions de la même nature.</q><footer><cite>Poétique</cite>, chapitre 6, traduction Ruelle</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Les siens : les images de cadavres, la tragédie d’Œdipe. Un exemple actuel : on sort apaisé d’un film qui nous a fait pleurer ou trembler.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Les images violentes peuvent inciter à la violence.</strong> C’est la crainte de Platon ; Aristote répond qu’elles nous en délivrent, mais le débat reste ouvert.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Les siens : les images de cadavres, la tragédie d’Œdipe. Un exemple actuel : on sort apaisé d’un film qui nous a fait pleurer ou trembler.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Les images violentes peuvent inciter à la violence.</strong> C’est la crainte de Platon ; Aristote répond qu’elles nous en délivrent, mais le débat reste ouvert.</li>
 <li><strong>L’art n’est pas qu’imitation.</strong> L’art moderne, depuis l’abstraction, ne représente plus rien de reconnaissable.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Platon :</strong> Aristote lui répond point par point.</li>
 <li><strong>Kant :</strong> l’art rend belles des choses odieuses dans la nature, comme chez Aristote les cadavres.</li></ul></dd>
@@ -154,19 +160,19 @@
 <p class="these">La beauté n’est pas dans les choses mais dans l’esprit ; il existe pourtant une norme du goût, fixée par les bons juges.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe et historien écossais, figure des Lumières. Empiriste, il pense que toutes nos connaissances viennent de l’expérience, et il étudie les sentiments humains avec la méthode des sciences.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite lang="en">Of the Standard of Taste</cite> (« De la norme du goût »), 1757.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Si la beauté est un sentiment, comment peut-on dire qu’un jugement de goût est meilleur qu’un autre ?</p></dd>
-<dt>Sa thèse</dt><dd><p>La beauté n’est pas une qualité des choses mais un sentiment de l’esprit. Pourtant, certains jugements valent mieux que d’autres : ceux des juges dont le goût est délicat, exercé et libre de préjugés.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>La beauté existe seulement dans l’esprit, et chacun perçoit une beauté différente.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite lang="en">Of the Standard of Taste</cite> (« De la norme du goût »), 1757.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Si la beauté est un sentiment, comment peut-on dire qu’un jugement de goût est meilleur qu’un autre ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>La beauté n’est pas une qualité des choses mais un sentiment de l’esprit. Pourtant, certains jugements valent mieux que d’autres : ceux des juges dont le goût est délicat, exercé et libre de préjugés.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>La beauté existe seulement dans l’esprit, et chacun perçoit une beauté différente.</li>
 <li>Pourtant, personne ne soutiendra qu’un poète médiocre vaut Milton : ce serait dire qu’une taupinière est aussi haute qu’une montagne.</li>
 <li>Il y a donc des goûts plus justes que d’autres.</li>
 <li>Ce qui les rend justes, ce sont les qualités du juge : délicatesse, pratique, comparaison, absence de préjugés.</li>
 <li>Le verdict commun de ces juges constitue la norme du goût.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Goût :</strong> capacité de sentir la beauté.</li>
 <li><strong>Norme du goût :</strong> règle qui permet de départager les sentiments.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q lang="en">Beauty is no quality in things themselves: It exists merely in the mind which contemplates them; and each mind perceives a different beauty.</q><footer><cite lang="en">Of the Standard of Taste</cite>. Traduction : « La beauté n’est pas une qualité des choses elles-mêmes : elle existe seulement dans l’esprit qui les contemple, et chaque esprit perçoit une beauté différente. »</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Les siens : la taupinière et la montagne, Ogilby et Milton. Un exemple actuel : un critique de cinéma expérimenté, qui a vu des milliers de films, juge mieux qu’un spectateur qui en voit pour la première fois.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Qui choisit les bons juges ?</strong> Le risque est de tourner en rond : les bons juges seraient ceux qui ont bon goût.</li>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q lang="en">Beauty is no quality in things themselves: It exists merely in the mind which contemplates them; and each mind perceives a different beauty.</q><footer><cite lang="en">Of the Standard of Taste</cite>. Traduction : « La beauté n’est pas une qualité des choses elles-mêmes : elle existe seulement dans l’esprit qui les contemple, et chaque esprit perçoit une beauté différente. »</footer></blockquote></dd>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Les siens : la taupinière et la montagne, Ogilby et Milton. Un exemple actuel : un critique de cinéma expérimenté, qui a vu des milliers de films, juge mieux qu’un spectateur qui en voit pour la première fois.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Qui choisit les bons juges ?</strong> Le risque est de tourner en rond : les bons juges seraient ceux qui ont bon goût.</li>
 <li><strong>Le goût des experts est social.</strong> Bourdieu y verrait le goût des classes cultivées.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Kant :</strong> fonde l’universalité du beau non sur des experts mais sur le désintéressement.</li>
 <li><strong>Bourdieu :</strong> montre que le goût dépend du milieu social.</li></ul></dd>
@@ -180,10 +186,10 @@
 <p class="these">Le beau plaît universellement sans concept et sans intérêt ; l’art des beaux-arts est l’art du génie, qui donne à l’art sa règle.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe allemand, professeur à Königsberg, il n’a presque jamais quitté sa ville. Il cherche les conditions de nos jugements : ce que nous pouvons connaître, ce que nous devons faire, et, dans sa troisième Critique, ce que nous trouvons beau.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Critique de la faculté de juger</cite> (1790), « Analytique du beau » (§ 1-22) ; § 43-48 sur l’art et le génie.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Comment un jugement fondé sur un sentiment de plaisir peut-il prétendre à l’accord de tous ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Le jugement de goût est désintéressé, et c’est pourquoi il peut prétendre à l’universalité, sans pouvoir se démontrer par des concepts. Les beaux-arts sont les arts du génie, talent naturel qui invente la règle au lieu de l’appliquer.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>L’agréable plaît à mes sens : j’accepte qu’on ne partage pas mon goût (le vin de Canarie).</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Critique de la faculté de juger</cite> (1790), « Analytique du beau » (§ 1-22) ; § 43-48 sur l’art et le génie.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Comment un jugement fondé sur un sentiment de plaisir peut-il prétendre à l’accord de tous ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Le jugement de goût est désintéressé, et c’est pourquoi il peut prétendre à l’universalité, sans pouvoir se démontrer par des concepts. Les beaux-arts sont les arts du génie, talent naturel qui invente la règle au lieu de l’appliquer.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>L’agréable plaît à mes sens : j’accepte qu’on ne partage pas mon goût (le vin de Canarie).</li>
 <li>Le beau, au contraire, je le donne pour beau pour tout le monde.</li>
 <li>Cette prétention est possible parce que le plaisir du beau est désintéressé : il ne dépend ni de mes désirs ni de l’existence de l’objet.</li>
 <li>Mais aucun concept ne prouve qu’une chose est belle : le beau plaît universellement sans concept.</li>
@@ -191,11 +197,11 @@
 <dt>Concepts</dt><dd><ul><li><strong>Désintéressement :</strong> plaisir qui ne dépend pas du désir de posséder ou de consommer.</li>
 <li><strong>Universel sans concept :</strong> prétention à l’accord de tous sans démonstration possible.</li>
 <li><strong>Génie :</strong> talent naturel qui invente des règles et produit des œuvres exemplaires.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Le beau est ce qui plaît universellement sans concept.</q><footer><cite>Critique du jugement</cite>, § 9, traduction Barni</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Le beau est ce qui plaît universellement sans concept.</q><footer><cite>Critique du jugement</cite>, § 9, traduction Barni</footer></blockquote>
 <blockquote class="cle"><q>Le génie est le talent (don naturel) qui donne à l’art sa règle.</q><footer><cite>Critique du jugement</cite>, § 46, traduction Barni</footer></blockquote>
 <blockquote><q>Les beaux-arts ont cet avantage qu’ils rendent belles des choses qui dans la nature seraient odieuses ou déplaisantes.</q><footer><cite>Critique du jugement</cite>, § 48, traduction Barni</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Les siens : le vin de Canarie, les rayons de cire des abeilles, les fièvres et les ravages de la guerre qui deviennent beaux en peinture. Un exemple actuel : on peut dire « je n’aime pas ce film, mais il est beau ».</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Nos goûts sont sociaux.</strong> Bourdieu le montre ; Kant décrit une exigence du jugement, non nos jugements réels.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Les siens : le vin de Canarie, les rayons de cire des abeilles, les fièvres et les ravages de la guerre qui deviennent beaux en peinture. Un exemple actuel : on peut dire « je n’aime pas ce film, mais il est beau ».</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Nos goûts sont sociaux.</strong> Bourdieu le montre ; Kant décrit une exigence du jugement, non nos jugements réels.</li>
 <li><strong>L’art moderne ne vise plus le beau.</strong> Kant pense surtout au beau ; l’art de Duchamp échappe à ses critères.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Hume :</strong> cherche lui aussi une norme du goût, mais dans les juges.</li>
 <li><strong>Gautier :</strong> radicalise le désintéressement en « art pour l’art ».</li>
@@ -210,20 +216,20 @@
 <p class="these">L’art n’imite pas la nature : il manifeste la vérité sous une forme sensible, et l’homme s’y reconnaît lui-même.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe allemand, professeur à Berlin. Il pense l’histoire comme le progrès de l’esprit vers la conscience de soi. Ses <cite>Cours d’esthétique</cite>, donnés dans les années 1820, ont été publiés après sa mort par ses élèves.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Cours d’esthétique</cite>, introduction et première partie : la critique de l’imitation, le besoin d’art.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Si l’art n’est pas une copie de la nature, quelle est sa fin, et pourquoi l’homme en a-t-il besoin ?</p></dd>
-<dt>Sa thèse</dt><dd><p>La vérité de l’art n’est pas la fidélité : l’art dégage l’essentiel et fait apparaître sous une forme sensible ce que l’esprit humain pense de plus profond. L’homme en a besoin pour se reconnaître dans le monde.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>L’imitation exacte est une rivalité inutile avec la nature, toujours perdue d’avance.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Cours d’esthétique</cite>, introduction et première partie : la critique de l’imitation, le besoin d’art.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Si l’art n’est pas une copie de la nature, quelle est sa fin, et pourquoi l’homme en a-t-il besoin ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>La vérité de l’art n’est pas la fidélité : l’art dégage l’essentiel et fait apparaître sous une forme sensible ce que l’esprit humain pense de plus profond. L’homme en a besoin pour se reconnaître dans le monde.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>L’imitation exacte est une rivalité inutile avec la nature, toujours perdue d’avance.</li>
 <li>L’artiste écarte l’accidentel et garde l’essentiel : c’est en cela que l’art est vrai.</li>
 <li>L’homme est conscient de lui-même et veut se voir dans le monde extérieur.</li>
 <li>Il y imprime sa marque, comme l’enfant qui contemple les ronds qu’il fait dans l’eau.</li>
 <li>L’art est la forme la plus haute de ce besoin : l’esprit s’y contemple lui-même.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Esprit :</strong> la pensée humaine, individuelle et collective, qui se développe dans l’histoire.</li>
 <li><strong>Manifestation sensible :</strong> apparition d’une idée dans une forme que l’on peut voir ou entendre.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>La vérité dans l’art ne peut donc être la simple fidélité, à laquelle se borne ce qu’on appelle l’imitation de la nature.</q><footer><cite>Cours d’esthétique</cite>, I, traduction Bénard</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>La vérité dans l’art ne peut donc être la simple fidélité, à laquelle se borne ce qu’on appelle l’imitation de la nature.</q><footer><cite>Cours d’esthétique</cite>, I, traduction Bénard</footer></blockquote>
 <p>L’exemple de l’enfant et des ronds dans l’eau est résumé, sans guillemets.</p></dd>
-<dt>Exemples</dt><dd><p>Les siens : l’enfant qui jette des cailloux dans la rivière ; la rivalité de l’imitation avec la nature. Un exemple actuel : un bon portrait photographique ne copie pas chaque ride, il montre qui est la personne.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>L’art n’est-il qu’un miroir de l’esprit ?</strong> Bergson et Proust y voient plutôt une manière de voir les choses mêmes.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Les siens : l’enfant qui jette des cailloux dans la rivière ; la rivalité de l’imitation avec la nature. Un exemple actuel : un bon portrait photographique ne copie pas chaque ride, il montre qui est la personne.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>L’art n’est-il qu’un miroir de l’esprit ?</strong> Bergson et Proust y voient plutôt une manière de voir les choses mêmes.</li>
 <li><strong>L’art contemporain dit-il encore une vérité ?</strong> Danto répond qu’une œuvre a toujours un sens, même quand elle ressemble à un objet ordinaire.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Platon :</strong> Hegel accepte la critique de l’imitation, mais pas la condamnation de l’art.</li>
 <li><strong>Klee :</strong> « L’art ne reproduit pas le visible ; il rend visible. »</li>
@@ -238,19 +244,19 @@
 <p class="these">L’art transfigure la souffrance de l’existence : il est ce qui nous permet de la supporter et même de l’affirmer.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe allemand, d’abord professeur de philologie grecque à Bâle. Grand admirateur de Wagner, il pense la culture à partir de l’art et de la vie, et critique la morale et la religion.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>L’Origine de la tragédie</cite> (1872), § 5.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Comment les Grecs, si lucides sur la souffrance et l’absurdité de l’existence, ont-ils pu l’aimer ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Par l’art, et d’abord par la tragédie, qui unit deux forces : l’apollinien (la belle forme, le rêve) et le dionysiaque (l’ivresse, la fusion avec la vie). L’existence n’a pas de justification morale, mais seulement esthétique.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>L’existence est faite de souffrance, de hasard et de mort.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>L’Origine de la tragédie</cite> (1872), § 5.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Comment les Grecs, si lucides sur la souffrance et l’absurdité de l’existence, ont-ils pu l’aimer ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Par l’art, et d’abord par la tragédie, qui unit deux forces : l’apollinien (la belle forme, le rêve) et le dionysiaque (l’ivresse, la fusion avec la vie). L’existence n’a pas de justification morale, mais seulement esthétique.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>L’existence est faite de souffrance, de hasard et de mort.</li>
 <li>Considérée en elle-même, elle ne peut pas être justifiée moralement.</li>
 <li>La tragédie ne cache pas cette souffrance : elle la met en forme et la transfigure.</li>
 <li>Elle permet ainsi de dire oui à l’existence malgré tout.</li>
 <li>L’existence et le monde ne se justifient donc que comme phénomène esthétique.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Apollinien / dionysiaque :</strong> la forme mesurée et l’ivresse, les deux pulsions dont naît la tragédie.</li>
 <li><strong>Transfiguration :</strong> transformation de la douleur en beauté.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>c’est seulement comme phénomène esthétique que peuvent se justifier éternellement l’existence et le monde</q><footer><cite>L’Origine de la tragédie</cite>, § 5, traduction Marnold et Morland</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Les siens : la tragédie grecque, la musique de Wagner. Un exemple actuel : une chanson triste qui console, non en niant la peine mais en lui donnant une forme.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>L’art serait une fuite.</strong> Non : il ne cache pas la souffrance, il l’affirme.</li>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>c’est seulement comme phénomène esthétique que peuvent se justifier éternellement l’existence et le monde</q><footer><cite>L’Origine de la tragédie</cite>, § 5, traduction Marnold et Morland</footer></blockquote></dd>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Les siens : la tragédie grecque, la musique de Wagner. Un exemple actuel : une chanson triste qui console, non en niant la peine mais en lui donnant une forme.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>L’art serait une fuite.</strong> Non : il ne cache pas la souffrance, il l’affirme.</li>
 <li><strong>Une justification esthétique est-elle suffisante ?</strong> On peut juger qu’elle oublie la justice et la morale.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Aristote :</strong> la tragédie purge les passions ; pour Nietzsche, elle exalte la vie.</li>
 <li><strong>Baudelaire :</strong> faire de l’or avec la boue.</li>
@@ -265,20 +271,20 @@
 <p class="these">Notre perception ordinaire ne retient que l’utile ; l’artiste écarte ce voile et nous met face à face avec la réalité même.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe français, professeur au Collège de France, prix Nobel de littérature en 1927. Il oppose l’intelligence, faite pour l’action, à l’intuition, qui saisit la réalité vivante.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Le Rire</cite> (1900), chapitre III : la fonction de l’art.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Pourquoi l’art nous donne-t-il le sentiment de voir les choses pour la première fois ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Pour agir, nous ne percevons des choses que ce qui nous est utile, et le langage aggrave cette tendance. L’artiste, plus détaché de l’action, perçoit les choses pour elles-mêmes et nous les fait voir.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Vivre, c’est agir, et agir exige de ne retenir des choses que leur utilité.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Le Rire</cite> (1900), chapitre III : la fonction de l’art.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Pourquoi l’art nous donne-t-il le sentiment de voir les choses pour la première fois ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Pour agir, nous ne percevons des choses que ce qui nous est utile, et le langage aggrave cette tendance. L’artiste, plus détaché de l’action, perçoit les choses pour elles-mêmes et nous les fait voir.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Vivre, c’est agir, et agir exige de ne retenir des choses que leur utilité.</li>
 <li>Nous lisons des étiquettes collées sur les choses au lieu de les voir.</li>
 <li>Les mots désignent des genres, non des choses singulières.</li>
 <li>L’artiste est moins attaché à l’action : le voile est chez lui plus léger.</li>
 <li>L’art écarte ce qui nous masque la réalité : c’est une vision plus directe du réel.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Perception utilitaire :</strong> perception orientée par les besoins de l’action.</li>
 <li><strong>Détachement :</strong> distance de l’artiste à l’égard de l’utile.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>l’art n’a d’autre objet que d’écarter les symboles pratiquement utiles, les généralités conventionnellement et socialement acceptées, enfin tout ce qui nous masque la réalité, pour nous mettre face à face avec la réalité même.</q><footer><cite>Le Rire</cite>, chapitre III</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>l’art n’a d’autre objet que d’écarter les symboles pratiquement utiles, les généralités conventionnellement et socialement acceptées, enfin tout ce qui nous masque la réalité, pour nous mettre face à face avec la réalité même.</q><footer><cite>Le Rire</cite>, chapitre III</footer></blockquote>
 <blockquote><q>L’art n’est sûrement qu’une vision plus directe de la réalité.</q><footer><cite>Le Rire</cite>, chapitre III</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Les siens : les étiquettes, le voile, le peintre et le poète. Un exemple actuel : après les champs de blé de Van Gogh ou un film sur la mer, on regarde ce que l’on croyait connaître.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>L’artiste voit-il sans intérêt ?</strong> Il a aussi un style, une époque, un regard qui oriente ce qu’il voit.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Les siens : les étiquettes, le voile, le peintre et le poète. Un exemple actuel : après les champs de blé de Van Gogh ou un film sur la mer, on regarde ce que l’on croyait connaître.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>L’artiste voit-il sans intérêt ?</strong> Il a aussi un style, une époque, un regard qui oriente ce qu’il voit.</li>
 <li><strong>L’art abstrait ne montre rien du réel.</strong> On peut répondre qu’il fait voir des couleurs, des rythmes, des formes pour elles-mêmes.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Platon :</strong> Bergson renverse sa critique : ce n’est pas l’art qui nous éloigne du réel.</li>
 <li><strong>Proust :</strong> l’art fait voir le monde par d’autres yeux.</li>
@@ -293,20 +299,20 @@
 <p class="these">Par l’art seulement, nous pouvons sortir de nous-mêmes et voir le monde tel qu’un autre le voit.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Romancier français, auteur d’<cite>À la recherche du temps perdu</cite>. Dans le dernier volume, son narrateur découvre sa vocation d’écrivain et réfléchit à ce que l’art nous apporte : c’est une véritable philosophie de l’art.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Le Temps retrouvé</cite> (publié en 1927, après sa mort), dernière partie.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Chacun est enfermé dans sa propre manière de voir : peut-on connaître le monde tel que d’autres le perçoivent ?</p></dd>
-<dt>Sa thèse</dt><dd><p>L’art est le seul moyen de sortir de soi : chaque artiste original nous donne un monde, et le style est une affaire de vision, non de technique.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Chacun voit un univers qui n’est pas le même que celui des autres.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Le Temps retrouvé</cite> (publié en 1927, après sa mort), dernière partie.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Chacun est enfermé dans sa propre manière de voir : peut-on connaître le monde tel que d’autres le perçoivent ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>L’art est le seul moyen de sortir de soi : chaque artiste original nous donne un monde, et le style est une affaire de vision, non de technique.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Chacun voit un univers qui n’est pas le même que celui des autres.</li>
 <li>Le langage ordinaire ne communique que ce qui est commun et général.</li>
 <li>L’artiste trouve une forme, un style, qui exprime sa vision singulière.</li>
 <li>Par son œuvre, nous voyons ce que voit un autre.</li>
 <li>Le monde se multiplie : autant de mondes que d’artistes originaux.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Style :</strong> la vision propre de l’artiste devenue forme.</li>
 <li><strong>Vraie vie :</strong> la vie éclairée et comprise grâce à la littérature.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Par l’art seulement, nous pouvons sortir de nous, savoir ce que voit un autre de cet univers qui n’est pas le même que le nôtre</q><footer><cite>Le Temps retrouvé</cite></footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Par l’art seulement, nous pouvons sortir de nous, savoir ce que voit un autre de cet univers qui n’est pas le même que le nôtre</q><footer><cite>Le Temps retrouvé</cite></footer></blockquote>
 <blockquote><q>une question non de technique, mais de vision</q><footer><cite>Le Temps retrouvé</cite>, à propos du style</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Les siens : les peintres et musiciens imaginaires de la <cite>Recherche</cite>, Elstir et Vinteuil. Un exemple actuel : un roman qui nous fait vivre de l’intérieur une vie très différente de la nôtre.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Connaît-on vraiment l’autre par son œuvre ?</strong> On connaît sa vision, non sa vie : c’est ce que Proust veut dire.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Les siens : les peintres et musiciens imaginaires de la <cite>Recherche</cite>, Elstir et Vinteuil. Un exemple actuel : un roman qui nous fait vivre de l’intérieur une vie très différente de la nôtre.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Connaît-on vraiment l’autre par son œuvre ?</strong> On connaît sa vision, non sa vie : c’est ce que Proust veut dire.</li>
 <li><strong>C’est la thèse d’un écrivain.</strong> Elle rejoint pourtant celles de Bergson et de Kant sur le partage du beau.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Bergson :</strong> l’art nous fait voir le réel ; Proust ajoute : le réel tel qu’un autre le voit.</li>
 <li><strong>Kant :</strong> le jugement de goût cherche l’accord des autres.</li></ul></dd>
@@ -324,10 +330,10 @@
 <p class="oeuvre">1623-1662. Dans le cours : chapitre <a href="cours.html#ch1">1</a></p>
 <p class="these">Admirer une peinture pour sa ressemblance avec des choses qu’on n’admire pas, c’est de la vanité.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Pensées</cite> (publiées en 1670). Mathématicien, physicien et apologiste chrétien.</p></dd>
-<dt>Argument</dt><dd><p>Si l’art n’est qu’imitation, il nous fait admirer des copies de choses sans valeur : c’est une marque de la vanité humaine.</p></dd>
-<dt>Citation</dt><dd><blockquote><q>Quelle vanité que la peinture, qui attire l’admiration par la ressemblance des choses dont on n’admire point les originaux !</q><footer><cite>Pensées</cite>, fragment 134 (édition Brunschvicg)</footer></blockquote></dd>
-<dt>Limite</dt><dd><p>Il ne vise que l’art comme imitation ; l’art qui crée échappe à sa critique.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Pensées</cite> (publiées en 1670). Mathématicien, physicien et apologiste chrétien.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Si l’art n’est qu’imitation, il nous fait admirer des copies de choses sans valeur : c’est une marque de la vanité humaine.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote><q>Quelle vanité que la peinture, qui attire l’admiration par la ressemblance des choses dont on n’admire point les originaux !</q><footer><cite>Pensées</cite>, fragment 134 (édition Brunschvicg)</footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Il ne vise que l’art comme imitation ; l’art qui crée échappe à sa critique.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour montrer que l’imitation ne peut pas être le but de l’art.</p></dd>
 </dl>
 </article>
@@ -337,10 +343,10 @@
 <p class="oeuvre">1811-1872. Dans le cours : chapitre <a href="cours.html#ch6">6</a></p>
 <p class="these">L’art n’a pas à être utile : il vaut par lui-même. C’est la doctrine de « l’art pour l’art ».</p>
 <dl>
-<dt>Œuvre</dt><dd><p>Préface de <cite>Mademoiselle de Maupin</cite> (1835). Poète et romancier, à qui Baudelaire dédie <cite>Les Fleurs du mal</cite>.</p></dd>
-<dt>Argument</dt><dd><p>Exiger de l’art qu’il serve ou qu’il moralise, c’est le confondre avec l’industrie ; l’endroit le plus utile d’une maison, ce sont les latrines.</p></dd>
-<dt>Citation</dt><dd><blockquote><q>Il n’y a de vraiment beau que ce qui ne peut servir à rien ; tout ce qui est utile est laid</q><footer>Préface de <cite>Mademoiselle de Maupin</cite></footer></blockquote></dd>
-<dt>Limite</dt><dd><p>C’est une provocation : l’art, même inutile, a des effets sur nous (Aristote, Sartre).</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p>Préface de <cite>Mademoiselle de Maupin</cite> (1835). Poète et romancier, à qui Baudelaire dédie <cite>Les Fleurs du mal</cite>.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Exiger de l’art qu’il serve ou qu’il moralise, c’est le confondre avec l’industrie ; l’endroit le plus utile d’une maison, ce sont les latrines.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote><q>Il n’y a de vraiment beau que ce qui ne peut servir à rien ; tout ce qui est utile est laid</q><footer>Préface de <cite>Mademoiselle de Maupin</cite></footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>C’est une provocation : l’art, même inutile, a des effets sur nous (Aristote, Sartre).</p></dd>
 <dt>En dissertation</dt><dd><p>Pour défendre la liberté de l’art contre la morale et l’utilité.</p></dd>
 </dl>
 </article>
@@ -350,10 +356,10 @@
 <p class="oeuvre">1821-1867. Dans le cours : chapitre <a href="cours.html#ch4">4</a></p>
 <p class="these">L’art transforme la laideur et le mal en beauté.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Les Fleurs du mal</cite> (1857), condamnées en partie pour immoralité l’année de leur parution.</p></dd>
-<dt>Argument</dt><dd><p>Le poète est un alchimiste : il tire la beauté de la boue, de la misère et du vice. Le titre le dit : il y a des fleurs du mal.</p></dd>
-<dt>Citation</dt><dd><blockquote><q>Tu m’as donné ta boue et j’en ai fait de l’or.</q><footer>Ébauche d’un épilogue pour la deuxième édition des <cite>Fleurs du mal</cite></footer></blockquote></dd>
-<dt>Limite</dt><dd><p>Transformer le mal en beauté peut sembler l’embellir, d’où le procès de 1857.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Les Fleurs du mal</cite> (1857), condamnées en partie pour immoralité l’année de leur parution.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Le poète est un alchimiste : il tire la beauté de la boue, de la misère et du vice. Le titre le dit : il y a des fleurs du mal.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote><q>Tu m’as donné ta boue et j’en ai fait de l’or.</q><footer>Ébauche d’un épilogue pour la deuxième édition des <cite>Fleurs du mal</cite></footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Transformer le mal en beauté peut sembler l’embellir, d’où le procès de 1857.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour montrer que l’art n’a pas à représenter de belles choses.</p></dd>
 </dl>
 </article>
@@ -363,10 +369,10 @@
 <p class="oeuvre">1879-1940. Dans le cours : chapitre <a href="cours.html#ch1">1</a></p>
 <p class="these">L’art ne reproduit pas ce qu’on voit : il fait voir.</p>
 <dl>
-<dt>Œuvre</dt><dd><p>Peintre suisse et allemand, professeur au Bauhaus. « Credo du créateur » (1920).</p></dd>
-<dt>Argument</dt><dd><p>Le peintre ne copie pas le monde visible : il rend sensibles des forces, des rythmes, des formes que l’on ne voyait pas.</p></dd>
-<dt>Citation</dt><dd><blockquote><q>L’art ne reproduit pas le visible ; il rend visible.</q><footer>« Credo du créateur », traduction usuelle</footer></blockquote></dd>
-<dt>Limite</dt><dd><p>C’est une formule d’artiste : il faut l’expliquer avec Hegel ou Bergson.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p>Peintre suisse et allemand, professeur au Bauhaus. « Credo du créateur » (1920).</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Le peintre ne copie pas le monde visible : il rend sensibles des forces, des rythmes, des formes que l’on ne voyait pas.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote><q>L’art ne reproduit pas le visible ; il rend visible.</q><footer>« Credo du créateur », traduction usuelle</footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>C’est une formule d’artiste : il faut l’expliquer avec Hegel ou Bergson.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour conclure une partie contre l’imitation.</p></dd>
 </dl>
 </article>
@@ -376,9 +382,9 @@
 <p class="oeuvre">1887-1968. Dans le cours : chapitres <a href="cours.html#ch2">2</a>, <a href="cours.html#ch7">7</a></p>
 <p class="these">N’importe quel objet peut devenir une œuvre par le choix de l’artiste : c’est le ready-made.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Fontaine</cite> (1917), un urinoir de série signé « R. Mutt », refusé par une exposition new-yorkaise.</p></dd>
-<dt>Argument</dt><dd><p>L’art ne tient ni à l’habileté, ni à la beauté, ni à l’imitation, mais au regard et à l’idée.</p></dd>
-<dt>Limite</dt><dd><p>Si tout peut être de l’art, il faut dire ce qui le distingue de l’objet ordinaire : c’est la question de Danto.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Fontaine</cite> (1917), un urinoir de série signé « R. Mutt », refusé par une exposition new-yorkaise.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>L’art ne tient ni à l’habileté, ni à la beauté, ni à l’imitation, mais au regard et à l’idée.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Si tout peut être de l’art, il faut dire ce qui le distingue de l’objet ordinaire : c’est la question de Danto.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour les sujets « Tout peut-il être de l’art ? » et « L’art doit-il être beau ? ». Pas de citation : décris l’œuvre.</p></dd>
 </dl>
 </article>
@@ -388,9 +394,9 @@
 <p class="oeuvre">1892-1940. Dans le cours : chapitre <a href="cours.html#ch7">7</a></p>
 <p class="these">La reproduction technique fait perdre à l’œuvre son aura, mais la rend accessible à tous.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>L’Œuvre d’art à l’époque de sa reproductibilité technique</cite> (1935). Philosophe et critique allemand.</p></dd>
-<dt>Argument</dt><dd><p>L’œuvre traditionnelle est unique, liée à un lieu, entourée d’une distance presque sacrée. La photographie et le cinéma la multiplient et changent notre rapport à l’art.</p></dd>
-<dt>Limite</dt><dd><p>Il hésite lui-même entre la perte et la chance : la reproduction démocratise l’art.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>L’Œuvre d’art à l’époque de sa reproductibilité technique</cite> (1935). Philosophe et critique allemand.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>L’œuvre traditionnelle est unique, liée à un lieu, entourée d’une distance presque sacrée. La photographie et le cinéma la multiplient et changent notre rapport à l’art.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Il hésite lui-même entre la perte et la chance : la reproduction démocratise l’art.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour lier l’art et la technique. Pas de citation : résume son idée.</p></dd>
 </dl>
 </article>
@@ -400,9 +406,9 @@
 <p class="oeuvre">1905-1980. Dans le cours : chapitre <a href="cours.html#ch6">6</a></p>
 <p class="these">L’écrivain est engagé : écrire, c’est dévoiler le monde, et dévoiler, c’est déjà vouloir le changer.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Qu’est-ce que la littérature ?</cite> (1948). Philosophe existentialiste, romancier et dramaturge.</p></dd>
-<dt>Argument</dt><dd><p>L’écrivain ne peut pas être neutre : son silence même est une prise de position. Il doit assumer son engagement.</p></dd>
-<dt>Limite</dt><dd><p>Une œuvre soumise à une cause risque de devenir propagande.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Qu’est-ce que la littérature ?</cite> (1948). Philosophe existentialiste, romancier et dramaturge.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>L’écrivain ne peut pas être neutre : son silence même est une prise de position. Il doit assumer son engagement.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Une œuvre soumise à une cause risque de devenir propagande.</p></dd>
 <dt>En dissertation</dt><dd><p>Contre l’art pour l’art. Pas de citation : résume son idée.</p></dd>
 </dl>
 </article>
@@ -412,9 +418,9 @@
 <p class="oeuvre">1924-2013. Dans le cours : chapitre <a href="cours.html#ch7">7</a></p>
 <p class="these">Rien de visible ne distingue une œuvre d’un objet ordinaire : c’est le monde de l’art et le sens de l’œuvre qui les séparent.</p>
 <dl>
-<dt>Œuvre</dt><dd><p>« Le monde de l’art » (1964) ; <cite>La Transfiguration du banal</cite> (1981). Philosophe et critique d’art américain.</p></dd>
-<dt>Argument</dt><dd><p>Les <cite>Brillo Box</cite> de Warhol sont identiques à des cartons de supermarché. Ce qui fait l’œuvre, c’est une théorie et une histoire de l’art, et le fait qu’elle soit « à propos de » quelque chose.</p></dd>
-<dt>Limite</dt><dd><p>On peut lui reprocher de faire dépendre l’art des institutions.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p>« Le monde de l’art » (1964) ; <cite>La Transfiguration du banal</cite> (1981). Philosophe et critique d’art américain.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Les <cite>Brillo Box</cite> de Warhol sont identiques à des cartons de supermarché. Ce qui fait l’œuvre, c’est une théorie et une histoire de l’art, et le fait qu’elle soit « à propos de » quelque chose.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>On peut lui reprocher de faire dépendre l’art des institutions.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour « Tout peut-il être de l’art ? ». Pas de citation : résume son idée.</p></dd>
 </dl>
 </article>
@@ -424,9 +430,9 @@
 <p class="oeuvre">1930-2002. Dans le cours : chapitre <a href="cours.html#ch3">3</a></p>
 <p class="these">Nos goûts dépendent de notre milieu social et servent à nous distinguer des autres.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>La Distinction</cite> (1979). Sociologue français.</p></dd>
-<dt>Argument</dt><dd><p>Les enquêtes montrent que les préférences artistiques varient selon l’origine sociale et le diplôme ; le « bon goût » est celui des classes dominantes.</p></dd>
-<dt>Limite</dt><dd><p>Il décrit nos goûts réels ; il ne dit pas si un jugement de beauté peut être juste.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>La Distinction</cite> (1979). Sociologue français.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Les enquêtes montrent que les préférences artistiques varient selon l’origine sociale et le diplôme ; le « bon goût » est celui des classes dominantes.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Il décrit nos goûts réels ; il ne dit pas si un jugement de beauté peut être juste.</p></dd>
 <dt>En dissertation</dt><dd><p>Comme objection à Kant. Pas de citation : résume son idée.</p></dd>
 </dl>
 </article>

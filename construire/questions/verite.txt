@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|Vérité et réalité, c'est la même chose.|La réalité est ce qui est. La vérité est la qualité d'un jugement qui s'accorde avec elle : une pierre n'est pas « vraie ».
+P|Celui qui se trompe est un menteur.|Il dit faux de bonne foi. Le menteur, lui, veut tromper, et il peut même dire vrai par hasard.
+P|« À chacun sa vérité » est une phrase cohérente.|Elle se contredit : elle prétend être vraie pour tous.
+P|Descartes est un sceptique.|Il doute pour trouver ce qui résiste au doute. Le sceptique doute pour suspendre son jugement.
+P|Kant dit qu'il faut dénoncer son ami à un assassin.|Il dit qu'il ne faut pas mentir. On peut encore se taire ou refuser de répondre.
+P|Pour Nietzsche, rien n'est vrai, donc tout se vaut.|Il interroge la valeur et l'origine de la vérité. Il exige au contraire plus de courage face au vrai.
+P|Pour Freud, une illusion est forcément une erreur.|C'est une croyance qui vient d'un désir. Elle peut se révéler vraie.
+V|Quand on est tout à fait certain, on peut quand même se tromper.|La certitude est l'absence de doute. Elle ne garantit pas l'accord avec le réel.
+V|Pour Aristote, le vrai et le faux sont dans le jugement, pas dans les choses.|Dire de ce qui est qu'il est, c'est dire vrai.
+F|« Il pleut » est une vérité de raison.|C'est une vérité de fait : il faut constater, et le contraire était possible.
+V|Pour Pascal, nous n'aimons pas toujours qu'on nous dise la vérité.|L'amour-propre nous la fait haïr quand elle nous blesse.
+F|Pour Descartes, l'erreur vient de nos sens, et nous n'y pouvons rien.|Elle vient de la volonté, qui juge avant d'avoir compris. On peut donc l'éviter.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Protagoras|L'homme est la mesure de toutes choses : à chacun sa vérité.|Platon|Si c'est vrai, l'avis de ceux qui te donnent tort est vrai aussi : ta thèse se détruit elle-même.
+> Les sceptiques|À tout argument on peut en opposer un autre : suspendons notre jugement.|Descartes|Poussé jusqu'au bout, le doute rencontre une certitude : pendant que je doute, je pense, donc je suis.
+> Descartes|Je me trompe quand ma volonté affirme avant que j'aie compris.|Spinoza|La volonté n'est pas séparée des idées : l'erreur est seulement une idée incomplète.
+> Benjamin Constant|On ne doit la vérité qu'à ceux qui y ont droit.|Kant|Si l'on admet un seul mensonge, on ruine la confiance dans toute parole.
+> Nietzsche|La volonté de vérité à tout prix est un reste de foi.|Arendt|Sans vérités de fait, il n'y a plus de monde commun : seulement des mensonges organisés.
+> William James|Une idée est vraie quand elle réussit dans la pratique.|L'objection du placebo|Une croyance peut être très utile et pourtant fausse.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Je ne vois jamais le monde que de mon point de vue.|Si chacun avait sa vérité, personne ne se tromperait et il serait inutile de discuter.|Les goûts sont différents d'une personne à l'autre.=>C'est confondre le goût et la vérité.|Il existe des dictionnaires.=>Un dictionnaire donne le sens des mots, il ne règle pas la question.
+? La vérité est difficile à atteindre, et parfois douloureuse.|Celui qui y renonce ne peut plus vraiment penser, ni parler avec les autres.|Certains savants sont célèbres.=>La célébrité ne dit rien de la vérité.|Les romans racontent des histoires inventées.=>La fiction n'est pas un renoncement à la vérité : c'est un autre sujet.
+? La vérité peut blesser ou mettre quelqu'un en danger.|Si l'on accepte de mentir pour de bonnes raisons, plus aucune parole n'est sûre.|Certains rougissent quand ils mentent.=>C'est un signe extérieur, pas une question de devoir.|On ne sait pas tout.=>L'ignorance n'est pas le mensonge.
+? Nous avons une raison capable de trouver le vrai.|Nous nous trompons pourtant sans cesse, même en réfléchissant.|Certaines erreurs sont drôles.=>L'effet d'une erreur ne dit pas son origine.|Les ordinateurs se trompent aussi.=>Il faudrait se demander si une machine peut vraiment juger : c'est un autre sujet.

@@ -23,13 +23,14 @@
     <a href="auteurs.html">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html" aria-current="page">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
 
 <main>
 <div class="outils-carte">
-  <p>Clique sur une case pour l’ouvrir. Pour réviser, essaie de retrouver son contenu avant de cliquer.</p>
+  <p>Clique sur une branche, puis sur une case. Pour réviser, essaie de retrouver le contenu avant d’ouvrir.</p>
   <button id="tout" class="bouton" type="button">Tout ouvrir</button>
   <button class="bouton secondaire" type="button" onclick="print()">Imprimer</button>
 </div>
@@ -41,22 +42,22 @@
   <section class="branche b-def">
     <h2>Définitions</h2>
     <div class="feuilles">
-      <details><summary>La science</summary><p>Connaissance méthodique et rationnelle, qui cherche les lois des phénomènes et les soumet à l’épreuve de l’expérience et de la critique.</p></details>
-      <details><summary>Science et opinion</summary><p>Justifier ce qu’on affirme ; affirmer sans justifier.</p></details>
-      <details><summary>Observation et expérimentation</summary><p>Constater ; provoquer un phénomène pour tester une hypothèse.</p></details>
-      <details><summary>Hypothèse, loi, théorie</summary><p>Proposition à tester ; relation constante ; ensemble de lois qui explique.</p></details>
-      <details><summary>Vérifier et réfuter</summary><p>Prouver qu’une loi est vraie, impossible ; montrer qu’elle est fausse, possible.</p></details>
-      <details><summary>Expliquer et comprendre</summary><p>Chercher les causes de l’extérieur ; saisir le sens de l’intérieur.</p></details>
+      <details><summary>La science</summary><p>Connaissance méthodique et rationnelle, qui cherche les lois des phénomènes et les soumet à l’épreuve de l’expérience et de la critique.</p><a class="extrait" href="cours.html#ouverture">Lire dans le cours</a></details>
+      <details><summary>Science et opinion</summary><p>Justifier ce qu’on affirme ; affirmer sans justifier.</p><a class="extrait" href="cours.html#ouverture">Lire dans le cours</a></details>
+      <details><summary>Observation et expérimentation</summary><p>Constater ; provoquer un phénomène pour tester une hypothèse.</p><a class="extrait" href="cours.html#ouverture">Lire dans le cours</a></details>
+      <details><summary>Hypothèse, loi, théorie</summary><p>Proposition à tester ; relation constante ; ensemble de lois qui explique.</p><a class="extrait" href="cours.html#ouverture">Lire dans le cours</a></details>
+      <details><summary>Vérifier et réfuter</summary><p>Prouver qu’une loi est vraie, impossible ; montrer qu’elle est fausse, possible.</p><a class="extrait" href="cours.html#ch3">Lire dans le cours</a></details>
+      <details><summary>Expliquer et comprendre</summary><p>Chercher les causes de l’extérieur ; saisir le sens de l’intérieur.</p><a class="extrait" href="cours.html#ch5">Lire dans le cours</a></details>
     </div>
   </section>
 
   <section class="branche b-pb">
     <h2>Le raisonnement</h2>
     <div class="feuilles">
-      <details><summary>1. Construire <small>ch. 1-2</small></summary><p>Rompre avec l’opinion (Bachelard) ; l’hypothèse jugée par l’expérience (Galilée, Kant, Claude Bernard).</p></details>
-      <details><summary>2. La valeur <small>ch. 3-4</small></summary><p>Pas de preuve (Hume), mais la réfutabilité (Popper) ; progrès par ruptures (Bachelard, Kuhn).</p></details>
-      <details><summary>3. Les limites <small>ch. 5-6</small></summary><p>Expliquer et comprendre l’homme (Durkheim, Dilthey) ; des faits, pas des valeurs (Kant, Wittgenstein, Weber).</p></details>
-      <details><summary>4. Le pouvoir <small>ch. 7-8</small></summary><p>« Comme maîtres » de la nature (Descartes) ; responsabilité (Jonas) ; juger moyens et usages (Rabelais).</p></details>
+      <details><summary>1. Construire <small>ch. 1-2</small></summary><p>Rompre avec l’opinion (Bachelard) ; l’hypothèse jugée par l’expérience (Galilée, Kant, Claude Bernard).</p><a class="extrait" href="cours.html#ch1">Lire dans le cours</a></details>
+      <details><summary>2. La valeur <small>ch. 3-4</small></summary><p>Pas de preuve (Hume), mais la réfutabilité (Popper) ; progrès par ruptures (Bachelard, Kuhn).</p><a class="extrait" href="cours.html#ch3">Lire dans le cours</a></details>
+      <details><summary>3. Les limites <small>ch. 5-6</small></summary><p>Expliquer et comprendre l’homme (Durkheim, Dilthey) ; des faits, pas des valeurs (Kant, Wittgenstein, Weber).</p><a class="extrait" href="cours.html#ch5">Lire dans le cours</a></details>
+      <details><summary>4. Le pouvoir <small>ch. 7-8</small></summary><p>« Comme maîtres » de la nature (Descartes) ; responsabilité (Jonas) ; juger moyens et usages (Rabelais).</p><a class="extrait" href="cours.html#ch7">Lire dans le cours</a></details>
     </div>
   </section>
 
@@ -66,28 +67,28 @@
       <details><summary>La science peut-elle tout connaître ?</summary><ol>
         <li>Elle semble tout conquérir : Comte, Durkheim</li>
         <li>Mais certains objets résistent : Dilthey, Kant</li>
-        <li>Tout étudier, pas répondre à tout : Weber, Wittgenstein</li></ol></details>
+        <li>Tout étudier, pas répondre à tout : Weber, Wittgenstein</li></ol><a class="extrait" href="cours.html#plan-1">Voir le plan détaillé</a></details>
       <details><summary>L’expérience suffit-elle à fonder la science ?</summary><ol>
         <li>Elle se fonde sur l’expérience : Bacon, Claude Bernard</li>
         <li>Mais l’expérience ne suffit pas : Bachelard, Galilée, Kant</li>
-        <li>Elle met à l’épreuve : Hume, Popper</li></ol></details>
+        <li>Elle met à l’épreuve : Hume, Popper</li></ol><a class="extrait" href="cours.html#plan-2">Voir le plan détaillé</a></details>
       <details><summary>La science progresse-t-elle vers la vérité ?</summary><ol>
         <li>Elle accumule : Pascal, Comte</li>
         <li>Mais par ruptures : Bachelard, Kuhn</li>
-        <li>En corrigeant ses erreurs : Popper</li></ol></details>
+        <li>En corrigeant ses erreurs : Popper</li></ol><a class="extrait" href="cours.html#plan-3">Voir le plan détaillé</a></details>
       <details><summary>Faut-il fixer des limites à la science ?</summary><ol>
         <li>La connaissance est un bien : Descartes, Galilée</li>
         <li>Mais la science n’est pas neutre : Nuremberg, Jonas</li>
-        <li>Juger moyens et usages : Weber, Rabelais</li></ol></details>
+        <li>Juger moyens et usages : Weber, Rabelais</li></ol><a class="extrait" href="cours.html#plan-4">Voir le plan détaillé</a></details>
     </div>
   </section>
 
   <section class="branche b-fam">
     <h2>Avec la famille</h2>
     <div class="feuilles">
-      <details><summary>Raison</summary><p>La science est la raison soumise à l’expérience ; elle n’est pas toute la raison, qui juge aussi des fins.</p></details>
-      <details><summary>Vérité</summary><p>Elle ne la possède pas : elle est la manière la plus sûre de la chercher dans l’ordre des faits.</p></details>
-      <details><summary>Religion</summary><p>« Comment ? » contre « pourquoi ? » : le conflit vient quand l’une répond à la question de l’autre (Galilée).</p></details>
+      <details><summary>Raison</summary><p>La science est la raison soumise à l’expérience ; elle n’est pas toute la raison, qui juge aussi des fins.</p><a class="extrait" href="cours.html#avec-raison">Lire dans le cours</a></details>
+      <details><summary>Vérité</summary><p>Elle ne la possède pas : elle est la manière la plus sûre de la chercher dans l’ordre des faits.</p><a class="extrait" href="cours.html#avec-verite">Lire dans le cours</a></details>
+      <details><summary>Religion</summary><p>« Comment ? » contre « pourquoi ? » : le conflit vient quand l’une répond à la question de l’autre (Galilée).</p><a class="extrait" href="cours.html#avec-religion">Lire dans le cours</a></details>
     </div>
   </section>
 </div>
@@ -100,15 +101,15 @@
     <div class="feuilles">
       <details><summary>Bacon <small>observer, obéir</small></summary>
         <p>Observer méthodiquement la nature ; savoir, c’est pouvoir.</p>
-        <blockquote>« On ne peut vaincre la nature qu’en lui obéissant. »</blockquote><cite>Novum Organum, I, 3 (1620)</cite></details>
+        <blockquote>« On ne peut vaincre la nature qu’en lui obéissant. »</blockquote><cite>Novum Organum, I, 3 (1620)</cite><a class="extrait" href="auteurs.html#bacon">Voir sa fiche</a></details>
       <details><summary>Galilée <small>la langue mathématique</small></summary>
         <p>Mesurer, calculer, construire des expériences.</p>
-        <blockquote>« Il est écrit dans la langue mathématique. »</blockquote><cite>L’Essayeur, § 6 (1623)</cite></details>
+        <blockquote>« Il est écrit dans la langue mathématique. »</blockquote><cite>L’Essayeur, § 6 (1623)</cite><a class="extrait" href="auteurs.html#galilee">Voir sa fiche</a></details>
       <details><summary>Claude Bernard <small>l’idée expérimentale</small></summary>
         <p>L’hypothèse jugée par l’expérience ; le déterminisme du vivant.</p>
-        <blockquote>« Il pose son idée comme une question. »</blockquote><cite>Introduction à la médecine expérimentale (1865)</cite></details>
+        <blockquote>« Il pose son idée comme une question. »</blockquote><cite>Introduction à la médecine expérimentale (1865)</cite><a class="extrait" href="auteurs.html#bernard">Voir sa fiche</a></details>
       <details><summary>Descartes et Comte <small>maîtrise, lois</small></summary>
-        <p><b>Descartes :</b> « nous rendre comme maîtres et possesseurs de la nature » (Discours, VI). <b>Comte :</b> chercher les lois plutôt que les causes, « voir pour prévoir ».</p></details>
+        <p><b>Descartes :</b> « nous rendre comme maîtres et possesseurs de la nature » (Discours, VI). <b>Comte :</b> chercher les lois plutôt que les causes, « voir pour prévoir ».</p><a class="extrait" href="auteurs.html#descartes">Voir sa fiche</a></details>
     </div>
   </section>
 
@@ -117,14 +118,14 @@
     <div class="feuilles">
       <details><summary>Kant <small>le juge, les limites</small></summary>
         <p>La raison interroge la nature ; elle ne connaît rien au-delà de l’expérience.</p>
-        <blockquote>« J’ai donc dû abolir le savoir afin d’obtenir de la place pour la croyance. »</blockquote><cite>Critique de la raison pure, B XXX</cite></details>
+        <blockquote>« J’ai donc dû abolir le savoir afin d’obtenir de la place pour la croyance. »</blockquote><cite>Critique de la raison pure, B XXX</cite><a class="extrait" href="auteurs.html#kant">Voir sa fiche</a></details>
       <details><summary>Bachelard <small>l’obstacle</small></summary>
         <p>Rompre avec l’opinion ; progresser en rectifiant.</p>
-        <blockquote>« L’opinion pense mal ; elle ne pense pas. »</blockquote><cite>La Formation de l’esprit scientifique (1938)</cite></details>
+        <blockquote>« L’opinion pense mal ; elle ne pense pas. »</blockquote><cite>La Formation de l’esprit scientifique (1938)</cite><a class="extrait" href="auteurs.html#bachelard">Voir sa fiche</a></details>
       <details><summary>Hume et Popper <small>induction, réfutation</small></summary>
-        <p><b>Hume :</b> rien ne prouve que le soleil se lèvera demain. <b>Popper :</b> une théorie est scientifique si elle est réfutable ; corroborée, jamais prouvée.</p></details>
+        <p><b>Hume :</b> rien ne prouve que le soleil se lèvera demain. <b>Popper :</b> une théorie est scientifique si elle est réfutable ; corroborée, jamais prouvée.</p><a class="extrait" href="auteurs.html#hume">Voir sa fiche</a></details>
       <details><summary>Renforts <small>Durkheim, Wittgenstein, Rabelais</small></summary>
-        <p><b>Durkheim :</b> « considérer les faits sociaux comme des choses ». <b>Wittgenstein :</b> « les problèmes de la vie » restent intacts. <b>Rabelais :</b> « Science sans conscience n’est que ruine de l’âme ».</p></details>
+        <p><b>Durkheim :</b> « considérer les faits sociaux comme des choses ». <b>Wittgenstein :</b> « les problèmes de la vie » restent intacts. <b>Rabelais :</b> « Science sans conscience n’est que ruine de l’âme ».</p><a class="extrait" href="auteurs.html#complementaires">Voir leurs fiches</a></details>
     </div>
   </section>
 
@@ -132,21 +133,21 @@
     <h2>Ils relativisent sa portée</h2>
     <div class="feuilles">
       <details><summary>Kuhn <small>paradigmes</small></summary>
-        <p>Science normale, crise, révolution : des paradigmes difficilement comparables.</p><cite>La Structure des révolutions scientifiques (1962)</cite></details>
+        <p>Science normale, crise, révolution : des paradigmes difficilement comparables.</p><cite>La Structure des révolutions scientifiques (1962)</cite><a class="extrait" href="auteurs.html#kuhn">Voir sa fiche</a></details>
       <details><summary>Dilthey, Jonas <small>comprendre, responsabilité</small></summary>
-        <p><b>Dilthey :</b> on explique la nature, on comprend l’homme. <b>Jonas :</b> notre pouvoir menace l’avenir, il faut une éthique de la responsabilité.</p></details>
+        <p><b>Dilthey :</b> on explique la nature, on comprend l’homme. <b>Jonas :</b> notre pouvoir menace l’avenir, il faut une éthique de la responsabilité.</p><a class="extrait" href="auteurs.html#dilthey">Voir sa fiche</a></details>
     </div>
   </section>
 
   <section class="branche b-lien">
     <h2>Grandes oppositions</h2>
     <div class="feuilles">
-      <details><summary>Bacon / Claude Bernard</summary><p>D’où part la science ? Des faits. D’une idée soumise aux faits.</p></details>
-      <details><summary>Comte / Popper</summary><p>Qu’établit-elle ? Des lois positives. Des conjectures corroborées.</p></details>
-      <details><summary>Popper / Kuhn</summary><p>Comment avance-t-elle ? Par réfutations. Par révolutions.</p></details>
-      <details><summary>Durkheim / Dilthey</summary><p>L’homme ? Comme des choses. En comprenant le sens.</p></details>
-      <details><summary>Comte / Kant</summary><p>Tout connaître ? Tout ce qui a un sens. Pas ce qui dépasse l’expérience.</p></details>
-      <details><summary>Descartes / Jonas</summary><p>Maîtriser la nature ? Pour la santé. Avec responsabilité envers l’avenir.</p></details>
+      <details><summary>Bacon / Claude Bernard</summary><p>D’où part la science ? Des faits. D’une idée soumise aux faits.</p><a class="extrait" href="auteurs.html#bacon">Voir la fiche de Francis Bacon</a></details>
+      <details><summary>Comte / Popper</summary><p>Qu’établit-elle ? Des lois positives. Des conjectures corroborées.</p><a class="extrait" href="auteurs.html#comte">Voir la fiche de Auguste Comte</a></details>
+      <details><summary>Popper / Kuhn</summary><p>Comment avance-t-elle ? Par réfutations. Par révolutions.</p><a class="extrait" href="auteurs.html#popper">Voir la fiche de Karl Popper</a></details>
+      <details><summary>Durkheim / Dilthey</summary><p>L’homme ? Comme des choses. En comprenant le sens.</p><a class="extrait" href="auteurs.html#durkheim">Voir la fiche de Émile Durkheim</a></details>
+      <details><summary>Comte / Kant</summary><p>Tout connaître ? Tout ce qui a un sens. Pas ce qui dépasse l’expérience.</p><a class="extrait" href="auteurs.html#comte">Voir la fiche de Auguste Comte</a></details>
+      <details><summary>Descartes / Jonas</summary><p>Maîtriser la nature ? Pour la santé. Avec responsabilité envers l’avenir.</p><a class="extrait" href="auteurs.html#descartes">Voir la fiche de Descartes</a></details>
     </div>
   </section>
 </div>

@@ -8,6 +8,10 @@
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../outils.css">
+<script src="../notes.js" defer></script>
+<script src="../trous.js" defer></script>
+<script src="../ecoute.js" defer></script>
 </head>
 <body class="notion">
 <header class="entete">
@@ -17,6 +21,7 @@
     <a href="auteurs.html">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
@@ -65,7 +70,7 @@
 
 <article id="ch1" class="chapitre">
 <h3>1. Le travail est-il une malédiction ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Labeur, besogne, corvée : le vocabulaire du travail est celui de la peine. Si l’on était riche, beaucoup cesseraient de travailler. Le travail n’est-il qu’un mal nécessaire ?</p>
 <h4>La Genèse et les Grecs</h4>
 <blockquote class="cle"><q>C’est à la sueur de ton visage que tu mangeras du pain, jusqu’à ce que tu retournes dans la terre, d’où tu as été pris</q><footer><cite>Genèse</cite>, 3, 19, traduction Segond</footer></blockquote>
@@ -97,7 +102,7 @@
 
 <article id="ch2" class="chapitre">
 <h3>2. Le travail fait-il l’homme ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>On parle des « ouvrières » d’une ruche. Les animaux travaillent-ils ? Sinon, qu’est-ce qui rend le travail humain ?</p>
 <h4>Marx : l’abeille et l’architecte</h4>
 <blockquote class="cle"><q>ce qui distingue dès l’abord le plus mauvais architecte de l’abeille la plus experte, c’est qu’il a construit la cellule dans sa tête avant de la construire dans la ruche.</q><footer>Marx, <cite>Le Capital</cite>, livre I, chapitre VII, traduction Roy</footer></blockquote>
@@ -131,7 +136,7 @@
 
 <article id="ch3" class="chapitre">
 <h3>3. Le travail libère-t-il ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Le travail est une contrainte. Pourtant on dit d’un jeune qui touche son premier salaire qu’il « gagne son indépendance ».</p>
 <h4>Voltaire et Rousseau</h4>
 <blockquote class="cle"><q>le travail éloigne de nous trois grands maux, l’ennui, le vice, et le besoin.</q><footer>Voltaire, <cite>Candide</cite>, chapitre 30</footer></blockquote>
@@ -160,7 +165,7 @@
 
 <article id="ch4" class="chapitre">
 <h3>4. Le travail aliène-t-il ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Le préparateur de commandes guidé par une machine gagne un salaire, mais ne décide de rien et ne possède rien de ce qu’il manipule. Ce travail le forme-t-il ?</p>
 <h4>Smith : la division du travail</h4>
 <p>Dans une manufacture d’épingles, la fabrication est divisée en dix-huit opérations, et « ces dix ouvriers pouvaient faire entre eux plus de quarante-huit milliers d’épingles dans une journée » (<a href="auteurs.html#smith">Smith</a>, <cite>Richesse des nations</cite>, I, 1). La productivité explose, mais l’ouvrier ne fabrique plus rien de lui-même. Taylor, puis la chaîne de Ford, poussent cette logique à l’extrême.</p>
@@ -195,7 +200,7 @@
 
 <article id="ch5" class="chapitre">
 <h3>5. Qu’est-ce que le travail nous donne ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Les chômeurs souffrent autant de l’inutilité et de l’isolement que du manque d’argent. Le travail donne donc plus qu’un revenu.</p>
 <h4>Smith et Durkheim : le lien</h4>
 <blockquote class="cle"><q>Ce n’est pas de la bienveillance du boucher, du marchand de bière et du boulanger, que nous attendons notre dîner, mais bien du soin qu’ils apportent à leurs intérêts.</q><footer>Smith, <cite>Richesse des nations</cite>, I, 2, traduction Garnier</footer></blockquote>
@@ -222,7 +227,7 @@
 
 <article id="ch6" class="chapitre">
 <h3>6. Le travail est-il une valeur ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>On loue le « travailleur », on blâme le « paresseux ». Le travail est-il bon en lui-même, ou par ce qu’il produit ?</p>
 <h4>Une morale du travail</h4>
 <blockquote class="cle"><q>Si quelqu’un ne veut pas travailler, qu’il ne mange pas non plus.</q><footer>Saint Paul, <cite>Deuxième épître aux Thessaloniciens</cite>, 3, 10, traduction Segond</footer></blockquote>
@@ -256,7 +261,7 @@
 
 <article id="ch7" class="chapitre">
 <h3>7. Le travail rend-il heureux ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Le même travail est une joie pour l’un et une souffrance pour l’autre. Le bonheur est-il dans le travail, ou en dehors ?</p>
 <h4>Le loisir et l’œuvre</h4>
 <p>Pour Aristote, le bonheur est une activité choisie pour elle-même : il est dans le loisir et la contemplation, jamais dans le travail. Mais il y a la satisfaction du travail bien fait. Le travail qui recommence sans cesse rend difficilement heureux ; l’<strong>œuvre</strong>, qui laisse quelque chose de durable, le peut. <mark>Le travail peut rendre heureux quand on se reconnaît dans ce qu’on fait, quand il réalise un projet qui est le nôtre.</mark> Et Kant rappelle que l’oisiveté serait un tourment.</p>
@@ -281,7 +286,7 @@
 
 <article id="ch8" class="chapitre">
 <h3>8. Faut-il se libérer du travail ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Robots et logiciels font une part croissante du travail. La « fin du travail » est-elle une libération ?</p>
 <h4>Marx : le règne de la liberté</h4>
 <blockquote class="cle"><q>Le règne de la liberté ne commence en fait que là où cesse le travail imposé par la nécessité et les considérations extérieures</q><footer>Marx, <cite>Le Capital</cite>, livre III, chapitre XLVIII</footer></blockquote>

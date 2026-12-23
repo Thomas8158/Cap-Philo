@@ -8,6 +8,10 @@
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../outils.css">
+<script src="../notes.js" defer></script>
+<script src="../trous.js" defer></script>
+<script src="../ecoute.js" defer></script>
 </head>
 <body class="notion">
 <header class="entete">
@@ -17,6 +21,7 @@
     <a href="auteurs.html" aria-current="page">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
@@ -53,7 +58,8 @@
 
 <section id="mode-emploi">
 <p>Les neuf auteurs <strong>centraux</strong> ont une fiche complète. Les six auteurs <strong>complémentaires</strong> ont une fiche courte : ils servent à appuyer ou à contester un argument. Pour réviser, cache le raisonnement et essaie de le reconstruire à partir du problème et de la thèse.</p>
-<p>Les citations <mark>surlignées</mark> sont les mêmes que dans le cours et la fiche : ce sont celles à savoir par cœur. La partie « Objections et réponses » contient des reconstructions : les objections sont parfois celles d’un autre philosophe, qui est alors nommé, parfois celles d’un lecteur d’aujourd’hui.</p>
+<p>Les citations <mark class="r-citation">surlignées</mark> sont les mêmes que dans le cours et la fiche : ce sont celles à savoir par cœur. La partie « Objections et réponses » contient des reconstructions : les objections sont parfois celles d’un autre philosophe, qui est alors nommé, parfois celles d’un lecteur d’aujourd’hui.</p>
+<p class="legende-reperes">Les mêmes couleurs partout sur le site : <span class="repere r-idee">l’idée</span> <span class="repere r-citation">la citation ou la référence</span> <span class="repere r-exemple">l’exemple</span> <span class="repere r-probleme">le problème ou l’objection</span></p>
 </section>
 
 <section id="comparer">
@@ -96,20 +102,20 @@
 <p class="these">Celui qui fait tout ce que ses désirs lui commandent n’est pas libre : il leur obéit.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe athénien, disciple de Socrate, dont il met en scène les conversations dans des dialogues. Il fonde l’Académie vers 387 av. J.-C. Il a vu la démocratie athénienne condamner Socrate à mort et se méfie des orateurs qui flattent les désirs de la foule.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Gorgias</cite> : le discours de Calliclès (491e-492c) et la réponse de Socrate, l’image des tonneaux percés (493a-494a).</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Gorgias</cite> : le discours de Calliclès (491e-492c) et la réponse de Socrate, l’image des tonneaux percés (493a-494a).</li>
 <li><cite>La République</cite>, livre IX : le tyran est l’homme le plus esclave, gouverné par ses désirs.</li></ul></dd>
-<dt>Le problème</dt><dd><p>L’homme le plus libre est-il celui qui peut satisfaire tous ses désirs ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Non. La liberté n’est pas la puissance de tout faire, mais l’ordre de l’âme où la raison gouverne les désirs.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Calliclès soutient que la morale a été inventée par les faibles pour enchaîner les forts.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>L’homme le plus libre est-il celui qui peut satisfaire tous ses désirs ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Non. La liberté n’est pas la puissance de tout faire, mais l’ordre de l’âme où la raison gouverne les désirs.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Calliclès soutient que la morale a été inventée par les faibles pour enchaîner les forts.</li>
 <li>Pour lui, bien vivre, c’est laisser grandir ses passions et avoir la force de les satisfaire.</li>
 <li>Socrate compare cette vie à celle d’un homme qui remplit des tonneaux percés : il n’en a jamais fini.</li>
 <li>Plus on satisfait ses désirs, plus ils grandissent, et plus on dépend de ce qui peut les combler.</li>
 <li>Celui qui vit ainsi ne commande pas, il obéit : il est l’esclave de ses appétits.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Tempérance :</strong> la maîtrise de soi, qui met de l’ordre dans les désirs.</li>
 <li><strong>Tyran :</strong> celui qui peut tout dans la cité, et qui est pourtant le plus asservi à ses désirs et à ses peurs.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote><q>Pour bien vivre, il faut laisser prendre à ses passions tout l’accroissement possible, au lieu de les réprimer.</q><footer><cite>Gorgias</cite>, 491e-492a, traduction Chambry. C’est Calliclès qui parle, pas Platon.</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Platon : le tonneau percé. Un exemple actuel : l’achat compulsif, qui ne satisfait jamais et réclame toujours plus.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Calliclès préfère la vie intense à la vie tranquille.</strong> Il dit que l’homme aux tonneaux pleins vit « à la façon d’une pierre ». Socrate répond qu’une vie qui ne peut jamais être satisfaite n’est pas intense mais tourmentée.</li>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote><q>Pour bien vivre, il faut laisser prendre à ses passions tout l’accroissement possible, au lieu de les réprimer.</q><footer><cite>Gorgias</cite>, 491e-492a, traduction Chambry. C’est Calliclès qui parle, pas Platon.</footer></blockquote></dd>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Platon : le tonneau percé. Un exemple actuel : l’achat compulsif, qui ne satisfait jamais et réclame toujours plus.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Calliclès préfère la vie intense à la vie tranquille.</strong> Il dit que l’homme aux tonneaux pleins vit « à la façon d’une pierre ». Socrate répond qu’une vie qui ne peut jamais être satisfaite n’est pas intense mais tourmentée.</li>
 <li><strong>Qui décide de ce qu’est l’ordre de l’âme ?</strong> Un lecteur moderne craindra qu’une autorité impose sa conception de la raison. C’est le danger signalé au chapitre 1.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Hobbes :</strong> la liberté est l’absence d’obstacle ; Platon la cherche dans l’ordre intérieur.</li>
 <li><strong>Rousseau :</strong> reprend l’idée que l’appétit seul est un esclavage.</li>
@@ -124,20 +130,20 @@
 <p class="these">Ne désire que ce qui dépend de toi, et personne ne pourra jamais te contraindre.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe stoïcien de langue grecque, né esclave en Phrygie, affranchi à Rome. Il enseigne oralement ; un disciple, Arrien, rédige ses <cite>Entretiens</cite> et en tire un résumé, le <cite>Manuel</cite>. Que la grande philosophie de la liberté intérieure vienne d’un ancien esclave n’est pas un hasard.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Manuel</cite>, I (ce qui dépend de nous), V (ce qui trouble les hommes, ce sont leurs opinions).</li></ul></dd>
-<dt>Le problème</dt><dd><p>Comment être libre quand on peut être emprisonné, ruiné, frappé ?</p></dd>
-<dt>Sa thèse</dt><dd><p>La liberté ne dépend pas de la situation, mais de l’usage que nous faisons de nos jugements et de nos désirs.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Parmi les choses, les unes dépendent de nous (jugements, désirs, aversions), les autres non (corps, biens, réputation).</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Manuel</cite>, I (ce qui dépend de nous), V (ce qui trouble les hommes, ce sont leurs opinions).</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Comment être libre quand on peut être emprisonné, ruiné, frappé ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>La liberté ne dépend pas de la situation, mais de l’usage que nous faisons de nos jugements et de nos désirs.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Parmi les choses, les unes dépendent de nous (jugements, désirs, aversions), les autres non (corps, biens, réputation).</li>
 <li>Les premières sont par nature libres ; nul ne peut les empêcher.</li>
 <li>Les secondes sont esclaves, sujettes à empêchement.</li>
 <li>Celui qui attache ses désirs aux secondes est à la merci de tout ce qui peut les lui enlever.</li>
 <li>Celui qui ne désire que les premières ne peut être ni contraint ni troublé.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Ce qui dépend de nous :</strong> notre jugement, notre désir, notre aversion.</li>
 <li><strong>Représentation :</strong> la manière dont une chose nous apparaît ; ce n’est pas la chose mais l’opinion sur elle qui nous trouble.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Parmi les choses, les unes dépendent de nous, les autres n’en dépendent pas.</q><footer><cite>Manuel</cite>, I, traduction Guyau</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Parmi les choses, les unes dépendent de nous, les autres n’en dépendent pas.</q><footer><cite>Manuel</cite>, I, traduction Guyau</footer></blockquote>
 <blockquote><q>Ce qui trouble les hommes, ce ne sont pas les choses, mais leurs opinions sur les choses.</q><footer><cite>Manuel</cite>, V, traduction Guyau</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui d’Épictète : la mort n’est pas terrible, sinon elle l’aurait paru à Socrate ; c’est l’opinion qu’elle est terrible qui l’est. Un exemple actuel : l’élève qui ne peut pas choisir le sujet du bac, mais peut choisir comment il s’y prépare.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>C’est une philosophie de la résignation.</strong> L’esclave qui renonce à vouloir être libre deviendrait libre à bon compte. Épictète répondrait qu’il ne dit pas d’obéir au tyran, mais que le tyran n’a pas prise sur notre jugement.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui d’Épictète : la mort n’est pas terrible, sinon elle l’aurait paru à Socrate ; c’est l’opinion qu’elle est terrible qui l’est. Un exemple actuel : l’élève qui ne peut pas choisir le sujet du bac, mais peut choisir comment il s’y prépare.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>C’est une philosophie de la résignation.</strong> L’esclave qui renonce à vouloir être libre deviendrait libre à bon compte. Épictète répondrait qu’il ne dit pas d’obéir au tyran, mais que le tyran n’a pas prise sur notre jugement.</li>
 <li><strong>Elle laisse le monde tel qu’il est.</strong> C’est le reproche le plus fort : la liberté intérieure ne remplace pas la liberté politique.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Descartes :</strong> reprend la leçon dans sa troisième maxime.</li>
 <li><strong>Spinoza :</strong> ne veut pas renoncer aux désirs, mais les comprendre.</li>
@@ -152,12 +158,12 @@
 <p class="these">La liberté de la volonté est une évidence que nous connaissons sans preuve, et elle est d’autant plus grande que nous voyons mieux le bien.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe et savant français, inventeur de la géométrie analytique. Il veut reconstruire tout le savoir sur des bases certaines, en commençant par douter de tout. Il vit surtout aux Pays-Bas et meurt à Stockholm.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Discours de la méthode</cite> (1637), troisième partie : la morale par provision.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Discours de la méthode</cite> (1637), troisième partie : la morale par provision.</li>
 <li><cite>Méditations métaphysiques</cite> (1641), quatrième méditation : la volonté infinie, l’erreur, l’indifférence.</li>
 <li><cite>Principes de la philosophie</cite> (1644), I, articles 37 à 41.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Comment savons-nous que nous sommes libres, et en quoi consiste exactement cette liberté ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Nous faisons l’expérience immédiate de notre liberté. Elle ne consiste pas à choisir au hasard, mais à se porter de toute sa volonté vers ce que l’on connaît clairement.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Même en supposant un dieu trompeur, je peux refuser mon accord à ce qui n’est pas certain.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Comment savons-nous que nous sommes libres, et en quoi consiste exactement cette liberté ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Nous faisons l’expérience immédiate de notre liberté. Elle ne consiste pas à choisir au hasard, mais à se porter de toute sa volonté vers ce que l’on connaît clairement.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Même en supposant un dieu trompeur, je peux refuser mon accord à ce qui n’est pas certain.</li>
 <li>Cette liberté se découvre donc au cœur même du doute, et rien n’est plus certain.</li>
 <li>Ma volonté est sans limite, alors que mon entendement est limité : c’est la source de l’erreur.</li>
 <li>Quand aucune raison ne me fait pencher, je suis indifférent : c’est le plus bas degré de la liberté.</li>
@@ -165,11 +171,11 @@
 <dt>Concepts</dt><dd><ul><li><strong>Libre arbitre :</strong> le pouvoir de donner ou de refuser son consentement.</li>
 <li><strong>Liberté d’indifférence :</strong> l’état où aucune raison ne fait pencher ; un défaut de connaissance.</li>
 <li><strong>Morale par provision :</strong> des règles provisoires pour agir en attendant de tout savoir.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Il est si évident que nous avons une volonté libre […] que cela peut être compté pour une de nos plus communes notions.</q><footer><cite>Principes de la philosophie</cite>, I, 39</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Il est si évident que nous avons une volonté libre […] que cela peut être compté pour une de nos plus communes notions.</q><footer><cite>Principes de la philosophie</cite>, I, 39</footer></blockquote>
 <blockquote><q>Cette indifférence […] est le plus bas degré de la liberté.</q><footer><cite>Méditations</cite>, IV</footer></blockquote>
 <blockquote><q>Tâcher toujours plutôt à me vaincre que la fortune, et à changer mes désirs que l’ordre du monde.</q><footer><cite>Discours de la méthode</cite>, III</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Descartes : celui qui hésite sans raison entre deux chemins dans une forêt doit en choisir un et s’y tenir (<cite>Discours</cite>, III, deuxième maxime). Un exemple actuel : le mathématicien qui voit la solution n’est pas moins libre de l’adopter, il l’est davantage.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Le sentiment peut tromper.</strong> C’est l’objection de Spinoza : nous nous croyons libres parce que nous ignorons les causes. Descartes répondrait que l’expérience du doute n’est pas un simple sentiment, mais un acte.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Descartes : celui qui hésite sans raison entre deux chemins dans une forêt doit en choisir un et s’y tenir (<cite>Discours</cite>, III, deuxième maxime). Un exemple actuel : le mathématicien qui voit la solution n’est pas moins libre de l’adopter, il l’est davantage.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Le sentiment peut tromper.</strong> C’est l’objection de Spinoza : nous nous croyons libres parce que nous ignorons les causes. Descartes répondrait que l’expérience du doute n’est pas un simple sentiment, mais un acte.</li>
 <li><strong>Comment accorder la liberté avec la toute-puissance de Dieu ?</strong> Descartes avoue que notre esprit fini ne peut pas le comprendre, mais qu’on ne doit pas douter pour autant de ce qu’on éprouve (<cite>Principes</cite>, I, 41).</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Spinoza :</strong> le libre arbitre est une illusion.</li>
 <li><strong>Bergson :</strong> partage la confiance dans l’expérience intérieure.</li>
@@ -184,19 +190,19 @@
 <p class="these">La liberté n’est que l’absence d’obstacles extérieurs ; elle appartient à l’homme qui agit, non à sa volonté.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe anglais, témoin des guerres civiles de son pays. Matérialiste, il explique tout par le mouvement des corps, y compris nos pensées et nos désirs. Voir aussi sa fiche dans le <a href="../etat/auteurs.html#hobbes">dossier sur l’État</a>.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Léviathan</cite> (1651), chapitre 21 : définition de la liberté, liberté et crainte, liberté et nécessité, liberté des sujets.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Que veut dire « être libre » pour un être qui fait partie de la nature ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Est libre celui que rien n’empêche de faire ce qu’il veut. La liberté est compatible avec la peur et avec la nécessité.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>La liberté signifie l’absence d’opposition, c’est-à-dire d’obstacles extérieurs au mouvement.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Léviathan</cite> (1651), chapitre 21 : définition de la liberté, liberté et crainte, liberté et nécessité, liberté des sujets.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Que veut dire « être libre » pour un être qui fait partie de la nature ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Est libre celui que rien n’empêche de faire ce qu’il veut. La liberté est compatible avec la peur et avec la nécessité.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>La liberté signifie l’absence d’opposition, c’est-à-dire d’obstacles extérieurs au mouvement.</li>
 <li>On peut donc le dire d’une eau ou d’un animal autant que d’un homme.</li>
 <li>Celui qui agit par crainte agit encore librement, puisque rien ne l’empêche d’agir autrement.</li>
 <li>Tout acte de volonté a une cause, et cette cause une autre : la liberté de l’homme est compatible avec la nécessité.</li>
 <li>Dans l’État, la liberté des sujets est dans ce que les lois passent sous silence.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Liberté :</strong> l’absence d’obstacles extérieurs.</li>
 <li><strong>Silence des lois :</strong> le domaine de ce que le souverain n’a pas réglé.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Un homme libre est celui qui, dans les choses que sa force et son intelligence lui permettent de faire, n’est pas empêché de faire ce qu’il a la volonté de faire.</q><footer><cite>Léviathan</cite>, chapitre 21, traduit de l’anglais pour ce cours</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Ceux de Hobbes : celui qui jette ses biens à la mer pour sauver le navire, celui qui paie ses dettes par peur de la prison. Tous deux agissent librement.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Celui qui cède à la menace n’est pas libre.</strong> Rousseau répondrait que céder à la force est un acte de nécessité, non de volonté. Hobbes maintient que la peur n’empêche pas le choix.</li>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Un homme libre est celui qui, dans les choses que sa force et son intelligence lui permettent de faire, n’est pas empêché de faire ce qu’il a la volonté de faire.</q><footer><cite>Léviathan</cite>, chapitre 21, traduit de l’anglais pour ce cours</footer></blockquote></dd>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Ceux de Hobbes : celui qui jette ses biens à la mer pour sauver le navire, celui qui paie ses dettes par peur de la prison. Tous deux agissent librement.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Celui qui cède à la menace n’est pas libre.</strong> Rousseau répondrait que céder à la force est un acte de nécessité, non de volonté. Hobbes maintient que la peur n’empêche pas le choix.</li>
 <li><strong>On peut n’être empêché par rien et être mené par ses désirs.</strong> C’est l’objection de Platon et de Spinoza : la définition de Hobbes ignore la servitude intérieure.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Rousseau :</strong> la liberté est l’absence de dépendance, pas d’obstacle.</li>
 <li><strong>Montesquieu :</strong> la loi n’est pas un obstacle à la liberté, elle la garantit.</li>
@@ -211,11 +217,11 @@
 <p class="these">Les hommes se croient libres parce qu’ils ignorent les causes de leurs actes. La vraie liberté consiste à comprendre la nécessité.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe d’Amsterdam, d’une famille juive portugaise. Exclu de sa communauté en 1656 pour ses idées, il vit modestement en polissant des lentilles. Son <cite>Éthique</cite>, écrite « dans l’ordre géométrique » avec définitions et démonstrations, ne paraît qu’après sa mort.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Éthique</cite> (1677) : I, définition 7 (chose libre) et appendice ; II, 35, scolie (l’illusion de la liberté) ; III, préface (pas « un empire dans un autre empire ») ; IV, préface (la servitude) ; V, 3 (comprendre une passion).</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Éthique</cite> (1677) : I, définition 7 (chose libre) et appendice ; II, 35, scolie (l’illusion de la liberté) ; III, préface (pas « un empire dans un autre empire ») ; IV, préface (la servitude) ; V, 3 (comprendre une passion).</li>
 <li><cite>Lettre 58</cite>, à Schuller (1674) : l’image de la pierre.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Si tout découle nécessairement de la nature, que reste-t-il de la liberté humaine ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Le libre arbitre est une illusion. Mais l’homme peut devenir libre en comprenant ce qui le détermine, et en agissant par sa propre nature au lieu de subir.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Tout ce qui existe découle nécessairement de la nature de Dieu, c’est-à-dire de la nature entière.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Si tout découle nécessairement de la nature, que reste-t-il de la liberté humaine ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Le libre arbitre est une illusion. Mais l’homme peut devenir libre en comprenant ce qui le détermine, et en agissant par sa propre nature au lieu de subir.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Tout ce qui existe découle nécessairement de la nature de Dieu, c’est-à-dire de la nature entière.</li>
 <li>L’homme en fait partie : ses désirs et ses volontés ont des causes.</li>
 <li>Il a conscience de ses désirs, mais ignore leurs causes : il se croit donc libre.</li>
 <li>Est libre ce qui agit par la seule nécessité de sa nature ; est contraint ce qui est déterminé par autre chose.</li>
@@ -225,11 +231,11 @@
 <li><strong>Contrainte :</strong> être déterminé par une autre chose, le vrai contraire de la liberté.</li>
 <li><strong>Passion / action :</strong> subir ce dont on n’est pas la cause / produire ce qui suit de sa propre nature.</li>
 <li><strong>Servitude :</strong> l’impuissance à gouverner ses passions.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Les hommes se trompent en ce point, qu’ils pensent être libres. […] Ils ont conscience de leurs actions et ignorent les causes qui les déterminent.</q><footer><cite>Éthique</cite>, II, 35, scolie, traduction Saisset</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Les hommes se trompent en ce point, qu’ils pensent être libres. […] Ils ont conscience de leurs actions et ignorent les causes qui les déterminent.</q><footer><cite>Éthique</cite>, II, 35, scolie, traduction Saisset</footer></blockquote>
 <blockquote class="cle"><q>Une chose est libre quand elle existe par la seule nécessité de sa nature et n’est déterminée à agir que par soi-même.</q><footer><cite>Éthique</cite>, I, définition 7, traduction Saisset</footer></blockquote>
 <blockquote><q>Ce que j’appelle esclavage, c’est l’impuissance de l’homme à gouverner et à contenir ses passions.</q><footer><cite>Éthique</cite>, IV, préface, traduction Saisset</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Ceux de Spinoza : la pierre lancée qui se croirait libre ; l’enfant qui croit désirer librement le lait ; l’homme ivre qui croit parler librement. Un exemple actuel : celui qui croit choisir librement un produit dont la publicité a fabriqué le désir.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Sans libre arbitre, plus de responsabilité.</strong> Spinoza répond qu’on peut encore juger les actes utiles ou nuisibles, et que la société peut se protéger ; mais il refuse la haine et le blâme moralisateur.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Ceux de Spinoza : la pierre lancée qui se croirait libre ; l’enfant qui croit désirer librement le lait ; l’homme ivre qui croit parler librement. Un exemple actuel : celui qui croit choisir librement un produit dont la publicité a fabriqué le désir.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Sans libre arbitre, plus de responsabilité.</strong> Spinoza répond qu’on peut encore juger les actes utiles ou nuisibles, et que la société peut se protéger ; mais il refuse la haine et le blâme moralisateur.</li>
 <li><strong>Si tout est nécessaire, à quoi bon chercher à se libérer ?</strong> L’effort de comprendre fait lui-même partie des causes : il change réellement ce que nous faisons.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Descartes :</strong> le sentiment de liberté, que Descartes tient pour une évidence, est pour Spinoza le signe de notre ignorance.</li>
 <li><strong>Sartre :</strong> renverse l’analyse : ce sont les excuses des causes qui sont une illusion.</li>
@@ -244,12 +250,12 @@
 <p class="these">La liberté n’est pas de faire sa volonté, mais de n’être soumis à aucune volonté particulière : ni à ses appétits, ni à un maître.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe et écrivain né à Genève. Autodidacte, il connaît la pauvreté et la dépendance avant de devenir célèbre. Ses livres sont condamnés et brûlés en 1762 ; les <cite>Lettres écrites de la montagne</cite> répondent à cette condamnation. Voir aussi sa fiche dans le <a href="../etat/auteurs.html#rousseau">dossier sur l’État</a>.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Discours sur l’origine de l’inégalité</cite> (1755), première partie : l’homme agent libre, la perfectibilité.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Discours sur l’origine de l’inégalité</cite> (1755), première partie : l’homme agent libre, la perfectibilité.</li>
 <li><cite>Du contrat social</cite> (1762), I, 4 (on ne peut renoncer à sa liberté) et I, 8 (la liberté morale).</li>
 <li><cite>Lettres écrites de la montagne</cite> (1764), lettre VIII.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Comment l’homme, qui vit nécessairement avec d’autres et sous des lois, peut-il rester libre ?</p></dd>
-<dt>Sa thèse</dt><dd><p>On est libre en obéissant à une loi qu’on se donne, et dans la société, à une loi commune qui délivre de la dépendance envers les autres.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>L’homme se distingue de l’animal par sa liberté d’acquiescer ou de résister à l’instinct, et par sa perfectibilité.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Comment l’homme, qui vit nécessairement avec d’autres et sous des lois, peut-il rester libre ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>On est libre en obéissant à une loi qu’on se donne, et dans la société, à une loi commune qui délivre de la dépendance envers les autres.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>L’homme se distingue de l’animal par sa liberté d’acquiescer ou de résister à l’instinct, et par sa perfectibilité.</li>
 <li>Obéir à ses appétits est un esclavage ; obéir à la loi qu’on s’est prescrite est liberté.</li>
 <li>Être soumis à la volonté d’un autre est la pire dépendance, pour l’esclave comme pour le maître.</li>
 <li>Une loi commune, qui vaut pour tous, nous délivre de cette dépendance personnelle.</li>
@@ -257,11 +263,11 @@
 <dt>Concepts</dt><dd><ul><li><strong>Perfectibilité :</strong> la faculté de se perfectionner, propre à l’homme.</li>
 <li><strong>Liberté naturelle, civile, morale :</strong> faire tout ce qu’on peut / jouir de droits garantis / être maître de soi.</li>
 <li><strong>Dépendance personnelle :</strong> être soumis à la volonté d’un autre homme.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>L’impulsion du seul appétit est esclavage, et l’obéissance à la loi qu’on s’est prescrite est liberté.</q><footer><cite>Du contrat social</cite>, I, 8</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>L’impulsion du seul appétit est esclavage, et l’obéissance à la loi qu’on s’est prescrite est liberté.</q><footer><cite>Du contrat social</cite>, I, 8</footer></blockquote>
 <blockquote class="cle"><q>La liberté consiste moins à faire sa volonté qu’à n’être pas soumis à celle d’autrui.</q><footer><cite>Lettres écrites de la montagne</cite>, VIII</footer></blockquote>
 <blockquote class="cle"><q>Renoncer à sa liberté, c’est renoncer à sa qualité d’homme, aux droits de l’humanité, même à ses devoirs.</q><footer><cite>Du contrat social</cite>, I, 4</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Rousseau : le maître, qui dépend de ses esclaves, n’est pas plus libre qu’eux. Un exemple actuel : un salarié protégé par le droit du travail est plus libre qu’un travailleur sans contrat, même si celui-ci n’a « pas de règles ».</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Qui dit ce que veut ma raison, ou la volonté générale ?</strong> Le risque est qu’on me force à être libre au nom d’une liberté que je ne reconnais pas. Rousseau répond que la loi doit venir du peuple entier et porter sur tous.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Rousseau : le maître, qui dépend de ses esclaves, n’est pas plus libre qu’eux. Un exemple actuel : un salarié protégé par le droit du travail est plus libre qu’un travailleur sans contrat, même si celui-ci n’a « pas de règles ».</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Qui dit ce que veut ma raison, ou la volonté générale ?</strong> Le risque est qu’on me force à être libre au nom d’une liberté que je ne reconnais pas. Rousseau répond que la loi doit venir du peuple entier et porter sur tous.</li>
 <li><strong>La loi reste un obstacle.</strong> C’est le point de vue de Hobbes ; Rousseau ne mesure pas la liberté aux obstacles mais à la dépendance.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Hobbes :</strong> liberté comme absence d’obstacle ; Rousseau, comme absence de dépendance.</li>
 <li><strong>Kant :</strong> reprend l’idée d’obéir à la loi qu’on se donne sous le nom d’autonomie.</li>
@@ -276,12 +282,12 @@
 <p class="these">Le devoir nous révèle que nous sommes libres, et la vraie liberté est l’autonomie : obéir à la loi que notre raison se donne.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe allemand, professeur à Königsberg, qu’il n’a presque jamais quitté. Il cherche à fixer ce que la raison peut connaître, et ce qu’elle doit faire. Voir aussi sa fiche dans le <a href="../etat/auteurs.html#kant">dossier sur l’État</a>.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Réponse à la question : qu’est-ce que les Lumières ?</cite> (1784).</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Réponse à la question : qu’est-ce que les Lumières ?</cite> (1784).</li>
 <li><cite>Fondements de la métaphysique des mœurs</cite> (1785) : l’autonomie de la volonté.</li>
 <li><cite>Critique de la raison pratique</cite> (1788), § 6, scolie : l’exemple du faux témoignage.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Comment être sûr d’être libre si la science explique tout par des causes, et que faut-il pour l’être pleinement ?</p></dd>
-<dt>Sa thèse</dt><dd><p>On ne peut pas connaître la liberté, mais le devoir nous oblige à la reconnaître. Être libre, c’est se gouverner par sa raison et oser penser par soi-même.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Comme phénomènes, nos actions sont soumises à la causalité naturelle.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Comment être sûr d’être libre si la science explique tout par des causes, et que faut-il pour l’être pleinement ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>On ne peut pas connaître la liberté, mais le devoir nous oblige à la reconnaître. Être libre, c’est se gouverner par sa raison et oser penser par soi-même.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Comme phénomènes, nos actions sont soumises à la causalité naturelle.</li>
 <li>Mais la science ne connaît que les phénomènes ; elle ne dit pas ce que nous sommes en nous-mêmes.</li>
 <li>Quand le devoir nous commande de résister à notre plus forte inclination, nous jugeons que nous le pouvons.</li>
 <li>Le devoir révèle ainsi une liberté que nous n’aurions pas connue autrement.</li>
@@ -290,10 +296,10 @@
 <dt>Concepts</dt><dd><ul><li><strong>Autonomie / hétéronomie :</strong> se donner sa loi / la recevoir d’ailleurs.</li>
 <li><strong>Minorité :</strong> l’incapacité de se servir de son intelligence sans être dirigé.</li>
 <li><strong>Usage public de la raison :</strong> celui qu’on fait devant tous, en savant ; il doit toujours être libre.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Il juge donc qu’il peut faire quelque chose, parce qu’il a la conscience de le devoir.</q><footer><cite>Critique de la raison pratique</cite>, § 6, traduction Barni</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Il juge donc qu’il peut faire quelque chose, parce qu’il a la conscience de le devoir.</q><footer><cite>Critique de la raison pratique</cite>, § 6, traduction Barni</footer></blockquote>
 <blockquote class="cle"><q>Sapere aude, aie le courage de te servir de ta propre intelligence !</q><footer><cite>Qu’est-ce que les Lumières ?</cite>, traduction Barni</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Kant : l’homme sommé par son prince de porter un faux témoignage. Un exemple actuel : l’élève qui recopie une réponse toute faite au lieu de chercher ; il n’est empêché de rien, mais il reste mineur.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Une liberté qu’on ne peut pas connaître est-elle réelle ?</strong> Kant répond qu’elle est certaine pour l’action, même si elle n’est pas un objet de science.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Kant : l’homme sommé par son prince de porter un faux témoignage. Un exemple actuel : l’élève qui recopie une réponse toute faite au lieu de chercher ; il n’est empêché de rien, mais il reste mineur.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Une liberté qu’on ne peut pas connaître est-elle réelle ?</strong> Kant répond qu’elle est certaine pour l’action, même si elle n’est pas un objet de science.</li>
 <li><strong>Le devoir pourrait être une illusion sociale.</strong> Nietzsche ou Freud y verraient une intériorisation de la contrainte. Kant répondrait que le devoir moral ne vient pas de la société, mais de la raison qui juge si une règle peut valoir pour tous.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Rousseau :</strong> source de l’idée d’autonomie.</li>
 <li><strong>Spinoza :</strong> même déterminisme pour la nature, mais Kant le limite aux phénomènes.</li>
@@ -308,20 +314,20 @@
 <p class="these">Nous sommes libres quand nos actes émanent de notre personnalité entière ; la liberté se vit, elle ne se définit pas.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe français, prix Nobel de littérature en 1927. Il oppose le temps vécu, la durée, au temps mesuré des horloges. Sa thèse de doctorat, l’<cite>Essai</cite>, est consacrée à la liberté.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Essai sur les données immédiates de la conscience</cite> (1889), chapitre III.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Pourquoi le débat entre déterministes et partisans du libre arbitre ne finit-il jamais ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Parce que les deux camps se représentent la décision dans l’espace, comme une bifurcation, alors qu’elle se fait dans la durée. La liberté est le rapport du moi concret à son acte.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Déterministes et adversaires imaginent deux chemins tout tracés devant celui qui décide.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Essai sur les données immédiates de la conscience</cite> (1889), chapitre III.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Pourquoi le débat entre déterministes et partisans du libre arbitre ne finit-il jamais ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Parce que les deux camps se représentent la décision dans l’espace, comme une bifurcation, alors qu’elle se fait dans la durée. La liberté est le rapport du moi concret à son acte.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Déterministes et adversaires imaginent deux chemins tout tracés devant celui qui décide.</li>
 <li>Mais avant la décision, ces chemins n’existent pas encore : c’est après coup qu’on les dessine.</li>
 <li>Le moi qui décide n’est plus celui qui hésitait : il a mûri dans la durée.</li>
 <li>La plupart de nos actes sont des automatismes, mais certains expriment toute notre personne.</li>
 <li>Ces actes-là sont libres, sans qu’on puisse définir cette liberté.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Durée :</strong> le temps vécu, continu, où chaque moment transforme le moi.</li>
 <li><strong>Moi superficiel / moi profond :</strong> les habitudes sociales / la personnalité entière.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote><q>On appelle liberté le rapport du moi concret à l’acte qu’il accomplit. Ce rapport est indéfinissable, précisément parce que nous sommes libres.</q><footer><cite>Essai</cite>, chapitre III</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote><q>On appelle liberté le rapport du moi concret à l’acte qu’il accomplit. Ce rapport est indéfinissable, précisément parce que nous sommes libres.</q><footer><cite>Essai</cite>, chapitre III</footer></blockquote>
 <blockquote class="cle"><q>Nous sommes libres quand nos actes émanent de notre personnalité entière, quand ils l’expriment.</q><footer><cite>Essai</cite>, chapitre III</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Bergson : la ressemblance indéfinissable entre l’œuvre et l’artiste. Un exemple actuel : le choix d’une orientation après une longue maturation, qui « nous ressemble » sans qu’on puisse dire pourquoi.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Une liberté indéfinissable est-elle encore une thèse ?</strong> Bergson répond que toute définition la transforme en mécanisme ; il faut la saisir de l’intérieur.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Bergson : la ressemblance indéfinissable entre l’œuvre et l’artiste. Un exemple actuel : le choix d’une orientation après une longue maturation, qui « nous ressemble » sans qu’on puisse dire pourquoi.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Une liberté indéfinissable est-elle encore une thèse ?</strong> Bergson répond que toute définition la transforme en mécanisme ; il faut la saisir de l’intérieur.</li>
 <li><strong>Notre personnalité elle-même a des causes.</strong> Spinoza le dirait. Bergson répond que la personnalité n’est pas une chose qu’on pourrait décomposer en causes.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Descartes :</strong> confiance commune dans l’expérience intérieure.</li>
 <li><strong>Spinoza :</strong> pour Bergson, son déterminisme vient d’une représentation spatiale du temps.</li></ul></dd>
@@ -335,11 +341,11 @@
 <p class="these">L’homme n’a pas de nature : il est ce qu’il se fait, et il est condamné à être libre.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe, romancier et dramaturge français, figure de l’existentialisme. Prisonnier de guerre en 1940, il s’engage ensuite dans tous les grands débats politiques de son temps. Il refuse le prix Nobel de littérature en 1964.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>L’Être et le Néant</cite> (1943) : la mauvaise foi, le garçon de café.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>L’Être et le Néant</cite> (1943) : la mauvaise foi, le garçon de café.</li>
 <li><cite>L’existentialisme est un humanisme</cite> (conférence de 1945, publiée en 1946) : l’existence précède l’essence.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Si l’homme n’a pas été conçu selon un plan, qu’est-ce qui définit ce qu’il est ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Rien ne le définit d’avance. Il se définit par ses actes, et il est responsable de tout ce qu’il fait, sans excuse possible.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Un objet fabriqué a une essence avant d’exister : l’artisan sait à quoi il servira.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Si l’homme n’a pas été conçu selon un plan, qu’est-ce qui définit ce qu’il est ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Rien ne le définit d’avance. Il se définit par ses actes, et il est responsable de tout ce qu’il fait, sans excuse possible.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Un objet fabriqué a une essence avant d’exister : l’artisan sait à quoi il servira.</li>
 <li>Si l’homme n’a pas de créateur, il existe d’abord et ne se définit qu’ensuite.</li>
 <li>Il n’y a donc pas de nature humaine : l’homme n’est rien d’autre que ce qu’il se fait.</li>
 <li>Il ne peut pas ne pas choisir : refuser de choisir est encore un choix.</li>
@@ -348,11 +354,11 @@
 <li><strong>Angoisse :</strong> la conscience de notre liberté et de notre responsabilité.</li>
 <li><strong>Mauvaise foi :</strong> se mentir à soi-même pour fuir sa liberté.</li>
 <li><strong>Situation :</strong> les circonstances dans lesquelles s’exerce la liberté, et dont elle décide le sens.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>L’homme est condamné à être libre.</q><footer><cite>L’existentialisme est un humanisme</cite></footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>L’homme est condamné à être libre.</q><footer><cite>L’existentialisme est un humanisme</cite></footer></blockquote>
 <blockquote><q>L’existence précède l’essence.</q><footer><cite>L’existentialisme est un humanisme</cite></footer></blockquote>
 <blockquote><q>L’homme n’est rien d’autre que ce qu’il se fait.</q><footer><cite>L’existentialisme est un humanisme</cite></footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Ceux de Sartre : le coupe-papier ; le garçon de café qui joue à être garçon de café. Un exemple actuel : « je suis nul en maths » dit comme une nature, alors que c’est une manière de ne plus essayer.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>C’est une liberté abstraite, qui ignore les situations.</strong> Beauvoir et Sartre lui-même l’ont reconnu en partie : certaines situations laissent très peu de prise.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Ceux de Sartre : le coupe-papier ; le garçon de café qui joue à être garçon de café. Un exemple actuel : « je suis nul en maths » dit comme une nature, alors que c’est une manière de ne plus essayer.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>C’est une liberté abstraite, qui ignore les situations.</strong> Beauvoir et Sartre lui-même l’ont reconnu en partie : certaines situations laissent très peu de prise.</li>
 <li><strong>Sans nature humaine, comment juger les actes ?</strong> Sartre répond qu’en choisissant, je choisis pour tous l’image de l’homme que je juge qu’il doit être.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Spinoza :</strong> pour Sartre, l’invocation des causes est une excuse.</li>
 <li><strong>Rousseau :</strong> l’idée que l’homme n’est pas fixé d’avance (perfectibilité).</li>
@@ -371,10 +377,10 @@
 <p class="oeuvre">1530-1563. Dans le cours : chapitre <a href="cours.html#ch8">8</a></p>
 <p class="these">Le tyran n’a de pouvoir que celui que ses sujets lui donnent : la servitude est volontaire.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Discours de la servitude volontaire</cite>, écrit très jeune, vers 1548, publié après sa mort. Ami de Montaigne.</p></dd>
-<dt>Argument</dt><dd><p>Un seul homme ne peut tenir des milliers d’autres par la force. S’ils obéissent, c’est qu’ils consentent. La première raison est la coutume : nés sous le joug, ils le croient naturel. Il suffirait de cesser de servir pour que le tyran tombe.</p></dd>
-<dt>Citation</dt><dd><blockquote class="cle"><q>Soyez résolus de ne servir plus, et vous voilà libres.</q><footer><cite>Discours de la servitude volontaire</cite></footer></blockquote></dd>
-<dt>Limite</dt><dd><p>Il sous-estime peut-être la peur et la violence réelle des tyrans, qui rendent le refus coûteux.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Discours de la servitude volontaire</cite>, écrit très jeune, vers 1548, publié après sa mort. Ami de Montaigne.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Un seul homme ne peut tenir des milliers d’autres par la force. S’ils obéissent, c’est qu’ils consentent. La première raison est la coutume : nés sous le joug, ils le croient naturel. Il suffirait de cesser de servir pour que le tyran tombe.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote class="cle"><q>Soyez résolus de ne servir plus, et vous voilà libres.</q><footer><cite>Discours de la servitude volontaire</cite></footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Il sous-estime peut-être la peur et la violence réelle des tyrans, qui rendent le refus coûteux.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour les sujets sur l’obéissance, le pouvoir ou le renoncement à la liberté.</p></dd>
 </dl>
 </article>
@@ -384,10 +390,10 @@
 <p class="oeuvre">1689-1755. Dans le cours : chapitre <a href="cours.html#ch7">7</a></p>
 <p class="these">La liberté politique n’est pas de faire ce qu’on veut, mais de faire ce que les lois permettent.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>De l’esprit des lois</cite> (1748), livre XI, chapitres 3 à 6.</p></dd>
-<dt>Argument</dt><dd><p>Si je pouvais faire ce que la loi défend, les autres le pourraient aussi, et je ne serais plus en sûreté. La loi rend la liberté égale pour tous.</p></dd>
-<dt>Citation</dt><dd><blockquote class="cle"><q>La liberté est le droit de faire tout ce que les lois permettent.</q><footer><cite>De l’esprit des lois</cite>, XI, 3</footer></blockquote></dd>
-<dt>Limite</dt><dd><p>Et si la loi elle-même est injuste ? Montesquieu répond par la séparation des pouvoirs : « le pouvoir arrête le pouvoir » (XI, 4).</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>De l’esprit des lois</cite> (1748), livre XI, chapitres 3 à 6.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Si je pouvais faire ce que la loi défend, les autres le pourraient aussi, et je ne serais plus en sûreté. La loi rend la liberté égale pour tous.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote class="cle"><q>La liberté est le droit de faire tout ce que les lois permettent.</q><footer><cite>De l’esprit des lois</cite>, XI, 3</footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Et si la loi elle-même est injuste ? Montesquieu répond par la séparation des pouvoirs : « le pouvoir arrête le pouvoir » (XI, 4).</p></dd>
 <dt>En dissertation</dt><dd><p>Pour distinguer liberté et indépendance, dans tout sujet sur la loi.</p></dd>
 </dl>
 </article>
@@ -397,10 +403,10 @@
 <p class="oeuvre">1749-1827. Dans le cours : chapitre <a href="cours.html#ch3">3</a></p>
 <p class="these">Une intelligence qui connaîtrait toutes les forces de la nature prévoirait tout l’avenir.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Essai philosophique sur les probabilités</cite> (1814). Mathématicien et astronome français.</p></dd>
-<dt>Argument</dt><dd><p>Notre incertitude vient de notre ignorance, non des choses. Si tout obéit à des lois, un esprit assez vaste pour tout connaître à un instant pourrait tout calculer, y compris nos actes.</p></dd>
-<dt>Citation</dt><dd><blockquote><q>Rien ne serait incertain pour elle, et l’avenir comme le passé, serait présent à ses yeux.</q><footer><cite>Essai philosophique sur les probabilités</cite></footer></blockquote></dd>
-<dt>Limite</dt><dd><p>La physique quantique a introduit de l’indéterminé à l’échelle de l’atome. Mais un hasard ne nous rendrait pas plus libres.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Essai philosophique sur les probabilités</cite> (1814). Mathématicien et astronome français.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Notre incertitude vient de notre ignorance, non des choses. Si tout obéit à des lois, un esprit assez vaste pour tout connaître à un instant pourrait tout calculer, y compris nos actes.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote><q>Rien ne serait incertain pour elle, et l’avenir comme le passé, serait présent à ses yeux.</q><footer><cite>Essai philosophique sur les probabilités</cite></footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>La physique quantique a introduit de l’indéterminé à l’échelle de l’atome. Mais un hasard ne nous rendrait pas plus libres.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour donner une image claire du déterminisme, en deuxième partie d’un sujet sur l’illusion de la liberté.</p></dd>
 </dl>
 </article>
@@ -410,9 +416,9 @@
 <p class="oeuvre">1806-1873. Dans le cours : chapitre <a href="cours.html#ch7">7</a></p>
 <p class="these">On ne peut contraindre quelqu’un que pour l’empêcher de nuire aux autres.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>De la liberté</cite> (1859). Philosophe anglais, défenseur de l’égalité des femmes. Résumé ici sans citation.</p></dd>
-<dt>Argument</dt><dd><p>Sur ce qui ne concerne que lui, l’individu est souverain. La société ne peut le contraindre ni pour son propre bien, ni parce que la majorité désapprouve ses goûts ; seulement pour protéger les autres.</p></dd>
-<dt>Limite</dt><dd><p>Où commence le tort fait à autrui ? Beaucoup d’actes « personnels » ont des effets sur les autres.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>De la liberté</cite> (1859). Philosophe anglais, défenseur de l’égalité des femmes. Résumé ici sans citation.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Sur ce qui ne concerne que lui, l’individu est souverain. La société ne peut le contraindre ni pour son propre bien, ni parce que la majorité désapprouve ses goûts ; seulement pour protéger les autres.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Où commence le tort fait à autrui ? Beaucoup d’actes « personnels » ont des effets sur les autres.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour fixer une limite au pouvoir de la loi, en complément de Rousseau.</p></dd>
 </dl>
 </article>
@@ -422,9 +428,9 @@
 <p class="oeuvre">1856-1939. Dans le cours : chapitre <a href="cours.html#ch3">3</a></p>
 <p class="these">Une partie de notre vie psychique nous échappe : le moi n’est pas maître dans sa propre maison.</p>
 <dl>
-<dt>Œuvre</dt><dd><p>Fondateur de la psychanalyse, médecin viennois. L’image du moi qui n’est pas maître chez lui vient d’un article de 1917, <cite>Une difficulté de la psychanalyse</cite>. Résumé ici sans citation.</p></dd>
-<dt>Argument</dt><dd><p>Rêves, lapsus, actes manqués et symptômes montrent l’action de désirs refoulés, que la conscience ignore. Après Copernic et Darwin, c’est une troisième blessure infligée à l’orgueil humain.</p></dd>
-<dt>Limite</dt><dd><p>La psychanalyse vise elle-même à libérer : prendre conscience de ce qui nous détermine permet de moins le subir, comme chez Spinoza.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p>Fondateur de la psychanalyse, médecin viennois. L’image du moi qui n’est pas maître chez lui vient d’un article de 1917, <cite>Une difficulté de la psychanalyse</cite>. Résumé ici sans citation.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Rêves, lapsus, actes manqués et symptômes montrent l’action de désirs refoulés, que la conscience ignore. Après Copernic et Darwin, c’est une troisième blessure infligée à l’orgueil humain.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>La psychanalyse vise elle-même à libérer : prendre conscience de ce qui nous détermine permet de moins le subir, comme chez Spinoza.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour approfondir l’idée que nous ignorons les causes de nos actes. Le lien est plus développé dans la notion d’inconscient.</p></dd>
 </dl>
 </article>
@@ -434,10 +440,10 @@
 <p class="oeuvre">1908-1986. Dans le cours : chapitre <a href="cours.html#ch4">4</a></p>
 <p class="these">La liberté est la condition humaine, mais elle s’exerce dans des situations qui peuvent l’entraver dès l’enfance.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Le Deuxième Sexe</cite> (1949). Philosophe et romancière, compagne de Sartre, figure majeure du féminisme.</p></dd>
-<dt>Argument</dt><dd><p>Il n’y a pas de nature féminine. Ce qu’on appelle « féminité » est le produit d’une éducation et de rôles imposés. Une liberté peut être réelle et pourtant empêchée de s’exercer.</p></dd>
-<dt>Citation</dt><dd><blockquote class="cle"><q>On ne naît pas femme : on le devient.</q><footer><cite>Le Deuxième Sexe</cite>, tome II</footer></blockquote></dd>
-<dt>Limite</dt><dd><p>Si les situations pèsent tant, que reste-t-il de la thèse de Sartre ? Elle répond : la possibilité de les transformer ensemble.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Le Deuxième Sexe</cite> (1949). Philosophe et romancière, compagne de Sartre, figure majeure du féminisme.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Il n’y a pas de nature féminine. Ce qu’on appelle « féminité » est le produit d’une éducation et de rôles imposés. Une liberté peut être réelle et pourtant empêchée de s’exercer.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote class="cle"><q>On ne naît pas femme : on le devient.</q><footer><cite>Le Deuxième Sexe</cite>, tome II</footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Si les situations pèsent tant, que reste-t-il de la thèse de Sartre ? Elle répond : la possibilité de les transformer ensemble.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour nuancer Sartre en troisième partie : la liberté est en situation, et se libérer est aussi un combat collectif.</p></dd>
 </dl>
 </article>

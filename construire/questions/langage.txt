@@ -1,0 +1,27 @@
+# V vrai, F faux, P faux et piège classique | affirmation | explication
+P|Langage, langue et parole, c'est la même chose.|Le langage est la faculté, la langue le système d'une communauté, la parole l'usage de chacun.
+P|Pour Saussure, le signe est arbitraire : chacun peut donc donner aux mots le sens qu'il veut.|« Arbitraire » veut dire sans lien naturel. Le sens des mots s'impose à l'individu.
+P|Bergson pense que le langage ne peut jamais rien exprimer de singulier.|Il critique l'usage pratique des mots, mais il reconnaît que le poète sait leur faire dire davantage.
+P|« Ce dont on ne peut parler, il faut le taire » : Wittgenstein méprise l'indicible.|Il demande de le respecter : ce qui ne peut pas se dire se montre.
+P|Convaincre et persuader, est-ce pareil ?|Convaincre s'adresse à la raison. Persuader peut agir sur les passions.
+P|Les animaux ne communiquent pas.|Ils communiquent, parfois avec précision. La question est de savoir si c'est un langage : signes ou signaux, dialogue ou réaction.
+V|Pour Aristote, la parole sert à dire le juste et l'injuste, et pas seulement la douleur ou le plaisir.|L'animal a une voix. L'homme a la parole, et c'est pourquoi il vit dans une cité.
+V|Pour Hegel, l'ineffable n'est souvent qu'une pensée encore confuse.|Une pensée ne devient claire qu'en trouvant ses mots.
+F|Pour Descartes, un perroquet qui parle prouve que les animaux pensent.|Il répète sans témoigner qu'il pense ce qu'il dit.
+F|Pour Rousseau, les hommes ont d'abord parlé pour se nourrir.|Les gestes suffisent aux besoins. Ce sont les passions qui ont fait naître la parole.
+V|« Je te promets de venir » est un énoncé performatif.|Dire cette phrase, c'est accomplir la promesse, et non la décrire (Austin).
+F|Le signifiant, c'est la chose dont on parle.|Le signifiant est l'image acoustique du mot, le signifié est le concept. La chose est en dehors du signe.
+
+# Qui répond à qui : > auteur | argument | auteur qui répond | réponse
+> Bergson|Les mots sont des étiquettes : ils recouvrent ce que je vis de singulier.|Hegel|Ce que tu ne peux pas dire n'est pas plus profond : c'est une pensée encore confuse.
+> Hegel|L'indicible n'est qu'une pensée obscure.|Wittgenstein|L'indicible existe et se montre : là où l'on ne peut parler, il faut se taire.
+> Gorgias|L'art de persuader est le plus grand des pouvoirs : l'orateur l'emporte même sur le médecin.|Socrate|Il ne l'emporte que devant ceux qui ne savent pas : il produit une croyance, pas un savoir.
+> Ceux qui font parler les animaux|Une pie qui dit « bonjour » parle.|Descartes|Elle répète des sons, sans témoigner qu'elle pense ce qu'elle dit.
+> L'explication par l'utilité|Les hommes ont inventé la parole pour s'entraider et satisfaire leurs besoins.|Rousseau|Pour les besoins, les gestes suffisaient. Ce sont l'amour, la colère et la pitié qui ont arraché les premières voix.
+> Le mythe de Babel|Les langues divisent les hommes.|Merleau-Ponty|Quand le dialogue réussit, ta pensée et la mienne forment un seul tissu.
+
+# Atelier, un par plan du cours : ? intuition | intuition contraire | leurre => pourquoi | leurre => pourquoi
+? Le langage semble être un outil, dont on se sert pour transmettre ses pensées.|On ne peut pas le poser comme un outil : c'est avec lui que nous pensons.|On communique aussi par téléphone.=>C'est un moyen technique de communiquer, pas une thèse sur le langage.|Il existe des milliers de langues.=>Cela porte sur les langues, et ne contredit pas l'idée d'instrument.
+? Nous avons besoin des mots pour penser clairement.|Les mots sont les mêmes pour tous, alors que ce que je vis est singulier.|Certains ont plus de vocabulaire que d'autres.=>C'est une différence entre les personnes, pas un problème sur les mots eux-mêmes.|L'orthographe est difficile.=>L'écriture correcte n'est pas la question.
+? Tout ce qui se pense semble pouvoir se dire.|Certaines expériences échappent aux mots, et certaines paroles sont interdites.|On parle plus vite qu'on n'écrit.=>C'est un fait qui ne touche pas aux limites du dire.|Les enfants apprennent à parler tôt.=>Cela concerne l'apprentissage, pas ce que l'on peut dire.
+? Parler, c'est s'ouvrir aux autres et partager ses idées.|Les mots peuvent aussi tromper, blesser et dominer.|On peut apprendre plusieurs langues.=>C'est possible, mais cela ne dit pas si parler rapproche.|Le silence existe aussi.=>À développer : tel quel, cela ne s'oppose à rien.

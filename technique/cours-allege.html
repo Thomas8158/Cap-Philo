@@ -8,6 +8,10 @@
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../outils.css">
+<script src="../notes.js" defer></script>
+<script src="../trous.js" defer></script>
+<script src="../ecoute.js" defer></script>
 </head>
 <body class="notion">
 <header class="entete">
@@ -17,6 +21,7 @@
     <a href="auteurs.html">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
@@ -65,7 +70,7 @@
 
 <article id="ch1" class="chapitre">
 <h3>1. La technique est-elle le propre de l’homme ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Le castor bâtit des barrages, des chimpanzés taillent des brindilles. Si les animaux ont des techniques, qu’est-ce qui distingue celles de l’homme ?</p>
 <h4>Prométhée : l’homme nu</h4>
 <p>Dans le <cite>Protagoras</cite> de <a href="auteurs.html#platon">Platon</a>, Épiméthée distribue aux animaux toutes les qualités et oublie l’homme :</p>
@@ -94,7 +99,7 @@
 
 <article id="ch2" class="chapitre">
 <h3>2. La technique n’est-elle qu’une application de la science ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>On ne fait plus de vaccin sans recherche. Mais pendant des millénaires, on a bâti des ponts sans physique. Qui commande ?</p>
 <h4>D’Aristote à Descartes</h4>
 <p>Pour Aristote, l’art vise à <strong>produire</strong>, la science à <strong>connaître</strong> ; l’art est inférieur (<cite>Éthique à Nicomaque</cite>, livre VI). <a href="auteurs.html#descartes">Descartes</a> renverse la hiérarchie : il veut une philosophie pratique qui permette de</p>
@@ -127,7 +132,7 @@
 
 <article id="ch3" class="chapitre">
 <h3>3. La technique nous libère-t-elle ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Le tracteur, l’électricité, la machine à laver ont libéré des milliards d’heures. Mais de quoi la technique nous libère-t-elle, et pour quoi faire ?</p>
 <h4>Aristote : si les navettes tissaient d’elles-mêmes</h4>
 <blockquote class="cle"><q>si donc la navette… pouvait ainsi d’elle-même tisser la toile, ou l’archet frapper les cordes de la cithare, alors ni les architectes n’auraient besoin de manœuvre, ni les maîtres n’auraient besoin d’esclaves.</q><footer>Aristote, <cite>La Politique</cite>, I, 4, traduction Thurot</footer></blockquote>
@@ -155,7 +160,7 @@
 
 <article id="ch4" class="chapitre">
 <h3>4. La technique nous asservit-elle ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>On consulte son téléphone sans l’avoir décidé ; des travailleurs suivent le rythme d’un logiciel. La technique, qui devait nous servir, nous commande-t-elle ?</p>
 <h4>Rousseau : les commodités deviennent des besoins</h4>
 <blockquote class="cle"><q>ces commodités ayant par l’habitude perdu presque tout leur agrément, et étant en même temps dégénérées en de vrais besoins, la privation en devint beaucoup plus cruelle que la possession n’en était douce</q><footer>Rousseau, <cite>Discours sur l’origine de l’inégalité</cite>, seconde partie</footer></blockquote>
@@ -190,7 +195,7 @@
 
 <article id="ch5" class="chapitre">
 <h3>5. La technique est-elle neutre ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Une ville construite pour la voiture n’est pas neutre pour le piéton. Un objet technique impose des gestes et des manières de voir.</p>
 <h4>Heidegger : une manière de voir le monde</h4>
 <p>La <strong>conception instrumentale</strong>, qui fait de la technique un moyen, est exacte, dit <a href="auteurs.html#heidegger">Heidegger</a>, mais elle ne dit pas ce qu’est la technique.</p>
@@ -218,7 +223,7 @@
 
 <article id="ch6" class="chapitre">
 <h3>6. Tout ce qui est techniquement possible est-il souhaitable ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>On a su fendre l’atome, on a fait la bombe. Ce qui devient possible finit presque toujours par être fait. Le possible est-il une raison suffisante ?</p>
 <h4>Rabelais et Camus</h4>
 <blockquote class="cle"><q>science sans conscience n’est que ruine de l’âme</q><footer>Rabelais, <cite>Pantagruel</cite>, chapitre 8</footer></blockquote>
@@ -253,7 +258,7 @@
 
 <article id="ch7" class="chapitre">
 <h3>7. La technique nous déshumanise-t-elle ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Nous confions notre mémoire au téléphone, notre orientation au GPS, une partie de nos textes à des intelligences artificielles. La technique nous diminue-t-elle ?</p>
 <h4>Platon : l’écriture</h4>
 <p>Dans le <cite>Phèdre</cite>, le dieu Theuth présente l’écriture comme un remède pour la mémoire. Le roi Thamus répond qu’elle produira l’oubli :</p>
@@ -280,7 +285,7 @@
 
 <article id="ch8" class="chapitre">
 <h3>8. Pouvons-nous maîtriser la technique ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>La technique crée des besoins, façonne notre regard, suit sa propre logique. Qui pourrait la maîtriser : les ingénieurs, les États, les citoyens ?</p>
 <h4>Ellul et le roi Thamus</h4>
 <p>Pour Ellul, on ne sort jamais du système : contre les problèmes techniques, on invente d’autres techniques. Mais il appelle à une prise de conscience. Le roi Thamus disait déjà :</p>

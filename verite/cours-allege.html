@@ -8,6 +8,10 @@
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../outils.css">
+<script src="../notes.js" defer></script>
+<script src="../trous.js" defer></script>
+<script src="../ecoute.js" defer></script>
 </head>
 <body class="notion">
 <header class="entete">
@@ -17,6 +21,7 @@
     <a href="auteurs.html">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
@@ -65,7 +70,7 @@
 
 <article id="ch1" class="chapitre">
 <h3>1. La vérité est-elle l’accord de la pensée avec la chose ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>« Il pleut » est vrai s’il pleut. Mais pour vérifier l’accord de ma pensée avec la chose, il faudrait sortir de ma pensée, ce qui est impossible.</p>
 <h4>Aristote : dire de ce qui est qu’il est</h4>
 <blockquote class="cle"><q>Dire que l’être n’est pas, ou que le non-être est, voilà le faux ; dire que l’être est, que le non-être n’est pas, c’est le vrai.</q><footer>Aristote, <cite>Métaphysique</cite>, Γ, 7, traduction Pierron et Zévort</footer></blockquote>
@@ -94,7 +99,7 @@
 
 <article id="ch2" class="chapitre">
 <h3>2. Y a-t-il plusieurs sortes de vérités ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>« 2 + 2 = 4 », « Napoléon est mort en 1821 », « il est mal de torturer » : ces trois phrases sont-elles vraies de la même manière ?</p>
 <h4>Leibniz : vérités de raison et vérités de fait</h4>
 <blockquote class="cle"><q>Il y a aussi deux sortes de vérités, celles de raisonnement et celles de fait.</q><footer>Leibniz, <cite>Monadologie</cite>, § 33</footer></blockquote>
@@ -128,7 +133,7 @@
 
 <article id="ch3" class="chapitre">
 <h3>3. Chacun a-t-il sa vérité ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>« Chacun sa vérité » semble tolérant. Mais si c’est vrai, personne ne se trompe jamais, et discuter ne sert à rien.</p>
 <h4>Protagoras : l’homme est la mesure de toutes choses</h4>
 <blockquote class="cle"><q>L’homme est la mesure de toutes choses.</q><footer>Protagoras, cité par Platon, <cite>Théétète</cite>, 152a, traduction Cousin</footer></blockquote>
@@ -156,7 +161,7 @@
 
 <article id="ch4" class="chapitre">
 <h3>4. Le doute conduit-il à la vérité ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Douter écarte les fausses certitudes. Mais celui qui doute de tout ne sait plus rien, et le doute peut devenir une arme pour refuser ce qui dérange.</p>
 <h4>Les sceptiques : suspendre son jugement</h4>
 <p>Pyrrhon et Sextus Empiricus opposent à tout argument un argument égal et suspendent leur jugement (l’<i lang="grc-Latn">épochè</i>), pour la tranquillité de l’âme. Montaigne reprendra leur devise : « Que sais-je ? »</p>
@@ -188,7 +193,7 @@
 
 <article id="ch5" class="chapitre">
 <h3>5. Pourquoi nous trompons-nous ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Si nos facultés étaient mauvaises, nous ne pourrions même pas reconnaître nos erreurs. Si elles sont bonnes, d’où vient l’erreur ?</p>
 <h4>Descartes : la volonté dépasse l’entendement</h4>
 <blockquote class="cle"><q>D’où est-ce donc que naissent mes erreurs ? c’est à savoir de cela seul que la volonté étant beaucoup plus ample et plus étendue que l’entendement, je ne la contiens pas dans les mêmes limites…</q><footer>Descartes, <cite>Méditations métaphysiques</cite>, IV</footer></blockquote>
@@ -215,7 +220,7 @@
 
 <article id="ch6" class="chapitre">
 <h3>6. Préférons-nous l’illusion à la vérité ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Nous disons aimer la vérité, mais nous évitons le diagnostic, la critique, l’information qui dérange. Pourquoi ?</p>
 <h4>Platon : le retour dans la caverne</h4>
 <p>Le prisonnier libéré souffre de la lumière ; redescendu pour délivrer les autres, il paraît ridicule, et ils voudraient le tuer. Allusion transparente à la mort de Socrate : la vérité dérange.</p>
@@ -251,7 +256,7 @@
 
 <article id="ch7" class="chapitre">
 <h3>7. Faut-il toujours dire la vérité ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Des assassins demandent si notre ami s’est caché chez nous. Mentir semble un devoir. Mais si chacun s’autorise des exceptions, plus aucune parole ne vaut. Le menteur n’est pas celui qui dit faux, mais celui qui dit ce qu’il croit faux pour tromper : il manque à la <strong>véracité</strong>.</p>
 <h4>Constant : nul n’a droit à la vérité qui nuit</h4>
 <p>Pour Benjamin Constant (<cite>Des réactions politiques</cite>, 1797), un devoir correspond à un droit : « Dire la vérité n’est un devoir qu’envers ceux qui ont droit à la vérité. Or nul homme n’a droit à la vérité qui nuit à autrui. »</p>
@@ -278,7 +283,7 @@
 
 <article id="ch8" class="chapitre">
 <h3>8. Faut-il chercher la vérité à tout prix ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Une illusion peut consoler, une vérité détruire. D’où vient l’idée qu’il faut chercher le vrai quoi qu’il en coûte ?</p>
 <h4>Nietzsche : la volonté de vérité est une foi</h4>
 <p>Dans <cite>Le Gai Savoir</cite> (§ 344), Nietzsche remarque que la science veut la vérité même quand elle est nuisible : ce n’est donc pas par utilité. C’est un héritage de Platon et du christianisme, pour qui Dieu est la vérité : <mark>« toujours encore une croyance métaphysique sur laquelle repose notre croyance en la science »</mark> (traduit de l’allemand).</p>

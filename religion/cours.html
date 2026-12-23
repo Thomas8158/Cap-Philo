@@ -8,6 +8,10 @@
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../outils.css">
+<script src="../notes.js" defer></script>
+<script src="../trous.js" defer></script>
+<script src="../ecoute.js" defer></script>
 </head>
 <body class="notion">
 <header class="entete">
@@ -17,6 +21,7 @@
     <a href="auteurs.html">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
@@ -83,7 +88,7 @@
 
 <article id="ch1" class="chapitre">
 <h3>1. Qu’est-ce qu’une religion ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>On définit souvent la religion par la croyance en Dieu. Mais certaines religions n’ont pas de dieu au sens strict : le bouddhisme ancien enseigne une voie de délivrance sans Dieu créateur. Et certaines croyances en un Dieu ne sont pas des religions : le Dieu des philosophes, cause première du monde, n’a ni culte, ni prière, ni fidèles. Faut-il définir la religion par ce que l’on croit, ou par ce que l’on fait et par ceux avec qui on le fait ?</p>
 
 <h4>Durkheim : le sacré et l’Église</h4>
@@ -113,7 +118,7 @@
 
 <article id="ch2" class="chapitre">
 <h3>2. D’où vient la religion ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Pour le croyant, la question a une réponse simple : la religion vient de Dieu, qui s’est révélé aux hommes. Mais le philosophe, qui n’a pas à présupposer cette réponse, constate que toutes les sociétés humaines connues ont eu des religions, et qu’elles sont très différentes. Il faut donc chercher dans la nature humaine ce qui pousse les hommes à croire. Mais expliquer la religion par des causes humaines, n’est-ce pas déjà la réduire, et décider d’avance qu’elle n’est qu’humaine ?</p>
 
 <h4>Hume : l’espoir et la crainte</h4>
@@ -158,7 +163,7 @@
 
 <article id="ch3" class="chapitre">
 <h3>3. Peut-on prouver l’existence de Dieu ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Si l’existence de Dieu pouvait être démontrée comme un théorème, la foi deviendrait un savoir, et l’incroyant serait simplement dans l’erreur, comme celui qui nie que deux et deux font quatre. Si au contraire elle pouvait être réfutée, la foi serait une illusion. Pendant des siècles, de grands philosophes ont cherché une preuve. La raison humaine peut-elle atteindre Dieu ?</p>
 
 <h4>L’argument ontologique : de l’idée de Dieu à son existence</h4>
@@ -196,7 +201,7 @@
 
 <article id="ch4" class="chapitre">
 <h3>4. Croire, est-ce renoncer à la raison ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Puisque l’existence de Dieu ne peut être prouvée, le croyant affirme une chose qu’il ne sait pas. N’est-ce pas exactement ce qu’on reproche à l’opinion ? Le cours sur la vérité nous a appris à ne tenir pour vrai que ce qui est justifié. La foi serait-elle une démission de la pensée ? Ou bien existe-t-il des domaines où la raison elle-même reconnaît qu’il faut croire ?</p>
 
 <h4>Pascal : le pari</h4>
@@ -241,7 +246,7 @@
 
 <article id="ch5" class="chapitre">
 <h3>5. La religion unit-elle les hommes ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Toutes les sociétés anciennes étaient religieuses : leurs lois, leurs fêtes, leur calendrier, leurs rois mêmes tiraient leur autorité des dieux. On peut penser que la religion a été la première forme du lien social. Mais si une société a besoin d’une religion pour tenir, que devient une société où chacun croit ce qu’il veut, ou ne croit plus ? Et le lien religieux unit-il vraiment <em>les hommes</em>, ou seulement les membres d’un même groupe ?</p>
 
 <h4>Durkheim : le divin, c’est la société transfigurée</h4>
@@ -276,7 +281,7 @@
 
 <article id="ch6" class="chapitre">
 <h3>6. La religion conduit-elle à la violence ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Les religions enseignent presque toutes l’amour du prochain, la paix, le pardon. Et pourtant l’histoire est remplie de croisades, de guerres de religion, d’inquisitions, d’attentats commis au nom de Dieu. Faut-il en conclure que la religion porte en elle la violence ? Ou bien la violence vient-elle d’ailleurs, et la religion ne lui sert-elle que de prétexte ? Et quelle solution politique peut permettre aux croyants de toutes confessions, et aux incroyants, de vivre ensemble ?</p>
 
 <h4>Lucrèce et Voltaire : la religion accusée</h4>
@@ -322,7 +327,7 @@
 
 <article id="ch7" class="chapitre">
 <h3>7. La religion est-elle une illusion ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Le chapitre 2 nous a montré que la religion répond à des besoins humains. Trois penseurs, Feuerbach, Marx et Freud, vont tirer de cette idée une conclusion radicale : si l’on peut expliquer entièrement la religion par l’homme, alors Dieu n’est qu’une création humaine, et la religion est une illusion. Mais une illusion n’est pas seulement une erreur : elle a une fonction. Laquelle ? Et cette critique est-elle décisive ?</p>
 
 <h4>Feuerbach : Dieu, c’est l’homme projeté</h4>
@@ -361,7 +366,7 @@
 
 <article id="ch8" class="chapitre">
 <h3>8. Peut-on se passer de religion ?</h3>
-<h4>Le problème</h4>
+<h4><span class="repere r-probleme">Le problème</span></h4>
 <p>Si la religion est une illusion, il semble qu’il faille s’en délivrer, comme Lucrèce, Marx et Freud le souhaitaient. Les sociétés modernes ont d’ailleurs largement cessé d’organiser leur vie autour d’elle. Mais la religion ne donnait pas seulement des croyances : elle donnait un sens à la vie, des valeurs, une communauté, une réponse à la mort. Que devient tout cela quand elle disparaît ? L’homme peut-il trouver ailleurs ce qu’elle lui apportait ?</p>
 
 <h4>Nietzsche : « Dieu est mort »</h4>
@@ -428,7 +433,7 @@
 <p>Les plans viennent maintenant, parce qu’un plan ne vaut que par la réflexion qu’il organise. Si une étape te paraît obscure, retourne au chapitre indiqué.</p>
 <p>Un bon plan ne dit pas « oui », « non », puis « ça dépend ». La troisième partie doit <strong>résoudre</strong> le problème, en changeant la façon de le poser.</p>
 
-<article class="plan">
+<article class="plan" id="plan-1">
 <h3>La foi religieuse est-elle contraire à la raison ?</h3>
 <p class="oeuvre">À partir des chapitres 3, 4 et 7</p>
 <p><strong>Problème :</strong> la foi affirme ce qu’elle ne peut prouver, ce qui semble contraire à l’exigence rationnelle de justification ; mais la raison elle-même ne peut trancher la question de Dieu.</p>
@@ -446,7 +451,7 @@
 <p><strong>Réponse :</strong> la foi n’est pas contraire à la raison quand elle commence là où la raison reconnaît ses limites ; elle le devient quand elle prétend être un savoir ou contredit ce que la raison établit.</p>
 </article>
 
-<article class="plan">
+<article class="plan" id="plan-2">
 <h3>La religion n’est-elle qu’une illusion ?</h3>
 <p class="oeuvre">À partir des chapitres 2, 7 et 8</p>
 <p><strong>Problème :</strong> on peut expliquer la religion par des besoins humains, ce qui semble en faire une illusion ; mais expliquer l’origine d’une croyance ne dit pas si elle est vraie.</p>
@@ -464,7 +469,7 @@
 <p><strong>Réponse :</strong> la religion peut être une illusion au sens où l’on croit par désir ; mais elle n’est pas « qu’ »une illusion, car elle répond à des questions réelles, le sens, la mort, le lien entre les hommes.</p>
 </article>
 
-<article class="plan">
+<article class="plan" id="plan-3">
 <h3>La religion unit-elle ou divise-t-elle les hommes ?</h3>
 <p class="oeuvre">À partir des chapitres 1, 5 et 6</p>
 <p><strong>Problème :</strong> la religion se définit comme ce qui relie ; mais l’histoire montre qu’elle a souvent opposé les hommes jusqu’à la guerre.</p>
@@ -482,7 +487,7 @@
 <p><strong>Réponse :</strong> la religion divise quand elle s’allie au pouvoir et ferme un groupe ; elle peut unir quand elle reste libre, séparée de l’État, et ouverte à tous les hommes.</p>
 </article>
 
-<article class="plan">
+<article class="plan" id="plan-4">
 <h3>Peut-on se passer de religion ?</h3>
 <p class="oeuvre">À partir des chapitres 5, 7 et 8</p>
 <p><strong>Problème :</strong> les sociétés modernes ont cessé de s’organiser autour de la religion ; mais celle-ci donnait un sens, des valeurs et une communauté qu’il n’est pas facile de remplacer.</p>
@@ -504,21 +509,22 @@
 <section id="redaction">
 <h2>Exemple rédigé</h2>
 <p>Sujet : <strong>Croire, est-ce renoncer à la raison ?</strong> En copie, tu écris tout à la suite, sans les étiquettes de gauche.</p>
+<p class="legende-reperes">Les mêmes couleurs partout sur le site : <span class="repere r-idee">l’idée</span> <span class="repere r-citation">la citation ou la référence</span> <span class="repere r-exemple">l’exemple</span> <span class="repere r-probleme">le problème ou l’objection</span></p>
 <h3>Une introduction</h3>
 <dl class="distinctions">
-<dt>Accroche</dt><dd>Blaise Pascal était l’un des plus grands mathématiciens de son temps : il a inventé une machine à calculer et posé les bases du calcul des probabilités. Il était aussi un croyant fervent, qui écrivait que c’est « le cœur qui sent Dieu, et non la raison ».</dd>
-<dt>Définitions</dt><dd>Croire, au sens religieux, c’est tenir pour vrai ce qu’on ne peut prouver, par confiance. La raison est la faculté de juger en s’appuyant sur des preuves et des principes que chacun peut reconnaître. Renoncer à la raison, ce serait accepter d’affirmer sans justification.</dd>
-<dt>Paradoxe</dt><dd>Il semble que croire sans preuve, ce soit précisément cesser de raisonner. Pourtant, de grands esprits rationnels ont été croyants, et la raison elle-même semble incapable de trancher la question de l’existence de Dieu.</dd>
-<dt>Problématique</dt><dd>Si la raison ne peut ni prouver ni réfuter ce que la foi affirme, la foi est-elle une démission de la pensée, ou peut-elle commencer là où la raison reconnaît ses propres limites ?</dd>
-<dt>Annonce du plan</dt><dd>Nous verrons d’abord que la croyance religieuse semble contraire à l’exigence rationnelle de preuve. Nous montrerons ensuite que la raison ne peut pourtant ni démontrer ni réfuter l’existence de Dieu. Nous nous demanderons enfin si la foi ne peut pas avoir ses raisons, à condition de ne pas se prendre pour un savoir.</dd>
+<dt><span class="repere r-exemple">Accroche</span></dt><dd>Blaise Pascal était l’un des plus grands mathématiciens de son temps : il a inventé une machine à calculer et posé les bases du calcul des probabilités. Il était aussi un croyant fervent, qui écrivait que c’est « le cœur qui sent Dieu, et non la raison ».</dd>
+<dt><span class="repere r-idee">Définitions</span></dt><dd>Croire, au sens religieux, c’est tenir pour vrai ce qu’on ne peut prouver, par confiance. La raison est la faculté de juger en s’appuyant sur des preuves et des principes que chacun peut reconnaître. Renoncer à la raison, ce serait accepter d’affirmer sans justification.</dd>
+<dt><span class="repere r-probleme">Paradoxe</span></dt><dd>Il semble que croire sans preuve, ce soit précisément cesser de raisonner. Pourtant, de grands esprits rationnels ont été croyants, et la raison elle-même semble incapable de trancher la question de l’existence de Dieu.</dd>
+<dt><span class="repere r-probleme">Problématique</span></dt><dd>Si la raison ne peut ni prouver ni réfuter ce que la foi affirme, la foi est-elle une démission de la pensée, ou peut-elle commencer là où la raison reconnaît ses propres limites ?</dd>
+<dt><span class="repere r-idee">Annonce du plan</span></dt><dd>Nous verrons d’abord que la croyance religieuse semble contraire à l’exigence rationnelle de preuve. Nous montrerons ensuite que la raison ne peut pourtant ni démontrer ni réfuter l’existence de Dieu. Nous nous demanderons enfin si la foi ne peut pas avoir ses raisons, à condition de ne pas se prendre pour un savoir.</dd>
 </dl>
 <h3>Un paragraphe (partie II, a)</h3>
 <dl class="distinctions">
-<dt>Idée</dt><dd>La raison ne peut pas démontrer l’existence de Dieu, mais elle ne peut pas non plus la réfuter.</dd>
-<dt>Argument</dt><dd>En effet, les preuves de l’existence de Dieu prétendent la tirer de son seul concept : l’être parfait aurait toutes les perfections, donc l’existence. Mais l’existence n’est pas une perfection qui s’ajouterait aux autres : elle ne se constate que par l’expérience, et Dieu dépasse toute expérience possible.</dd>
-<dt>Référence</dt><dd>C’est ce que montre Kant dans la <cite>Critique de la raison pure</cite> : « Être n’est évidemment pas un prédicat réel ». Cent thalers réels ne contiennent rien de plus, dans leur concept, que cent thalers possibles.</dd>
-<dt>Exemple</dt><dd>Je peux décrire avec précision le billet de loterie gagnant que j’aimerais avoir : ma description ne le fera pas exister dans ma poche.</dd>
-<dt>Retour au sujet</dt><dd>Si la raison ne peut trancher, croire n’est pas affirmer contre elle une chose qu’elle aurait réfutée : la question reste ouverte, et la foi peut prendre place dans l’espace que la raison laisse libre.</dd>
+<dt><span class="repere r-idee">Idée</span></dt><dd>La raison ne peut pas démontrer l’existence de Dieu, mais elle ne peut pas non plus la réfuter.</dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd>En effet, les preuves de l’existence de Dieu prétendent la tirer de son seul concept : l’être parfait aurait toutes les perfections, donc l’existence. Mais l’existence n’est pas une perfection qui s’ajouterait aux autres : elle ne se constate que par l’expérience, et Dieu dépasse toute expérience possible.</dd>
+<dt><span class="repere r-citation">Référence</span></dt><dd>C’est ce que montre Kant dans la <cite>Critique de la raison pure</cite> : « Être n’est évidemment pas un prédicat réel ». Cent thalers réels ne contiennent rien de plus, dans leur concept, que cent thalers possibles.</dd>
+<dt><span class="repere r-exemple">Exemple</span></dt><dd>Je peux décrire avec précision le billet de loterie gagnant que j’aimerais avoir : ma description ne le fera pas exister dans ma poche.</dd>
+<dt><span class="repere r-probleme">Retour au sujet</span></dt><dd>Si la raison ne peut trancher, croire n’est pas affirmer contre elle une chose qu’elle aurait réfutée : la question reste ouverte, et la foi peut prendre place dans l’espace que la raison laisse libre.</dd>
 </dl>
 </section>
 

@@ -8,6 +8,10 @@
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../outils.css">
+<script src="../notes.js" defer></script>
+<script src="../trous.js" defer></script>
+<script src="../ecoute.js" defer></script>
 </head>
 <body class="notion">
 <header class="entete">
@@ -17,6 +21,7 @@
     <a href="auteurs.html" aria-current="page">Auteurs</a>
     <a href="fiche.html">Fiche</a>
     <a href="carte.html">Carte mentale</a>
+    <a href="entrainement.html">S’entraîner</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
 </header>
@@ -53,7 +58,8 @@
 
 <section id="mode-emploi">
 <p>Les huit auteurs <strong>centraux</strong> ont une fiche complète. Les sept auteurs <strong>complémentaires</strong> ont une fiche courte : ils servent à appuyer ou à contester un argument. Pour réviser, cache le raisonnement et essaie de le reconstruire à partir du problème et de la thèse.</p>
-<p>Les citations <mark>surlignées</mark> sont les mêmes que dans le cours et la fiche : ce sont celles à savoir par cœur. La partie « Objections et réponses » contient des reconstructions : les objections sont parfois celles d’un autre philosophe, qui est alors nommé, parfois celles d’un lecteur d’aujourd’hui.</p>
+<p>Les citations <mark class="r-citation">surlignées</mark> sont les mêmes que dans le cours et la fiche : ce sont celles à savoir par cœur. La partie « Objections et réponses » contient des reconstructions : les objections sont parfois celles d’un autre philosophe, qui est alors nommé, parfois celles d’un lecteur d’aujourd’hui.</p>
+<p class="legende-reperes">Les mêmes couleurs partout sur le site : <span class="repere r-idee">l’idée</span> <span class="repere r-citation">la citation ou la référence</span> <span class="repere r-exemple">l’exemple</span> <span class="repere r-probleme">le problème ou l’objection</span></p>
 </section>
 
 <section id="comparer">
@@ -94,22 +100,22 @@
 <p class="these">La justice n’est pas l’intérêt du plus fort mais l’ordre de l’âme et de la cité : il vaut mieux subir l’injustice que la commettre.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe athénien, disciple de Socrate, fondateur de l’Académie. Ses dialogues mettent en scène Socrate face aux sophistes, qui enseignent l’art de convaincre et doutent qu’il existe une justice en soi.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>La République</cite>, livre I (Thrasymaque, 338c), livre II (l’anneau de Gygès, 359c-360d), livre IV (la justice dans la cité et dans l’âme, 433e-444e).</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>La République</cite>, livre I (Thrasymaque, 338c), livre II (l’anneau de Gygès, 359c-360d), livre IV (la justice dans la cité et dans l’âme, 433e-444e).</li>
 <li><cite>Gorgias</cite>, 469c (subir plutôt que commettre l’injustice), 478b (la peine comme remède), 483b (Calliclès).</li></ul></dd>
-<dt>Le problème</dt><dd><p>La justice est-elle un bien pour celui qui la pratique, ou seulement une contrainte qu’on subit par faiblesse ?</p></dd>
-<dt>Sa thèse</dt><dd><p>La justice est un bien en elle-même. Elle est l’harmonie de l’âme où chaque partie fait sa tâche sous la conduite de la raison. L’injuste, même puissant, est malheureux.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Thrasymaque soutient que la justice est l’intérêt du plus fort ; Glaucon, qu’on n’est juste que par contrainte.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>La justice est-elle un bien pour celui qui la pratique, ou seulement une contrainte qu’on subit par faiblesse ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>La justice est un bien en elle-même. Elle est l’harmonie de l’âme où chaque partie fait sa tâche sous la conduite de la raison. L’injuste, même puissant, est malheureux.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Thrasymaque soutient que la justice est l’intérêt du plus fort ; Glaucon, qu’on n’est juste que par contrainte.</li>
 <li>Pour répondre, Platon cherche la justice dans la cité, où elle est plus visible.</li>
 <li>Une cité est juste quand chacun accomplit sa propre tâche sans empiéter sur celle des autres.</li>
 <li>L’âme a les mêmes parties : la raison, le courage, les désirs. Elle est juste quand la raison gouverne.</li>
 <li>L’injustice est donc une maladie de l’âme ; la commettre est pire que la subir, et la peine juste est un remède.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Sophiste :</strong> maître de rhétorique, qui enseigne à convaincre plutôt qu’à chercher le vrai.</li>
 <li><strong>Harmonie de l’âme :</strong> l’accord des parties de l’âme sous l’autorité de la raison.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote><q>Je soutiens, moi, que la justice n’est autre chose que l’intérêt du plus fort.</q><footer><cite>La République</cite>, I, 338c, traduction Chambry. C’est Thrasymaque qui parle.</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote><q>Je soutiens, moi, que la justice n’est autre chose que l’intérêt du plus fort.</q><footer><cite>La République</cite>, I, 338c, traduction Chambry. C’est Thrasymaque qui parle.</footer></blockquote>
 <blockquote class="cle"><q>On n’est pas juste par choix, mais par contrainte.</q><footer><cite>La République</cite>, II, 360c. C’est Glaucon qui parle, pour éprouver Socrate.</footer></blockquote>
 <blockquote class="cle"><q>S’il me fallait absolument commettre l’injustice ou la subir, je préférerais la subir plutôt que de la commettre.</q><footer><cite>Gorgias</cite>, 469c, traduction Chambry</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Platon : l’anneau de Gygès. Un exemple actuel : celui qui fraude quand il est sûr de ne pas être contrôlé.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Chacun à sa place, c’est une société de castes.</strong> Un lecteur moderne trouvera inquiétante une cité où chacun a une tâche fixée. On peut garder l’idée de l’ordre intérieur sans garder ce modèle politique.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Platon : l’anneau de Gygès. Un exemple actuel : celui qui fraude quand il est sûr de ne pas être contrôlé.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Chacun à sa place, c’est une société de castes.</strong> Un lecteur moderne trouvera inquiétante une cité où chacun a une tâche fixée. On peut garder l’idée de l’ordre intérieur sans garder ce modèle politique.</li>
 <li><strong>L’injuste puissant semble heureux.</strong> Platon répond que ce bonheur est une apparence : celui qui ne se gouverne pas est esclave de désirs insatiables.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Hobbes :</strong> pas de justice avant la loi, ce que Platon refuse.</li>
 <li><strong>Aristote :</strong> reprend l’idée de la justice comme vertu, en la définissant par l’égalité.</li>
@@ -124,11 +130,11 @@
 <p class="these">Le juste est l’égal : égalité stricte dans les échanges, égalité proportionnelle dans les partages, et l’équité corrige la loi.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe grec, élève de Platon, fondateur du Lycée. Il part de ce que disent les hommes et des usages de la cité pour en dégager les distinctions.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Éthique à Nicomaque</cite>, livre V : la justice, ses espèces, l’équité (1131a, 1137b).</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Éthique à Nicomaque</cite>, livre V : la justice, ses espèces, l’équité (1131a, 1137b).</li>
 <li>Livre VIII : l’amitié et la justice (1155a).</li></ul></dd>
-<dt>Le problème</dt><dd><p>Si la justice est l’égalité, comment expliquer que l’égalité stricte soit parfois injuste ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Il y a deux égalités : arithmétique dans les échanges et les réparations, proportionnelle dans la distribution des biens communs. La loi, toujours générale, doit être corrigée par l’équité.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>L’injuste veut plus que sa part : l’injustice est l’inégalité, donc le juste est l’égal.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Si la justice est l’égalité, comment expliquer que l’égalité stricte soit parfois injuste ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Il y a deux égalités : arithmétique dans les échanges et les réparations, proportionnelle dans la distribution des biens communs. La loi, toujours générale, doit être corrigée par l’équité.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>L’injuste veut plus que sa part : l’injustice est l’inégalité, donc le juste est l’égal.</li>
 <li>Dans les échanges et les dommages, peu importe qui l’on est : le juge rétablit l’égalité rompue.</li>
 <li>Dans les partages, il faut tenir compte du mérite : donner autant à des personnes inégales serait injuste.</li>
 <li>Les querelles naissent quand cette proportion est violée.</li>
@@ -136,11 +142,11 @@
 <dt>Concepts</dt><dd><ul><li><strong>Justice corrective (commutative) :</strong> égalité arithmétique entre les parties.</li>
 <li><strong>Justice distributive :</strong> égalité proportionnelle au mérite.</li>
 <li><strong>Équité :</strong> correction de la loi dans le cas particulier.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>La justice consiste donc dans une sorte de proportion.</q><footer><cite>Éthique à Nicomaque</cite>, V, 1131a, traduction Thurot</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>La justice consiste donc dans une sorte de proportion.</q><footer><cite>Éthique à Nicomaque</cite>, V, 1131a, traduction Thurot</footer></blockquote>
 <blockquote class="cle"><q>L’équitable, bien qu’il soit juste, n’est pas exactement conforme à la loi, mais il est plutôt une modification avantageuse du juste qui est rigoureusement légal. Cela vient de ce que toute loi est générale.</q><footer><cite>Éthique à Nicomaque</cite>, V, 1137b, traduction Thurot</footer></blockquote>
 <blockquote class="cle"><q>Supposez les hommes unis par l’amitié, ils n’auraient pas besoin de la justice ; mais, en les supposant justes, ils auront encore besoin de l’amitié.</q><footer><cite>Éthique à Nicomaque</cite>, VIII, 1155a, traduction Thurot</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Un exemple actuel : la note d’un devoir (proportionnelle au travail rendu), le remboursement d’un objet cassé (égalité stricte), le tiers-temps d’un élève dyslexique (équité).</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Le critère du mérite reste indéterminé.</strong> Aristote le reconnaît : démocrates, oligarques et aristocrates ne l’entendent pas de la même façon. Sa théorie donne une forme, pas un contenu.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Un exemple actuel : la note d’un devoir (proportionnelle au travail rendu), le remboursement d’un objet cassé (égalité stricte), le tiers-temps d’un élève dyslexique (équité).</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Le critère du mérite reste indéterminé.</strong> Aristote le reconnaît : démocrates, oligarques et aristocrates ne l’entendent pas de la même façon. Sa théorie donne une forme, pas un contenu.</li>
 <li><strong>L’équité ouvre la porte à l’arbitraire.</strong> Aristote la limite : elle doit suivre l’intention du législateur.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Marx :</strong> remplace le mérite par le besoin.</li>
 <li><strong>Rawls :</strong> refuse de fonder les parts sur des talents dus au hasard.</li>
@@ -155,19 +161,19 @@
 <p class="these">Il n’y a ni juste ni injuste avant la loi : la justice naît du contrat et du pouvoir qui le fait respecter.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe anglais, témoin des guerres civiles de son pays. Il veut fonder la politique sur une méthode rigoureuse, à partir des passions humaines.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Léviathan</cite> (1651), chapitre 13 : l’état de nature ; chapitres 14-15 : le contrat et la justice comme respect des conventions.</li></ul></dd>
-<dt>Le problème</dt><dd><p>D’où viennent le juste et l’injuste, si les hommes sont naturellement égaux et rivaux ?</p></dd>
-<dt>Sa thèse</dt><dd><p>À l’état de nature, chacun a droit à tout : rien n’y est injuste. La justice commence avec le contrat, et consiste à tenir ses engagements sous l’autorité d’un souverain.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Les hommes sont à peu près égaux en force et en esprit, donc chacun peut menacer chacun.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Léviathan</cite> (1651), chapitre 13 : l’état de nature ; chapitres 14-15 : le contrat et la justice comme respect des conventions.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>D’où viennent le juste et l’injuste, si les hommes sont naturellement égaux et rivaux ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>À l’état de nature, chacun a droit à tout : rien n’y est injuste. La justice commence avec le contrat, et consiste à tenir ses engagements sous l’autorité d’un souverain.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Les hommes sont à peu près égaux en force et en esprit, donc chacun peut menacer chacun.</li>
 <li>Sans pouvoir commun, c’est la guerre de chacun contre chacun.</li>
 <li>Dans cette guerre, la force et la ruse sont des vertus ; il n’y a ni loi ni injustice.</li>
 <li>Pour la paix, les hommes conviennent de transférer leur droit à un souverain.</li>
 <li>Être juste, c’est alors respecter les conventions et les lois.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>État de nature :</strong> la condition des hommes sans pouvoir commun.</li>
 <li><strong>Contrat :</strong> l’accord par lequel chacun renonce à son droit sur toutes choses.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Là où il n’y a pas de pouvoir commun, il n’y a pas de loi ; là où il n’y a pas de loi, il n’y a pas d’injustice.</q><footer><cite>Léviathan</cite>, chapitre 13, traduit de l’anglais pour ce cours</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Un exemple actuel : les régions sans État, où règnent les bandes armées, montrent que sans pouvoir commun personne n’est en sûreté.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Aucune loi ne pourrait alors être injuste.</strong> C’est l’objection du droit naturel. Hobbes répondrait que le pire des souverains vaut mieux que la guerre civile.</li>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Là où il n’y a pas de pouvoir commun, il n’y a pas de loi ; là où il n’y a pas de loi, il n’y a pas d’injustice.</q><footer><cite>Léviathan</cite>, chapitre 13, traduit de l’anglais pour ce cours</footer></blockquote></dd>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Un exemple actuel : les régions sans État, où règnent les bandes armées, montrent que sans pouvoir commun personne n’est en sûreté.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Aucune loi ne pourrait alors être injuste.</strong> C’est l’objection du droit naturel. Hobbes répondrait que le pire des souverains vaut mieux que la guerre civile.</li>
 <li><strong>Le souverain lui-même n’est soumis à rien.</strong> C’est ce que lui reprochera Locke.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Platon :</strong> la justice est antérieure à la loi.</li>
 <li><strong>Locke :</strong> il y a une loi naturelle avant l’État.</li>
@@ -182,21 +188,21 @@
 <p class="these">Nous ne connaissons pas la vraie justice : les lois varient avec les frontières, et l’on a fait que ce qui est fort soit juste.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Mathématicien, physicien et penseur chrétien français. Les <cite>Pensées</cite> sont des notes pour une apologie du christianisme, publiées après sa mort, qui décrivent la misère de l’homme sans Dieu.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Pensées</cite>, fragments 294 (« Plaisante justice »), 296 (« un tiers indifférent ») et 298 (« Justice, force »), édition Brunschvicg.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Si la justice était connue, pourquoi les lois changent-elles d’un pays à l’autre ?</p></dd>
-<dt>Sa thèse</dt><dd><p>La justice véritable existe, mais l’homme ne la connaît plus. Faute de mieux, il faut obéir aux lois établies, car elles assurent la paix ; et l’on a donné à la force l’apparence de la justice.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Si nous connaissions la justice, elle serait la même partout.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Pensées</cite>, fragments 294 (« Plaisante justice »), 296 (« un tiers indifférent ») et 298 (« Justice, force »), édition Brunschvicg.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Si la justice était connue, pourquoi les lois changent-elles d’un pays à l’autre ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>La justice véritable existe, mais l’homme ne la connaît plus. Faute de mieux, il faut obéir aux lois établies, car elles assurent la paix ; et l’on a donné à la force l’apparence de la justice.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Si nous connaissions la justice, elle serait la même partout.</li>
 <li>Or tout ce qui est juste ou injuste change avec le climat.</li>
 <li>Donc nos lois reposent sur la coutume, non sur la justice.</li>
 <li>La justice sans la force est impuissante ; il faut les unir.</li>
 <li>Ne pouvant rendre la justice forte, on a rendu la force juste : obéir aux lois établies évite la guerre civile.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Coutume :</strong> l’habitude collective qui donne aux lois leur autorité.</li>
 <li><strong>Force :</strong> ce qui s’impose sans discussion, à la différence de la justice, toujours disputée.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Plaisante justice qu’une rivière borne ! Vérité au deçà des Pyrénées, erreur au delà.</q><footer><cite>Pensées</cite>, 294</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Plaisante justice qu’une rivière borne ! Vérité au deçà des Pyrénées, erreur au delà.</q><footer><cite>Pensées</cite>, 294</footer></blockquote>
 <blockquote class="cle"><q>La justice sans la force est impuissante ; la force sans la justice est tyrannique.</q><footer><cite>Pensées</cite>, 298</footer></blockquote>
 <blockquote><q>Ne pouvant faire que ce qui est juste fût fort, on a fait que ce qui est fort fût juste.</q><footer><cite>Pensées</cite>, 298</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Pascal : un homme a le droit de me tuer parce qu’il habite de l’autre côté de l’eau et que son prince est en guerre contre le mien. Un exemple actuel : un même acte puni différemment selon les pays.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Pascal justifie l’ordre établi.</strong> Il prône l’obéissance par prudence, non par respect. Mais il ne dit jamais que les lois sont justes.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Pascal : un homme a le droit de me tuer parce qu’il habite de l’autre côté de l’eau et que son prince est en guerre contre le mien. Un exemple actuel : un même acte puni différemment selon les pays.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Pascal justifie l’ordre établi.</strong> Il prône l’obéissance par prudence, non par respect. Mais il ne dit jamais que les lois sont justes.</li>
 <li><strong>La diversité des lois ne prouve pas l’absence de justice.</strong> Les droits de l’homme sont aujourd’hui reconnus presque partout.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Hobbes :</strong> fonde aussi l’obéissance sur la peur de la guerre civile.</li>
 <li><strong>Thrasymaque :</strong> Pascal constate le même règne de la force, sans s’en réjouir.</li>
@@ -211,21 +217,21 @@
 <p class="these">L’inégalité politique est l’œuvre des hommes ; un pacte juste substitue une égalité de droit aux inégalités de nature.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe et écrivain genevois. Il attaque une société qui a rendu les hommes inégaux et dépendants, et cherche les conditions d’un ordre politique légitime.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Discours sur l’origine et les fondements de l’inégalité parmi les hommes</cite> (1755) : les deux sortes d’inégalités ; la propriété.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Discours sur l’origine et les fondements de l’inégalité parmi les hommes</cite> (1755) : les deux sortes d’inégalités ; la propriété.</li>
 <li><cite>Du contrat social</cite> (1762), I, 9 (égalité morale et légitime) ; II, 6 (la loi).</li></ul></dd>
-<dt>Le problème</dt><dd><p>D’où viennent les inégalités entre les hommes, et lesquelles sont légitimes ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Les inégalités naturelles sont faibles ; les inégalités sociales sont nées de la propriété et des conventions. Un contrat juste rend les hommes égaux en droit, et la loi donne à la justice la force qui lui manque.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Il faut distinguer l’inégalité naturelle (force, santé) et l’inégalité politique (richesse, pouvoir).</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>D’où viennent les inégalités entre les hommes, et lesquelles sont légitimes ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Les inégalités naturelles sont faibles ; les inégalités sociales sont nées de la propriété et des conventions. Un contrat juste rend les hommes égaux en droit, et la loi donne à la justice la force qui lui manque.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Il faut distinguer l’inégalité naturelle (force, santé) et l’inégalité politique (richesse, pouvoir).</li>
 <li>La seconde naît avec la propriété : « Ceci est à moi ».</li>
 <li>Une justice naturelle existe, mais sans sanction elle fait « le bien du méchant et le mal du juste ».</li>
 <li>Il faut donc des lois, et des lois qui viennent de tous et s’appliquent à tous.</li>
 <li>Le pacte rend égaux en droit ceux que la nature avait faits inégaux.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Inégalité naturelle / politique :</strong> l’une vient de la nature, l’autre des conventions.</li>
 <li><strong>Volonté générale :</strong> la volonté du peuple en tant que tel, qui vise le bien commun.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>Je conçois dans l’espèce humaine deux sortes d’inégalités : l’une, que j’appelle naturelle ou physique […] ; l’autre qu’on peut appeler inégalité morale ou politique parce qu’elle dépend d’une sorte de convention.</q><footer><cite>Discours sur l’inégalité</cite>, 1755</footer></blockquote>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>Je conçois dans l’espèce humaine deux sortes d’inégalités : l’une, que j’appelle naturelle ou physique […] ; l’autre qu’on peut appeler inégalité morale ou politique parce qu’elle dépend d’une sorte de convention.</q><footer><cite>Discours sur l’inégalité</cite>, 1755</footer></blockquote>
 <blockquote class="cle"><q>Au lieu de détruire l’égalité naturelle, le pacte fondamental substitue au contraire une égalité morale et légitime à ce que la nature avait pu mettre d’inégalité physique entre les hommes.</q><footer><cite>Du contrat social</cite>, I, 9</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Rousseau : le premier qui enclôt un terrain et dit « Ceci est à moi ». Un exemple actuel : l’héritage, qui transmet des inégalités sans rapport avec le mérite.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Rousseau idéalise l’état de nature.</strong> Il précise qu’il s’agit d’une hypothèse pour juger notre état présent, non d’un récit historique.</li>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Rousseau : le premier qui enclôt un terrain et dit « Ceci est à moi ». Un exemple actuel : l’héritage, qui transmet des inégalités sans rapport avec le mérite.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Rousseau idéalise l’état de nature.</strong> Il précise qu’il s’agit d’une hypothèse pour juger notre état présent, non d’un récit historique.</li>
 <li><strong>La volonté générale peut écraser l’individu.</strong> C’est le reproche des libéraux ; Rousseau répond qu’elle ne peut vouloir que ce qui vaut également pour tous.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Hobbes :</strong> Rousseau refuse que la force fasse le droit.</li>
 <li><strong>Marx :</strong> radicalise la critique de la propriété.</li>
@@ -240,20 +246,20 @@
 <p class="these">On ne punit un homme que parce qu’il est coupable, jamais pour l’exemple : la peine est due, et la personne ne doit jamais être un simple moyen.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe allemand des Lumières, auteur des trois <cite>Critiques</cite>. Sa morale repose sur la dignité de la personne ; sa <cite>Doctrine du droit</cite> (1797) en tire les conséquences pour le droit et la peine.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Doctrine du droit</cite>, droit public, remarque sur le droit de punir.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Doctrine du droit</cite>, droit public, remarque sur le droit de punir.</li>
 <li><cite>Fondements de la métaphysique des mœurs</cite> (1785), II : la personne comme fin.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Qu’est-ce qui justifie la peine : son utilité, ou la faute du coupable ?</p></dd>
-<dt>Sa thèse</dt><dd><p>La peine se justifie par la culpabilité seule. Elle doit être égale au crime. Punir pour l’utilité, c’est se servir d’un homme comme d’une chose.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Toute personne doit être traitée comme une fin, jamais simplement comme un moyen.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Qu’est-ce qui justifie la peine : son utilité, ou la faute du coupable ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>La peine se justifie par la culpabilité seule. Elle doit être égale au crime. Punir pour l’utilité, c’est se servir d’un homme comme d’une chose.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Toute personne doit être traitée comme une fin, jamais simplement comme un moyen.</li>
 <li>Punir un homme pour dissuader les autres, c’est l’utiliser comme moyen.</li>
 <li>La peine ne peut donc être justifiée que par ce qu’il a fait.</li>
 <li>Elle doit alors être proportionnée au crime : c’est le principe d’égalité, le talion « bien compris ».</li>
 <li>Il en conclut, avec rigueur, que le meurtrier doit être puni de mort.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Rétribution :</strong> la peine comme réponse due à la faute.</li>
 <li><strong>Talion :</strong> l’égalité entre la peine et le crime.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>La peine juridique […] ne peut jamais être décrétée simplement comme un moyen d’arriver à un bien, soit au profit du criminel lui-même, soit au profit de la société civile ; on ne doit jamais la lui appliquer que parce qu’il s’est rendu coupable.</q><footer><cite>Doctrine du droit</cite>, traduction Barni</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Celui de Kant : le peuple d’une île qui se disperse devrait d’abord exécuter le dernier meurtrier. Un exemple actuel : le refus de condamner un innocent pour calmer l’opinion.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Le talion justifie la peine de mort.</strong> C’est la conclusion de Kant, que la plupart des démocraties ont rejetée. On peut garder son principe (ne punir que le coupable, proportionnellement) sans cette conséquence.</li>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>La peine juridique […] ne peut jamais être décrétée simplement comme un moyen d’arriver à un bien, soit au profit du criminel lui-même, soit au profit de la société civile ; on ne doit jamais la lui appliquer que parce qu’il s’est rendu coupable.</q><footer><cite>Doctrine du droit</cite>, traduction Barni</footer></blockquote></dd>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Celui de Kant : le peuple d’une île qui se disperse devrait d’abord exécuter le dernier meurtrier. Un exemple actuel : le refus de condamner un innocent pour calmer l’opinion.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Le talion justifie la peine de mort.</strong> C’est la conclusion de Kant, que la plupart des démocraties ont rejetée. On peut garder son principe (ne punir que le coupable, proportionnellement) sans cette conséquence.</li>
 <li><strong>Une peine inutile reste une souffrance gratuite.</strong> C’est l’objection de Beccaria.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Beccaria :</strong> justifie la peine par son utilité.</li>
 <li><strong>Platon :</strong> voit dans la peine un bien pour le coupable.</li>
@@ -268,20 +274,20 @@
 <p class="these">L’égalité des droits est formelle et masque l’exploitation ; une société juste donnerait à chacun selon ses besoins.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe et économiste allemand, exilé à Londres. Il analyse le capitalisme comme une société de classes, où ceux qui possèdent les moyens de production exploitent ceux qui n’ont que leur travail. Ses textes sont cités ici traduits de l’allemand ou résumés.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Critique du programme de Gotha</cite> (1875) : la répartition selon le travail et selon les besoins.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Critique du programme de Gotha</cite> (1875) : la répartition selon le travail et selon les besoins.</li>
 <li><cite>Le Capital</cite> (1867) : l’exploitation (résumé ici).</li></ul></dd>
-<dt>Le problème</dt><dd><p>Une société qui proclame l’égalité des droits est-elle juste si les conditions de vie restent profondément inégales ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Non. L’égalité juridique cache l’inégalité réelle. La justice exige de transformer les rapports de production, jusqu’à une société où chacun recevrait selon ses besoins.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Le patron et l’ouvrier signent un contrat libre et égal en droit.</li>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Une société qui proclame l’égalité des droits est-elle juste si les conditions de vie restent profondément inégales ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Non. L’égalité juridique cache l’inégalité réelle. La justice exige de transformer les rapports de production, jusqu’à une société où chacun recevrait selon ses besoins.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Le patron et l’ouvrier signent un contrat libre et égal en droit.</li>
 <li>Mais l’ouvrier, qui ne possède rien, n’a pas d’autre choix que de vendre sa force de travail.</li>
 <li>Le patron s’approprie une partie de la valeur produite : c’est l’exploitation.</li>
 <li>Même payer chacun selon son travail resterait inégal, car les forces et les charges diffèrent.</li>
 <li>Une société d’abondance pourrait enfin donner à chacun selon ses besoins.</li></ol></dd>
 <dt>Concepts</dt><dd><ul><li><strong>Égalité formelle / réelle :</strong> égalité devant la loi / égalité des conditions de vie.</li>
 <li><strong>Exploitation :</strong> l’appropriation du travail d’autrui sans contrepartie équivalente.</li></ul></dd>
-<dt>Citations</dt><dd><blockquote class="cle"><q>De chacun selon ses capacités, à chacun selon ses besoins !</q><footer><cite>Critique du programme de Gotha</cite>, 1875, traduit de l’allemand ; la formule circulait déjà avant lui chez des socialistes français</footer></blockquote></dd>
-<dt>Exemples</dt><dd><p>Un exemple actuel : deux élèves également doués, dont l’un doit travailler le soir pour aider sa famille.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>Les régimes qui se sont réclamés de Marx ont été tyranniques.</strong> On peut répondre qu’ils ont trahi son idée d’émancipation, mais la question de la contrainte nécessaire pour imposer l’égalité reste posée.</li>
+<dt><span class="repere r-citation">Citations</span></dt><dd><blockquote class="cle"><q>De chacun selon ses capacités, à chacun selon ses besoins !</q><footer><cite>Critique du programme de Gotha</cite>, 1875, traduit de l’allemand ; la formule circulait déjà avant lui chez des socialistes français</footer></blockquote></dd>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Un exemple actuel : deux élèves également doués, dont l’un doit travailler le soir pour aider sa famille.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>Les régimes qui se sont réclamés de Marx ont été tyranniques.</strong> On peut répondre qu’ils ont trahi son idée d’émancipation, mais la question de la contrainte nécessaire pour imposer l’égalité reste posée.</li>
 <li><strong>Le besoin peut-il être le seul critère ?</strong> Nozick répond que ce serait disposer du travail des autres sans leur accord.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Rousseau :</strong> avait déjà vu dans la propriété l’origine de l’inégalité.</li>
 <li><strong>Rawls :</strong> cherche à corriger les inégalités sans abolir le marché.</li>
@@ -296,10 +302,10 @@
 <p class="these">Une société juste est celle dont on choisirait les principes derrière un voile d’ignorance : libertés égales, et inégalités seulement si elles profitent aux plus défavorisés.</p>
 <dl>
 <dt>Qui est-il ?</dt><dd><p>Philosophe américain, professeur à Harvard. <cite>Théorie de la justice</cite> (1971) a renouvelé la philosophie politique. Son texte n’est pas dans le domaine public : il est résumé ici.</p></dd>
-<dt>Œuvres et passages</dt><dd><ul><li><cite>Théorie de la justice</cite> (1971) : la position originelle, le voile d’ignorance, les deux principes.</li></ul></dd>
-<dt>Le problème</dt><dd><p>Comment trouver des principes de justice que chacun puisse accepter, alors que chacun juge selon sa place ?</p></dd>
-<dt>Sa thèse</dt><dd><p>Il faut imaginer qu’on choisit les règles sans connaître sa future place. On choisirait alors l’égalité des libertés de base, l’égalité équitable des chances, et des inégalités qui améliorent le sort des plus défavorisés.</p></dd>
-<dt>Son raisonnement</dt><dd><ol><li>Nos intérêts faussent notre jugement sur la justice.</li>
+<dt><span class="repere r-citation">Œuvres et passages</span></dt><dd><ul><li><cite>Théorie de la justice</cite> (1971) : la position originelle, le voile d’ignorance, les deux principes.</li></ul></dd>
+<dt><span class="repere r-probleme">Le problème</span></dt><dd><p>Comment trouver des principes de justice que chacun puisse accepter, alors que chacun juge selon sa place ?</p></dd>
+<dt><span class="repere r-idee">Sa thèse</span></dt><dd><p>Il faut imaginer qu’on choisit les règles sans connaître sa future place. On choisirait alors l’égalité des libertés de base, l’égalité équitable des chances, et des inégalités qui améliorent le sort des plus défavorisés.</p></dd>
+<dt><span class="repere r-idee">Son raisonnement</span></dt><dd><ol><li>Nos intérêts faussent notre jugement sur la justice.</li>
 <li>Plaçons-nous derrière un voile d’ignorance : nous ignorons notre richesse, nos talents, notre sexe.</li>
 <li>Personne ne voudrait risquer d’être sacrifié : on protégerait d’abord les libertés de chacun.</li>
 <li>On accepterait des inégalités si elles motivent et enrichissent tout le monde, y compris les plus pauvres.</li>
@@ -307,9 +313,9 @@
 <dt>Concepts</dt><dd><ul><li><strong>Voile d’ignorance :</strong> la fiction d’un choix fait sans connaître sa place.</li>
 <li><strong>Principe de différence :</strong> les inégalités ne sont justes que si elles profitent aux plus défavorisés.</li>
 <li><strong>Justice comme équité :</strong> des principes justes parce que choisis dans une situation équitable.</li></ul></dd>
-<dt>Citations</dt><dd><p>Pas de citation ici : le texte n’est pas dans le domaine public. Retiens les expressions « voile d’ignorance » et « principe de différence ».</p></dd>
-<dt>Exemples</dt><dd><p>Un exemple actuel : les bourses d’études financées par l’impôt, qui ouvrent les positions sociales aux enfants de milieux modestes.</p></dd>
-<dt>Objections et réponses</dt><dd><ul><li><strong>On peut aimer le risque.</strong> Un joueur choisirait peut-être une société très inégale en espérant être riche. Rawls répond que l’enjeu, une vie entière, rend ce pari déraisonnable.</li>
+<dt><span class="repere r-citation">Citations</span></dt><dd><p>Pas de citation ici : le texte n’est pas dans le domaine public. Retiens les expressions « voile d’ignorance » et « principe de différence ».</p></dd>
+<dt><span class="repere r-exemple">Exemples</span></dt><dd><p>Un exemple actuel : les bourses d’études financées par l’impôt, qui ouvrent les positions sociales aux enfants de milieux modestes.</p></dd>
+<dt><span class="repere r-probleme">Objections et réponses</span></dt><dd><ul><li><strong>On peut aimer le risque.</strong> Un joueur choisirait peut-être une société très inégale en espérant être riche. Rawls répond que l’enjeu, une vie entière, rend ce pari déraisonnable.</li>
 <li><strong>La redistribution viole la propriété.</strong> C’est l’objection de Nozick.</li></ul></dd>
 <dt>Face aux autres</dt><dd><ul><li><strong>Rousseau :</strong> Rawls reprend la tradition du contrat social.</li>
 <li><strong>Kant :</strong> il refuse comme lui de sacrifier une personne au bien-être général.</li>
@@ -328,9 +334,9 @@
 <p class="oeuvre">Vers 525-456 av. J.-C. Dans le cours : chapitre <a href="cours.html#ch5">5</a></p>
 <p class="these">Le cycle des vengeances ne s’arrête qu’avec l’institution d’un tribunal.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>L’Orestie</cite> (458 av. J.-C.), trilogie tragique : <cite>Agamemnon</cite>, <cite>Les Choéphores</cite>, <cite>Les Euménides</cite>. Résumé ici sans citation.</p></dd>
-<dt>Argument</dt><dd><p>Chaque meurtre venge le précédent. Athéna institue l’Aréopage pour juger Oreste ; les Érinyes deviennent les Bienveillantes. La justice de la cité remplace la vengeance.</p></dd>
-<dt>Limite</dt><dd><p>C’est un mythe : il montre le passage, il ne dit pas comment juger.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>L’Orestie</cite> (458 av. J.-C.), trilogie tragique : <cite>Agamemnon</cite>, <cite>Les Choéphores</cite>, <cite>Les Euménides</cite>. Résumé ici sans citation.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Chaque meurtre venge le précédent. Athéna institue l’Aréopage pour juger Oreste ; les Érinyes deviennent les Bienveillantes. La justice de la cité remplace la vengeance.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>C’est un mythe : il montre le passage, il ne dit pas comment juger.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour les sujets sur la vengeance et le rôle du tribunal.</p></dd>
 </dl>
 </article>
@@ -340,9 +346,9 @@
 <p class="oeuvre">1632-1704. Dans le cours : chapitre <a href="cours.html#ch5">5</a></p>
 <p class="these">Nul ne doit être juge dans sa propre cause : c’est pourquoi les hommes instituent des juges.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Second Traité du gouvernement civil</cite> (1690), § 13. Philosophe anglais, défenseur des droits naturels (vie, liberté, propriété). Résumé et traduit de l’anglais.</p></dd>
-<dt>Argument</dt><dd><p>À l’état de nature, chacun peut punir celui qui viole la loi naturelle. Mais l’amour de soi rend partial, et la passion pousse à punir trop. Le gouvernement civil remédie à cet inconvénient, à condition que le souverain ne soit pas lui-même juge et partie.</p></dd>
-<dt>Limite</dt><dd><p>Les droits naturels qu’il invoque, dont la propriété, sont eux-mêmes discutés (Rousseau, Marx).</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Second Traité du gouvernement civil</cite> (1690), § 13. Philosophe anglais, défenseur des droits naturels (vie, liberté, propriété). Résumé et traduit de l’anglais.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>À l’état de nature, chacun peut punir celui qui viole la loi naturelle. Mais l’amour de soi rend partial, et la passion pousse à punir trop. Le gouvernement civil remédie à cet inconvénient, à condition que le souverain ne soit pas lui-même juge et partie.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Les droits naturels qu’il invoque, dont la propriété, sont eux-mêmes discutés (Rousseau, Marx).</p></dd>
 <dt>En dissertation</dt><dd><p>Pour montrer que la justice suppose un tiers, et pour défendre l’idée de droits antérieurs à l’État.</p></dd>
 </dl>
 </article>
@@ -352,10 +358,10 @@
 <p class="oeuvre">1711-1776. Dans le cours : chapitre <a href="cours.html#ch8">8</a></p>
 <p class="these">La justice est une vertu artificielle, née de l’égoïsme des hommes et de la rareté des biens.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Traité de la nature humaine</cite> (1739-1740), livre III, partie II, section 2. Philosophe écossais.</p></dd>
-<dt>Argument</dt><dd><p>Dans l’abondance, ou si chacun aimait les autres comme lui-même, la justice serait inutile. Elle est une convention utile, que nous approuvons parce qu’elle sert l’intérêt de tous.</p></dd>
-<dt>Citation</dt><dd><blockquote class="cle"><q>C’est seulement de l’égoïsme et de la générosité limitée des hommes, joints à la maigre provision que la nature a faite pour leurs besoins, que la justice tire son origine.</q><footer><cite>Traité de la nature humaine</cite>, III, II, 2, traduit de l’anglais pour ce cours</footer></blockquote></dd>
-<dt>Limite</dt><dd><p>Si la justice n’est qu’utile, que dire quand l’injustice est avantageuse ? C’est la question de Gygès.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Traité de la nature humaine</cite> (1739-1740), livre III, partie II, section 2. Philosophe écossais.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Dans l’abondance, ou si chacun aimait les autres comme lui-même, la justice serait inutile. Elle est une convention utile, que nous approuvons parce qu’elle sert l’intérêt de tous.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote class="cle"><q>C’est seulement de l’égoïsme et de la générosité limitée des hommes, joints à la maigre provision que la nature a faite pour leurs besoins, que la justice tire son origine.</q><footer><cite>Traité de la nature humaine</cite>, III, II, 2, traduit de l’anglais pour ce cours</footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Si la justice n’est qu’utile, que dire quand l’injustice est avantageuse ? C’est la question de Gygès.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour les sujets sur l’origine de la justice et sur ses limites.</p></dd>
 </dl>
 </article>
@@ -365,10 +371,10 @@
 <p class="oeuvre">1738-1794. Dans le cours : chapitres <a href="cours.html#ch5">5</a>, <a href="cours.html#ch6">6</a></p>
 <p class="these">La peine n’a pour but que d’empêcher de nuire et de dissuader : toute cruauté inutile est tyrannique.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Des délits et des peines</cite> (1764). Juriste italien des Lumières, lu dans toute l’Europe ; il combat la torture et la peine de mort.</p></dd>
-<dt>Argument</dt><dd><p>La peine ne peut défaire le crime. Elle doit seulement prévenir. Ce qui dissuade est sa certitude, non sa cruauté ; des supplices atroces rendent les mœurs plus féroces.</p></dd>
-<dt>Citation</dt><dd><blockquote class="cle"><q>Les châtiments n’ont pour but que d’empêcher le coupable de nuire désormais à la société, et de détourner ses concitoyens de la voie du crime.</q><footer><cite>Des délits et des peines</cite>, « De la douceur des peines », traduction Collin de Plancy</footer></blockquote></dd>
-<dt>Limite</dt><dd><p>Si seule l’utilité compte, pourquoi ne pas punir un innocent pour l’exemple ? C’est l’objection de Kant.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Des délits et des peines</cite> (1764). Juriste italien des Lumières, lu dans toute l’Europe ; il combat la torture et la peine de mort.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>La peine ne peut défaire le crime. Elle doit seulement prévenir. Ce qui dissuade est sa certitude, non sa cruauté ; des supplices atroces rendent les mœurs plus féroces.</p></dd>
+<dt><span class="repere r-citation">Citation</span></dt><dd><blockquote class="cle"><q>Les châtiments n’ont pour but que d’empêcher le coupable de nuire désormais à la société, et de détourner ses concitoyens de la voie du crime.</q><footer><cite>Des délits et des peines</cite>, « De la douceur des peines », traduction Collin de Plancy</footer></blockquote></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Si seule l’utilité compte, pourquoi ne pas punir un innocent pour l’exemple ? C’est l’objection de Kant.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour les sujets sur la peine, la peine de mort et la présomption d’innocence.</p></dd>
 </dl>
 </article>
@@ -378,9 +384,9 @@
 <p class="oeuvre">1770-1831. Dans le cours : chapitre <a href="cours.html#ch5">5</a></p>
 <p class="these">La vengeance, acte d’une volonté particulière, appelle une nouvelle vengeance ; seule la peine prononcée par une autorité impartiale y met fin.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Principes de la philosophie du droit</cite> (1820), § 102. Philosophe allemand. Résumé ici sans citation.</p></dd>
-<dt>Argument</dt><dd><p>La vengeance est juste par son contenu, puisqu’elle répond à un crime, mais injuste par sa forme. Celui qui la subit la vit comme une offense, et la chaîne continue. La peine publique exprime au contraire la volonté universelle du droit.</p></dd>
-<dt>Limite</dt><dd><p>Il suppose un État qui incarne vraiment l’universel, ce qui n’est pas toujours le cas.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Principes de la philosophie du droit</cite> (1820), § 102. Philosophe allemand. Résumé ici sans citation.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>La vengeance est juste par son contenu, puisqu’elle répond à un crime, mais injuste par sa forme. Celui qui la subit la vit comme une offense, et la chaîne continue. La peine publique exprime au contraire la volonté universelle du droit.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Il suppose un État qui incarne vraiment l’universel, ce qui n’est pas toujours le cas.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour distinguer la justice et la vengeance.</p></dd>
 </dl>
 </article>
@@ -390,9 +396,9 @@
 <p class="oeuvre">1938-2002. Dans le cours : chapitre <a href="cours.html#ch7">7</a></p>
 <p class="these">Une répartition est juste si elle résulte d’acquisitions et d’échanges légitimes, quelle que soit l’inégalité.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Anarchie, État et utopie</cite> (1974). Philosophe américain, libertarien. Résumé ici.</p></dd>
-<dt>Argument</dt><dd><p>La justice d’une répartition dépend de son histoire, non de sa forme. Si chacun a acquis ses biens sans voler et les a échangés librement, nul n’a le droit de les redistribuer. Il compare l’impôt sur les revenus du travail à une forme de travail forcé.</p></dd>
-<dt>Limite</dt><dd><p>Presque aucune propriété n’a une histoire sans violence ; et les plus démunis n’ont pas choisi leur point de départ.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Anarchie, État et utopie</cite> (1974). Philosophe américain, libertarien. Résumé ici.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>La justice d’une répartition dépend de son histoire, non de sa forme. Si chacun a acquis ses biens sans voler et les a échangés librement, nul n’a le droit de les redistribuer. Il compare l’impôt sur les revenus du travail à une forme de travail forcé.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Presque aucune propriété n’a une histoire sans violence ; et les plus démunis n’ont pas choisi leur point de départ.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour objecter à Rawls et à Marx que la redistribution limite la liberté.</p></dd>
 </dl>
 </article>
@@ -402,9 +408,9 @@
 <p class="oeuvre">1926-1984. Dans le cours : chapitre <a href="cours.html#ch6">6</a></p>
 <p class="these">La prison n’a pas seulement humanisé la peine : elle a inventé une technique de discipline des corps et des âmes.</p>
 <dl>
-<dt>Œuvre</dt><dd><p><cite>Surveiller et punir</cite> (1975). Philosophe français, historien des institutions. Résumé ici sans citation.</p></dd>
-<dt>Argument</dt><dd><p>Du supplice de Damiens (1757) à l’emploi du temps des prisons, la peine change de cible : elle surveille et dresse plutôt qu’elle ne fait souffrir. La prison, censée corriger, produit pourtant la récidive.</p></dd>
-<dt>Limite</dt><dd><p>Il décrit et critique, sans proposer d’autre manière de punir.</p></dd>
+<dt><span class="repere r-citation">Œuvre</span></dt><dd><p><cite>Surveiller et punir</cite> (1975). Philosophe français, historien des institutions. Résumé ici sans citation.</p></dd>
+<dt><span class="repere r-idee">Argument</span></dt><dd><p>Du supplice de Damiens (1757) à l’emploi du temps des prisons, la peine change de cible : elle surveille et dresse plutôt qu’elle ne fait souffrir. La prison, censée corriger, produit pourtant la récidive.</p></dd>
+<dt><span class="repere r-probleme">Limite</span></dt><dd><p>Il décrit et critique, sans proposer d’autre manière de punir.</p></dd>
 <dt>En dissertation</dt><dd><p>Pour nuancer l’idée que la justice pénale progresse forcément.</p></dd>
 </dl>
 </article>
