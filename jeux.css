@@ -133,3 +133,29 @@
 }
 @media (prefers-reduced-motion: reduce) { .face { transition: none; } .secoue { animation: none; } }
 @media print { .page-jeux { display: block; padding: 0; } .suite, .choix-jeu, .revenir { display: none; } }
+
+/* Mémoriser : révision espacée, quiz, texte à trous, copie à corriger, plan progressif */
+.reponses { display: grid; gap: .7rem; max-width: 46rem; margin-bottom: 1.1rem; }
+.quiz > * { margin-block: 0 1.1rem; } .quiz .question.cite { font-style: italic; } .note-carte { font-weight: 600; }
+#jeu .avec-delai { display: grid; gap: .1rem; padding-block: .6rem; text-align: center; } .avec-delai small { font-size: .88rem; font-weight: 400; }
+.texte-troue { max-width: 46rem; padding: 1.4rem 1.6rem .4rem; border: 1px solid var(--trait); border-radius: .6rem; background: var(--carte); font: 1.15rem/2.1 var(--serif); } .texte-troue p { margin: 0 0 1rem; }
+.trou { white-space: nowrap; } .case-trou { min-width: 5.5rem; margin: 0 .15rem; padding: .1rem .6rem; border: 1px solid var(--gris); border-style: none none solid; border-radius: .3rem .3rem 0 0; background: color-mix(in srgb, var(--ocre) 14%, var(--carte)); color: inherit; font: 600 1.05rem/1.6 var(--sans); cursor: pointer; }
+.case-trou.ici { outline: 2px solid var(--ocre); } .case-trou:disabled { opacity: 1; } .mots-a-placer .puce:disabled { opacity: .35; }
+.case-trou.bonne { background: color-mix(in srgb, var(--juste) 18%, var(--carte)); } .case-trou.mauvaise { background: color-mix(in srgb, var(--faux) 18%, var(--carte)); }
+.idees-trous { margin: .6rem 0 0; } .idees-trous dt { margin-top: .8rem; font-weight: 600; } .idees-trous dd { margin: .25rem 0 0; }
+.copie-a-corriger { display: grid; gap: .5rem; max-width: 46rem; }
+.phrase-copie { padding: .7rem 1rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--carte); color: inherit; font: 1.1rem/1.55 var(--serif); text-align: left; cursor: pointer; } .phrase-copie:hover { border-color: var(--gris); }
+.phrase-copie[aria-pressed=true] { border-color: var(--faux); box-shadow: inset 0 0 0 1px var(--faux); text-decoration: underline wavy var(--faux) 1px; text-underline-offset: .3em; }
+.phrase-corrigee { padding: .7rem 1rem; border-left: .3rem solid var(--trait); background: var(--carte); } .phrase-corrigee:is(.juste, .faux) { border-color: var(--teinte); }
+.phrase-corrigee p { margin: 0; font: 1.1rem/1.55 var(--serif); } .phrase-corrigee .pourquoi { margin-top: .4rem; font: 1rem/1.55 var(--sans); } .phrase-corrigee:is(.juste, .faux) .pourquoi strong { color: var(--teinte); }
+.plan-monte { max-width: 46rem; margin: 0 0 1.1rem; padding: 0; list-style: none; counter-reset: partie; } .plan-monte > li { counter-increment: partie; padding: .9rem 0 .9rem 2.6rem; border-top: 1px solid var(--trait); position: relative; } .plan-monte > li::before { content: counter(partie, upper-roman); position: absolute; left: 0; font: 700 1.2rem/1.5 var(--serif); }
+.plan-monte strong { font: 700 1.15rem/1.4 var(--serif); } .plan-monte ul { display: grid; gap: .4rem; margin: .4rem 0 0; padding-left: 1.1rem; list-style: disc; } .plan-monte small { display: block; color: var(--gris); font-size: .95rem; }
+.notions-revisees { margin: 2.25rem 0 0; padding: 0; border: 0; } .notions-revisees + section { margin-top: 2.75rem; padding: 0; } .notions-revisees legend { padding: 0; margin-bottom: .7rem; font: 700 1.5rem/1.3 var(--serif); }
+.raccourcis { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin: .8rem 0 0; } .raccourcis .discret { padding: .35rem 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.page-exercices .resume { max-width: 44rem; margin: 0; font: 1.35rem/1.5 var(--serif); } .taille { color: var(--gris); }
+.page-exercices .jauge { gap: 2px; } .jauge .appris, .point.appris { background: var(--ciel); } .point { display: inline-block; width: .8rem; height: .8rem; margin-right: .5rem; border-radius: 50%; background: var(--trait); } .point.su { background: var(--sauge); }
+.ou-jen-suis, .page-exercices .ou-jen-suis + section { margin-top: 2.75rem; padding: 0; } .ou-jen-suis h2 { margin-bottom: .8rem; }
+.etats-cartes { display: grid; gap: .4rem; margin: 1rem 0 0; } .etats-cartes > div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); } .etats-cartes dt { font-weight: 600; } .etats-cartes dd { margin: 0; color: var(--gris); } .etats-cartes dd strong { color: var(--encre); }
+.consignes-revision { display: grid; gap: .5rem; max-width: 46rem; margin: .8rem 0 1.25rem; padding-left: 1.2rem; list-style: disc; }
+.page-exercices > .carte-memo { margin: 1.5rem 0 1rem; } .page-exercices > .avancement { margin: 0 0 .5rem; }
+@media (max-width: 760px) { .texte-troue { padding: 1rem 1.1rem .1rem; } .etats-cartes > div { grid-template-columns: 1fr; } }

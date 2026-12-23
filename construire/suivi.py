@@ -1,6 +1,6 @@
 """Fabrique donnees/suivi.js : tout ce que l'élève peut travailler, pour mesurer ses progrès dans « Mon espace ».
 
-Les cartes portent les mêmes numéros que dans jeux.js. Relancer après generer.py, croiser.py et bac.py : python3 construire/suivi.py
+Les cartes portent les mêmes numéros que dans cartes.js. Relancer après generer.py, croiser.py et bac.py : python3 construire/suivi.py
 """
 import json
 import re
@@ -11,8 +11,9 @@ import croiser
 SORTIE = RACINE / 'donnees' / 'suivi.js'
 
 def cartes(d):
-    """Les flashcards d'une notion : { numéro: [ce qui est demandé, où le relire] }. Même règle que flashcards() dans jeux.js."""
-    s = {f'q{i}': [x['q'], f"cours.html#{x['chapitre']}"] for i, x in enumerate(d['tests'])}
+    """Les flashcards d'une notion : { numéro: [ce qui est demandé, où le relire] }. Même règle que paquet() dans cartes.js."""
+    s = {'n0': [f"Définir {d['nom'][0].lower() + d['nom'][1:]}", 'cours.html']}
+    s |= {f'q{i}': [x['q'], f"cours.html#{x['chapitre']}"] for i, x in enumerate(d['tests'])}
     for a in d['auteurs']:
         fiche = a.get('fiche') or {}
         citation = a['citation'] or (fiche.get('citation', '') if '«' in fiche.get('citation', '') and re.search(r'^[«A-Z].*[»”)]', fiche['citation']) else '')

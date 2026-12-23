@@ -41,6 +41,9 @@ def existe(base, lien, ou):
         elif cible.name == 'croiser-exercices.html':  # un exercice ou un croisement, choisi par la page elle-même
             if not (RACINE / 'croisements' / f'{ancre}.html').exists():
                 erreurs.append(f'croisement inconnu dans {ou} : {lien}')
+        elif cible.name == 'reviser.html':
+            if ancre not in ('aujourdhui', 'quiz'):
+                erreurs.append(f'vue inconnue dans {ou} : {lien}')
         elif cible.name == 'mon-espace.html':  # quatre vues, dessinées par espace.js
             if ancre not in ('progres', 'notes', 'textes', 'sauvegarde'):
                 erreurs.append(f'vue inconnue dans {ou} : {lien}')

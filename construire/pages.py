@@ -15,7 +15,7 @@ def scripts(notion, page):
     if page == 'fiche':
         return [*commun, '../annotations.js', '../notes.js', '../trous.js', '../ecoute.js']
     if page == 'entrainement':
-        return [*commun, 'donnees.js', '../jeux.js']
+        return [*commun, 'donnees.js', '../memoire.js', '../cartes.js', '../jeux.js']
     return [*commun, '../carte.js']
 
 def ranger(source, voulus):

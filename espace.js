@@ -10,17 +10,17 @@ const RIEN = { notes: {}, jeux: {} };
 /* ---------- Ce qui compte pour chaque compétence ----------
    Un élément est « réussi », « à revoir » ou pas encore essayé. Les compétences ne se mélangent jamais. */
 const COMPETENCES = {
-  cours: { nom: 'Comprendre le cours', quoi: 'Les questions de chaque chapitre, et vrai ou faux', aller: n => `${n}/entrainement.html#flashcards-2` },
-  definitions: { nom: 'Définitions et distinctions', quoi: 'Dire la différence entre deux mots proches', aller: n => `${n}/entrainement.html#flashcards-5` },
+  cours: { nom: 'Comprendre le cours', quoi: 'Les questions de chaque chapitre et les quiz', aller: n => `${n}/entrainement.html#flashcards-2` },
+  definitions: { nom: 'Définitions et distinctions', quoi: 'Définir la notion et distinguer les mots proches', aller: n => `${n}/entrainement.html#flashcards-5` },
   philosophes: { nom: 'Philosophes', quoi: 'Retrouver la thèse d’un auteur, et qui lui répond', aller: n => `${n}/entrainement.html#flashcards-4` },
   citations: { nom: 'Citations', quoi: 'Savoir de qui elles sont, et à quoi elles servent', aller: n => `${n}/entrainement.html#flashcards-3` },
   croisements: { nom: 'Croiser les notions', quoi: 'Le lien, le problème, les auteurs et le plan', aller: n => n ? `croiser.html#${n}` : 'croiser-exercices.html', partout: true },
-  dissertation: { nom: 'Dissertation', quoi: 'Trouver le problème, construire un plan', aller: n => n ? `${n}/entrainement.html#problematiser` : 'atelier-dissertation.html', partout: true },
+  dissertation: { nom: 'Dissertation', quoi: 'Trouver le problème, construire un plan, repérer les erreurs', aller: n => n ? `${n}/entrainement.html#problematiser` : 'atelier-dissertation.html', partout: true },
   explication: { nom: 'Explication de texte', quoi: 'Le thème, le problème, la thèse, les mouvements', aller: () => 'atelier-explication.html', partout: true },
 };
-const CARTES = { q: 'cours', d: 'definitions', a: 'philosophes', c: 'citations' };
-const SCORES = [['vrai-faux', 'cours', 'Vrai, faux ou piège ?'], ['paires', 'philosophes', 'Les paires'], ['repliques', 'philosophes', 'Qui répond à qui ?'],
-  ['problematiser', 'dissertation', 'Trouver le problème'], ['plan', 'dissertation', 'Construire le plan'], ['puzzle', 'dissertation', 'Puzzle de dissertation'], ['tri', 'dissertation', 'Tri de cartes']];
+const CARTES = { q: 'cours', n: 'definitions', d: 'definitions', a: 'philosophes', c: 'citations' };
+const SCORES = [['quiz', 'cours', 'Quiz mélangé'], ['trous', 'cours', 'Texte à trous'], ['carte', 'cours', 'Reconstruire la carte', 'reconstruire'], ['vrai-faux', 'cours', 'Vrai, faux ou piège ?'], ['paires', 'philosophes', 'Les paires'], ['repliques', 'philosophes', 'Qui répond à qui ?'],
+  ['problematiser', 'dissertation', 'Trouver le problème'], ['plan', 'dissertation', 'Construire le plan'], ['progressif', 'dissertation', 'Plan progressif'], ['erreurs', 'dissertation', 'Copie à corriger'], ['puzzle', 'dissertation', 'Puzzle de dissertation'], ['tri', 'dissertation', 'Tri de cartes']];
 const ETAPES = {
   croiser: { lien: 'le lien', probleme: 'le problème', auteurs: 'les auteurs', plan: 'le plan' },
   textes: { theme: 'le thème', probleme: 'le problème', these: 'la thèse', mouvements: 'les mouvements', expl: 'expliquer une phrase' },
@@ -33,9 +33,9 @@ function elements(donnees) {
     const { cartes = {}, records = {} } = jeux(n);
     for (const [id, [nom, lien]] of Object.entries(SUIVI.notions[n].cartes))
       liste.push({ c: CARTES[id[0]], notions: [n], nom, etat: cartes[id], relire: `${n}/${lien}`, refaire: `${n}/entrainement.html#flashcards-1` });
-    for (const [id, c, nom] of SCORES) {
+    for (const [id, c, nom, page = id] of SCORES) {
       const r = records[id];
-      liste.push({ c, notions: [n], nom: r && id !== 'problematiser' ? `${nom} Meilleur score : ${r[0]} sur ${r[1]}`.replace(/([^?]) Meilleur/, '$1. Meilleur') : nom, etat: r && (r[0] / r[1] >= BON ? 'su' : 'revoir'), refaire: `${n}/entrainement.html#${id}` });
+      liste.push({ c, notions: [n], nom: r && id !== 'problematiser' ? `${nom} Meilleur score : ${r[0]} sur ${r[1]}`.replace(/([^?]) Meilleur/, '$1. Meilleur') : nom, etat: r && (r[0] / r[1] >= BON ? 'su' : 'revoir'), refaire: `${n}/entrainement.html#${page}` });
     }
   }
   for (const [id, a, b] of SUIVI.croisements)
@@ -67,13 +67,15 @@ function progres() {
     ? el('p', { class: 'resume' }, choisie ? `Tu n’as encore rien travaillé dans cette notion. ` : 'Rien à montrer pour l’instant. Dès que tu lis un chapitre ou que tu réponds à un exercice, tes progrès s’affichent ici. ', el('a', { href: `${cible}/cours.html` }, `Lire le cours sur ${minuscule(NOTIONS[cible])}`))
     : el('p', { class: 'resume' }, `${pluriel(lus, 'chapitre', 'lu')}, ${pluriel(total.su, 'réponse', 'réussie')}, ${total.revoir} à revoir. `, fragile ? ['Là où tu as le plus à revoir : ', el('a', { href: `#revoir-${fragile.id}`, onclick: e => { e.preventDefault(); ouvrirLacunes(fragile.id); } }, minuscule(fragile.nom)), '.'] : null);
 
+  const dues = (choisie ? [choisie] : IDS).reduce((s, n) => s + window.Memoire.aRevoir(n).filter(c => SUIVI.notions[n].cartes[c.id]).length, 0);
+  const duJour = dues ? el('p', { class: 'resume' }, `${pluriel(dues, 'carte')} à revoir aujourd’hui. `, el('a', { href: 'reviser.html' }, 'Réviser')) : '';
   const competences = el('section', {}, el('h2', {}, 'Compétence par compétence'),
     el('ul', { class: 'competences' }, parCompetence.map(x => el('li', {},
       el('div', {}, el('strong', {}, x.nom), el('span', {}, x.quoi)),
       el('div', {}, jauge(x), el('span', { class: 'mesure' }, x.sur ? enMots(x) : 'Pas encore de texte sur cette notion')),
       el('a', { href: x.aller(x.partout ? choisie : cible), 'aria-label': `M’entraîner : ${minuscule(x.nom)}${x.partout && !choisie ? '' : `, ${minuscule(NOTIONS[cible])}`}` }, x.partout || choisie ? 'M’entraîner' : `M’entraîner sur ${minuscule(NOTIONS[cible])}`)))));
 
-  zone.replaceChildren(titre('Mes progrès', 'Chaque compétence est suivie à part, d’après tes réponses aux exercices.'), selection, resume, rappelSauvegarde(donnees) || '', competences, lacunes(parCompetence),
+  zone.replaceChildren(titre('Mes progrès', 'Chaque compétence est suivie à part, d’après tes réponses aux exercices.'), selection, resume, duJour, rappelSauvegarde(donnees) || '', competences, lacunes(parCompetence),
     ...(choisie ? [ecrits(donnees, choisie), chapitres(donnees, choisie)] : [parNotion(donnees, tout)]),
     el('p', { class: 'aide methode-suivi' }, 'Une carte est réussie quand tu l’as classée « Acquis », un exercice noté à partir de huit bonnes réponses sur dix. Ces chiffres disent ce que tu as travaillé, pas la note que tu auras. ', Compte.phrase('Tes scores')));
 }
