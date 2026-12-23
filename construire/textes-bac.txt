@@ -1,0 +1,348 @@
+# Les textes de l'atelier d'explication (atelier-explication.html), fabriqués par construire/bac.py.
+# Chaque extrait est recopié de la source indiquée. Les questions, les corrections et les passages rédigés sont écrits pour le site.
+#
+# == identifiant                      (celui du philosophe dans philosophes.txt)
+# titre: / date: / notions: / cours: / source: adresse | ce qu'il faut savoir de l'édition
+# 1> une phrase du texte              (le chiffre est le numéro du mouvement ; […] seul = coupure)
+# theme+ bonne réponse                theme- mauvaise réponse => pourquoi       (idem these, probleme)
+# mvt: titre | ce que l'auteur y fait | ce qu'il faut expliquer
+# mot: expression = son sens ici
+# phrase: la phrase à expliquer       expl+ une explication    expl- une fausse piste => pourquoi
+# contresens: … => …                  discuter: … (intérêt du texte, une limite, un autre auteur)
+# intro: une introduction rédigée     redige: 2 | l'explication rédigée du mouvement 2
+
+== pascal
+titre: Pensées, fragment 172 (édition Brunschvicg)
+date: 1670, posthume
+notions: temps bonheur
+cours: temps/cours.html#ch4
+source: https://fr.wikisource.org/wiki/Pensées_(Pascal,_éd._Brunschvicg) | Texte français d’origine, orthographe modernisée.
+1> Nous ne nous tenons jamais au temps présent.
+1> Nous anticipons l’avenir comme trop lent à venir, comme pour hâter son cours ; ou nous rappelons le passé, pour l’arrêter comme trop prompt : si imprudents, que nous errons dans les temps qui ne sont pas nôtres et ne pensons point au seul qui nous appartient, et si vains que nous songeons à ceux qui ne sont rien, et échappons sans réflexion le seul qui subsiste.
+2> C’est que le présent, d’ordinaire, nous blesse.
+2> Nous le cachons à notre vue, parce qu’il nous afflige ; et s’il nous est agréable, nous regrettons de le voir échapper.
+2> Nous tâchons de le soutenir par l’avenir, et pensons à disposer les choses qui ne sont pas en notre puissance, pour un temps où nous n’avons aucune assurance d’arriver.
+3> Que chacun examine ses pensées, il les trouvera toutes occupées au passé et à l’avenir.
+3> Nous ne pensons presque point au présent ; et, si nous y pensons, ce n’est que pour en prendre la lumière pour disposer de l’avenir.
+3> Le présent n’est jamais notre fin : le passé et le présent sont nos moyens ; le seul avenir est notre fin.
+3> Ainsi nous ne vivons jamais, mais nous espérons de vivre ; et, nous disposant toujours à être heureux, il est inévitable que nous ne le soyons jamais.
+theme+ Notre incapacité à vivre dans le présent
+theme- La brièveté de la vie => Pascal ne se plaint pas que la vie soit courte. Même très longue, elle nous échapperait, puisque nous ne sommes jamais là où elle se passe.
+theme- L’importance de préparer son avenir => C’est l’inverse : c’est cette préparation continuelle qui nous empêche de vivre.
+these+ Nous manquons le bonheur parce que nous faisons toujours du présent un moyen pour l’avenir.
+these- Il faut profiter de l’instant présent sans penser au lendemain. => C’est la leçon qu’on aimerait tirer, mais le texte ne la donne pas. Pascal décrit et explique, il ne conseille pas, et il dit même que le présent « nous blesse ».
+these- Le temps passe trop vite pour que nous soyons heureux. => L’obstacle n’est pas la vitesse du temps, c’est notre façon de nous y rapporter : selon le cas, nous le trouvons « trop lent » ou « trop prompt ».
+probleme+ Le présent est le seul temps que nous ayons : comment se fait-il que nous n’y soyons jamais, et que devient alors le bonheur ?
+probleme- Qu’est-ce que le temps présent selon Pascal ? => C’est une question de définition, sans difficulté à résoudre. Un problème fait apparaître une tension.
+probleme- Faut-il vivre au jour le jour ? => Cette question remplace celle du texte par un conseil de vie. Pascal cherche pourquoi nous n’y arrivons pas.
+mvt: Le constat : nous fuyons le présent | Pascal affirme sa thèse d’un bloc (« jamais »), puis la précise par deux comportements opposés. | Nous pressons l’avenir, nous retenons le passé : deux gestes contraires, mais une seule fuite. « Imprudents » et « vains » jugent cette conduite : nous quittons ce que nous possédons pour des temps « qui ne sont rien », puisque le passé n’est plus et que l’avenir n’est pas encore.
+mvt: L’explication : le présent nous blesse | Il cherche la cause de ce qu’il vient de constater (« C’est que… »). | Pascal examine deux cas et n’en laisse pas de troisième. Présent pénible : nous le cachons. Présent agréable : la peur de le perdre le gâte déjà. Dans les deux cas, nous nous tournons vers un avenir qui ne dépend pas de nous.
+mvt: La preuve et la conséquence : nous ne vivons jamais | Il invite chacun à vérifier sur lui-même, puis tire la conclusion (« Ainsi… »). | Tout se joue dans le couple moyen / fin. Si le présent n’est qu’un moyen, vivre est toujours remis à plus tard. Or le bonheur ne pourrait avoir lieu que dans un présent : le chercher ainsi, c’est se condamner à ne pas le trouver.
+mot: vains = Qui s’attachent à ce qui n’a pas de réalité, ici au passé et à l’avenir. Le mot ne veut pas dire « prétentieux ».
+mot: soutenir = Le présent ne tient pas tout seul : nous l’appuyons sur un projet, comme on étaye un mur.
+mot: fin = Le but, ce que l’on veut pour lui-même. Le mot s’oppose à « moyen », pas à « début ».
+mot: nous disposant = Nous préparant. On se prépare à être heureux au lieu de l’être.
+phrase: Le présent n’est jamais notre fin : le passé et le présent sont nos moyens ; le seul avenir est notre fin.
+expl+ Une fin vaut pour elle-même, un moyen vaut pour autre chose. Dire que le présent n’est que moyen, c’est dire que nous ne lui accordons aucune valeur propre : le lycéen vit sa semaine pour le samedi, puis son samedi en pensant au lundi. Ce qui devait nous servir à vivre remplace la vie.
+expl- Pascal dit ici que le présent n’est pas notre but, que le passé et le présent nous servent seulement de moyens, et que c’est l’avenir qui est notre véritable but. => C’est une paraphrase : « fin » devient « but », et rien n’est expliqué. Que change le fait d’être un moyen ? La réponse manque.
+expl- Pascal est un philosophe et un mathématicien chrétien du XVIIe siècle. Dans les Pensées, il parle aussi du divertissement, du pari et de la misère de l’homme sans Dieu. => Ce sont des connaissances, pas une explication. Elles seraient utiles si elles éclairaient cette phrase, par exemple en montrant que le divertissement est une autre fuite du présent.
+contresens: Lire « nous espérons de vivre » comme un éloge de l’espoir => Ici, l’espoir est ce qui tient lieu de vie. Il est le signe du manque, pas une vertu.
+contresens: Faire de Pascal un partisan du « carpe diem » => Le texte ne dit jamais qu’il suffirait de cueillir le présent. Il montre que nous n’en sommes pas capables par nous-mêmes.
+discuter: Le texte explique un échec que l’on prend souvent pour de la malchance : ce n’est pas l’objet du désir qui manque, c’est notre présence à ce que nous vivons.
+discuter: On peut objecter qu’un être sans projet ne vivrait pas mieux. Pour Bergson, la conscience retient le passé et anticipe l’avenir : le présent pur, sans mémoire ni attente, ne serait même pas vécu. Il faudrait alors distinguer se projeter, qui donne un sens au présent, et fuir, qui le vide.
+intro: On dit volontiers qu’il faut « profiter du moment présent », comme si la chose était simple et qu’il suffisait d’y penser. Dans ce fragment des Pensées, Pascal montre au contraire que nous ne sommes jamais dans le présent, alors qu’il est le seul temps réel. Comment expliquer que nous désertions le seul temps qui nous appartient, et que devient alors notre recherche du bonheur ? Pascal commence par constater cette fuite, vers l’avenir comme vers le passé. Il en donne ensuite la raison : le présent nous blesse, même quand il est agréable. Il en tire enfin la conséquence : en faisant du présent un simple moyen, nous remettons toujours la vie et le bonheur à plus tard.
+redige: 2 | Pascal ne se contente pas de constater notre fuite, il en cherche la cause : « C’est que le présent, d’ordinaire, nous blesse. » Le verbe est fort. Le présent n’est pas seulement ennuyeux, il fait mal, et l’on s’en détourne comme on retire sa main du feu. Mais cette raison ne semble valoir que pour les moments pénibles. Pascal prévoit l’objection et examine le cas contraire : si le présent est agréable, « nous regrettons de le voir échapper ». Le dernier soir des vacances, on n’est déjà plus tout à fait avec ses amis, on pense au train du lendemain. Le plaisir contient donc la peur de sa propre fin, et le présent heureux blesse à sa manière. Il n’existe ainsi aucun présent dans lequel nous puissions nous installer. D’où l’image du soutien : nous appuyons le présent sur l’avenir, comme un mur qui ne tiendrait pas seul. Le remède est pourtant pire que le mal, car cet avenir n’est pas « en notre puissance ». Nous échangeons un temps réel, mais décevant, contre un temps promis, mais incertain.
+
+== rousseau
+titre: Du contrat social, livre I, chapitre 8
+date: 1762
+notions: liberte etat justice
+cours: liberte/cours.html#ch7
+source: https://fr.wikisource.org/wiki/Du_contrat_social/Édition_1762/Livre_I/Chapitre_8 | Édition de 1762, orthographe et ponctuation modernisées par nos soins.
+1> Ce passage de l’état de nature à l’état civil produit dans l’homme un changement très remarquable, en substituant dans sa conduite la justice à l’instinct, et donnant à ses actions la moralité qui leur manquait auparavant.
+1> C’est alors seulement que la voix du devoir succédant à l’impulsion physique et le droit à l’appétit, l’homme, qui jusque-là n’avait regardé que lui-même, se voit forcé d’agir sur d’autres principes, et de consulter sa raison avant d’écouter ses penchants.
+1> Quoiqu’il se prive dans cet état de plusieurs avantages qu’il tient de la nature, il en regagne de si grands, ses facultés s’exercent et se développent, ses idées s’étendent, ses sentiments s’ennoblissent, son âme tout entière s’élève à tel point, que si les abus de cette nouvelle condition ne le dégradaient souvent au-dessous de celle dont il est sorti, il devrait bénir sans cesse l’instant heureux qui l’en arracha pour jamais, et qui, d’un animal stupide et borné, fit un être intelligent et un homme.
+2> Réduisons toute cette balance à des termes faciles à comparer.
+2> Ce que l’homme perd par le contrat social, c’est sa liberté naturelle et un droit illimité à tout ce qui le tente et qu’il peut atteindre ; ce qu’il gagne, c’est la liberté civile et la propriété de tout ce qu’il possède.
+2> Pour ne pas se tromper dans ces compensations, il faut bien distinguer la liberté naturelle, qui n’a pour bornes que les forces de l’individu, de la liberté civile, qui est limitée par la volonté générale, et la possession, qui n’est que l’effet de la force ou le droit du premier occupant, de la propriété, qui ne peut être fondée que sur un titre positif.
+3> On pourrait sur ce qui précède ajouter à l’acquis de l’état civil la liberté morale, qui seule rend l’homme vraiment maître de lui ; car l’impulsion du seul appétit est esclavage, et l’obéissance à la loi qu’on s’est prescrite est liberté.
+theme+ Ce que l’homme perd et gagne en entrant dans la société
+theme- L’origine historique de l’État => Rousseau ne raconte pas un événement. Il compare deux conditions pour juger ce que vaut la vie sous des lois.
+theme- La bonté naturelle de l’homme => Ce n’est pas le sujet ici. L’homme d’avant le contrat est même appelé « un animal stupide et borné » : ni bon ni méchant, il n’a pas encore de vie morale.
+these+ Sous des lois communes, l’homme échange une liberté dépendante de sa force contre une liberté supérieure, qui fait de lui un être moral.
+these- La société nous fait perdre notre liberté pour nous donner la sécurité. => C’est plutôt la position de Hobbes. Pour Rousseau, on ne paie pas la sécurité avec la liberté : on change une forme de liberté contre une autre, meilleure.
+these- L’homme était plus libre et plus heureux dans l’état de nature. => La phrase « il devrait bénir sans cesse l’instant heureux qui l’en arracha » dit exactement le contraire. Seuls les « abus » peuvent faire regretter le premier état.
+probleme+ Entrer dans la société, c’est se soumettre à des lois : comment cette soumission pourrait-elle nous rendre plus libres ?
+probleme- Quelles sont les différences entre l’état de nature et l’état civil ? => Cette question appelle une liste. La difficulté est ailleurs : comment une perte peut-elle être un gain de liberté ?
+probleme- Faut-il supprimer l’État pour redevenir libre ? => Rousseau n’envisage pas ce retour : l’homme a quitté cet état « pour jamais ».
+mvt: Une transformation de l’homme | Rousseau décrit ce que change le passage à l’état civil, et prend parti. | Relève les couples : justice / instinct, devoir / impulsion, droit / appétit, raison / penchants. Il ne s’agit pas seulement de règles nouvelles : c’est l’homme qui devient capable de se demander ce qu’il doit faire. La réserve sur les « abus » compte : une société injuste peut nous mettre plus bas que la nature.
+mvt: La balance des pertes et des gains | Il compte, puis distingue les mots pour que le compte soit juste. | La liberté naturelle va aussi loin que ma force, donc elle s’arrête dès que je rencontre un plus fort. La liberté civile est bornée par la volonté générale, la même pour tous : elle est moins étendue, mais assurée. De même, je possède ce que je tiens ; je suis propriétaire de ce que tous me reconnaissent.
+mvt: Le gain suprême : la liberté morale | Il ajoute un troisième bénéfice et le justifie par une définition (« car »). | La phrase renverse l’opinion. Suivre ses envies paraît libre, obéir paraît servile. Mais l’appétit s’impose à moi sans que je l’aie choisi, tandis que la loi que je me donne vient de moi. « Qu’on s’est prescrite » porte toute la thèse.
+mot: état de nature = La condition des hommes sans lois ni pouvoir commun. C’est une hypothèse qui sert à comparer, pas une époque.
+mot: état civil = La vie en société sous des lois. Rien à voir avec les papiers d’identité.
+mot: volonté générale = Ce que veulent les citoyens quand ils cherchent l’intérêt commun, et non la somme de leurs envies.
+mot: titre positif = Un droit établi par une loi, reconnu par tous.
+phrase: L’impulsion du seul appétit est esclavage, et l’obéissance à la loi qu’on s’est prescrite est liberté.
+expl+ L’appétit commande sans me demander mon avis : celui qui ne peut résister à aucune envie est mené, même si personne ne le force. Quand je tiens une règle que j’ai moi-même jugée bonne, comme de ne pas mentir à un ami, j’obéis bien à quelque chose, mais ce quelque chose vient de moi. La liberté n’est donc pas l’absence de loi, c’est d’en être l’auteur.
+expl- Rousseau veut dire que, quand on suit seulement ses appétits, on est un esclave, alors que, quand on obéit à la loi qu’on s’est donnée, on est libre. => C’est la phrase de Rousseau, à peine modifiée. Pourquoi l’appétit rend-il esclave ? Pourquoi l’obéissance, ici, ne contredit-elle pas la liberté ?
+expl- Rousseau explique qu’il faut toujours obéir à l’État, car celui qui désobéit aux lois est un esclave. => C’est un contresens. Il s’agit de la loi « qu’on s’est prescrite », celle dont on est l’auteur. Une loi imposée par un maître ne rend pas libre.
+contresens: Croire que l’on troque la liberté contre la sécurité => Le texte parle d’une « balance » entre deux libertés. L’homme gagne aussi un pouvoir sur lui-même qu’il n’avait pas.
+contresens: Prendre le tableau du gain pour un éloge de toute société => Rousseau ajoute aussitôt que les abus peuvent dégrader l’homme « au-dessous » de la nature.
+discuter: Le texte permet de ne plus opposer la liberté et la loi, à condition que la loi vienne de ceux qui lui obéissent.
+discuter: Encore faut-il se reconnaître dans la volonté générale. Celui qui a voté contre une loi se l’est-il vraiment prescrite ? Tocqueville craindra que la majorité n’exerce à son tour une tyrannie.
+intro: Vivre sous des lois, c’est ne plus pouvoir faire tout ce que l’on veut : il semble donc que l’homme perde sa liberté en entrant dans la société. Dans ce passage du Contrat social, Rousseau soutient au contraire que cet échange nous est favorable, et que la société bien constituée fait de nous des êtres libres au sens le plus élevé. Comment une soumission à des lois peut-elle augmenter la liberté ? Rousseau montre d’abord que le passage à l’état civil transforme l’homme en lui donnant une vie morale. Il compare ensuite ce que nous perdons et ce que nous gagnons, en distinguant deux libertés. Il ajoute enfin un gain plus haut, la liberté morale, qui consiste à obéir à la loi que l’on se donne.
+redige: 3 | Rousseau ajoute un dernier gain, qu’il présente presque en passant (« on pourrait… ajouter »), alors qu’il est le plus important : la liberté morale « seule » rend l’homme maître de lui. Il faut entendre ce mot à la lettre. La liberté civile me protège contre les autres ; elle ne me protège pas contre moi-même. Or je peux n’avoir aucun maître au dehors et en avoir un au dedans. C’est ce que justifie la fin de la phrase : « l’impulsion du seul appétit est esclavage ». L’appétit, c’est l’envie telle qu’elle se présente, sans que je l’aie examinée. Celui qui se jure chaque soir d’arrêter de jouer et recommence chaque matin n’est contraint par personne, et pourtant il n’est pas libre. À l’inverse, « l’obéissance à la loi qu’on s’est prescrite est liberté » : le mot « obéissance » étonne, puisqu’on l’associe à la servitude. Mais tout dépend de l’origine de la loi. Si j’en suis l’auteur, je n’obéis qu’à moi-même. Rousseau ne dit donc pas que toute obéissance libère : il dit que la liberté est une manière de se commander.
+
+== kant
+titre: Réponse à la question : qu’est-ce que les Lumières ?
+date: 1784
+notions: raison liberte
+cours: raison/cours.html#ch8
+source: https://fr.wikisource.org/wiki/Métaphysique_des_mœurs_(trad._Barni)/Tome_I/PERAD/Réponse | Traduit de l’allemand par Jules Barni.
+1> Les lumières sont ce qui fait sortir l’homme de la minorité qu’il doit s’imputer à lui-même.
+1> La minorité consiste dans l’incapacité où il est de se servir de son intelligence sans être dirigé par autrui.
+1> Il doit s’imputer à lui-même cette minorité, quand elle n’a pas pour cause le manque d’intelligence, mais l’absence de la résolution et du courage nécessaires pour user de son esprit sans être guidé par un autre.
+1> Sapere aude, aie le courage de te servir de ta propre intelligence ! voilà donc la devise des lumières.
+2> La paresse et la lâcheté sont les causes qui font qu’une si grande partie des hommes, après avoir été depuis longtemps affranchis par la nature de toute direction étrangère (naturaliter majorennes), restent volontiers mineurs toute leur vie, et qu’il est si facile aux autres de s’ériger en tuteurs.
+3> Il est si commode d’être mineur !
+3> J’ai un livre qui a de l’esprit pour moi, un directeur qui a de la conscience pour moi, un médecin qui juge pour moi du régime qui me convient, etc. ; pourquoi me donnerais-je de la peine ?
+3> Je n’ai pas besoin de penser, pourvu que je puisse payer ; d’autres se chargeront pour moi de cette ennuyeuse occupation.
+theme+ Le passage à l’autonomie de la pensée
+theme- Les droits des enfants et des adultes => « Minorité » est ici une image. Il s’agit d’adultes qui, sur le plan de la pensée, se conduisent comme des enfants sous tutelle.
+theme- Les progrès de la science au XVIIIe siècle => Les Lumières ne sont pas définies par des découvertes, mais par une attitude : oser penser par soi-même.
+these+ Penser par soi-même n’est pas affaire d’intelligence mais de courage : nous sommes responsables de notre dépendance.
+these- Les hommes sont maintenus dans l’ignorance par ceux qui les dirigent. => Les tuteurs en profitent, mais Kant met la cause en nous : la paresse et la lâcheté. C’est pourquoi l’homme doit « s’imputer à lui-même » cette minorité.
+these- Tous les hommes ne sont pas assez intelligents pour penser seuls. => Kant écarte justement ce cas : la cause n’est pas « le manque d’intelligence ».
+probleme+ Si tous les hommes ont une intelligence, pourquoi tant d’adultes laissent-ils les autres penser à leur place ?
+probleme- Faut-il refuser tout conseil et toute autorité ? => Le texte ne dit pas cela. S’instruire dans un livre n’est pas une faute ; c’est de lui laisser « l’esprit » qui en est une.
+probleme- Que veut dire le mot « Lumières » ? => Le texte donne bien une définition, mais elle sert à poser une difficulté : comment peut-on être soi-même responsable de son absence de liberté ?
+mvt: Une définition des Lumières | Kant définit, puis explique chaque terme de sa définition. | La méthode est claire : une première phrase, puis « la minorité consiste dans… », puis « il doit s’imputer… quand… ». La faute suppose qu’on aurait pu faire autrement : seul un être capable de penser peut être coupable de ne pas le faire. La devise change le ton : on passe de la définition à l’appel.
+mvt: Les causes : paresse et lâcheté | Il cherche pourquoi la minorité dure alors que la nature nous en a délivrés. | Deux défauts moraux, pas intellectuels. La paresse recule devant l’effort, la lâcheté devant le risque de se tromper seul. « Volontiers » est décisif : la dépendance est consentie. Les tuteurs ne prennent que la place qu’on leur laisse.
+mvt: Le confort de la dépendance | Il fait parler le mineur lui-même, avec ironie. | Les trois exemples couvrent toute la vie : le livre pour le savoir, le directeur pour la morale, le médecin pour le corps. Le « je » nous oblige à nous reconnaître. « Pourvu que je puisse payer » montre que la pensée est devenue un service que l’on achète.
+mot: minorité = L’état de celui qui dépend de la direction d’un autre pour penser. Ce n’est ni un âge ni un petit nombre de personnes.
+mot: s’imputer à lui-même = S’attribuer la responsabilité de quelque chose.
+mot: Sapere aude = « Ose savoir », formule du poète latin Horace que Kant prend pour devise.
+mot: tuteurs = Ceux qui prennent en charge les affaires d’un mineur ; ici, ceux qui pensent à la place des autres.
+phrase: J’ai un livre qui a de l’esprit pour moi, un directeur qui a de la conscience pour moi.
+expl+ Le livre n’est pas en cause, c’est le « pour moi » qui l’est. Un livre peut m’aider à penser si je le discute ; il me remplace si je répète ce qu’il dit sans l’avoir compris. Il en va de même du directeur de conscience, qui décide du bien à ma place. Kant montre ainsi que l’on peut être très informé et rester mineur, comme celui qui recopie la première réponse trouvée en ligne.
+expl- Kant donne des exemples : il a un livre qui lui donne de l’esprit et un directeur qui s’occupe de sa conscience, donc il n’a pas à se donner de peine. => C’est une paraphrase, et elle prend Kant au premier degré. Le « je » n’est pas Kant : c’est le mineur satisfait, dont il se moque.
+expl- Kant critique ici les livres et les médecins, dont il pense qu’il faut se passer pour être libre. => C’est un contresens. Il ne critique pas le recours aux autres, mais le fait de leur abandonner son jugement.
+contresens: Confondre penser par soi-même et penser n’importe quoi => Se servir de sa propre intelligence, c’est examiner et pouvoir rendre raison. Une opinion lancée sans réflexion est encore une dépendance, envers ses préjugés.
+contresens: Prendre le texte pour un appel à la révolte => Il s’agit d’un changement dans la façon de penser. Kant demandera plus loin de raisonner librement tout en obéissant aux lois.
+discuter: Le texte déplace la question de la liberté : avant d’être un droit que l’on nous accorde, penser librement est un effort que nous nous devons.
+discuter: Mais le courage suffit-il ? Kant l’admet dans la suite : il est difficile à un individu isolé de sortir seul de la minorité, et l’usage public de la raison suppose la liberté de s’exprimer. On peut ajouter que l’école, l’information et le temps disponible ne sont pas également partagés.
+intro: On accuse volontiers les autres, le pouvoir, les médias ou l’éducation, de nous empêcher de penser librement. Dans ce passage de sa réponse à la question « Qu’est-ce que les Lumières ? », Kant retourne l’accusation : si tant d’hommes ne pensent pas par eux-mêmes, c’est d’abord leur faute. Pourquoi un être doué d’intelligence laisserait-il un autre penser à sa place ? Kant définit d’abord les Lumières comme la sortie d’une minorité dont nous sommes responsables. Il en donne ensuite les causes, qui sont morales : la paresse et la lâcheté. Il montre enfin, par des exemples ironiques, combien cette dépendance est confortable.
+redige: 3 | « Il est si commode d’être mineur ! » L’exclamation ne vient pas de Kant : il prête sa voix à celui qui s’est installé dans la dépendance, et le « je » qui suit nous oblige à nous demander si ce n’est pas le nôtre. Trois personnages défilent. Le livre a « de l’esprit pour moi », le directeur a « de la conscience pour moi », le médecin « juge pour moi ». Savoir, morale, santé : c’est toute la vie qui est confiée à d’autres. Kant ne reproche pas à ces guides d’exister. On peut lire un livre pour apprendre à raisonner, et suivre l’avis d’un médecin après l’avoir compris. Ce qu’il vise tient dans la répétition de « pour moi », c’est-à-dire à ma place. La dernière phrase pousse la logique jusqu’au bout : « Je n’ai pas besoin de penser, pourvu que je puisse payer. » Penser devient une corvée que l’on fait faire, comme le ménage. Mais ce que l’on délègue ici n’est pas une tâche parmi d’autres : c’est la faculté de décider de sa vie. L’ironie montre donc ce que le confort cache, à savoir qu’on ne peut pas acheter sa propre liberté de juger.
+
+== spinoza
+titre: Traité théologico-politique, chapitre 20
+date: 1670
+notions: etat liberte
+cours: etat/cours.html#ch5
+source: https://fr.wikisource.org/wiki/Traité_théologico-politique/Chapitre_20 | Traduit du latin par Émile Saisset. Le premier « La » remplace « il suit avec une parfaite évidence que la ».
+1> La fin dernière de l’État n’est pas de dominer les hommes, de les retenir par la crainte, de les soumettre à la volonté d’autrui, mais tout au contraire de permettre à chacun, autant que possible, de vivre en sécurité, c’est-à-dire de conserver intact le droit naturel qu’il a de vivre, sans dommage ni pour lui ni pour autrui.
+1> Non, dis-je, l’État n’a pas pour fin de transformer les hommes d’êtres raisonnables en animaux ou en automates, mais bien de faire en sorte que les citoyens développent en sécurité leur corps et leur esprit, fassent librement usage de leur raison, ne rivalisent point entre eux de haine, de fureur et de ruse, et ne se considèrent point d’un œil jaloux et injuste.
+1> La fin de l’État, c’est donc véritablement la liberté.
+2> Or nous avons vu que la formation d’un État n’est possible qu’à cette condition, savoir : que le pouvoir de porter des décrets soit remis aux mains du peuple entier, ou de quelques hommes, ou d’un seul homme.
+2> Le libre jugement des hommes n’est-il pas infiniment varié ?
+2> Chacun ne croit-il pas savoir tout à lui seul ?
+2> N’est-il pas impossible que tous les hommes aient les mêmes sentiments sur les mêmes choses, et parlent d’une seule bouche ?
+2> Comment donc pourraient-ils vivre en paix si chacun ne faisait librement et volontairement l’abandon du droit qu’il a d’agir à son gré ?
+3> Chacun résigne donc librement et volontairement le droit d’agir, mais non le droit qu’il a de raisonner et de juger.
+3> Ainsi, quiconque veut respecter les droits du souverain ne doit jamais agir en opposition à ses décrets ; mais chacun peut penser, juger et par conséquent parler avec une liberté entière, pourvu qu’il se borne à parler et à enseigner en ne faisant appel qu’à la raison, et qu’il n’aille pas mettre en usage la ruse, la colère, la haine, ni s’efforcer d’introduire de son autorité privée quelque innovation dans l’État.
+theme+ Le but de l’État et la place qu’il doit laisser à la liberté de penser
+theme- Les différentes formes de gouvernement => Peuple entier, quelques hommes, un seul : Spinoza les cite en passant, pour dire que toutes supposent un pouvoir commun.
+theme- Le droit de se révolter => Le texte le refuse : on ne doit « jamais agir en opposition » aux décrets du souverain.
+these+ L’État a pour but la liberté : il peut exiger l’obéissance des actes, jamais celle des pensées.
+these- L’État doit laisser chacun faire ce qu’il veut. => Non : chacun abandonne le « droit qu’il a d’agir à son gré ». C’est de juger et de parler qu’il garde le droit.
+these- La sécurité est plus importante que la liberté. => Spinoza ne les met pas en concurrence. La sécurité est ce qui permet à chacun de développer librement son corps et son esprit.
+probleme+ Si l’État existe pour la liberté, comment peut-il exiger que chacun renonce à agir à son gré ?
+probleme- Qui doit diriger l’État ? => Spinoza laisse cette question ouverte : le raisonnement vaut quel que soit celui qui gouverne.
+probleme- La liberté de penser existe-t-elle ? => Elle est supposée par le texte. La question est de savoir quelle liberté l’État peut limiter, et laquelle il doit laisser entière.
+mvt: La fin de l’État est la liberté | Spinoza écarte une idée fausse du pouvoir, puis donne la vraie, deux fois. | Le texte avance par « n’est pas… mais ». Dominer par la crainte transformerait des êtres raisonnables en « animaux » (menés par la peur) ou en « automates » (qui exécutent sans juger). La sécurité n’est pas le dernier mot : elle rend possible le libre usage de la raison.
+mvt: Pourquoi il faut renoncer à agir à son gré | Une objection possible devient une condition (« Or… »), défendue par quatre questions. | Les jugements des hommes sont trop différents pour s’accorder tout seuls. Si chacun agissait selon le sien, il n’y aurait pas de paix, donc pas de liberté réelle. « Librement et volontairement » : le renoncement est raisonnable, il n’est pas arraché.
+mvt: Ce que l’on garde : juger et parler | Il tire la conséquence (« donc », « ainsi ») et trace la limite. | On cède l’action, pas le jugement. La parole suit la pensée, mais elle a une borne : convaincre par la raison est permis, exciter la haine ou changer l’État de sa propre autorité ne l’est pas. La limite ne porte pas sur les idées, elle porte sur la manière d’agir par les mots.
+mot: fin = Le but, la raison d’être. Pas la disparition.
+mot: droit naturel = Chez Spinoza, ce que chaque être a la puissance de faire par nature, avant toute loi.
+mot: résigne = Abandonne, cède. Rien à voir avec « se résigner » avec tristesse.
+mot: souverain = Celui, ou ceux, qui ont le pouvoir de faire les lois. Ce peut être le peuple entier.
+phrase: Chacun résigne donc librement et volontairement le droit d’agir, mais non le droit qu’il a de raisonner et de juger.
+expl+ Spinoza sépare deux choses que l’obéissance semblait unir. Je peux respecter une loi que je trouve mauvaise : mon acte se plie, mon jugement reste le mien, et je peux dire pourquoi elle est mauvaise. C’est même la condition pour qu’elle change un jour. Celui qui paie un impôt tout en publiant un article contre cet impôt fait exactement ce que décrit cette phrase.
+expl- Spinoza dit que chacun abandonne volontairement son droit d’agir, mais que chacun garde son droit de raisonner et de juger. => C’est une paraphrase. Pourquoi peut-on céder l’un et pas l’autre ? Qu’est-ce que cela change pour un citoyen qui n’est pas d’accord ?
+expl- Pour Spinoza, l’homme n’est donc pas libre dans l’État, puisqu’il doit abandonner ses droits. => C’est un contresens. Le texte dit que l’État a la liberté pour fin. On renonce à une partie de son pouvoir d’agir pour que la liberté de tous soit possible.
+contresens: Lire « la fin de l’État » comme « la mort de l’État » => « Fin » veut dire but. Spinoza ne souhaite pas que l’État disparaisse, il dit à quoi il sert.
+contresens: Croire que toute parole est permise => La liberté de parler est entière « pourvu que » l’on fasse appel à la raison, et non à la ruse, à la colère ou à la haine.
+discuter: Le texte donne un critère pour juger un pouvoir : celui qui veut commander aux pensées trahit ce pour quoi il existe.
+discuter: La frontière entre parler et agir est-elle toujours nette ? Un discours peut être un acte. Et si la loi est injuste, suffit-il de la critiquer ? Thoreau soutiendra que l’on doit alors refuser d’agir pour elle.
+intro: On se représente souvent l’État comme une force qui limite notre liberté en échange de l’ordre. Spinoza soutient dans ce texte que le véritable but de l’État est au contraire la liberté. Mais vivre sous des lois oblige chacun à ne plus agir comme il l’entend : comment ce qui restreint nos actes peut-il avoir notre liberté pour but ? Spinoza établit d’abord que l’État n’est pas fait pour dominer, mais pour permettre à chacun de développer sa raison en sécurité. Il montre ensuite que cela exige que chacun renonce à agir à son gré, car les jugements des hommes ne s’accordent pas. Il précise enfin ce que l’on ne cède jamais : le droit de juger et de s’exprimer par la raison.
+redige: 1 | Spinoza commence par ce que l’État n’est pas. « Dominer », « retenir par la crainte », « soumettre à la volonté d’autrui » : ces trois verbes décrivent un pouvoir qui traite les hommes en choses. On pourrait croire que c’est la nature même du pouvoir ; Spinoza affirme que c’est sa trahison. L’image qui suit le précise. Un État de ce genre transformerait des « êtres raisonnables en animaux ou en automates ». L’animal que l’on dresse obéit par peur, l’automate exécute sans rien juger : dans les deux cas, on obtient l’obéissance en supprimant ce qui fait un homme, sa raison. À l’inverse, le but véritable est que les citoyens « développent en sécurité leur corps et leur esprit ». Il faut bien situer la sécurité dans cette phrase. Elle est nécessaire, car on ne réfléchit guère quand on craint pour sa vie, mais elle n’est pas le but dernier : elle est ce qui permet de faire « librement usage de leur raison ». Voilà pourquoi Spinoza peut conclure par « donc » : « La fin de l’État, c’est donc véritablement la liberté. » Un pays parfaitement calme parce que chacun se tait n’aurait pas atteint le but de l’État.
+
+== marx
+titre: Le Capital, livre I, chapitre 7
+date: 1867
+notions: travail technique conscience
+cours: travail/cours.html#ch2
+source: https://fr.wikisource.org/wiki/Le_Capital/Livre_I/Section_3 | Traduit de l’allemand par Joseph Roy, traduction revue par Marx.
+1> Le travail est de prime abord un acte qui se passe entre l’homme et la nature.
+1> L’homme y joue lui-même vis-à-vis de la nature le rôle d’une puissance naturelle.
+1> Les forces dont son corps est doué, bras et jambes, tête et mains, il les met en mouvement afin de s’assimiler des matières en leur donnant une forme utile à sa vie.
+1> En même temps qu’il agit par ce mouvement sur la nature extérieure et la modifie, il modifie sa propre nature, et développe les facultés qui y sommeillent.
+2> Nous ne nous arrêterons pas à cet état primordial du travail où il n’a pas encore dépouillé son mode purement instinctif.
+2> Notre point de départ, c’est le travail sous une forme qui appartient exclusivement à l’homme.
+2> Une araignée fait des opérations qui ressemblent à celles du tisserand, et l’abeille confond par la structure de ses cellules de cire l’habileté de plus d’un architecte.
+2> Mais ce qui distingue dès l’abord le plus mauvais architecte de l’abeille la plus experte, c’est qu’il a construit la cellule dans sa tête avant de la construire dans la ruche.
+2> Le résultat auquel le travail aboutit préexiste idéalement dans l’imagination du travailleur.
+3> Ce n’est pas qu’il opère seulement un changement de forme dans les matières naturelles ; il y réalise du même coup son propre but, dont il a conscience, qui détermine comme loi son mode d’action, et auquel il doit subordonner sa volonté.
+3> Et cette subordination n’est pas momentanée.
+3> L’œuvre exige pendant toute sa durée, outre l’effort des organes qui agissent, une attention soutenue, laquelle ne peut elle-même résulter que d’une tension constante de la volonté.
+theme+ Ce qui fait la particularité du travail humain
+theme- La pénibilité du travail à l’usine => Marx en parle ailleurs dans Le Capital. Ici, il étudie le travail en général, avant toute organisation particulière.
+theme- L’intelligence des animaux => L’abeille et l’araignée servent de point de comparaison. Elles aident à voir ce qui est propre à l’homme.
+these+ Le travail humain se distingue de l’activité animale parce que son résultat existe d’abord dans la pensée, comme un but.
+these- L’homme travaille mieux que les animaux. => Le texte dit que l’abeille l’emporte sur bien des architectes. La différence n’est pas d’habileté, elle est de conscience.
+these- Le travail est une activité naturelle, commune aux hommes et aux animaux. => C’est le point de départ (le corps, la nature), que Marx dépasse aussitôt : il s’intéresse à la forme « qui appartient exclusivement à l’homme ».
+probleme+ L’animal aussi transforme la nature, parfois mieux que nous : qu’y a-t-il alors de proprement humain dans le travail ?
+probleme- Le travail est-il une bonne ou une mauvaise chose ? => Marx ne juge pas ici le travail, il cherche ce qu’il est.
+probleme- Comment les abeilles construisent-elles leurs ruches ? => L’exemple n’est pas le sujet. Prendre l’exemple pour la question est une erreur fréquente.
+mvt: Un échange avec la nature | Marx définit le travail en général, puis en montre un effet inattendu. | L’homme est d’abord un être naturel face à la nature. Mais l’action est double : en transformant les choses, il se transforme. Le jardinier change la terre et devient patient, attentif, habile. Les facultés « sommeillent » : le travail les réveille, il ne les ajoute pas du dehors.
+mvt: L’architecte et l’abeille | Il écarte la forme instinctive et cherche le propre de l’homme par une comparaison. | Marx choisit exprès le cas le plus défavorable à l’homme : le « plus mauvais » architecte et l’abeille « la plus experte ». Même là, la différence demeure. Elle est dans l’ordre des choses : l’homme se représente l’ouvrage avant de le faire.
+mvt: Le but et la volonté | Il en tire les conséquences pour celui qui travaille. | Le but conscient devient une « loi » que je me donne et à laquelle je dois me tenir jusqu’au bout. Le travail n’exige donc pas seulement une idée, il exige de la volonté, à chaque instant. Il est une école de maîtrise de soi autant qu’une production.
+mot: s’assimiler = Rendre utilisable pour soi, faire sien, comme le corps assimile la nourriture.
+mot: préexiste idéalement = Existe d’abord sous forme d’idée. « Idéalement » ne veut pas dire « parfaitement ».
+mot: confond = Dépasse au point de laisser sans voix. L’abeille fait honte à l’architecte par sa précision.
+mot: subordonner = Soumettre à une règle. Ici, ma volonté se soumet au but que je me suis donné.
+phrase: Le résultat auquel le travail aboutit préexiste idéalement dans l’imagination du travailleur.
+expl+ Avant d’être une table, la table est une idée dans la tête du menuisier : il en a prévu la hauteur et l’usage. C’est ce qui lui permet de juger ce qu’il fait, de corriger une erreur, de changer de plan. L’abeille ne se trompe pas, mais elle ne choisit rien non plus. Le travail humain est donc une pensée qui passe dans les choses.
+expl- Marx explique que le résultat du travail existe déjà, idéalement, dans l’imagination de celui qui travaille, avant même que le travail soit fini. => C’est une paraphrase. Il manque l’essentiel : ce que cette avance de l’idée sur la chose permet, et ce que l’animal n’a pas.
+expl- Marx veut dire que le travailleur imagine un travail idéal, parce que son travail réel est trop dur. => C’est un contresens sur « idéalement », qui veut dire « en idée ». Il n’est pas question de rêver d’un meilleur métier.
+contresens: Croire que Marx méprise l’abeille => Il admire sa précision. C’est ce qui donne sa force à l’argument : la supériorité technique ne fait pas l’humanité du travail.
+contresens: Réciter la théorie de l’exploitation => Le texte parle du travail en général. L’exploitation peut servir dans la discussion : que reste-t-il de ce travail quand un autre fixe le but à ma place ?
+discuter: Le texte donne un modèle pour juger les travaux réels : un travail humain est celui où l’on pense ce que l’on fait.
+discuter: Or, à la chaîne, le but est décidé par un autre et le geste se répète. La définition de Marx devient alors une critique : ce travail ôte au travailleur ce qui faisait de son activité un travail d’homme. On peut aussi se demander si l’artiste connaît toujours son œuvre avant de la faire.
+intro: Les abeilles bâtissent, les araignées tissent : à voir les résultats, le travail ne semble pas réservé à l’homme. Dans cet extrait du Capital, Marx soutient pourtant qu’il existe une forme de travail exclusivement humaine. Si l’animal transforme lui aussi la nature, et parfois avec plus d’habileté, où passe la différence ? Marx définit d’abord le travail comme un échange avec la nature, dans lequel l’homme se transforme lui-même. Il compare ensuite l’architecte et l’abeille pour montrer que l’homme construit d’abord dans sa tête. Il en déduit enfin que travailler exige de soumettre durablement sa volonté à un but.
+redige: 2 | Pour trouver ce qui est propre au travail humain, Marx le compare à ce qui lui ressemble le plus. L’araignée tisse, l’abeille bâtit, et cette dernière « confond » même plus d’un architecte : ses alvéoles sont d’une régularité que l’homme atteint difficilement. Marx ne commence donc pas par rabaisser l’animal. Il va plus loin et choisit la comparaison la plus défavorable à l’homme, « le plus mauvais architecte » contre « l’abeille la plus experte ». L’argument est habile : si une différence subsiste là, elle ne peut pas être une question d’habileté. Elle tient en un mot, « avant ». L’architecte « a construit la cellule dans sa tête avant de la construire dans la ruche ». Même s’il bâtit mal, il sait ce qu’il cherche à faire ; il peut donc voir que c’est raté, et recommencer autrement. L’abeille réussit sans avoir eu de projet. Marx généralise alors : le résultat « préexiste idéalement », c’est-à-dire en idée. Ce qui fait l’humanité du travail n’est donc pas dans les mains ni dans l’objet fini, mais dans cette avance de la pensée sur la chose.
+
+== bergson
+titre: Le Rire, chapitre III
+date: 1900
+notions: art conscience verite
+cours: art/cours.html#ch5
+source: https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Chapitre_III | Texte français d’origine. Une coupure, signalée par […].
+1> Quel est l’objet de l’art ?
+1> Si la réalité venait frapper directement nos sens et notre conscience, si nous pouvions entrer en communication immédiate avec les choses et avec nous-mêmes, je crois bien que l’art serait inutile, ou plutôt que nous serions tous artistes, car notre âme vibrerait alors continuellement à l’unisson de la nature.
+1> […]
+1> Entre la nature et nous, que dis-je ? entre nous et notre propre conscience, un voile s’interpose, voile épais pour le commun des hommes, voile léger, presque transparent, pour l’artiste et le poète.
+2> Quelle fée a tissé ce voile ?
+2> Fut-ce par malice ou par amitié ?
+2> Il fallait vivre, et la vie exige que nous appréhendions les choses dans le rapport qu’elles ont à nos besoins.
+2> Vivre consiste à agir.
+2> Vivre, c’est n’accepter des objets que l’impression utile pour y répondre par des réactions appropriées : les autres impressions doivent s’obscurcir ou ne nous arriver que confusément.
+3> Je regarde et je crois voir, j’écoute et je crois entendre, je m’étudie et je crois lire dans le fond de mon cœur.
+3> Mais ce que je vois et ce que j’entends du monde extérieur, c’est simplement ce que mes sens en extraient pour éclairer ma conduite ; ce que je connais de moi-même, c’est ce qui affleure à la surface, ce qui prend part à l’action.
+3> Mes sens et ma conscience ne me livrent donc de la réalité qu’une simplification pratique.
+3> Dans la vision qu’ils me donnent des choses et de moi-même, les différences inutiles à l’homme sont effacées, les ressemblances utiles à l’homme sont accentuées, des routes me sont tracées à l’avance où mon action s’engagera.
+3> Ces routes sont celles où l’humanité entière a passé avant moi.
+3> Les choses ont été classées en vue du parti que j’en pourrai tirer.
+3> Et c’est cette classification que j’aperçois, beaucoup plus que la couleur et la forme des choses.
+theme+ Le rôle de l’art face aux limites de notre perception
+theme- La beauté de la nature => L’unisson avec la nature est ce que nous aurions si rien ne nous en séparait. Le texte explique ce qui nous en sépare.
+theme- La vie des artistes => L’artiste apparaît comme celui pour qui le voile est léger. On n’apprend rien de sa vie ni de son métier.
+these+ L’art nous rend la réalité, que le besoin d’agir nous cache en la réduisant à ce qui est utile.
+these- L’art nous fait oublier la réalité en nous donnant du rêve. => C’est l’opinion que le texte renverse : l’illusion est dans la perception ordinaire, et l’artiste voit mieux que nous.
+these- Nos sens nous trompent, il ne faut pas s’y fier. => Bergson ne dit pas que les sens se trompent. Ils simplifient, et cette simplification est exacte pour agir.
+probleme+ Nous croyons voir le monde tel qu’il est : et si vivre nous obligeait à ne pas le voir ?
+probleme- À quoi sert l’art ? => La question est trop large, et le mot « sert » est piégé : pour Bergson, c’est l’utilité qui nous cache le réel.
+probleme- L’art doit-il imiter la nature ? => Le texte ne parle pas d’imitation, mais de contact avec la réalité. C’est un autre débat, qui pourrait servir dans la discussion.
+mvt: Un voile entre la réalité et nous | Bergson pose sa question et y répond par une supposition contraire aux faits (« Si… »). | Si nous voyions vraiment, nous serions tous artistes : l’art n’est donc pas un don d’invention, c’est une manière de percevoir. « Que dis-je ? » corrige et aggrave : le voile nous cache aussi à nous-mêmes. Entre l’artiste et les autres, la différence est de degré (« épais », « léger »).
+mvt: L’origine du voile : il fallait vivre | Il cherche la cause, et la trouve dans la vie, pas dans une faute. | Agir demande de choisir. Celui qui traverse une rue doit voir « une voiture qui arrive », pas les reflets de sa carrosserie. Le voile est donc utile : malice ou amitié, la fée nous a rendu service, et ce service a un prix.
+mvt: Une perception simplifiée | Il décrit ce que nous voyons réellement et conclut (« donc »). | « Je regarde et je crois voir » : l’évidence de la perception est ébranlée. Nous percevons des catégories. Les différences inutiles disparaissent, les ressemblances utiles ressortent, et ce tri est hérité de « l’humanité entière ». Je vois un arbre, non cet arbre.
+mot: voile = Ce qui laisse passer une partie et cache le reste. Bergson ne parle pas de mur : nous voyons, mais mal.
+mot: appréhendions = Saisissions par la pensée ou les sens. Le mot ne veut pas dire « craindre » ici.
+mot: simplification pratique = Une réduction des choses à ce qui sert à l’action.
+mot: classification = Le rangement des choses par genres (arbre, chaise, danger) selon l’usage que l’on en fait.
+phrase: Je regarde et je crois voir, j’écoute et je crois entendre.
+expl+ Regarder et écouter sont des actes tournés vers un but, comme chercher ses clés. Je trouve ce que je cherche et je pense avoir vu la pièce. Mais si l’on me demande la couleur des rideaux, je ne sais pas. « Je crois voir » ne dit donc pas que j’hallucine : je prends pour la chose entière la petite partie dont j’avais besoin.
+expl- Bergson dit que, quand il regarde, il croit voir, et que, quand il écoute, il croit entendre, mais ce n’est pas vraiment le cas. => C’est une paraphrase. En quoi n’est-ce pas vraiment le cas ? La différence entre regarder et voir est justement ce qu’il fallait expliquer.
+expl- Bergson montre ici que nos sens sont trompeurs, comme Descartes avec le bâton qui paraît brisé dans l’eau. => Le rapprochement est faux. Chez Bergson, les sens ne donnent pas une information erronée : ils en donnent une incomplète, choisie pour agir.
+contresens: Croire que l’artiste ajoute de la beauté au réel => Il n’ajoute rien, il enlève : l’art écarte ce qui nous empêchait de voir.
+contresens: Voir dans le voile un défaut à corriger => Sans lui, nous ne pourrions pas agir. Bergson explique, il ne condamne pas.
+discuter: Le texte donne à l’art une portée de connaissance : une peinture peut nous apprendre à voir ce que nous avions sous les yeux.
+discuter: Mais l’artiste perçoit-il sans filtre, ou avec un autre filtre ? Il voit aussi à travers son époque, son métier et les œuvres qu’il a aimées. Hegel dirait que l’art ne rend pas la nature : il y fait apparaître l’esprit.
+intro: On reproche parfois à l’art de nous éloigner de la réalité, comme si l’artiste rêvait pendant que les autres voient. Bergson soutient l’inverse dans ce passage du Rire : c’est la perception ordinaire qui nous cache les choses, et l’art qui nous les rend. Mais comment pourrions-nous vivre au milieu du monde sans le voir ? Bergson pose d’abord qu’un voile nous sépare de la réalité et de nous-mêmes, plus léger chez l’artiste. Il en cherche ensuite l’origine, qui est la nécessité de vivre et d’agir. Il décrit enfin ce que nous percevons d’habitude : une version simplifiée des choses, classées selon leur utilité.
+redige: 2 | « Quelle fée a tissé ce voile ? » La question a l’air légère, mais elle change le sens de ce qui précède. On pouvait croire que le voile était un défaut de notre esprit, et l’artiste un homme mieux fait que les autres. Bergson demande si la fée a agi « par malice ou par amitié », et sa réponse penche vers l’amitié : « Il fallait vivre. » Vivre, pour un être qui a des besoins, ce n’est pas contempler, c’est répondre à des situations. Le conducteur qui voit un feu passer au rouge doit freiner ; s’il s’arrêtait à la nuance de ce rouge, il causerait un accident. Il « n’accepte » donc de l’objet que « l’impression utile ». Le verbe est bien choisi : nous ne sommes pas passifs, quelque chose en nous trie, et laisse le reste « s’obscurcir ». Cette obscurité n’est pas un échec de la perception, elle en est la condition. On comprend alors pourquoi il est si difficile de voir vraiment : il faudrait cesser un moment d’avoir besoin des choses. C’est cette attention sans but pratique que l’artiste rend possible.
+
+== leibniz
+titre: Nouveaux Essais sur l’entendement humain, avant-propos
+date: écrit vers 1704, publié en 1765
+notions: inconscient conscience
+cours: inconscient/cours.html#ch1
+source: https://fr.wikisource.org/wiki/Nouveaux_Essais_sur_l’entendement_humain/Avant-propos | Texte français d’origine, orthographe modernisée.
+1> Et pour juger encore mieux des petites perceptions que nous ne saurions distinguer dans la foule, j’ai coutume de me servir de l’exemple du mugissement ou du bruit de la mer dont on est frappé quand on est au rivage.
+1> Pour entendre ce bruit comme l’on fait, il faut bien qu’on entende les parties qui composent ce tout, c’est-à-dire le bruit de chaque vague, quoique chacun de ces petits bruits ne se fasse connaître que dans l’assemblage confus de tous les autres ensemble, et qu’il ne se remarquerait pas si cette vague qui le fait était seule.
+2> Car il faut qu’on en soit affecté un peu par le mouvement de cette vague et qu’on ait quelque perception de chacun de ces bruits, quelque petits qu’ils soient ; autrement on n’aurait pas celle de cent mille vagues, puisque cent mille riens ne sauraient faire quelque chose.
+3> D’ailleurs, on ne dort jamais si profondément qu’on n’ait quelque sentiment faible et confus, et on ne serait jamais éveillé par le plus grand bruit du monde, si on n’avait quelque perception de son commencement qui est petit, comme on ne romprait jamais une corde par le plus grand effort du monde, si elle n’était tendue et allongée un peu par des moindres efforts, quoique cette petite extension qu’ils font ne paraisse pas.
+4> Ces petites perceptions sont donc de plus grande efficace qu’on ne pense.
+theme+ L’existence de perceptions dont nous n’avons pas conscience
+theme- La puissance de la mer => La mer est un exemple. Leibniz le dit lui-même : il a « coutume » d’y recourir pour parler d’autre chose.
+theme- Le sommeil et les rêves => Le sommeil est un second exemple, au service de la même idée.
+these+ Nous percevons sans cesse une foule de choses sans le remarquer, et ces petites perceptions ont des effets.
+these- Nous n’entendons pas le bruit de chaque vague, il est trop faible. => C’est l’objection à laquelle Leibniz répond. S’il n’y avait rien, additionner des riens ne donnerait rien.
+these- Notre inconscient refoule des désirs que nous refusons. => C’est Freud, deux siècles plus tard. Ici, rien n’est refoulé : ces perceptions sont trop petites ou trop nombreuses pour être remarquées.
+probleme+ Percevoir, n’est-ce pas toujours savoir que l’on perçoit ? Comment prouver l’existence de ce dont, par définition, nous n’avons pas conscience ?
+probleme- Pourquoi entend-on la mer ? => C’est une question de physique ou de physiologie. Leibniz s’en sert pour poser une question sur l’esprit.
+probleme- L’homme est-il maître de ses désirs ? => Le texte ne parle pas des désirs. Il porte sur la perception.
+mvt: L’exemple du bruit de la mer | Leibniz part d’une expérience que chacun a faite et l’analyse. | Le tout est entendu clairement, les parties confusément. « Il faut bien » annonce un raisonnement : nous ne constatons pas que nous entendons chaque vague, nous devons l’admettre.
+mvt: La preuve : cent mille riens ne font pas quelque chose | Il démontre ce que l’exemple suggérait (« Car… autrement… puisque… »). | C’est un raisonnement par l’absurde. Si chaque vague ne me faisait rien du tout, cent mille vagues ne me feraient rien non plus. Or j’entends la mer. Donc chaque vague me fait quelque chose, même si je ne le remarque pas.
+mvt: Deux confirmations : le dormeur et la corde | Il ajoute un autre cas, puis une analogie avec les corps. | Pour être réveillé par un bruit, il faut l’avoir perçu en dormant, dès son début. La corde rend l’idée visible : elle ne casse que parce qu’elle s’est déjà allongée sans que l’on voie rien. Rien ne se fait d’un seul coup.
+mvt: La conclusion : ces perceptions agissent | Il tire la leçon (« donc »). | « Efficace » est ici un nom : le pouvoir de produire des effets. Ce qui échappe à la conscience n’est pas négligeable. Une partie de ce que nous sommes et ressentons se prépare sans nous.
+mot: petites perceptions = Des perceptions trop faibles ou trop mêlées pour que l’on s’en aperçoive.
+mot: confus = Dont on ne distingue pas les parties. Le mot ne veut pas dire « faux ».
+mot: affecté = Touché, modifié par quelque chose, même légèrement.
+mot: efficace = Nom féminin ancien : la capacité de produire un effet.
+phrase: Cent mille riens ne sauraient faire quelque chose.
+expl+ La phrase ressemble à une évidence de calcul : cent mille fois zéro font zéro. Appliquée à l’esprit, elle devient une preuve. Puisque j’entends la mer, aucun des bruits qui la composent ne peut être un pur rien pour moi. Leibniz atteint ainsi par la raison ce que la conscience ne lui montre pas : une perception inaperçue.
+expl- Leibniz dit que, si l’on met ensemble cent mille riens, on n’obtient pas quelque chose, parce que des riens restent des riens. => C’est une paraphrase. Il manque le lien avec les vagues : que faut-il en conclure sur le bruit de chacune ?
+expl- Leibniz veut dire que les petites choses n’ont pas d’importance dans la vie. => C’est un contresens complet. La phrase sert à prouver que les petites perceptions sont quelque chose, et qu’elles ont une grande efficace.
+contresens: Traduire « petites perceptions » par « inconscient » au sens de Freud => Chez Leibniz, il n’y a ni refoulement ni conflit, seulement des degrés. Une perception peut devenir consciente si l’on y prête attention.
+contresens: Croire que Leibniz a senti chaque vague => Il ne raconte pas une sensation très fine. Il prouve par le raisonnement qu’elle a dû avoir lieu.
+discuter: Le texte sépare percevoir et avoir conscience de percevoir. Il ouvre la voie à l’idée que la conscience n’est pas toute la vie de l’esprit.
+discuter: Mais un effet du corps suffit-il à faire une perception de l’esprit ? Descartes répondrait qu’une pensée que je n’aperçois pas n’est pas une pensée. L’oreille est touchée par chaque vague ; que moi, je l’entende, reste à prouver.
+intro: Il semble évident que je sais ce que je perçois : entendre un bruit sans s’en apercevoir paraît une contradiction. Leibniz soutient pourtant, dans cet extrait des Nouveaux Essais, que nous avons à tout moment des perceptions que nous ne remarquons pas. Comment prouver l’existence de quelque chose dont nous n’avons pas conscience ? Leibniz part d’un exemple, le bruit de la mer, fait du bruit de chaque vague. Il le transforme ensuite en preuve : des riens additionnés ne donneraient rien. Il confirme l’idée par le cas du dormeur et par celui de la corde, puis conclut que ces perceptions inaperçues ont de grands effets.
+redige: 2 | Leibniz ne se contente pas de l’exemple : on pourrait lui répondre que nous entendons la mer en bloc, et que les bruits de chaque vague, trop faibles, ne sont rien pour nous. C’est à cette objection que répond le « car ». Le raisonnement suppose un instant qu’elle soit vraie. Si le bruit d’une vague n’était rien pour moi, celui de deux vagues ne serait rien non plus, et ainsi de suite, puisque « cent mille riens ne sauraient faire quelque chose ». Je me tiendrais alors devant l’océan dans un silence complet. Or j’entends la mer. Il faut donc renoncer à la supposition et admettre que chaque vague m’affecte « un peu ». Ce « un peu » est essentiel. Leibniz ne prétend pas que nous entendons chaque vague comme on entend une voix ; il dit qu’entre entendre distinctement et ne rien entendre, il y a des degrés. L’intérêt de l’argument est là : il prouve par la raison ce que l’observation de soi ne peut pas montrer, puisqu’il suffirait de remarquer une petite perception pour qu’elle n’en soit plus une.
+
+== nietzsche
+titre: Le Gai Savoir, § 354
+date: 1887 (livre V)
+notions: conscience langage
+cours: conscience/cours.html#ch5
+source: https://fr.wikisource.org/wiki/Le_Gai_Savoir/Livre_cinquième | Traduit de l’allemand par Henri Albert.
+1> La conscience n’est en somme qu’un réseau de communications d’homme à homme, — ce n’est que comme telle qu’elle a été forcée de se développer : l’homme solitaire et bête de proie aurait pu s’en passer.
+2> Le fait que nos actes, nos pensées, nos sentiments, nos mouvements parviennent à notre conscience — du moins en partie — est la conséquence d’une terrible nécessité qui a longtemps dominé l’homme : étant l’animal qui courait le plus de dangers, il avait besoin d’aide et de protection, il avait besoin de ses semblables, il était forcé de savoir exprimer sa détresse, de savoir se rendre intelligible — et pour tout cela il lui fallait d’abord la « conscience », il lui fallait « savoir » lui-même ce qui lui manque, « savoir » quelle est sa disposition d’esprit, « savoir » ce qu’il pense.
+3> Car, je le répète, l’homme comme tout être vivant pense sans cesse, mais ne le sait pas ; la pensée qui devient consciente n’en est que la plus petite partie, disons : la partie la plus mauvaise et la plus superficielle ; — car c’est cette pensée consciente seulement qui s’effectue en paroles, c’est-à-dire en signes de communication, par quoi l’origine même de la conscience se révèle.
+3> En un mot, le développement du langage et le développement de la conscience (non de la raison, mais seulement de la raison qui devient consciente d’elle-même) se donnent la main.
+theme+ L’origine de la conscience et son lien avec le langage
+theme- La vie dangereuse des premiers hommes => Ce danger est une explication, pas le sujet. Nietzsche s’en sert pour dire d’où vient la conscience.
+theme- La difficulté de communiquer avec les autres => C’est l’inverse : le besoin de communiquer est ce qui a produit la conscience.
+these+ La conscience est née du besoin de communiquer : elle n’est ni première en nous, ni la meilleure part de notre pensée.
+these- La conscience fait la grandeur de l’homme et le distingue des animaux. => C’est la thèse que Nietzsche attaque. Pour lui, la conscience est la partie « la plus superficielle » de la pensée.
+these- Sans langage, l’homme ne penserait pas. => Le texte dit que l’homme « pense sans cesse, mais ne le sait pas ». Le langage est lié à la pensée consciente, pas à toute la pensée.
+probleme+ Rien ne semble plus personnel que ma conscience : et si elle venait des autres, et du besoin que j’ai d’eux ?
+probleme- Comment définir la conscience ? => Le texte ne cherche pas seulement une définition, il se demande d’où la conscience vient et ce qu’elle vaut.
+probleme- L’homme peut-il vivre seul ? => L’homme solitaire est une hypothèse pour faire comprendre l’origine de la conscience.
+mvt: La thèse : un réseau entre les hommes | Nietzsche affirme sa thèse, avec une tournure qui réduit (« n’est… que »). | On tient la conscience pour ce qu’il y a de plus intérieur ; il en fait quelque chose qui passe entre les hommes. L’exemple contraire le prouve : une bête de proie, seule et forte, n’en aurait pas eu besoin.
+mvt: L’explication : le besoin d’autrui | Il raconte la formation de la conscience à partir d’une nécessité vitale. | L’ordre est capital : danger, besoin d’aide, nécessité de se faire comprendre, et pour cela, nécessité de se connaître. On ne se connaît pas d’abord pour ensuite parler : on se connaît parce qu’il faut parler. Les guillemets autour de « savoir » mettent ce savoir en doute.
+mvt: La conséquence : une pensée de surface | Il distingue la pensée et la pensée consciente, puis lie conscience et langage. | L’essentiel de la pensée se fait sans nous. Seule devient consciente la part qui peut se dire. Or les mots sont communs : ce qui se dit est ce qui vaut pour tous, donc ce qu’il y a en moi de moins singulier.
+mot: en somme = « N’est en somme que » : une tournure qui rabaisse : la conscience se réduit à cela, elle n’est rien de plus noble.
+mot: nécessité = Ce que la survie impose. La conscience n’est pas un cadeau, c’est une réponse au danger.
+mot: superficielle = À la surface, visible, et donc sans profondeur.
+mot: se donnent la main = Avancent ensemble. L’un ne va pas sans l’autre.
+phrase: L’homme comme tout être vivant pense sans cesse, mais ne le sait pas.
+expl+ Nietzsche sépare deux choses que l’on confond depuis Descartes : penser et savoir que l’on pense. Quand un pianiste joue, quand une solution nous vient au réveil, quelque chose a travaillé en nous sans prévenir. La conscience ne produit donc pas la pensée, elle en reçoit une partie, après coup. Le « je » n’est plus le maître de maison.
+expl- Nietzsche dit que l’homme pense tout le temps, comme tous les êtres vivants, mais qu’il ne sait pas qu’il pense. => C’est une paraphrase. En quoi est-ce surprenant ? Quelle idée de la conscience cette phrase détruit-elle ?
+expl- Nietzsche annonce ici la découverte de l’inconscient par Freud, avec le ça, le moi et le surmoi. => On peut rapprocher les deux auteurs dans la discussion, mais réciter Freud n’explique pas Nietzsche. Ici, il n’y a pas de refoulement : ce qui reste inconscient, c’est ce qui n’a pas besoin d’être dit.
+contresens: Prendre le texte pour un éloge de la communication => Communiquer rend conscient, mais cette conscience est « la plus mauvaise » part de la pensée. Le ton est critique.
+contresens: Dire que les animaux ne pensent pas => « Comme tout être vivant » : Nietzsche accorde la pensée à tous les vivants. C’est la conscience qu’il leur refuse.
+discuter: Le texte renverse une évidence : ce que je crois avoir de plus intime a été formé par la vie en commun.
+discuter: Mais si la conscience n’est qu’un outil de communication, d’où Nietzsche lui-même tire-t-il son pouvoir de la critiquer ? Hegel pense aussi que l’on devient conscient de soi par les autres, mais il y voit un accomplissement, et non un appauvrissement.
+intro: Ma conscience semble être ce que j’ai de plus personnel : un espace intérieur où personne n’entre. Dans ce paragraphe du Gai Savoir, Nietzsche affirme au contraire qu’elle n’est qu’un réseau entre les hommes, né du besoin de communiquer. Comment ce qui paraît le plus intime pourrait-il venir des autres, et que vaut alors ce que ma conscience m’apprend de moi ? Nietzsche énonce d’abord sa thèse, en l’éclairant par l’image de l’homme solitaire. Il explique ensuite comment le danger a forcé l’homme à se connaître pour se faire comprendre. Il en conclut que la pensée consciente, liée au langage, n’est que la surface de notre pensée.
+redige: 2 | Nietzsche explique la conscience par son histoire. L’homme n’a pas commencé par se contempler : il a commencé par avoir peur. Il est « l’animal qui courait le plus de dangers », sans griffes ni carapace, et sa faiblesse le rendait dépendant de ses semblables. Suivons l’ordre des verbes. Il « avait besoin » d’aide ; il était donc « forcé » d’exprimer sa détresse ; et pour l’exprimer, il lui fallait d’abord savoir « lui-même ce qui lui manque ». Un enfant malade en donne une idée : c’est quand on lui demande où il a mal qu’il cherche, et qu’il apprend à reconnaître ce qu’il sent. La question de l’autre précède la connaissance de soi. On croit d’habitude l’inverse, que l’on se connaît d’abord et que l’on parle ensuite pour faire part de ce que l’on sait. Les guillemets que Nietzsche met trois fois autour de « savoir » ajoutent un soupçon : ce savoir a été fabriqué pour être utile et compris, non pour être vrai. La conscience de soi n’est donc pas un regard pur porté sur soi-même, c’est une réponse à un appel du dehors.

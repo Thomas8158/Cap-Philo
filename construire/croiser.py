@@ -242,7 +242,7 @@ def liste_sujets(f):
     if not f['bac'] and all(x['annee'] is None for x in f['sujets']):
         return s + '\n  <p class="provenance">Nous n’avons trouvé aucun sujet du bac qui réunisse ces deux notions. Ceux-ci sont écrits sur le même modèle.</p>'
     return s + f'\n  <p class="provenance">« Annales du bac » : sujet donné ou prévu pour une session de remplacement entre 1996 et 2021, dont nous n’avons pas retrouvé l’année (<a href="{RECUEIL}">recueil des annales, PDF</a>). Ce recueil réunit les voies générale et technologique sans préciser laquelle ; toutes les notions sont au programme de la voie générale.</p>'
-def plan_detaille(x, i):
+def plan_detaille(x, i, croisement):
     s = [f'''  <article class="plan" id="sujet-{i}">
     <p class="tete-plan">Sujet {i} {etiquette(x['annee'])}</p>
     <h3>{joli(x['sujet'])}</h3>
@@ -256,6 +256,7 @@ def plan_detaille(x, i):
     s.append(f'    </ol>\n    <p><strong>Réponse finale :</strong> {joli(minuscule(x["reponse"]))}</p>')
     if 'ordre' in x:
         s.append(f'    <p><strong>Pourquoi cet ordre :</strong> {joli(minuscule(x["ordre"]))}</p>')
+    s.append(f'    <p class="vers-atelier"><a href="../atelier-dissertation.html#{croisement}/{i}">Construire ma dissertation sur ce sujet</a></p>')
     return '\n'.join([*s, '  </article>'])
 
 def page_croisement(f, fiches):
@@ -282,7 +283,7 @@ def page_croisement(f, fiches):
 </section>
 <section id="dissertation">
   <h2>{EN_LETTRES[len(f["sujets"])]} plans détaillés</h2>''')
-    s += [plan_detaille(x, i) for i, x in enumerate(f['sujets'], 1)]
+    s += [plan_detaille(x, i, f['id']) for i, x in enumerate(f['sujets'], 1)]
     s.append(f'''  <dl class="outils-croisement">
     <dt><span class="repere r-exemple">Un exemple</span></dt><dd>{joli(f['exemple'])}</dd>
     <dt><span class="repere r-probleme">Un piège</span></dt><dd>{joli(f['piege'])}</dd>
@@ -408,6 +409,10 @@ def section_cours(n, fiches, allege=False):
                   f'<p id="lien-{m}-4"><strong>Auteurs :</strong> {noms}. <strong>Un sujet :</strong> {joli(f["sujet"])}</p>',
                   f'<p id="lien-{m}-5"><a href="../croisements/{f["id"]}.html">Voir {len(f["sujets"]) + len(f["bac"])} sujets, {EN_LETTRES[len(f["sujets"])].lower()} plans détaillés et les auteurs à citer</a></p>', '</article>']
         s += [f'<h3 id="lien-famille">Dans la même famille</h3>', f'<p id="lien-famille-1">Le cours vient de les expliquer. Chaque page ajoute des sujets de bac, des plans détaillés et les auteurs à citer.</p>', '<ul class="croises">', *map(puce, famille), '</ul>']
+    import bac  # bac.py se sert de ce module : on ne le charge qu'ici
+    textes = [f'<a href="../atelier-explication.html#{x["id"]}">{joli(x["auteur"])}</a>' for x in bac.lire() if n in x['notions']]
+    expliquer = f' Tu peux aussi expliquer un texte : {", ".join(textes)}.' if textes else ''
+    s += [f'<p id="lien-epreuve"><strong>Pour s’entraîner à l’écrit :</strong> <a href="../atelier-dissertation.html#{n}">construire une dissertation sur {joli(nom(n, True))}</a>, étape par étape.{expliquer}</p>']
     s += ['</section>', '<!-- fin des notions liées -->']
     return '\n'.join(s) + '\n'
 

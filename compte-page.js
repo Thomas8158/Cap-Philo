@@ -26,9 +26,9 @@ async function pendant(bouton, faire, message) {
 function progression() {
   const lignes = Object.entries(C.progres()).filter(([n]) => NOMS[n]).sort(([a], [b]) => a.localeCompare(b)).map(([n, { notes, jeux }]) => {
     const passages = Object.values(notes).flat().length, exercices = Object.keys(jeux.records || {}).length;
-    const cartes = Object.values(jeux.cartes || {}).filter(x => x === 'su').length, textes = Object.values(jeux).filter(v => typeof v === 'string').length;
+    const cartes = Object.values(jeux.cartes || {}).filter(x => x === 'su').length, textes = Object.values(jeux).filter(v => typeof v === 'string').length, copies = Object.keys(jeux).filter(k => k.startsWith('disserte-')).length;
     const lus = Object.keys(jeux.lecture || {}).filter(k => k.includes('/')).length;
-    const faits = [lus && nombre(lus, 'chapitre', 'lu'), passages && nombre(passages, 'passage', 'annoté'), exercices && nombre(exercices, 'exercice', 'fait'), cartes && nombre(cartes, 'flashcard', 'acquise'), textes && nombre(textes, 'texte', 'écrit')].filter(Boolean);
+    const faits = [lus && nombre(lus, 'chapitre', 'lu'), passages && nombre(passages, 'passage', 'annoté'), exercices && nombre(exercices, 'exercice', 'fait'), cartes && nombre(cartes, 'flashcard', 'acquise'), textes && nombre(textes, 'texte', 'écrit'), copies && nombre(copies, 'dissertation', 'commencée')].filter(Boolean);
     const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('span');
     a.href = n + '/cours.html'; a.textContent = NOMS[n]; s.textContent = faits.join(', ');
     li.append(a, s);

@@ -1,25 +1,16 @@
 // Exercices sur les croisements. Les contenus viennent de donnees/croisements.js (fabriqué par construire/croiser.py).
 (() => {
-const { el, NOTIONS, lire } = window.Site, { croisements: TOUS, sujets: SUJETS } = window.CROISER;
+const { el, NOTIONS } = window.Site, { croisements: TOUS, sujets: SUJETS } = window.CROISER;
+const { bouton, melanger, minuscule, enumerer, retour, voirAvant, choisir, cocher, garder, relire } = window.Exercices;
 const zone = document.getElementById('jeu');
 
 /* ---------- Outils ---------- */
-const bouton = (texte, onclick, classe = 'bouton', plus = {}) => el('button', { type: 'button', class: classe, onclick, ...plus }, texte);
-const melanger = t => { const r = [...t]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
-const minuscule = s => s[0].toLowerCase() + s.slice(1);
 const paire = c => `${NOTIONS[c.a]} et ${minuscule(NOTIONS[c.b])}`;
-const enumerer = l => l.length > 1 ? `${l.slice(0, -1).join(', ')} et ${l.at(-1)}` : l[0];
 const adresse = c => `croisements/${c.id}.html`;
-const retour = (ok, titre, ...suite) => el('div', { class: `retour ${ok ? 'juste' : 'faux'}`, role: 'status' }, el('strong', {}, titre), ...suite);
-const voirAvant = n => { const r = n.getBoundingClientRect(); if (r.height > innerHeight - 160) n.scrollIntoView({ block: 'start' }); else if (r.bottom > innerHeight) n.scrollIntoView({ block: 'nearest' }); };
 
 // Un résultat par croisement et par étape, rangé avec la première des deux notions : { 'travail/probleme': 'su' }.
-const memoire = {};
-const resultats = n => lire(`jeux:${n}/croiser`) || memoire[n] || {};
-function noter(c, etape, ok) {
-  memoire[c.a] = { ...resultats(c.a), [`${c.b}/${etape}`]: ok ? 'su' : 'revoir' };
-  try { localStorage.setItem(`jeux:${c.a}/croiser`, JSON.stringify(memoire[c.a])); document.dispatchEvent(new Event('sauvegarde')); } catch { /* navigation privée */ }
-}
+const resultats = n => relire(`jeux:${n}/croiser`) || {};
+const noter = (c, etape, ok) => garder(`jeux:${c.a}/croiser`, { ...resultats(c.a), [`${c.b}/${etape}`]: ok ? 'su' : 'revoir' });
 const etat = (c, etape) => resultats(c.a)[`${c.b}/${etape}`];
 
 /* ---------- Une série de questions ---------- */
@@ -55,25 +46,6 @@ function serie(titre, consigne, questions, relancer) {
   }
   poser();
   return h1;
-}
-/* Des réponses à choix unique. */
-function choisir(options, estJuste, repondre) {
-  const boutons = options.map(o => bouton(o.texte ?? o, () => {
-    boutons.forEach((b, i) => { b.disabled = true; if (estJuste(options[i])) b.classList.add('bonne'); });
-    if (!estJuste(o)) boutons[options.indexOf(o)].classList.add('mauvaise');
-    repondre(estJuste(o), o);
-  }, 'jeton'));
-  return el('div', { class: 'reponses' }, boutons);
-}
-/* Plusieurs réponses à cocher, puis « Vérifier ». */
-function cocher(options, repondre) {
-  const pris = new Set();
-  const boutons = options.map(([v, texte]) => bouton(texte, e => {
-    pris.has(v) ? pris.delete(v) : pris.add(v);
-    e.currentTarget.setAttribute('aria-pressed', String(pris.has(v))); verifier.disabled = !pris.size;
-  }, 'puce', { 'aria-pressed': 'false' }));
-  const verifier = bouton('Vérifier', () => { boutons.forEach(b => { b.disabled = true; }); verifier.remove(); repondre(pris, (v, classe) => boutons[options.findIndex(o => o[0] === v)].classList.add(classe)); }, 'bouton', { disabled: true });
-  return el('div', {}, el('div', { class: 'choix-jeu' }, boutons), el('p', { class: 'suite' }, verifier));
 }
 
 /* ---------- Les cinq exercices ---------- */

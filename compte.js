@@ -60,6 +60,8 @@ function trois(b, l, d, conflit) {
   return conflit(l, d);
 }
 const textes = (l, d) => !l || d.includes(l) ? d : !d || l.includes(d) ? l : `${l}\n\n[Autre version, écrite sur un autre appareil]\n${d}`;
+// Dans un brouillon de dissertation, chaque étape est un texte ; ailleurs, un mot ('su', 'revoir') que l'appareil garde tel quel.
+const brouillon = (l, d) => typeof l === 'string' && typeof d === 'string' && /\s/.test(l + d) ? textes(l, d) : l;
 const noteDouble = (l, d) => ({ ...l, note: textes(l.note || '', d.note || '') });
 const meilleur = (l, d) => !l ? d : !d ? l : d[0] / d[1] > l[0] / l[1] ? d : l;
 const parId = liste => Object.fromEntries((liste || []).map(a => [a.id, a]));
@@ -77,7 +79,7 @@ function reunir(b, l, d) {
     notes: chaque(b.notes, l.notes, d.notes, (x, y, z) => Object.values(chaque(parId(x), parId(y), parId(z), (p, q, r) => trois(p, q, r, noteDouble)))),
     jeux: chaque(b.jeux, l.jeux, d.jeux, (x, y, z) =>
       typeof (y ?? z) === 'string' ? trois(x, y, z, textes)
-        : chaque(x, y, z, Array.isArray(Object.values(y ?? z)[0]) ? (p, q, r) => meilleur(q, r) : (p, q, r) => trois(p, q, r, q => q))),
+        : chaque(x, y, z, Array.isArray(Object.values(y ?? z)[0]) ? (p, q, r) => meilleur(q, r) : (p, q, r) => trois(p, q, r, brouillon))),
   };
 }
 
