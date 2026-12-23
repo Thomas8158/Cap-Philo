@@ -266,8 +266,8 @@ const GROUPES = {
     verifier('les deux brouillons sont dans la liste', await p.locator('.mes-brouillons li').count() === 2);
     await p.click('.mes-brouillons a:has-text("tout")'); await etape('Ma copie'); await p.click('text=Effacer ce brouillon'); await p.click('text=Effacer pour de bon'); await p.waitForSelector('.mes-brouillons');
     verifier('un brouillon s’efface après confirmation', await p.locator('.mes-brouillons li').count() === 1);
-    await p.aller('compte.html');
-    verifier('la page du compte compte la dissertation', /1 dissertation commencée/.test(await p.textContent('#progres')));
+    await p.aller('mon-espace.html#textes');
+    verifier('« Mes textes » retrouve la dissertation', (await p.locator('.mes-textes h2').allTextContents()).filter(x => /L’État nous rend-il plus libres/.test(x)).length === 1);
     await p.aller('index.html'); await p.click('#bac .bouton');
     verifier('l’accueil mène à l’épreuve', /L’épreuve du bac/.test(await p.textContent('h1')));
     verifier('aucune erreur', !p.soucis.length, p.soucis.join(' | '));
@@ -286,7 +286,7 @@ const GROUPES = {
     await p.evaluate(() => { const n = document.querySelector('#ch2 p'); n.scrollIntoView({ block: 'center' }); const r = document.createRange(); r.setStart(n.firstChild, 0); r.setEnd(n.firstChild, 24); getSelection().removeAllRanges(); getSelection().addRange(r); });
     await p.click('.barre-notes [data-style=citation]');
     const liste = await p.evaluate(() => JSON.parse(localStorage.getItem('notes:etat/cours')));
-    verifier('un nouveau surlignage s’attache au repère du paragraphe', liste.length === 2 && /^p-/.test(liste[1].ancre), JSON.stringify(liste[1]));
+    verifier('un nouveau surlignage s’attache au repère du paragraphe', liste.length === 2 && /^p-/.test(liste.find(a => a.style === 'citation').ancre), JSON.stringify(liste));
     await p.reload();
     verifier('les deux sont encore là après rechargement', await p.locator('[data-an].an-debut').count() === 2);
     await p.click('text=À trous'); await p.waitForTimeout(100);
@@ -296,7 +296,117 @@ const GROUPES = {
     await q.aller('etat/entrainement.html#flashcards'); await q.click('.carte-memo'); await q.click('.bouton.su');
     verifier('les flashcards marchent toujours', await q.evaluate(() => Object.values(JSON.parse(localStorage.getItem('jeux:etat/cartes'))).includes('su')) && !q.soucis.length, q.soucis[0]);
     await q.aller('compte.html');
-    verifier('la page du compte voit la progression', /L’État/.test(await q.textContent('#progres')) && !q.soucis.length, q.soucis[0]);
+    verifier('la page du compte mène à « Mon espace »', /une notion/.test(await q.textContent('#progres')) && !q.soucis.length, q.soucis[0]);
+    await q.click('#progres .bouton');
+    verifier('la carte acquise compte dans les progrès', /1 réponse réussie/.test(await q.textContent('.resume')));
+  },
+
+  async espace(nav) {
+    const p = await onglet(nav, 'ordinateur', { acceptDownloads: true }), garde = (q = p) => q.evaluate(() => window.Compte.progres());
+    await p.aller('mon-espace.html');
+    verifier('un espace vide le dit et propose un cours', /Rien à montrer/.test(await p.textContent('.resume')) && await p.locator('.competences li').count() === 7 && !(await p.$('#lacunes')));
+
+    // Les cartes comptées sont exactement celles des exercices.
+    const ecarts = [];
+    for (const n of ['etat', 'temps', 'religion', 'inconscient']) {
+      const total = await p.evaluate(n => Object.keys(window.SUIVI.notions[n].cartes).length, n);
+      await p.aller(`${n}/entrainement.html#flashcards`);
+      const vrai = +(await p.textContent('.avancement')).match(/sur (\d+)/)[1];
+      if (vrai !== total) ecarts.push(`${n} : ${total} comptées, ${vrai} dans les exercices`);
+      await p.aller('mon-espace.html');
+    }
+    verifier('chaque flashcard est comptée une fois', !ecarts.length, ecarts.join(' | '));
+
+    // Un vrai passage annoté dans un cours, puis des résultats dans chaque compétence.
+    await p.aller('etat/cours.html');
+    const annoter = async (ou, style) => {
+      await p.evaluate(ou => { const n = document.querySelector(ou); n.scrollIntoView({ block: 'center' }); const r = document.createRange(); r.setStart(n.firstChild, 0); r.setEnd(n.firstChild, 24); getSelection().removeAllRanges(); getSelection().addRange(r); }, ou);
+      await p.click(`.barre-notes [data-style=${style}]`);
+    };
+    await annoter('#ch5 p', 'probleme'); await annoter('#ch2 p', 'idee');
+    verifier('les annotations sont rangées dans l’ordre du cours', (await garde()).etat.notes.cours.map(a => a.style).join() === 'idee,probleme');
+    await p.aller('mon-espace.html');
+    await p.evaluate(() => {
+      const poser = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+      poser('jeux:etat/cartes', { q0: 'su', q1: 'revoir', d0: 'su', 'a-hobbes': 'revoir', 'c-platon': 'su' });
+      poser('jeux:etat/records', { 'vrai-faux': [9, 10], plan: [5, 9] }); poser('jeux:liberte/croiser', { 'etat/lien': 'su', 'etat/probleme': 'revoir' });
+      poser('jeux:temps/textes', { 'pascal/theme': 'su' }); poser('jeux:etat/lecture', { 'cours/ch1': 1, 'cours-allege/ch1': 1, 'cours/ch2': 1 });
+      poser('jeux:etat/texte-introduction', 'L’État nous protège et nous commande.');
+    });
+    await p.reload();
+    const mesures = await p.evaluate(() => [...document.querySelectorAll('.competences .mesure')].map(x => x.textContent.replace(/, sur.*/, '')));
+    verifier('les sept compétences sont comptées à part', JSON.stringify(mesures) === JSON.stringify(['2 réussis, 1 à revoir', '1 réussi, 0 à revoir', '0 réussi, 1 à revoir', '1 réussi, 0 à revoir', '1 réussi, 1 à revoir', '0 réussi, 1 à revoir', '1 réussi, 0 à revoir']), JSON.stringify(mesures));
+    verifier('un chapitre lu dans les deux versions compte une fois', /2 chapitres lus/.test(await p.textContent('.resume')));
+    verifier('les lacunes sont listées avec leurs liens', await p.locator('#lacunes details').count() === 4 && await p.locator('#lacunes .a-refaire a:visible').count() === 2);
+    await p.locator('#lacunes .a-refaire a:visible').last().click(); await p.waitForSelector('.carte-memo');
+    verifier('« Refaire » ouvre les cartes à revoir', /Encore 2 cartes/.test(await p.textContent('.corps-jeu')));
+    await p.click('.carte-memo'); await p.click('.bouton.su'); await p.goBack(); await p.waitForSelector('.competences');
+    verifier('une bonne réponse enlève la lacune', /, 3 à revoir\./.test(await p.textContent('.resume')), await p.textContent('.resume'));
+    await p.selectOption('.choix-notion select', 'verite');
+    verifier('une notion jamais travaillée le dit', /encore rien travaillé/.test(await p.textContent('.resume')));
+    await p.selectOption('.choix-notion select', 'etat');
+    verifier('une notion se lit chapitre par chapitre', await p.locator('.chapitres-suivis li').count() === 8 && /^Lu/.test(await p.textContent('.chapitres-suivis li span')) && /2 passages annotés/.test(await p.textContent('.ecrits')));
+
+    // Mes notes
+    await p.click('.entete nav >> text=Notes'); await p.waitForSelector('.billet');
+    verifier('toutes les notes sont réunies', await p.locator('.billet').count() === 2 && await p.textContent('h1') === 'Mes notes');
+    await p.locator('.billet textarea').first().fill('À citer <b>en introduction</b>');
+    await p.selectOption('.billet >> nth=0 >> select', 'exemple');
+    let n = (await garde()).etat.notes.cours[0];
+    verifier('la note et la couleur se corrigent d’ici', n.note === 'À citer <b>en introduction</b>' && n.style === 'exemple');
+    await p.fill('.recherche-notes input[type=search]', 'INTRODUCTION');
+    verifier('on retrouve une note par un mot', await p.locator('.billet').count() === 1 && await p.locator('.billet b').count() === 0);
+    const [md] = await Promise.all([p.waitForEvent('download'), p.click('text=Markdown')]);
+    const texte = fs.readFileSync(await md.path(), 'utf8');
+    verifier('l’export suit les filtres', /Ma note : À citer/.test(texte) && (texte.match(/^> /gm) || []).length === 1 && /## L’État · Cours complet/.test(texte), texte);
+    await p.click('.billet >> text=Effacer');
+    verifier('une note s’efface', (await garde()).etat.notes.cours.length === 1);
+    await p.click('.annonce >> text=Annuler');
+    verifier('« Annuler » la remet à sa place', (await garde()).etat.notes.cours[0].note === 'À citer <b>en introduction</b>');
+    await p.click('.billet >> text=Voir dans le cours'); await p.waitForURL(/etat\/cours\.html#an-/); await p.waitForTimeout(200);
+    verifier('« Voir dans le cours » montre le passage, avec la nouvelle couleur', await p.evaluate(() => { const r = document.querySelector('.an-exemple').getBoundingClientRect(); return r.top > 0 && r.bottom < innerHeight; }));
+
+    // Ma sauvegarde
+    await p.aller('mon-espace.html#sauvegarde');
+    const avant = await garde();
+    const [fichier] = await Promise.all([p.waitForEvent('download'), p.click('text=Enregistrer dans un fichier')]);
+    const chemin = await fichier.path(), copie = JSON.parse(fs.readFileSync(chemin, 'utf8'));
+    verifier('le fichier contient tout, sans adresse e-mail', JSON.stringify(copie.donnees) === JSON.stringify(avant) && Object.keys(copie).sort().join() === 'donnees,format,le,site' && /^bac-philo-sauvegarde-\d{4}-\d\d-\d\d\.json$/.test(fichier.suggestedFilename()));
+    const q = await onglet(nav, 'telephone'), trier = x => JSON.stringify(x, (k, v) => v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort()) : v);
+    const donner = (contenu, page = q) => page.setInputFiles('#fichier', { name: 'x.json', mimeType: 'application/json', buffer: Buffer.from(contenu) });
+    const net = JSON.parse(JSON.stringify(avant)); Object.values(net).forEach(d => Object.values(d.notes).flat().forEach(a => { delete a.perdu; })); // « perdu » se recalcule dans le cours
+    const semblables = async page => { const x = await garde(page); Object.values(x).forEach(d => Object.values(d.notes).flat().forEach(a => { delete a.perdu; })); return trier(x) === trier(net); };
+    await q.aller('mon-espace.html#sauvegarde');
+    await q.setInputFiles('#fichier', chemin); await q.click('text=Reprendre cette sauvegarde');
+    verifier('sur un autre appareil, tout revient à l’identique', await semblables(q));
+    await q.setInputFiles('#fichier', chemin); await q.click('text=Ajouter à ce qui est ici');
+    verifier('reprendre deux fois ne double rien', await semblables(q));
+    await q.evaluate(() => { const c = JSON.parse(localStorage.getItem('notes:etat/cours')); c[0].note = 'Autre idée'; localStorage.setItem('notes:etat/cours', JSON.stringify(c)); localStorage.setItem('jeux:art/texte-introduction', '"Écrit ici seulement"'); });
+    await q.setInputFiles('#fichier', chemin); await q.click('text=Ajouter à ce qui est ici');
+    let r = await garde(q);
+    verifier('en ajoutant, les deux versions d’une note sont gardées', /Autre idée/.test(r.etat.notes.cours[0].note) && /À citer/.test(r.etat.notes.cours[0].note) && r.art.jeux['texte-introduction'] === 'Écrit ici seulement');
+    await q.setInputFiles('#fichier', chemin); await q.click('text=Remplacer ce qui est ici');
+    verifier('remplacer demande une confirmation', !!(await garde(q)).art);
+    await q.click('text=Remplacer pour de bon');
+    verifier('puis remplace tout', await semblables(q));
+    await q.click('text=Revenir à ce qui était là avant');
+    verifier('et peut s’annuler', trier(await garde(q)) === trier(r));
+    for (const mauvais of ['pas du json', '[]', '{"donnees":[]}', '{"donnees":{}}', '{"format":9,"donnees":{"etat":{}}}']) {
+      await donner(mauvais); await q.waitForSelector('.message.souci');
+      if (trier(await garde(q)) !== trier(r)) erreurs.push(`un mauvais fichier a changé les données : ${mauvais}`);
+      await q.aller('mon-espace.html#sauvegarde');
+    }
+    verifier('un mauvais fichier est refusé avec une explication', true);
+    await donner(JSON.stringify({ donnees: { inconnue: {}, art: { notes: { cours: [{ id: '"><img src=x onerror=alert(1)>', style: 'idee', texte: 'x', debut: 0, fin: 1 }, { id: 'ok1', style: 'idee', texte: '<img src=x onerror=alert(1)>', debut: 0, fin: 1 }] }, jeux: { cartes: { q0: 'su', q1: '<script>' }, lecture: { cours: { ou: 'javascript:1', part: 1, le: 1 } } } } } }));
+    verifier('ce qui est illisible est compté et laissé de côté', /4 éléments illisibles/.test(await q.textContent('.message')));
+    await q.click('text=Ajouter à ce qui est ici'); await q.aller('mon-espace.html#notes');
+    r = await garde(q);
+    verifier('rien d’étranger n’entre', r.art.notes.cours.length === 1 && Object.keys(r.art.jeux.cartes).join() === 'q0' && !r.art.jeux.lecture && !(await q.$('main img')));
+    await q.click('.entete nav >> text=Textes'); await q.waitForSelector('.mes-textes');
+    verifier('téléphone : les textes sont là, rien ne déborde', await q.locator('.mes-textes li').count() === 2 && await q.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    await p.aller('index.html'); await p.click('#espace >> text=Mes progrès');
+    verifier('l’accueil mène à « Mon espace »', await p.textContent('h1') === 'Mes progrès');
+    verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
   },
 };
 

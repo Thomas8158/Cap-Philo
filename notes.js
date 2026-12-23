@@ -3,17 +3,7 @@
 (() => {
 const main = document.querySelector('main');
 const [notion, page] = decodeURI(location.pathname).replace(/\.html$/, '').split('/').slice(-2);
-const PAGES = { cours: 'Cours complet', 'cours-allege': 'Cours allégé', auteurs: 'Auteurs', fiche: 'Fiche' };
-const STYLES = {
-  idee: { nom: 'Idée clé, thèse', court: 'Idée clé' },
-  citation: { nom: 'Citation, œuvre', court: 'Citation' },
-  exemple: { nom: 'Exemple, contre-exemple', court: 'Exemple' },
-  probleme: { nom: 'Ce qui me pose problème', court: 'Problème' },
-  entoure: { nom: 'Entouré', court: 'Entourer' },
-  souligne: { nom: 'Souligné', court: 'Souligner' },
-  avant: { nom: 'Mis en avant', court: 'Mettre en avant' },
-  note: { nom: 'Note seule', court: 'Note' },
-};
+const { PAGES, STYLES, propre, abreger, enTexte, telecharger } = window.Annotations;
 const BLOCS = 'p, li, dt, dd, h1, h2, h3, h4, h5, td, th, summary, blockquote, footer';
 const nomNotion = document.querySelector('.entete nav').getAttribute('aria-label');
 
@@ -125,6 +115,7 @@ function ajouter(lieu, style) {
   notes.push(a); dessiner(a);
   const p = morceaux(a.id)[0];
   a.titre = p ? titreDe(p) : nomNotion;
+  notes = dansLOrdre(notes); // rangées dans l'ordre du cours, pour « Mon espace »
   enregistrer(); lister();
   return a;
 }
@@ -240,7 +231,8 @@ const panneau = el('aside', { id: 'mes-notes', class: 'panneau', 'aria-label': '
   portees, filtres, listeNotes,
   el('footer', {},
     el('label', {}, caseSite, ' Masquer le surlignage du site'),
-    el('button', { type: 'button', class: 'bouton', onclick: () => ouvrirExport() }, 'Exporter ma version')),
+    el('button', { type: 'button', class: 'bouton', onclick: () => ouvrirExport() }, 'Exporter ma version'),
+    el('a', { href: '../mon-espace.html#notes' }, 'Mes notes dans les 17 notions')),
 );
 
 const tout = () => Object.keys(PAGES).flatMap(p => (p === page ? dansLOrdre(notes) : lire(cle(p)) || []).map(a => ({ a, p })));
@@ -274,10 +266,9 @@ function carte({ a, p }) {
   const ajuster = () => { zone.style.height = 'auto'; zone.style.height = zone.scrollHeight + 2 + 'px'; };
   zone.addEventListener('input', () => { a.note = zone.value; ajuster(); if (ici) { enregistrer(); morceaux(a.id).at(-1)?.classList.toggle('an-notee', !!a.note.trim()); } else modifierAilleurs(p, a); });
   requestAnimationFrame(ajuster);
-  const extrait = a.texte.replace(/\s+/g, ' ');
   return el('article', { class: `billet carte-${a.style}`, 'data-carte': a.id },
     el('p', { class: 'type' }, STYLES[a.style].nom),
-    el('p', { class: 'extrait' }, extrait.length > 220 ? extrait.slice(0, 210) + '…' : extrait),
+    el('p', { class: 'extrait' }, abreger(a.texte)),
     zone,
     el('p', { class: 'gestes' },
       a.perdu ? el('span', {}, 'Ce passage du cours a changé.')
@@ -334,25 +325,8 @@ function sortir(format) {
   if (quoi === 'notes' && !liste.length) { exporteur.close(); dire('Tu n’as encore rien surligné ni noté dans cette notion.'); return; }
   exporteur.close();
   if (format === 'papier') return imprimer(quoi, liste);
-  const texte = quoi === 'notes' ? resume(liste, format) : pageEnTexte(format);
-  const lien = el('a', { href: URL.createObjectURL(new Blob([texte], { type: 'text/plain;charset=utf-8' })), download: `${notion}-${quoi === 'notes' ? 'mes-notes' : page}.${format}` });
-  document.body.append(lien); lien.click(); lien.remove();
-  setTimeout(() => URL.revokeObjectURL(lien.href), 5000);
+  telecharger(`${notion}-${quoi === 'notes' ? 'mes-notes' : page}.${format}`, quoi === 'notes' ? enTexte(`${nomNotion} : mes notes`, liste, format) : pageEnTexte(format));
   dire('Fichier téléchargé.');
-}
-const propre = t => t.replace(/\s+/g, ' ').trim();
-function resume(liste, format) {
-  const md = format === 'md', lignes = [md ? `# ${nomNotion} : mes notes` : `${nomNotion.toUpperCase()} : MES NOTES`, ''];
-  let avant;
-  for (const { a, p } of liste) {
-    const titre = `${PAGES[p]} · ${a.titre}`;
-    if (titre !== avant) lignes.push(md ? `## ${titre}` : titre.toUpperCase(), '');
-    avant = titre;
-    lignes.push(md ? `**${STYLES[a.style].nom}**\n> ${propre(a.texte)}` : `[${STYLES[a.style].nom}] ${propre(a.texte)}`);
-    if (a.note.trim()) lignes.push(md ? `\nMa note : ${a.note.trim()}` : `    Ma note : ${a.note.trim()}`);
-    lignes.push('');
-  }
-  return lignes.join('\n');
 }
 function pageEnTexte(format) {
   const md = format === 'md', sortie = [];
@@ -390,33 +364,18 @@ function pageEnTexte(format) {
 }
 
 // Sur papier, les notes s'impriment sous le passage auquel elles se rapportent.
-let feuille;
 function notesSurPapier() {
-  for (const a of feuille ? [] : notes.filter(x => x.note.trim())) {
+  if (document.body.classList.contains('imprime-notes')) return; // on imprime la liste des notes, pas la page
+  for (const a of notes.filter(x => x.note.trim())) {
     const bloc = morceaux(a.id).at(-1)?.closest(BLOCS);
-    if (!bloc) continue;
-    const n = el('span', { class: 'note-papier' }, 'Ma note : ' + a.note.trim());
-    bloc.append(n);
+    if (bloc) bloc.append(el('span', { class: 'note-papier' }, 'Ma note : ' + a.note.trim()));
   }
 }
 addEventListener('beforeprint', notesSurPapier);
-addEventListener('afterprint', () => {
-  document.querySelectorAll('.note-papier').forEach(n => n.remove());
-  feuille?.remove(); feuille = null; document.body.classList.remove('imprime-notes');
-});
+addEventListener('afterprint', () => document.querySelectorAll('.note-papier').forEach(n => n.remove()));
 function imprimer(quoi, liste) {
-  if (quoi === 'notes') {
-    feuille = el('article', { class: 'ma-version' }, el('h1', {}, `${nomNotion} : mes notes`));
-    let avant;
-    for (const { a, p } of liste) {
-      const titre = `${PAGES[p]} · ${a.titre}`;
-      if (titre !== avant) feuille.append(el('h2', {}, titre));
-      avant = titre;
-      feuille.append(el('div', { class: `billet carte-${a.style}` }, el('p', { class: 'type' }, STYLES[a.style].nom), el('p', { class: 'extrait' }, propre(a.texte)), a.note.trim() ? el('p', { class: 'ma-note' }, a.note.trim()) : null));
-    }
-    document.body.append(feuille); document.body.classList.add('imprime-notes');
-  }
-  setTimeout(() => print(), 50);
+  if (quoi === 'notes') window.Annotations.imprimer(`${nomNotion} : mes notes`, liste);
+  else setTimeout(() => print(), 50);
 }
 
 /* ---------- Mise en route ---------- */

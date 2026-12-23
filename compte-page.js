@@ -24,19 +24,10 @@ async function pendant(bouton, faire, message) {
 
 /* ---------- Ce que la page montre ---------- */
 function progression() {
-  const lignes = Object.entries(C.progres()).filter(([n]) => NOMS[n]).sort(([a], [b]) => a.localeCompare(b)).map(([n, { notes, jeux }]) => {
-    const passages = Object.values(notes).flat().length, exercices = Object.keys(jeux.records || {}).length;
-    const cartes = Object.values(jeux.cartes || {}).filter(x => x === 'su').length, textes = Object.values(jeux).filter(v => typeof v === 'string').length, copies = Object.keys(jeux).filter(k => k.startsWith('disserte-')).length;
-    const lus = Object.keys(jeux.lecture || {}).filter(k => k.includes('/')).length;
-    const faits = [lus && nombre(lus, 'chapitre', 'lu'), passages && nombre(passages, 'passage', 'annoté'), exercices && nombre(exercices, 'exercice', 'fait'), cartes && nombre(cartes, 'flashcard', 'acquise'), textes && nombre(textes, 'texte', 'écrit'), copies && nombre(copies, 'dissertation', 'commencée')].filter(Boolean);
-    const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('span');
-    a.href = n + '/cours.html'; a.textContent = NOMS[n]; s.textContent = faits.join(', ');
-    li.append(a, s);
-    return li;
-  });
-  $('progres').hidden = !lignes.length;
-  $('progres').querySelector('ul').replaceChildren(...lignes);
-  return lignes.length;
+  const notions = Object.keys(C.progres()).filter(n => NOMS[n]);
+  $('progres').hidden = !notions.length;
+  $('resume-progres').textContent = `Tu as commencé à travailler ${notions.length > 1 ? `${notions.length} notions` : 'une notion'}. Tes progrès, tes notes et tes textes sont réunis au même endroit.`;
+  return notions.length;
 }
 const ETATS = {
   arret: 'On retrouve ton compte…', envoi: 'Synchronisation en cours…', jour: 'Tout est enregistré dans ton compte.',
@@ -93,13 +84,6 @@ const sortir = (bouton, quandMeme) => pendant(bouton, async () => {
 $('sortir').onclick = () => sortir($('sortir'), false);
 $('sortir-quand-meme').onclick = () => sortir($('sortir-quand-meme'), true);
 $('changer').onclick = () => pendant($('changer'), () => lienMdp(C.email, 'message-donnees'), 'message-donnees');
-$('telecharger').onclick = () => {
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify({ compte: C.email, donnees: C.progres() }, null, 2)], { type: 'application/json' }));
-  a.download = 'bac-philo-mes-donnees.json';
-  document.body.append(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-};
 const suppression = $('suppression');
 const ouvrir = oui => { suppression.hidden = !oui; $('supprimer').setAttribute('aria-expanded', String(oui)); dire('message-donnees', ''); suppression.reset(); (oui ? suppression.mdp : $('supprimer')).focus(); };
 $('supprimer').onclick = () => ouvrir(suppression.hidden);

@@ -1,0 +1,53 @@
+/* « Mon espace » : progrès, notes, textes et sauvegarde (avec jeux.css, croiser.css et outils.css) */
+.hors-vue { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.page-espace > section { margin-top: 3rem; padding: 0; } .page-espace > section > h2 { margin-bottom: .4rem; }
+.page-espace .choix-notion { margin: 0; } .page-espace .choix-notion select { margin-left: .35rem; }
+.page-espace .discret { padding: .35rem 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.resume { max-width: 44rem; margin: 1.5rem 0 0; font: 1.35rem/1.5 var(--serif); }
+.rappel-sauvegarde, .page-espace .message { max-width: 44rem; margin: 1.25rem 0 0; padding: .8rem 1.1rem; border-left: 4px solid var(--ocre); background: var(--carte); }
+.page-espace .message { border-color: var(--ciel); } .page-espace .message.souci { border-color: var(--brique); } .message p { margin: 0 0 .6rem; } .message p:last-child { margin-bottom: 0; }
+.mesure { color: var(--gris); }
+
+/* Progrès */
+.page-espace .jauge { gap: 2px; }
+.competences { margin: 1rem 0 0; border-top: 1px solid var(--trait); }
+.competences li { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) 14rem; gap: .5rem 2.5rem; align-items: center; padding: .9rem 0; border-bottom: 1px solid var(--trait); }
+.competences strong { display: block; font: 700 1.2rem/1.35 var(--serif); } .competences div > span { color: var(--gris); } .competences .mesure { display: block; margin-top: .35rem; }
+.competences a { justify-self: end; text-align: right; text-underline-offset: .2em; }
+#lacunes details { border-bottom: 1px solid var(--trait); scroll-margin-top: 5rem; } #lacunes .note { margin-bottom: .75rem; }
+#lacunes summary { padding: .8rem 0; cursor: pointer; font: 700 1.2rem/1.35 var(--serif); } #lacunes summary span { color: var(--gris); font: 1rem var(--sans); }
+#lacunes details > .discret { margin: 0 0 1rem 1.2rem; }
+.a-refaire { padding: 0 0 .75rem 1.2rem; }
+.a-refaire li { display: flex; justify-content: space-between; gap: .3rem 2rem; padding: .55rem 0; border-top: 1px solid var(--trait); }
+.a-refaire small { display: block; color: var(--gris); font-size: .92rem; } .a-refaire .gestes-revoir { display: flex; gap: 1.25rem; flex: none; } .a-refaire a { text-underline-offset: .2em; }
+.notions-suivies { width: 100%; margin-top: .75rem; border-collapse: collapse; } .notions-suivies :is(th, td) { padding: .75rem 1.5rem .75rem 0; border-bottom: 1px solid var(--trait); text-align: left; vertical-align: middle; }
+.notions-suivies thead th { color: var(--gris); font-weight: 600; } .notions-suivies tbody th { font: 700 1.15rem var(--serif); } .notions-suivies .jauge { width: min(20rem, 100%); margin-bottom: .3rem; } .notions-suivies td:last-child { padding-right: 0; }
+.pas-commencees { max-width: 50rem; margin-top: 1rem; line-height: 1.8; } .pas-commencees a { text-underline-offset: .2em; }
+.ecrits { margin: 2rem 0 0; }
+.chapitres-suivis { margin: .75rem 0 0; padding-left: 1.6rem; } .chapitres-suivis li { padding: .55rem 0; border-top: 1px solid var(--trait); } .chapitres-suivis a { font: 1.12rem/1.4 var(--serif); text-decoration-color: var(--ocre); text-underline-offset: .2em; } .chapitres-suivis span { display: block; color: var(--gris); }
+.methode-suivi { max-width: 46rem; margin-top: 2.5rem; }
+
+/* Notes */
+.recherche-notes { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem 1.5rem; margin-bottom: 1.25rem; }
+.recherche-notes label:not(.case) { display: grid; gap: .3rem; font-weight: 600; } .recherche-notes :is(select, input[type=search]) { min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--carte); color: inherit; font: 1rem var(--sans) !important; } .recherche-notes input[type=search] { width: 18rem; }
+.recherche-notes .case { display: flex; align-items: center; gap: .55rem; min-height: 2.75rem; cursor: pointer; }
+.page-espace .filtres { padding: 0; } .page-espace .filtres button { min-height: 2.3rem; padding-inline: .85rem; font-size: 1rem; background: var(--carte); }
+.tete-notes { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 2rem; margin-top: 1.25rem; } .tete-notes p { margin: 0; } .nombre-notes { font-weight: 600; } .exports { display: flex; flex-wrap: wrap; gap: 0 1.1rem; align-items: baseline; color: var(--gris); }
+.notes-notion { margin-top: 2rem; padding: 0; } .notes-notion h3 { margin: 1.4rem 0 .6rem; color: var(--gris); font: 600 1rem/1.4 var(--sans); }
+.toutes-notes .billet { max-width: 50rem; margin-bottom: .9rem; padding: .7rem 1.1rem .6rem 1.4rem; background-color: var(--carte); border-radius: .5rem; } .toutes-notes .extrait { font-size: 1.1rem; line-height: 1.55; } .toutes-notes textarea { min-height: 2.6rem; background: var(--fond); }
+#jeu .billet .type select { min-height: 2rem; margin-left: -.35rem; padding: .1rem .35rem; border-color: transparent; background: none; color: var(--gris); font-size: .95rem; cursor: pointer; } #jeu .billet .type select:hover { border-color: var(--trait); } .billet .type option { background: var(--carte); color: var(--encre); }
+.toutes-notes .gestes :is(a, button) { padding: .35rem 0; font-size: 1rem; }
+.page-espace + .annonce, .annonce { bottom: 1.5rem; }
+.vide-espace { max-width: 42rem; } .legende-notes { display: grid; gap: .4rem; margin: 1rem 0 1.5rem; } .legende-notes li { display: flex; align-items: center; gap: .6rem; }
+
+/* Textes et sauvegarde */
+.mes-textes { max-width: 50rem; } .mes-textes li { padding: 1.25rem 0; border-top: 1px solid var(--trait); } .mes-textes p { margin: 0; } #jeu .mes-textes h2 { margin: .15rem 0 .4rem; font-size: 1.3rem; line-height: 1.35; } .mes-textes h2 a { text-decoration: none; } .mes-textes h2 a:hover { text-decoration: underline; text-decoration-color: var(--ocre); }
+.mes-textes .extrait { font: 1.08rem/1.6 var(--serif); white-space: pre-line; overflow-wrap: anywhere; } .mes-textes .suite { margin-top: .7rem; }
+.geste-sauvegarde { max-width: 46rem; } .geste-sauvegarde ul { display: grid; gap: .5rem; padding-left: 1.2rem; list-style: disc; } .geste-sauvegarde label.bouton { cursor: pointer; } #fichier:focus-visible + label { outline: 3px solid var(--ocre); outline-offset: 3px; }
+
+@media screen and (max-width: 860px) { .competences li { grid-template-columns: minmax(0, 1fr); } .competences a { justify-self: start; text-align: left; } }
+@media screen and (max-width: 700px) {
+  .recherche-notes > label, .recherche-notes :is(select, input[type=search]) { width: 100%; }
+  .a-refaire { padding-left: 0; } .a-refaire li { flex-direction: column; } #lacunes details > .discret { margin-left: 0; }
+  .notions-suivies thead { display: none; } .notions-suivies :is(tbody, tr, th, td) { display: block; } .notions-suivies tr { padding: .8rem 0; border-bottom: 1px solid var(--trait); } .notions-suivies :is(th, td) { padding: .1rem 0; border: 0; } .notions-suivies td::before { content: attr(data-nom) " : "; color: var(--gris); } .notions-suivies td:nth-child(3)::before { content: none; }
+}

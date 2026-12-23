@@ -7,11 +7,14 @@ Les cours, les auteurs, les fiches et les cartes s'écrivent à la main dans `<n
 3. `python3 construire/generer.py` : refait `donnees.js` et `entrainement.html` de chaque notion.
 4. `python3 construire/croiser.py` : refait la carte des croisements, leurs pages, la section « Notions liées » des cours et les données des exercices.
 5. `python3 construire/bac.py` : refait `donnees/textes-bac.js`, les textes de l’atelier d’explication.
-6. `python3 construire/index.py` : refait la recherche (`donnees/`) et les définitions des cours (`<notion>/mots.js`).
-7. `python3 construire/repertoire.py` : refait `philosophes.html` et une page par auteur dans `philosophes/`.
-8. `python3 construire/verifier.py` : liens, repères, fraîcheur des données, et texte de cours perdu par rapport à `origin/main`.
-9. `node construire/essais.js` : ouvre toutes les pages en trois largeurs et rejoue les gestes d'un élève (demande Playwright).
+6. `python3 construire/suivi.py` : refait `donnees/suivi.js`, ce que « Mon espace » compte pour mesurer les progrès.
+7. `python3 construire/index.py` : refait la recherche (`donnees/`) et les définitions des cours (`<notion>/mots.js`).
+8. `python3 construire/repertoire.py` : refait `philosophes.html` et une page par auteur dans `philosophes/`.
+9. `python3 construire/verifier.py` : liens, repères, fraîcheur des données, et texte de cours perdu par rapport à `origin/main`.
+10. `node construire/essais.js` : ouvre toutes les pages en trois largeurs et rejoue les gestes d'un élève (demande Playwright).
 
 Fichiers écrits à la main : `questions/` (exercices), `glossaire.txt` (définitions absentes des fiches), `philosophes.txt` (noms et autres écritures), `repertoire.txt` (qui est l’auteur, le fil de sa pensée, ce qu’il ne faut pas confondre), `themes.txt` (mots qui mènent à une notion), `croisements.txt` (liens entre notions, une problématique et un plan), `plans.txt` (plans détaillés et autres sujets), `sujets-bac.txt` (sujets tombés au bac, avec leur source), `sujets.txt` (exercice de repérage) et `textes-bac.txt` (textes à expliquer et leur correction).
+
+« Mon espace » (`mon-espace.html`) lit ce que les exercices gardent dans le navigateur. Un nouvel exercice qui garde un résultat doit être ajouté à `espace.js` (compétence) et à `espace-sauvegarde.js` (ce qu’un fichier de sauvegarde a le droit de contenir), sinon il ne sera ni compté ni restauré.
 
 Les pages de méthode (`bac.html`, `dissertation.html`, `explication.html` et les deux `…-exemple.html`) s’écrivent à la main. L’introduction, le paragraphe et la conclusion « excellents » de `dissertation.html` et de `explication.html` sont repris de l’exemple entier : corriger les deux. Les ateliers (`atelier-*.html`) s’appuient sur `exercices.js`, partagé avec `croiser-exercices.js`. Avant chaque session, vérifier dans `bac.html` la date, le coefficient et la note de service.
