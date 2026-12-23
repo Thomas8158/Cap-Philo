@@ -651,7 +651,10 @@ const GROUPES = {
     await p.aller('devoir/cours.html');
     verifier('le cours renvoie aux repères utiles et à son texte', await p.locator('#lien-reperes a').count() >= 4 && await p.locator('#lien-epreuve a[href$="#kant-devoir"]').count() === 1);
     await p.aller('index.html');
-    verifier('l’accueil mène aux copies d’élèves, dans un nouvel onglet', await p.locator('.copies-eleves a[href^="https://"][target=_blank][rel=noopener]').count() === 9);
+    const copies = await p.locator('.copies-eleves a').evaluateAll((l) => l.map((a) => a.href.startsWith('https://www.lacaverneetlaplume.fr/20') && a.target === '_blank' && a.rel === 'noopener'));
+    verifier('l’accueil mène aux copies d’élèves de La Caverne et la Plume, et à aucun autre site', copies.length > 20 && copies.every(Boolean) && await p.locator('#commentaires .copies-eleves a').count() > 0);
+    await p.locator('.autres-copies summary').click();
+    verifier('les autres dissertations se déplient', await p.locator('.autres-copies a').last().isVisible());
     verifier('aucune erreur', !p.soucis.length, p.soucis.join(' | '));
     await p.context().close();
   },
