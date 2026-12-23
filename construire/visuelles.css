@@ -1,0 +1,32 @@
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+:root { --clair: color-mix(in srgb, var(--c) 20%, #fff); --papier: #f5f3ee; }
+body { width: 210mm; height: 297mm; overflow: hidden; display: flex; flex-direction: column; padding: 6mm 6mm 5mm; color: #22252c; font: 500 10.6pt/1.32 nunito; background: #fff linear-gradient(#e6e7ea .25mm, transparent .25mm) 0 0 / 7mm 7mm; background-image: linear-gradient(#e6e7ea .25mm, transparent .25mm), linear-gradient(90deg, #e6e7ea .25mm, transparent .25mm); }
+h1, h2 { line-height: 1.15; }
+header { display: grid; grid-template-columns: 41mm 1fr auto; gap: 13mm; align-items: center; }
+.vignette { height: 47mm; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4mm; background: #fbf9f3; border: .25mm solid #dcd8cd; box-shadow: 0 .8mm 2mm #0003; }
+.vignette svg { width: 25mm; height: 25mm; fill: none; stroke: var(--c); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.vignette svg [class] { fill: var(--clair); } .vignette svg .blanc { fill: #fff; } .vignette svg .plein { fill: var(--c); }
+.vignette span { color: var(--c); font: 800 8pt montserrat; letter-spacing: .06em; text-transform: uppercase; }
+.sur { font: 850 21pt/1.08 montserrat; text-transform: uppercase; color: #17191f; }
+h1 { margin-top: 1mm; color: var(--c); font: 700 46pt/1 caveat; }
+.etiquette { align-self: start; margin-top: 7mm; padding: 2mm 4.5mm; border-radius: 1.6mm; background: var(--c); color: #fff; font: 800 11pt/1.15 montserrat; text-align: center; text-transform: uppercase; } .etiquette small { font-size: 7.5pt; }
+.depart, .idee, footer { background: var(--papier); box-shadow: 0 .4mm 1mm #0002; }
+.depart { margin-top: 5.5mm; padding: 3.6mm 6mm 3.8mm 7mm; border-left: 1.4mm solid var(--c); }
+.depart h2, .bandeau span { display: inline-block; padding: 1.3mm 3.2mm; border-radius: 1.1mm; background: var(--c); color: #fff; font: 800 8.6pt montserrat; text-transform: uppercase; }
+.depart p { margin-top: 1.9mm; font-size: 10.7pt; line-height: 1.42; }
+.depart mark { padding: .3mm .8mm; border-radius: .6mm; background: var(--clair); color: inherit; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.bandeau { display: flex; align-items: center; gap: 0; margin: 4.5mm 0 0; line-height: 0; } .bandeau::after { content: ""; flex: 1; border-top: .3mm solid var(--clair); }
+main { position: relative; flex: 1; display: grid; grid-template-columns: 70mm 1fr 70mm; margin: 3.5mm 0; }
+main svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--c); stroke-width: 2.6; }
+main svg circle { fill: var(--c); stroke: none; }
+.cote { display: flex; flex-direction: column; justify-content: space-between; gap: 2.5mm; position: relative; }
+.idee { padding: 2.6mm 3mm 2.8mm 3.6mm; border-top: .8mm solid var(--c); }
+.idee h2 { display: flex; align-items: baseline; gap: 1.6mm; margin-bottom: 1.2mm; font: 800 12.4pt/1.15 nunito; } .idee i { color: var(--c); font: 700 17pt/.8 caveat; }
+.idee ul { list-style: none; } .idee li { position: relative; padding-left: 3.2mm; } .idee li + li { margin-top: .9mm; }
+.idee li::before { content: ""; position: absolute; left: 0; top: 1.75mm; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--c); }
+.idee b { color: color-mix(in srgb, var(--c) 88%, #000); font-weight: 800; }
+.centre { align-self: center; justify-self: center; position: relative; width: 48mm; height: 48mm; display: grid; place-content: center; border-radius: 50%; background: var(--c); border: 3mm solid var(--clair); color: #fff; text-align: center; font: 800 16pt/1.15 nunito; }
+footer { display: grid; grid-template-columns: 38mm 1fr; align-items: center; gap: 4mm; padding: 2.6mm 4mm; border-bottom: .8mm solid var(--c); }
+footer h2 { font: 800 10pt/1.2 nunito; } footer p { display: flex; flex-wrap: wrap; gap: 1.2mm; }
+footer span { padding: .4mm 2.4mm; border-radius: 3mm; background: var(--clair); font-weight: 700; }

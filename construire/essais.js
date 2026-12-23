@@ -594,6 +594,27 @@ const GROUPES = {
     verifier('chaque page a l’icône du site', await p.evaluate(() => /images\/icone\.svg$/.test(document.querySelector('link[rel=icon]').href)) && ['icone.svg', 'icone-180.png'].every(f => fs.existsSync(path.join(RACINE, 'images', f))));
     verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
   },
+
+  async visuelles(nav) {
+    const notions = fs.readdirSync(RACINE).filter(n => fs.existsSync(path.join(RACINE, n, 'fiche.html')));
+    const p = await onglet(nav, 'ordinateur'), q = await onglet(nav, 'telephone'), manque = [], bords = [];
+    for (const n of notions) {
+      const pdf = path.join(RACINE, 'fiches', `${n}.pdf`);
+      if (!fs.existsSync(pdf) || (fs.readFileSync(pdf, 'latin1').match(/\/Type\s*\/Page\b/g) || []).length !== 1) manque.push(`${n} : une page attendue`);
+      await q.aller(`${n}/fiche.html`);
+      await q.locator('.visuelle img').scrollIntoViewIfNeeded();
+      const vu = await q.evaluate(async () => { const i = document.querySelector('.visuelle img'); await i.decode(); return i.naturalWidth === 900 && i.alt.length > 20 && document.querySelectorAll('.visuelle a').length === 2; });
+      if (!vu) manque.push(`${n} : aperçu`);
+      if (await q.evaluate(() => document.documentElement.scrollWidth > innerWidth)) bords.push(n);
+    }
+    verifier('chaque notion a sa fiche visuelle, en PDF d’une page, et son aperçu', notions.length === 17 && !manque.length, manque.join(' | '));
+    verifier('téléphone : rien ne dépasse', !bords.length, bords.join(', '));
+    await p.aller('verite/fiche.html');
+    verifier('le bouton ouvre le PDF de la notion', (await p.getAttribute('.visuelle .bouton', 'href')) === '../fiches/verite.pdf');
+    await p.emulateMedia({ media: 'print' });
+    verifier('elle ne s’ajoute pas à la fiche imprimée', await p.isHidden('.visuelle'));
+    verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
+  },
 };
 
 (async () => {
