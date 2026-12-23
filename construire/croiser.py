@@ -9,7 +9,7 @@ import html
 import json
 import math
 import re
-from extraire import RACINE, NOTIONS, page, t
+from extraire import RACINE, NOTIONS, OEUVRES, page, t
 
 DOSSIER = RACINE / 'croisements'
 NOMS = {n: t(page(n, 'fiche').h1).replace('\u00a0', ' ') for n in NOTIONS}
@@ -417,6 +417,11 @@ def section_cours(n, fiches, allege=False):
     s += [f'<p id="lien-reperes"><strong>Repères utiles :</strong> {", ".join(utiles)}.</p>']
     expliquer = f' Tu peux aussi expliquer un texte : {", ".join(textes)}.' if textes else ''
     s += [f'<p id="lien-epreuve"><strong>Pour s’entraîner à l’écrit :</strong> <a href="../atelier-dissertation.html#{n}">construire une dissertation sur {joli(nom(n, True))}</a>, étape par étape.{expliquer}</p>']
+    for o in OEUVRES:  # une œuvre étudiée est annoncée dans les cours des notions où son auteur a une fiche
+        if page(n, 'auteurs').find(id=o):
+            entete = page(o, 'cours').select_one('.entete nav')['aria-label']
+            auteur, titre = entete.split(', ')
+            s += [f'<p id="lien-oeuvre-{o}"><strong>Une œuvre à étudier :</strong> <a href="../{o}/cours.html#avec-{n}"><cite>{joli(titre)}</cite> de {auteur}</a>, expliqué chapitre par chapitre, avec une carte mentale et des vidéos.</p>']
     s += ['</section>', '<!-- fin des notions liées -->']
     return '\n'.join(s) + '\n'
 

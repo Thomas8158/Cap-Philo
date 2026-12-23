@@ -38,7 +38,7 @@ function distance(a, b, max) {
 /* ---------- Ce que l'on peut trouver ---------- */
 const GROUPES = {
   notion: ['Notions', 1.5], auteur: ['Philosophes', 1.4], concept: ['Définitions', 1.1], oeuvre: ['Œuvres', 1.15], citation: ['Citations', 1],
-  methode: ['Réussir l’épreuve', 1.3], croisement: ['Croisements', 1.2], chapitre: ['Chapitres des cours', 1], plan: ['Plans et sujets de dissertation', 1.05], outil: ['Fiches, cartes et exercices', .8], video: ['Vidéos', .7], passage: ['Dans le texte des cours', .6],
+  etude: ['Étudier une œuvre', 1.35], methode: ['Réussir l’épreuve', 1.3], croisement: ['Croisements', 1.2], chapitre: ['Chapitres des cours', 1], plan: ['Plans et sujets de dissertation', 1.05], outil: ['Fiches, cartes et exercices', .8], video: ['Vidéos', .7], passage: ['Dans le texte des cours', .6],
 };
 const OUTILS = [
   ['cours-allege.html', 'Cours allégé', 'Les mêmes chapitres, en plus court', 'résumé court'],
@@ -65,7 +65,7 @@ const METHODES = [
   ['explication.html', 'La méthode de l’explication de texte', 'Lire, trouver la thèse, découper, expliquer', 'explication commentaire texte méthode thèse thème mouvements rédiger'],
   ['explication.html#paraphrase', 'Paraphrase ou explication ?', 'Trois phrases, redites puis expliquées', 'paraphrase paraphraser'],
   ['explication-exemple.html', 'Une explication de texte entière, annotée', 'Épicure, « la mort n’est rien pour nous »', 'exemple copie corrigé explication commentaire rédigé'],
-  ['atelier-explication.html', 'L’atelier d’explication de texte', 'Dix-sept textes d’auteurs à travailler, avec leur correction', 'explication commentaire texte entraînement'],
+  ['atelier-explication.html', 'L’atelier d’explication de texte', 'Dix-huit textes d’auteurs à travailler, avec leur correction', 'explication commentaire texte entraînement'],
   ['reperes.html', 'Les 31 repères du programme', 'Les distinctions à connaître, avec un exemple et un exercice pour chacune', 'repère repères distinction distinctions vocabulaire'],
 ];
 let entrees, vocabulaire, passages, NOMS;
@@ -88,6 +88,17 @@ async function preparer() {
     ...I.concepts.map(([mot, sens, i, page]) => entree('concept', mot, sens, u(i, page), { note: NOMS[i] })),
     ...I.oeuvres.map(([titre, auteur, l]) => entree('oeuvre', titre, auteur, u(...l[0]), { liens: liens(l) })),
     ...I.citations.map(([texte, source, l]) => entree('citation', `« ${texte} »`, source, u(...l[0]), { note: l.map(x => NOMS[x[0]]).join(', ') })),
+    ...I.etudes.flatMap(({ id, nom, texte, chapitres, mots, citations, plans, videos }) => {
+      const v = ancre => `${id}/cours.html#${ancre}`, plus = { note: nom };
+      return [
+        entree('etude', nom, texte, `${id}/cours.html`, { mots: 'œuvre étude livre oral', liens: [[`${id}/carte.html`, 'Carte mentale'], [v('plan-oeuvre'), 'Le plan du livre'], [v('exemples'), 'Les exemples'], [v('tester'), 'Se tester'], [v('videos'), 'Vidéos']] }),
+        ...chapitres.map(([n, titre, reponse]) => entree('chapitre', `${n}. ${titre}`, reponse, v(`ch${n}`), plus)),
+        ...mots.map(([mot, sens, a]) => entree('concept', mot, sens, v(a), plus)),
+        ...citations.map(([mots, source, a]) => entree('citation', `« ${mots} »`, source, v(a), plus)),
+        ...plans.map(([sujet, probleme, a]) => entree('plan', sujet, probleme, v(a), { note: `${nom} · plan détaillé` })),
+        ...videos.map(([titre, qui, a]) => entree('video', titre, qui, v(a), plus)),
+      ];
+    }),
     ...METHODES.map(([page, titre, texte, mots]) => entree('methode', titre, texte, page, { mots })),
     ...I.extraits.map(([id, auteur, titre, theme, l]) => entree('methode', `Expliquer un texte : ${auteur}`, titre, `atelier-explication.html#${id}`, { mots: 'explication texte commentaire', note: `${theme} · ${l.map(i => NOMS[i]).join(', ')}` })),
     ...I.reperes.map(([id, titre, sens]) => entree('concept', titre, sens, `reperes.html#${id}`, { mots: 'repère', note: 'Repère du programme' })),
@@ -108,9 +119,10 @@ async function preparerTextes() {
   if (passages) return;
   await preparer();
   const T = await charger('textes.js', 'TEXTES');
-  passages ??= window.INDEX.notions.flatMap(([id, nom]) => T[id].map(([repere, ch, texte]) => {
-    const c = ch && window.INDEX.chapitres.find(x => x[4] === ch && window.INDEX.notions[x[2]][0] === id);
-    return { type: 'passage', titre: c ? `${nom}, chapitre ${ch} : ${c[0]}` : nom, texte, url: `${id}/cours.html#${repere}`, T: ' ', K: ' ', X: ` ${simple(texte)} ` };
+  const I = window.INDEX, titreDe = (id, ch) => ch && (I.etudes.find(o => o.id === id)?.chapitres.find(c => c[0] === ch)?.[1] ?? I.chapitres.find(x => x[4] === ch && I.notions[x[2]]?.[0] === id)?.[0]);
+  passages ??= [...I.notions, ...I.etudes.map(o => [o.id, o.nom])].flatMap(([id, nom]) => T[id].map(([repere, ch, texte]) => {
+    const c = titreDe(id, ch);
+    return { type: 'passage', titre: c ? `${nom}, chapitre ${ch} : ${c}` : nom, texte, url: `${id}/cours.html#${repere}`, T: ' ', K: ' ', X: ` ${simple(texte)} ` };
   }));
   return true;
 }

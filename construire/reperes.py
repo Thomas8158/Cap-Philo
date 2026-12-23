@@ -8,7 +8,7 @@ n'en ont pas. Ne jamais les modifier ni les recopier à la main.
 import hashlib
 import re
 from html.parser import HTMLParser
-from extraire import RACINE, NOTIONS
+from extraire import RACINE, NOTIONS, OEUVRES
 
 PAGES = ('cours', 'cours-allege', 'auteurs', 'fiche')
 BALISES = {'p', 'li', 'dd', 'h4', 'blockquote', 'tr', 'details'}
@@ -68,12 +68,11 @@ def numeroter(source):
 
 if __name__ == '__main__':
     total = 0
-    for n in NOTIONS:
-        for p in PAGES:
-            f = RACINE / n / f'{p}.html'
-            avant = f.read_text('utf8')
-            apres, k = numeroter(avant)
-            if k:
-                f.write_text(apres, 'utf8')
-            total += k
+    for n, p in [(n, p) for n in NOTIONS for p in PAGES] + [(o, 'cours') for o in OEUVRES]:
+        f = RACINE / n / f'{p}.html'
+        avant = f.read_text('utf8')
+        apres, k = numeroter(avant)
+        if k:
+            f.write_text(apres, 'utf8')
+        total += k
     print(total, 'nouveaux repères')

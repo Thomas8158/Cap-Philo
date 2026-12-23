@@ -5,6 +5,7 @@ from bs4 import BeautifulSoup, NavigableString
 
 RACINE = Path(__file__).resolve().parent.parent
 NOTIONS = sorted(p.parent.name for p in RACINE.glob('*/fiche.html'))
+OEUVRES = ['machiavel']  # une œuvre étudiée : son dossier contient cours.html, carte.html et mots.js, écrits à la main
 
 def page(notion, nom):
     return BeautifulSoup((RACINE / notion / f'{nom}.html').read_text('utf8'), 'html.parser')

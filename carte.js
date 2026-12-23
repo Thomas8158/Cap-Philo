@@ -29,6 +29,7 @@ function tracer() {
     const x2 = (gauche ? B.right : B.left) - o.left, y2 = B.top + B.height / 2 - o.top, m = (x1 + x2) / 2;
     return `<path stroke-width="${epais}" d="M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}"/>`;
   };
+  svg.setAttribute('viewBox', `0 0 ${o.width} ${o.height}`); svg.setAttribute('preserveAspectRatio', 'none'); // sur le papier, les traits s'étirent avec les cases
   svg.innerHTML = branches.map(b => {
     const gauche = !!b.closest('.gauche'), titre = b.querySelector('h2');
     const feuilles = (b.classList.contains('fermee') ? [] : [...b.querySelectorAll('summary')]).map(f => trait(titre, f, gauche, 2)).join('');

@@ -1,0 +1,39 @@
+/* Pages d'une œuvre étudiée : le questionnaire et les vidéos à regarder sur place. Le reste vient de notion.css. */
+.qcm { margin: 0 0 1.5rem; padding: 1.25rem 1.5rem; border: 1px solid var(--trait); border-radius: .6rem; background: var(--carte); }
+.qcm legend { padding: 0 .4rem; margin-left: -.4rem; font: 700 1.15rem/1.35 var(--serif); }
+.qcm label { display: flex; gap: .7rem; align-items: baseline; padding: .45rem .6rem; border-radius: .4rem; cursor: pointer; }
+.qcm label:hover { background: color-mix(in srgb, var(--ocre) 12%, transparent); }
+.qcm input { flex: none; width: 1.1rem; height: 1.1rem; margin: 0; transform: translateY(.15rem); accent-color: var(--bouton); }
+.qcm [data-etat=juste] { background: color-mix(in srgb, var(--sauge) 32%, transparent); }
+.qcm [data-etat=juste]::after { content: "à cocher"; margin-left: auto; font-size: .9rem; white-space: nowrap; }
+.qcm [data-etat=faux] { background: color-mix(in srgb, var(--brique) 28%, transparent); }
+.qcm [data-etat=faux]::after { content: "à décocher"; margin-left: auto; font-size: .9rem; white-space: nowrap; }
+.cours .qcm .gestes { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: .8rem 0 .3rem; }
+.qcm .bouton { border: 0; padding: .5rem 1.1rem; background: none; color: inherit; box-shadow: inset 0 0 0 1px var(--gris); font: inherit; font-size: 1rem; cursor: pointer; }
+.cours .qcm .bouton { text-decoration: none; } .qcm .verdict { font-weight: 600; }
+.qcm summary { padding: .4rem 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--ocre); text-underline-offset: .25em; }
+.cours .qcm details p { margin: .2rem 0 .3rem; }
+
+.voir-ici { margin-top: .4rem; padding: .35rem .9rem; border: 0; border-radius: 999px; background: none; color: inherit; box-shadow: inset 0 0 0 1px var(--trait); font: inherit; font-size: .92rem; cursor: pointer; }
+.voir-ici::before { content: "Regarder ici"; }
+.voir-ici[aria-expanded=true]::before { content: "Fermer la vidéo"; }
+.voir-ici:hover { background: color-mix(in srgb, var(--ocre) 18%, transparent); }
+.lecteur { margin-top: .75rem; aspect-ratio: 16 / 9; border-radius: .6rem; overflow: hidden; background: #000; }
+.lecteur iframe { display: block; width: 100%; height: 100%; border: 0; }
+
+.comparer th small { display: block; color: var(--gris); font: .875rem var(--sans); }
+.comparer tbody th { width: 24%; }
+
+@media screen and (max-width: 640px) { /* au téléphone, chaque ligne devient un petit bloc : rien n'est caché sur le côté */
+  .cours .comparer { min-width: 0; } .cours .comparer, .comparer tbody, .comparer tr, .comparer th, .comparer td { display: block; width: auto; }
+  .comparer thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .cours .comparer tr { padding: .8rem 0; border-bottom: 1px solid var(--trait); }
+  .cours .comparer :is(tbody th, td) { width: auto; padding: .15rem 0; border: 0; }
+  .comparer [data-nom]::before { content: attr(data-nom) " : "; color: var(--gris); font-weight: 600; }
+}
+
+@media print { .qcm { break-inside: avoid; } .qcm .gestes, .voir-ici, .lecteur { display: none; } }
+
+.mentale h1 small { display: block; margin-top: .4rem; font: 1rem/1.3 var(--sans); letter-spacing: 0; }
+.feuilles :is(p, li, summary) cite { display: inline; color: inherit; font-size: inherit; } /* un titre cité dans une phrase, et non la source d'une citation */
+.mentale.large { width: 116rem; } @media print { .mentale.large { zoom: .62; } } /* plus de cases que les cartes des notions : elle prend toute la feuille A3 */

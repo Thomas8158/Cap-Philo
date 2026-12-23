@@ -4,6 +4,12 @@ const RACINE = document.currentScript.src.replace(/site\.js.*$/, '');
 const NOTIONS = { art: 'L’art', bonheur: 'Le bonheur', conscience: 'La conscience', devoir: 'Le devoir', etat: 'L’État', inconscient: 'L’inconscient', justice: 'La justice', langage: 'Le langage', liberte: 'La liberté', nature: 'La nature', raison: 'La raison', religion: 'La religion', science: 'La science', technique: 'La technique', temps: 'Le temps', travail: 'Le travail', verite: 'La vérité' };
 const [, dossier, page] = decodeURI(location.pathname).match(/([^/]*)\/([^/]*)$/) || [];
 const notion = NOTIONS[dossier] ? dossier : null;
+// Une œuvre étudiée a son dossier (machiavel/cours.html), mais ses notes et sa lecture sont gardées avec une notion :
+// notes:etat/machiavel, jeux:etat/lecture. Les comptes les acceptent donc sans changer les règles de Firebase.
+// La page le dit elle-même : <body data-garde="etat/machiavel">, lu aussi par compte.js.
+const OEUVRES = { machiavel: { nom: 'Machiavel, Le Prince', notion: 'etat' } };
+const garde = document.body.dataset.garde?.split('/') || [notion, (page || '').replace('.html', '')];
+const adresse = (n, p) => `${RACINE}${OEUVRES[p] ? `${p}/cours` : `${n}/${p}`}.html`;
 
 const el = (balise, attributs = {}, ...enfants) => {
   const e = document.createElement(balise);
@@ -39,7 +45,7 @@ function barreSommaire(cadre) {
   return { barre, titreIci, part, jauge, panneau };
 }
 
-window.Site = { RACINE, NOTIONS, notion, page, el, lire, barreSommaire };
+window.Site = { RACINE, NOTIONS, OEUVRES, notion, page, garde, adresse, el, lire, barreSommaire };
 
 /* ---------- Un lien vers un passage ouvre ce qui le cache ---------- */
 function montrerCible() {
@@ -61,7 +67,7 @@ if (contenu) {
 const larges = [...document.querySelectorAll('.defile')];
 const mesurer = () => larges.forEach(d => { d.scrollWidth > d.clientWidth + 1 ? d.setAttribute('tabindex', '0') : d.removeAttribute('tabindex'); });
 if (larges.length) { mesurer(); addEventListener('resize', mesurer); }
-if (!notion && document.querySelector('.page-cours > .sommaire')) barreSommaire(document.querySelector('.page-cours'));
+if (!garde[0] && document.querySelector('.page-cours > .sommaire')) barreSommaire(document.querySelector('.page-cours'));
 
 /* ---------- En haut des pages ---------- */
 const entete = document.querySelector('.entete');
@@ -74,7 +80,7 @@ const suite = notion ? page || 'cours.html' : 'cours.html';
 const menu = el('div', { class: 'menu-notions', id: 'menu-notions', hidden: true },
   el('p', {}, notion ? 'Passer à une autre notion' : 'Les 17 notions'),
   el('ul', {}, ...Object.entries(NOTIONS).map(([id, nom]) => el('li', {}, el('a', { href: `${RACINE}${id}/${suite}`, 'aria-current': id === notion ? 'true' : null }, nom)))),
-  el('p', { class: 'aussi' }, el('a', { href: `${RACINE}index.html` }, 'Accueil'), el('a', { href: `${RACINE}reviser.html` }, 'Réviser'), el('a', { href: `${RACINE}mon-espace.html` }, 'Mon espace'), el('a', { href: `${RACINE}bac.html` }, 'Réussir l’épreuve'), el('a', { href: `${RACINE}croiser.html` }, 'Croiser les notions'), el('a', { href: `${RACINE}philosophes.html` }, 'Les philosophes'), el('a', { href: `${RACINE}recherche.html` }, 'Rechercher dans le site')));
+  el('p', { class: 'aussi' }, el('a', { href: `${RACINE}index.html` }, 'Accueil'), el('a', { href: `${RACINE}reviser.html` }, 'Réviser'), el('a', { href: `${RACINE}mon-espace.html` }, 'Mon espace'), el('a', { href: `${RACINE}bac.html` }, 'Réussir l’épreuve'), el('a', { href: `${RACINE}machiavel/cours.html` }, 'Étudier Le Prince'), el('a', { href: `${RACINE}croiser.html` }, 'Croiser les notions'), el('a', { href: `${RACINE}philosophes.html` }, 'Les philosophes'), el('a', { href: `${RACINE}recherche.html` }, 'Rechercher dans le site')));
 const ouvreur = el('button', { type: 'button', class: 'ouvre-notions', 'aria-expanded': 'false', 'aria-controls': 'menu-notions' }, notion ? NOTIONS[notion] : 'Notions');
 const basculer = oui => { menu.hidden = !oui; ouvreur.setAttribute('aria-expanded', String(oui)); entete.classList.toggle('ouverte', oui); };
 ouvreur.onclick = () => basculer(menu.hidden);

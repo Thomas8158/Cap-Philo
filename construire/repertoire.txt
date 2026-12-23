@@ -280,6 +280,13 @@ D Sa tolérance a des limites : la Lettre exclut notamment les athées. Il faut 
 P On sait peu de choses de sa vie. Son poème De la nature expose en latin la physique et la morale d’Épicure.
 D Il combat la peur des dieux et les crimes qu’elle inspire. Il ne nie pas que des dieux existent : ils ne s’occupent pas de nous.
 
+== machiavel | moderne | * | Penseur politique italien, secrétaire de la République de Florence
+P Né à Florence, il sert pendant quatorze ans la République comme secrétaire et négociateur. Chassé et emprisonné au retour des Médicis, il écrit Le Prince en 1513, à la campagne.
+F Machiavel demande toujours ce qui se passe réellement quand on agit, et non ce qui devrait se passer. Le pouvoir, le devoir et la liberté sont pris dans des circonstances que l’on ne choisit pas.
+D La phrase « la fin justifie les moyens » n’est pas dans Le Prince. Machiavel décrit la façon dont la foule juge les princes : elle regarde le résultat.
+D La virtù n’est pas la vertu morale : c’est la capacité d’agir comme la situation le demande.
+D Machiavélien se dit de sa pensée, machiavélique d’une personne rusée et sans scrupule. Les Discours sur la première décade de Tite-Live, son autre grand livre, défendent la liberté des républiques.
+
 == marx | contemporaine | * | Philosophe et économiste allemand, critique du capitalisme
 F Marx explique les idées, le droit, la religion et l’État à partir de la manière dont les hommes produisent leur vie.
 D Les Manuscrits de 1844 parlent d’un travail aliéné, étranger à celui qui le fait. Le Capital, plus tard, analyse l’exploitation : le temps de travail non payé.

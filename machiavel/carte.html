@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’État : la carte mentale – Bac Philo</title>
+<meta name="description" content="Carte mentale du Prince de Machiavel : les mots, le raisonnement, les citations, les exemples, les objections et des plans pour le bac de philosophie.">
+<script src="../theme.js"></script>
+<script src="../compte.js" defer></script>
+<script src="../site.js" defer></script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../notion.css">
+<link rel="stylesheet" href="../oeuvre.css">
+<style>
+  @page { size: A3 portrait; margin: 10mm; }
+  /* même taille de texte qu'à l'écran, sinon les traits tombent à côté */
+  @media print { html, html[data-theme=dark] { font-size: 16px; } }
+</style>
+<script src="../carte.js" defer></script>
+</head>
+<body class="notion">
+<header class="entete">
+  <a class="retour" href="../index.html">Bac Philo</a>
+  <nav aria-label="Machiavel, Le Prince">
+    <a href="cours.html">L’œuvre</a>
+    <a href="carte.html" aria-current="page">Carte mentale</a>
+    <a href="../philosophes/machiavel.html">L’auteur</a>
+    <a href="../atelier-explication.html#machiavel">Extrait</a>
+  </nav>
+  <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
+</header>
+
+<main>
+<div class="outils-carte">
+  <p>Clique sur une branche, puis sur une case. Pour réviser, essaie de retrouver le contenu avant d’ouvrir.</p>
+  <button id="tout" class="bouton" type="button">Tout ouvrir</button>
+  <button class="bouton secondaire" type="button" onclick="print()">Imprimer</button>
+</div>
+
+<div class="mentale">
+<svg class="liens" aria-hidden="true"></svg>
+
+<div class="cote gauche">
+  <section class="branche b-def">
+    <h2>Les mots</h2>
+    <div class="feuilles">
+      <details><summary>Vérité effective</summary><p>Ce que les choses produisent réellement, et non l’image que l’on s’en fait. En italien : <i lang="it">verità effettuale</i>.</p><a class="extrait" href="cours.html#ch1">Lire dans le cours</a></details>
+      <details><summary>Virtù</summary><p>Voir ce que la situation demande et le faire. Ce n’est pas la vertu morale.</p><a class="extrait" href="cours.html#ch2">Lire dans le cours</a></details>
+      <details><summary>Fortune</summary><p>Tout ce qui arrive sans dépendre de nous.</p><a class="extrait" href="cours.html#ch2">Lire dans le cours</a></details>
+      <details><summary>Occasion</summary><p>Le moment que la fortune présente et que la virtù saisit.</p><a class="extrait" href="cours.html#ch2">Lire dans le cours</a></details>
+      <details><summary>Nécessité</summary><p>Une situation qui ne laisse que des choix mauvais ou pires.</p><a class="extrait" href="cours.html#ch1">Lire dans le cours</a></details>
+      <details><summary>Les grands et le peuple</summary><p>Les uns veulent opprimer, l’autre veut ne pas l’être.</p><a class="extrait" href="cours.html#ch4">Lire dans le cours</a></details>
+      <details><summary>Machiavélien, machiavélique</summary><p>Qui appartient à sa pensée ; rusé et sans scrupule.</p><a class="extrait" href="cours.html#ouverture">Lire dans le cours</a></details>
+    </div>
+  </section>
+
+  <section class="branche b-pb">
+    <h2>Le raisonnement</h2>
+    <div class="feuilles">
+      <details><summary>1. Voir la réalité <small>ch. XV</small></summary><p>Étudier la politique telle qu’elle se fait. Un prince toujours bon se perd, et son État avec lui.</p><a class="extrait" href="cours.html#ch1">Lire dans le cours</a></details>
+      <details><summary>2. Devenir prince <small>ch. VI-VII</small></summary><p>La fortune donne l’occasion, la virtù lui donne une forme. Ce que l’on doit à autrui est fragile.</p><a class="extrait" href="cours.html#ch2">Lire dans le cours</a></details>
+      <details><summary>3. La cruauté <small>ch. VIII</small></summary><p>Elle reste un mal. Elle est « bien employée » si elle est brève, nécessaire, sans suite et utile aux sujets.</p><a class="extrait" href="cours.html#ch3">Lire dans le cours</a></details>
+      <details><summary>4. Le peuple et les armes <small>ch. IX, XII-XIV</small></summary><p>S’appuyer sur le peuple plutôt que sur les grands, et sur ses soldats plutôt que sur des mercenaires.</p><a class="extrait" href="cours.html#ch4">Lire dans le cours</a></details>
+      <details><summary>5. Craint ou aimé ? <small>ch. XVII, XIX</small></summary><p>Les deux si possible. Sinon craint, car cela dépend du prince. Mais jamais haï.</p><a class="extrait" href="cours.html#ch5">Lire dans le cours</a></details>
+      <details><summary>6. Tenir parole ? <small>ch. XVIII</small></summary><p>Savoir être homme et bête, renard et lion. Paraître fidèle, même quand on ne peut pas l’être.</p><a class="extrait" href="cours.html#ch6">Lire dans le cours</a></details>
+      <details><summary>7. La fortune <small>ch. XXV</small></summary><p>Elle règle la moitié de nos actions. Il faut bâtir des digues, et s’accorder à son temps.</p><a class="extrait" href="cours.html#ch7">Lire dans le cours</a></details>
+      <details><summary>8. Pour qui ce livre ? <small>ch. XXVI</small></summary><p>Pour un prince capable de délivrer l’Italie, et peut-être pour les peuples.</p><a class="extrait" href="cours.html#ch8">Lire dans le cours</a></details>
+    </div>
+  </section>
+
+  <section class="branche b-fam">
+    <h2>Avec les notions</h2>
+    <div class="feuilles">
+      <details><summary>L’État</summary><p>Ce qui le fait tenir n’est pas ce qui le rend légitime.</p><a class="extrait" href="cours.html#avec-etat">Lire dans le cours</a></details>
+      <details><summary>Le devoir</summary><p>Rester honnête ou protéger son État ? Le conflit des devoirs du gouvernant.</p><a class="extrait" href="cours.html#avec-devoir">Lire dans le cours</a></details>
+      <details><summary>La liberté</summary><p>Agir malgré la fortune ; et, dans les <cite>Discours</cite>, la liberté née du conflit.</p><a class="extrait" href="cours.html#avec-liberte">Lire dans le cours</a></details>
+      <details><summary>La vérité</summary><p>Il dit la vérité sur un pouvoir à qui il conseille de la cacher.</p><a class="extrait" href="cours.html#avec-verite">Lire dans le cours</a></details>
+      <details><summary>La justice</summary><p>Ce qui est mal reste mal, même quand c’est nécessaire.</p><a class="extrait" href="cours.html#avec-justice">Lire dans le cours</a></details>
+      <details><summary>La religion</summary><p>Vue du dehors, comme une force politique.</p><a class="extrait" href="cours.html#avec-religion">Lire dans le cours</a></details>
+    </div>
+  </section>
+
+  <section class="branche b-plan">
+    <h2>Plans</h2>
+    <div class="feuilles">
+      <details><summary>La politique doit-elle obéir à la morale ?</summary><ol><li>Il semble que oui : Platon, Kant</li><li>Mais elle a ses exigences : Machiavel</li><li>La morale lui fixe des limites : Weber, Kant</li></ol><a class="extrait" href="cours.html#plan-1">Voir le plan détaillé</a></details>
+      <details><summary>Le pouvoir peut-il se passer de la force ?</summary><ol><li>Sans elle, il s’effondre : Machiavel, Hobbes</li><li>Seule, elle ne suffit pas : Machiavel, La Boétie</li><li>Il doit être reconnu : Rousseau, les <cite>Discours</cite></li></ol><a class="extrait" href="cours.html#plan-2">Voir le plan détaillé</a></details>
+      <details><summary>Sommes-nous maîtres de notre destin ?</summary><ol><li>Beaucoup nous échappe : Machiavel, Spinoza</li><li>On peut agir dessus : Machiavel, Aristote</li><li>Le plus dur est de se maîtriser : Machiavel, Épictète</li></ol><a class="extrait" href="cours.html#plan-3">Voir le plan détaillé</a></details>
+    </div>
+  </section>
+</div>
+
+<h1>Le Prince <small>Machiavel, 1513</small></h1>
+
+<div class="cote droite">
+  <section class="branche decrit">
+    <h2>Citations clés</h2>
+    <div class="feuilles">
+      <details><summary>La réalité <small>ch. XV</small></summary><blockquote>« il m’a paru qu’il valait mieux m’arrêter à la réalité des choses que de me livrer à de vaines spéculations. »</blockquote><p>Contre ceux qui imaginent un État idéal.</p><a class="extrait" href="cours.html#ch1">Lire dans le cours</a></details>
+      <details><summary>Ne pas être toujours bon <small>ch. XV</small></summary><blockquote>« Il faut donc qu’un prince qui veut se maintenir apprenne à ne pas être toujours bon, et en user bien ou mal, selon la nécessité. »</blockquote><p>C’est un savoir, et seulement en cas de nécessité.</p><a class="extrait" href="cours.html#ch1">Lire dans le cours</a></details>
+      <details><summary>Le peuple <small>ch. IX</small></summary><blockquote>« Ceux-ci veulent opprimer, et le peuple veut seulement n’être point opprimé. »</blockquote><p>« Ceux-ci » : les grands.</p><a class="extrait" href="cours.html#ch4">Lire dans le cours</a></details>
+      <details><summary>Craint plutôt qu’aimé <small>ch. XVII</small></summary><blockquote>« si l’une doit manquer, il est plus sûr d’être craint que d’être aimé. »</blockquote><p>« Plus sûr » ne veut pas dire « plus juste ».</p><a class="extrait" href="cours.html#ch5">Lire dans le cours</a></details>
+      <details><summary>Le lion et le renard <small>ch. XVIII</small></summary><blockquote>« s’il n’est que lion, il n’apercevra point les pièges ; s’il n’est que renard, il ne se défendra point contre les loups »</blockquote><p>La force et la ruse, l’une avec l’autre.</p><a class="extrait" href="cours.html#ch6">Lire dans le cours</a></details>
+      <details><summary>L’apparence <small>ch. XVIII</small></summary><blockquote>« Tout le monde voit ce que vous paraissez ; peu connaissent à fond ce que vous êtes »</blockquote><p>Le pouvoir vit de son image.</p><a class="extrait" href="cours.html#ch6">Lire dans le cours</a></details>
+      <details><summary>La moitié de nos actions <small>ch. XXV</small></summary><blockquote>« il peut être vrai que la fortune dispose de la moitié de nos actions, mais qu’elle en laisse à peu près l’autre moitié en notre pouvoir. »</blockquote><p>Contre l’idée que tout est joué d’avance.</p><a class="extrait" href="cours.html#ch7">Lire dans le cours</a></details>
+    </div>
+  </section>
+
+  <section class="branche justifie">
+    <h2>Exemples</h2>
+    <div class="feuilles">
+      <details><summary>Moïse, Cyrus, Romulus, Thésée <small>ch. VI</small></summary><p>Des fondateurs : l’occasion et la virtù réunies.</p><a class="extrait" href="cours.html#ch2">Lire dans le cours</a></details>
+      <details><summary>Savonarole <small>ch. VI</small></summary><p>Le prophète désarmé, que l’on cesse un jour de croire.</p><a class="extrait" href="cours.html#ch2">Lire dans le cours</a></details>
+      <details><summary>César Borgia <small>ch. VII</small></summary><p>Un modèle qui échoue : malade à la mort de son père, il laisse élire un ennemi.</p><a class="extrait" href="cours.html#ch2">Lire dans le cours</a></details>
+      <details><summary>Ramiro d’Orco <small>ch. VII</small></summary><p>Il rétablit l’ordre, puis on le sacrifie pour calmer la haine.</p><a class="extrait" href="cours.html#ch3">Lire dans le cours</a></details>
+      <details><summary>Agathocle <small>ch. VIII</small></summary><p>Le crime lui donne le pouvoir, pas la gloire.</p><a class="extrait" href="cours.html#ch3">Lire dans le cours</a></details>
+      <details><summary>Annibal et Scipion <small>ch. XVII</small></summary><p>Une armée tenue par la crainte, une autre qui se révolte.</p><a class="extrait" href="cours.html#ch5">Lire dans le cours</a></details>
+      <details><summary>Le fleuve et les digues <small>ch. XXV</small></summary><p>On n’arrête pas la crue, on s’y prépare par temps calme.</p><a class="extrait" href="cours.html#ch7">Lire dans le cours</a></details>
+      <details><summary>Jules II <small>ch. XXV</small></summary><p>L’audace réussit parce qu’elle convenait à son temps.</p><a class="extrait" href="cours.html#ch7">Lire dans le cours</a></details>
+    </div>
+  </section>
+
+  <section class="branche critique">
+    <h2>Objections</h2>
+    <div class="feuilles">
+      <details><summary>Platon <small>l’idéal</small></summary><p>Sans modèle du juste, comment juger ce qui existe ?</p><a class="extrait" href="cours.html#ch1">Lire dans le cours</a></details>
+      <details><summary>Aristote <small>la prudence</small></summary><p>Sans un but bon, la prudence n’est que de l’habileté.</p><a class="extrait" href="cours.html#ch7">Lire dans le cours</a></details>
+      <details><summary>Cicéron <small>l’amour</small></summary><p>La crainte engendre la haine. La force et la ruse sont indignes de l’homme.</p><a class="extrait" href="cours.html#ch5">Lire dans le cours</a></details>
+      <details><summary>Hobbes <small>la paix</small></summary><p>Le conflit ramène la guerre : il faut un pouvoir que personne ne conteste.</p><a class="extrait" href="cours.html#ch4">Lire dans le cours</a></details>
+      <details><summary>Rousseau <small>le droit</small></summary><p>La force fait céder, elle n’oblige pas.</p><a class="extrait" href="cours.html#ch5">Lire dans le cours</a></details>
+      <details><summary>Kant <small>la morale</small></summary><p>Une personne n’est jamais seulement un moyen. La politique doit se plier à la morale.</p><a class="extrait" href="cours.html#ch6">Lire dans le cours</a></details>
+    </div>
+  </section>
+
+  <section class="branche b-lien">
+    <h2>Comment le lire ?</h2>
+    <div class="feuilles">
+      <details><summary>Un manuel pour tyrans</summary><p>Frédéric II, <cite>Anti-Machiavel</cite> (1740).</p><a class="extrait" href="cours.html#ch8">Lire dans le cours</a></details>
+      <details><summary>Un appel à délivrer l’Italie</summary><p>Le chapitre XXVI : un prince pour fonder, pas pour opprimer.</p><a class="extrait" href="cours.html#ch8">Lire dans le cours</a></details>
+      <details><summary>Le livre des républicains</summary><p>Rousseau : « il en a donné de grandes [leçons] aux peuples ». Spinoza l’avait déjà pensé.</p><a class="extrait" href="cours.html#ch8">Lire dans le cours</a></details>
+      <details><summary>Et les <cite>Discours</cite> ?</summary><p>Machiavel y défend la république : la liberté de Rome est née du conflit.</p><a class="extrait" href="cours.html#ch4">Lire dans le cours</a></details>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+</body>
+</html>

@@ -10,7 +10,7 @@ import subprocess
 import sys
 from collections import Counter
 from bs4 import BeautifulSoup
-from extraire import RACINE, NOTIONS
+from extraire import RACINE, NOTIONS, OEUVRES
 import bac
 import croiser
 import index
@@ -76,6 +76,23 @@ for n in NOTIONS:
         if pages.ranger(source, pages.scripts(n, page)) != source:
             erreurs.append(f'{n}/{page}.html : fichiers communs à revoir (lancer pages.py)')
 
+for o in OEUVRES:
+    manque = reperes.numeroter((RACINE / o / 'cours.html').read_text('utf8'))[1]
+    if manque:
+        erreurs.append(f'{o}/cours.html : {manque} passages sans repère (lancer reperes.py)')
+    for page in ('cours', 'carte'):
+        source = (RACINE / o / f'{page}.html').read_text('utf8')
+        if pages.ranger(source, pages.scripts(o, page)) != source:
+            erreurs.append(f'{o}/{page}.html : fichiers communs à revoir (lancer pages.py)')
+    # mots.js s'écrit à la main : il doit définir exactement les mots annoncés dans chaque chapitre.
+    ecrits = (RACINE / o / 'mots.js').read_text('utf8')
+    for c in soupes[RACINE / o / 'cours.html'].select('article.chapitre'):
+        bloc = re.search(rf"^  {c['id']}: \[\n(.*?)^  \],", ecrits, re.S | re.M)
+        definis = {index.cle(m) for m in re.findall(r"^    \['([^']+)'", bloc[1], re.M)} if bloc else set()
+        annonces = {index.cle(m) for m in index.mots_du_chapitre(c, 'etat')}
+        if definis != annonces:
+            erreurs.append(f"{o}/mots.js, {c['id']} : {sorted(definis ^ annonces)}")
+
 # 2. Liens des données de recherche
 d = index.fabriquer()
 def parcourir(x, i=None):
@@ -91,6 +108,9 @@ parcourir(d['index'])
 for a in d['index']['auteurs']:
     for i, ancre, _ in a[3]:
         existe(RACINE / NOTIONS[i] / 'cours.html', f'auteurs.html#{ancre}', 'donnees/index.js')
+for o in d['index']['etudes']:
+    for *_, ancre in [*o['mots'], *o['citations'], *o['plans'], *o['videos'], *[(f'ch{c[0]}',) for c in o['chapitres']]]:
+        n_liens += 1; existe(RACINE / o['id'] / 'cours.html', f'cours.html#{ancre}', 'donnees/index.js')
 for n, liste in d['textes'].items():
     for repere, _, _ in liste:
         existe(RACINE / n / 'cours.html', f'cours.html#{repere}', 'donnees/textes.js')
