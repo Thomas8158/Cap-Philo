@@ -1,9 +1,9 @@
 // Se repérer dans un cours : où j'en suis, quel chapitre, ce qu'il faut y retenir, et reprendre là où l'on s'est arrêté.
 // La position est gardée dans jeux:<notion>/lecture, avec les scores, pour suivre l'élève d'un appareil à l'autre (compte.js).
 (() => {
-const { el, lire, notion, page } = window.Site;
+const { el, lire, page, garde: [notion, version] } = window.Site;
 const cadre = document.querySelector('.page-cours'), main = cadre.querySelector('main'), sommaire = cadre.querySelector('.sommaire');
-const version = page.replace('.html', ''), estCours = version.startsWith('cours');
+const estCours = page.startsWith('cours');
 const CLE = `jeux:${notion}/lecture`, MOTS = window.MOTS || {};
 const liens = [...sommaire.querySelectorAll('a')].map(a => ({ a, but: document.getElementById(a.hash.slice(1)), nom: a.textContent })).filter(x => x.but);
 const chapitres = liens.filter(x => x.but.matches('.chapitre'));
@@ -37,14 +37,14 @@ if (estCours) {
   reperes.addEventListener('click', e => { if (e.target.closest('a')) p.ouvrir(false); });
 }
 function montrerReperes(ch) {
-  const auteurs = new Map([...(ch ? ch.but.querySelectorAll('a[href^="auteurs.html#"]') : [])].map(a => [a.hash, a.textContent.replace(/[’']s$/, '')]));
+  const auteurs = new Map([...(ch ? ch.but.querySelectorAll('a[href^="auteurs.html#"], a[href^="../philosophes/"]') : [])].map(a => [a.getAttribute('href'), a.textContent.replace(/[’']s$/, '')]));
   const mots = ch ? MOTS[ch.but.id] || [] : [];
   // Dans un chapitre : les croisements qui s'appuient sur lui. Ailleurs : la famille de la notion.
   const liees = ch && MOTS.liens?.[ch.but.id] || famille.map(x => [x.nom, x.a.hash]);
   reperes.hidden = !auteurs.size && !mots.length && !liees.length;
   reperes.replaceChildren(
     el('h2', {}, ch ? `Chapitre ${chapitres.indexOf(ch) + 1}` : 'Repères'),
-    ...(auteurs.size ? [el('h3', {}, 'Auteurs'), el('ul', { class: 'pastilles' }, ...[...auteurs].map(([h, nom]) => el('li', {}, el('a', { href: `auteurs.html${h}` }, nom))))] : []),
+    ...(auteurs.size ? [el('h3', {}, 'Auteurs'), el('ul', { class: 'pastilles' }, ...[...auteurs].map(([h, nom]) => el('li', {}, el('a', { href: h }, nom))))] : []),
     ...(mots.length ? [el('h3', {}, 'À savoir définir'), ...mots.map(([mot, sens, lien]) => el('details', {}, el('summary', {}, mot), el('p', {}, sens, ...(lien ? [' ', el('a', { href: lien }, 'En savoir plus')] : []))))] : []),
     ...(liees.length ? [el('h3', {}, 'Notions liées'), el('ul', { class: 'pastilles' }, ...liees.map(([nom, href, question]) => el('li', {}, el('a', { href, title: question }, nom))))] : []));
 }

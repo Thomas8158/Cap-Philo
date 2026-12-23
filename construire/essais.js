@@ -173,7 +173,7 @@ const GROUPES = {
     const p = await onglet(nav, 'ordinateur');
     await p.aller('philosophes.html');
     const visibles = () => p.locator('#philosophes li:visible').count(), total = await visibles();
-    verifier('la liste montre tous les auteurs', total === 98);
+    verifier('la liste montre tous les auteurs', total === 99);
     await p.fill('#chercher', 'épicure');
     verifier('chercher un nom sans se soucier des accents', await visibles() >= 1 && /Épicure/.test(await p.textContent('#philosophes li:visible')));
     await p.fill('#chercher', 'théorie de la justice');
@@ -206,7 +206,7 @@ const GROUPES = {
     const p = await onglet(nav, 'ordinateur');
     await p.aller('atelier-explication.html');
     const T = await p.evaluate(() => window.TEXTES_BAC);
-    verifier('l’atelier d’explication propose un texte au moins par notion', T.length === 17 && new Set(T.map(x => x.notions[0])).size === 17 && await p.locator('.liste-textes li').count() === 17);
+    verifier('l’atelier d’explication propose un texte au moins par notion', T.length === 18 && new Set(T.map(x => x.notions[0])).size === 17 && await p.locator('.liste-textes li').count() === 18);
     const etape = async nom => { await p.locator('.etapes-atelier button', { hasText: nom }).click(); return p.textContent('#etape'); };
     const rates = [];
     for (const x of T) {
@@ -232,7 +232,7 @@ const GROUPES = {
     await p.reload(); await etape('Rédiger');
     verifier('le texte écrit est gardé', /assez long/.test(await p.inputValue('.panneau textarea')));
     await p.aller('atelier-explication.html');
-    verifier('la liste montre ce qui est fait', await p.locator('.liste-textes em').count() === 17);
+    verifier('la liste montre ce qui est fait', await p.locator('.liste-textes em').count() === 18);
 
     await p.aller('atelier-dissertation.html');
     await p.selectOption('#filtre-notion', 'devoir');
@@ -615,6 +615,81 @@ const GROUPES = {
     await p.emulateMedia({ media: 'print' });
     verifier('elle ne s’ajoute pas à la fiche imprimée', await p.isHidden('.visuelle'));
     verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
+  },
+
+  async oeuvre(nav) {
+    let p = await onglet(nav, 'ordinateur');
+    await p.aller('machiavel/cours.html');
+    verifier('Le Prince : huit chapitres dans le sommaire, avec les repères du chapitre', await p.evaluate(() => { document.getElementById('ch3').scrollIntoView(); return document.querySelectorAll('.sommaire a[href^="#ch"]').length; }) === 8);
+    await p.waitForTimeout(4400);
+    verifier('les mots et les auteurs du chapitre sont là', /Chapitre 3/.test(await p.textContent('.reperes-ch h2')) && await p.locator('.reperes-ch details').count() === 3 && await p.locator('.reperes-ch a[href*="philosophes/"]').count() === 2);
+    const place = await p.evaluate(() => JSON.parse(localStorage.getItem('jeux:etat/lecture')));
+    verifier('la place est retenue à part de celle du cours sur l’État', place?.machiavel?.ch === 'ch3' && !place.cours, JSON.stringify(place));
+    // Le questionnaire : chaque question, d'abord fausse, puis juste.
+    const questions = await p.locator('.qcm').evaluateAll(l => l.map(q => [q.dataset.juste.split(' ').filter(Boolean), [...q.querySelectorAll('input')].map(i => i.value)]));
+    let bon = 0;
+    for (const [i, [justes, valeurs]] of questions.entries()) {
+      const q = p.locator('.qcm').nth(i), faux = valeurs.find(v => !justes.includes(v)) ?? justes[0], valider = async v => { for (const x of v) await q.locator(`input[value=${x}]`).click(); await q.locator('.gestes .bouton').click(); return q.locator('.verdict').textContent(); };
+      const rate = await valider([faux]), ouvert = await q.locator('details').evaluate(d => d.open);
+      await q.locator(`input[value=${faux}]`).click();
+      if (/à revoir/.test(rate) && ouvert && await valider(justes) === 'C’est juste.') bon++;
+    }
+    verifier('huit questions, dont une sans bonne réponse, se corrigent', questions.length === 8 && bon === 8 && questions.some(q => !q[0].length) && questions.some(q => q[0].length > 1), `${bon} sur ${questions.length}`);
+    verifier('huit vidéos, en lien seulement quand la page est ouverte depuis un fichier', await p.locator('#videos li a[href^="https://www.youtube.com/watch"]').count() === 8 && await p.locator('.voir-ici').count() === 0);
+    // Une note prise dans l'œuvre.
+    await p.evaluate(() => { const n = document.querySelector('#ch7 p[id]'); n.scrollIntoView({ block: 'center' }); const r = document.createRange(); r.setStart(n.firstChild, 0); r.setEnd(n.firstChild, 20); getSelection().removeAllRanges(); getSelection().addRange(r); });
+    await p.click('.barre-notes [data-style=idee]');
+    await p.reload();
+    verifier('un passage surligné est encore là après rechargement', await p.locator('[data-an].an-debut').count() === 1 && await p.evaluate(() => JSON.parse(localStorage.getItem('notes:etat/machiavel')).length === 1 && !localStorage.getItem('notes:etat/cours')));
+    await p.click('text=À trous'); await p.waitForTimeout(100);
+    verifier('le mode à trous marche', await p.locator('.trou').count() > 30);
+    await p.aller('mon-espace.html#notes');
+    const lien = p.locator('.billet a[href*="machiavel/cours.html"]').first();
+    verifier('la note est dans « Mon espace », sous le nom de l’œuvre', await p.locator('.billet').count() === 1 && /Machiavel, Le Prince/.test(await p.evaluate(() => document.querySelector('main').textContent)));
+    await lien.click(); await p.waitForURL(/machiavel\/cours\.html/);
+    verifier('et ramène au passage', await p.locator('[data-an].an-debut').count() === 1);
+    await p.aller('mon-espace.html#sauvegarde');
+    const [copie] = await Promise.all([p.waitForEvent('download'), p.click('text=Enregistrer dans un fichier')]);
+    const q = await onglet(nav, 'telephone');
+    await q.aller('mon-espace.html#sauvegarde');
+    await q.setInputFiles('#fichier', await copie.path()); await q.click('text=Reprendre cette sauvegarde');
+    verifier('la sauvegarde rend les notes et la place de l’œuvre sur un autre appareil', await q.evaluate(() => JSON.parse(localStorage.getItem('notes:etat/machiavel') || '[]').length === 1 && !!JSON.parse(localStorage.getItem('jeux:etat/lecture')).machiavel));
+    await q.context().close();
+    await p.aller('index.html');
+    verifier('l’accueil propose de reprendre l’œuvre', await p.locator('#reprendre a[href*="machiavel/cours.html"]').count() >= 1 && /Machiavel/.test(await p.textContent('#reprendre')), await p.textContent('#reprendre'));
+    await p.click('#oeuvre a[href="machiavel/carte.html"]');
+    verifier('la carte part de huit branches fermées', await p.locator('.branche.fermee').count() === 8 && await p.locator('.feuilles details:visible').count() === 0);
+    await p.click('#tout');
+    verifier('« Tout ouvrir » montre toutes les cases, sans rien couper', await p.locator('.feuilles details[open]:visible').count() === await p.locator('.feuilles details').count() && await p.locator('.liens path').count() === 8 + await p.locator('.feuilles details').count());
+    const papier = (await p.pdf({ preferCSSPageSize: true })).toString('latin1');
+    verifier('la carte s’imprime sur une seule feuille', (papier.match(/\/Type\s*\/Page\b/g) || []).length === 1);
+    await p.locator('.feuilles .extrait').first().click(); await p.waitForURL(/cours\.html#/);
+    verifier('une case mène au passage du cours', await p.evaluate(() => !!document.getElementById(location.hash.slice(1))));
+    for (const [q, type] of [['Le Prince', 'etude'], ['virtù', 'concept'], ['lion renard', 'citation'], ['vérité effective', 'passage']]) {
+      await p.aller(`recherche.html?q=${encodeURIComponent(q)}`);
+      const trouve = await p.waitForSelector(`.t-${type} > a[href*="machiavel/"]`, { timeout: 8000 }).then(() => true, () => false);
+      verifier(`« ${q} » trouve l’œuvre`, trouve);
+    }
+    verifier('aucune erreur sur ordinateur', !p.soucis.length, p.soucis.join(' | '));
+    await p.context().close();
+
+    // En ligne : une vidéo se regarde sur place, et rien n'est demandé à YouTube avant le clic.
+    p = await onglet(nav, 'telephone');
+    const demandes = [];
+    await p.route('**/*', route => {
+      const u = new URL(route.request().url());
+      if (u.host === 'site.test') return route.fulfill({ path: path.join(RACINE, decodeURIComponent(u.pathname)) });
+      demandes.push(u.href); return route.fulfill({ contentType: 'text/html', body: 'vidéo' });
+    });
+    await p.goto('http://site.test/machiavel/cours.html');
+    verifier('rien n’est demandé à YouTube à l’ouverture', await p.locator('.voir-ici').count() === 8 && !demandes.some(x => /youtube/.test(x)), demandes.join());
+    await p.locator('.voir-ici').first().tap(); await p.waitForSelector('.lecteur iframe');
+    await p.waitForTimeout(200);
+    verifier('« Regarder ici » ouvre le lecteur', demandes.filter(x => x.startsWith('https://www.youtube-nocookie.com/embed/')).length === 1);
+    await p.locator('.voir-ici').first().tap();
+    verifier('et se referme', await p.locator('.lecteur').count() === 0);
+    verifier('au téléphone, les tableaux ne cachent rien sur le côté', await p.locator('.comparer').evaluateAll(l => l.every(x => [...x.querySelectorAll('td')].every(c => c.getBoundingClientRect().right <= innerWidth))));
+    await p.context().close();
   },
 
   async reperes(nav) {

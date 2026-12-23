@@ -2,7 +2,7 @@
 // Tout est écrit dans le navigateur de l'élève (localStorage) ; compte.js s'occupe de l'envoi si l'élève a un compte.
 (() => {
 const main = document.querySelector('main');
-const [notion, page] = decodeURI(location.pathname).replace(/\.html$/, '').split('/').slice(-2);
+const { garde: [notion, page], adresse } = window.Site;
 const { PAGES, STYLES, propre, abreger, enTexte, telecharger } = window.Annotations;
 const BLOCS = 'p, li, dt, dd, h1, h2, h3, h4, h5, td, th, summary, blockquote, footer';
 const nomNotion = document.querySelector('.entete nav').getAttribute('aria-label');
@@ -273,7 +273,7 @@ function carte({ a, p }) {
     el('p', { class: 'gestes' },
       a.perdu ? el('span', {}, 'Ce passage du cours a changé.')
         : ici ? el('button', { type: 'button', onclick: () => allerA(a) }, 'Voir le passage')
-        : el('a', { href: `${p}.html#an-${a.id}` }, 'Voir le passage'),
+        : el('a', { href: `${adresse(notion, p)}#an-${a.id}` }, 'Voir le passage'),
       el('button', { type: 'button', onclick: () => ici ? effacer(a) : effacerAilleurs(p, a) }, 'Effacer')),
   );
 }

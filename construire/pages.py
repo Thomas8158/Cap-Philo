@@ -3,13 +3,13 @@
 À relancer après l'ajout d'une notion ou d'un fichier commun : python3 construire/pages.py
 """
 import re
-from extraire import RACINE, NOTIONS
+from extraire import RACINE, NOTIONS, OEUVRES
 
 def scripts(notion, page):
     """Ce que chaque page doit charger, en plus de theme.js qui vient en premier et sans attendre."""
     commun = ['../compte.js', '../site.js']
     if page in ('cours', 'cours-allege'):
-        return [*commun, 'mots.js', '../lecture.js', '../annotations.js', '../notes.js', '../trous.js', '../ecoute.js']
+        return [*commun, 'mots.js', '../lecture.js', '../annotations.js', '../notes.js', '../trous.js', '../ecoute.js', *(['../oeuvre.js'] if notion in OEUVRES else [])]
     if page == 'auteurs':
         return [*commun, '../lecture.js', '../annotations.js', '../notes.js', '../trous.js', '../ecoute.js']
     if page == 'fiche':
@@ -34,6 +34,7 @@ def ranger(source, voulus):
 if __name__ == '__main__':
     n_pages = 0
     cibles = [(RACINE / n / f'{p}.html', scripts(n, p)) for n in NOTIONS for p in ('cours', 'cours-allege', 'auteurs', 'fiche', 'carte')]
+    cibles += [(RACINE / o / f'{p}.html', scripts(o, p)) for o in OEUVRES for p in ('cours', 'carte')]
     cibles.append((RACINE / 'construire' / 'entrainement.modele.html', scripts('', 'entrainement')))
     for f, voulus in cibles:
         avant = f.read_text('utf8')

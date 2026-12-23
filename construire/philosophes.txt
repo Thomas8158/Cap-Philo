@@ -63,6 +63,7 @@ levi-strauss|Claude Lévi-Strauss|
 levinas|Emmanuel Levinas|
 locke|John Locke|
 lucrece|Lucrèce|
+machiavel|Nicolas Machiavel|machiavélisme, machiavélien, machiavélique
 marx|Karl Marx|marxisme, communisme
 merleau-ponty|Maurice Merleau-Ponty|
 mill|John Stuart Mill|

@@ -7,7 +7,7 @@ Rien n'est réécrit ici : les thèses, les citations et les dialogues sont ceux
 import html
 import re
 from bs4 import BeautifulSoup
-from extraire import RACINE, NOTIONS, page, t
+from extraire import RACINE, NOTIONS, OEUVRES, page, t
 import croiser
 import index
 from croiser import joli, nom, TEINTE, FAMILLES
@@ -149,6 +149,9 @@ def page_auteur(i, auteurs):
 {presentation(f)}''')
     if f['F']:
         s.append(f'<p class="definition"><strong>Le fil de sa pensée.</strong> {joli(f["F"])}</p>')
+    if i in OEUVRES:
+        nom_oeuvre = joli(t(page(i, 'cours').h1.find(string=True, recursive=False)))
+        s.append(f'<p class="lien-oeuvre"><strong>Étudier l’œuvre :</strong> <a href="../{i}/cours.html"><cite>{nom_oeuvre}</cite> expliqué, avec des vidéos</a>, <a href="../{i}/carte.html">la carte mentale</a>.</p>')
     s.append('</section>')
     if plusieurs:
         lignes = '\n'.join(f'<tr><th scope="row"><a href="#{x["notion"]}">{joli(nom(x["notion"]))}</a></th><td>{x["these"]}</td></tr>' for x in theses)

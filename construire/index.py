@@ -1,6 +1,6 @@
 """Fabrique ce qui sert à chercher et à se repérer, à partir des pages :
 
-  donnees/index.js    notions, auteurs, œuvres, définitions, citations, chapitres, plans, vidéos
+  donnees/index.js    notions, auteurs, œuvres, définitions, citations, chapitres, plans, vidéos, œuvres étudiées
   donnees/textes.js   le texte des cours, chargé seulement quand on cherche
   <notion>/mots.js    les définitions à savoir, chapitre par chapitre
 
@@ -11,7 +11,7 @@ import collections
 import json
 import re
 import unicodedata
-from extraire import RACINE, NOTIONS, page, t, sans
+from extraire import RACINE, NOTIONS, OEUVRES, page, t, sans
 import bac
 import croiser
 import reperes_bac
@@ -98,6 +98,31 @@ def mots_du_chapitre(chapitre, notion):
             return sortie
     return []
 
+def passages(cours):
+    """Le texte d'une page de cours, passage par passage, pour la recherche."""
+    sortie = []
+    for section in cours.select('main > section'):
+        if section['id'] in ('croisements', 'plans', 'videos', 'sources', 'tester', 'caverne'):
+            continue
+        for e in section.select('p[id], dl dd[id], .retenir li[id], details[id]'):
+            if e.name == 'p' and e.find_parent(['details', 'blockquote', 'li', 'dd']) or 'rang' in e.get('class', []) or 'À savoir définir' in t(e)[:20]:
+                continue
+            c = e.find_parent('article', class_='chapitre')
+            sortie.append([e['id'], int(c['id'][2:]) if c else 0, t(e) if e.name != 'details' else f'{t(e.summary)} {sans(e, "summary")}'])
+    return sortie
+
+def oeuvre(o):
+    """Une œuvre étudiée : ce que la recherche doit y trouver. Les adresses sont relatives à la page."""
+    cours = page(o, 'cours')
+    return {
+        'id': o, 'nom': t(cours.select_one('.entete nav')) and cours.select_one('.entete nav')['aria-label'], 'texte': t(cours.select_one('.chapeau')),
+        'chapitres': [[int(c['id'][2:]), re.sub(r'^\d+\.\s*', '', t(c.h3)), re.sub(r'^La réponse\.?\s*', '', t(c.select_one('.retenir p')))] for c in cours.select('article.chapitre')],
+        'mots': [[maj(t(dt)), t(dd), dd['id']] for dt, dd in zip(cours.select('#mots-italiens dt'), cours.select('#mots-italiens dd'))],
+        'citations': [[t(bq.q), t(bq.footer), bq['id']] for bq in cours.select('article.chapitre blockquote.cle')],
+        'plans': [[t(p.h3), re.sub(r'^Problème\s*:\s*', '', next(t(x) for x in p.find_all('p', recursive=False) if re.match('Problème', t(x)))), p['id']] for p in cours.select('#plans .plan')],
+        'videos': [[t(li.a), t(li.span), li['id']] for li in cours.select('#videos li')],
+    }
+
 def fabriquer():
     auteurs, oeuvres, citations = {}, {}, {}
     chapitres, plans, videos, concepts, textes, mots, sans_definition = [], [], [], {}, {}, {}, []
@@ -171,15 +196,9 @@ def fabriquer():
         for li in cours.select('#videos li'):
             videos.append([t(li.a), t(li.span) + ('. ' + t(li.small) if li.small else ''), i, f"cours.html#{li['id']}"])
 
-        textes[n] = []
-        for section in cours.select('main > section'):
-            if section['id'] in ('croisements', 'plans', 'videos', 'sources'):
-                continue
-            for e in section.select('p[id], dl dd[id], .retenir li[id], details[id]'):
-                if e.name == 'p' and e.find_parent(['details', 'blockquote', 'li', 'dd']) or 'rang' in e.get('class', []) or 'À savoir définir' in t(e)[:20]:
-                    continue
-                c = e.find_parent('article', class_='chapitre')
-                textes[n].append([e['id'], int(c['id'][2:]) if c else 0, t(e) if e.name != 'details' else f'{t(e.summary)} {sans(e, "summary")}'])
+        textes[n] = passages(cours)
+    for o in OEUVRES:
+        textes[o] = passages(page(o, 'cours'))
 
     fiches = croiser.lire()
     for n, liens in croiser.par_chapitre(fiches).items():
@@ -193,6 +212,7 @@ def fabriquer():
             'chapitres': chapitres, 'plans': plans, 'videos': videos,
             'croisements': [[f['id'], croiser.titre(f), f['question'], [[x['sujet'], x['probleme'], x['annee']] for x in f['sujets']], f['bac']] for f in croiser.ordonner(fiches)],
             'extraits': [[x['id'], x['auteur'], x['titre'], x['theme'][0][0], [NOTIONS.index(n) for n in x['notions']]] for x in bac.lire()],
+            'etudes': [oeuvre(o) for o in OEUVRES],
             'reperes': [[x['id'], x['titre'], ' '.join(f'{a} : {b[0].lower()}{b[1:]}' for a, b in x['definitions'])] for x in reperes_bac.tous()],
         }, 'textes': textes, 'mots': mots, 'manquants': sans_definition,
     }

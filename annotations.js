@@ -1,8 +1,8 @@
 // Ce que notes.js (dans les cours) et espace-notes.js (dans « Mon espace ») partagent : les sortes d'annotations et leur export.
 // Une annotation est rangée dans notes:<notion>/<page> sous la forme { id, style, ancre, debut, fin, texte, note, titre }.
 (() => {
-const { el } = window.Site;
-const PAGES = { cours: 'Cours complet', 'cours-allege': 'Cours allégé', auteurs: 'Auteurs', fiche: 'Fiche' };
+const { el, OEUVRES } = window.Site;
+const PAGES = { cours: 'Cours complet', 'cours-allege': 'Cours allégé', auteurs: 'Auteurs', fiche: 'Fiche', ...Object.fromEntries(Object.entries(OEUVRES).map(([p, { nom }]) => [p, nom])) };
 const STYLES = {
   idee: { nom: 'Idée clé, thèse', court: 'Idée clé' },
   citation: { nom: 'Citation, œuvre', court: 'Citation' },

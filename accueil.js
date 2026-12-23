@@ -1,6 +1,6 @@
 // Accueil : reprendre un cours commencé, et ouvrir les outils sur la notion choisie.
 (() => {
-const { NOTIONS, el, lire } = window.Site;
+const { NOTIONS, OEUVRES, adresse, el, lire } = window.Site;
 
 /* ---------- Le menu, replié sur téléphone et tablette ---------- */
 const barre = document.querySelector('.barre'), menu = barre.querySelector('.ouvre-menu');
@@ -12,11 +12,13 @@ barre.addEventListener('keydown', e => { if (e.key === 'Escape' && barre.classLi
 /* ---------- Reprendre ma lecture ---------- */
 const VERSIONS = { cours: 'Cours complet', 'cours-allege': 'Cours allégé' };
 function reprendre() {
-  const commences = Object.entries(NOTIONS).flatMap(([id, nom]) => Object.entries(VERSIONS).map(([v, version]) => ({ id, nom, v, version, ...(lire(`jeux:${id}/lecture`) || {})[v] })))
+  const lectures = [...Object.entries(NOTIONS).flatMap(([id, nom]) => Object.entries(VERSIONS).map(([v, version]) => ({ id, nom, v, version }))),
+    ...Object.entries(OEUVRES).map(([v, o]) => ({ id: o.notion, nom: o.nom, v, version: 'Œuvre' }))];
+  const commences = lectures.map(x => ({ ...x, ...(lire(`jeux:${x.id}/lecture`) || {})[x.v] }))
     .filter(x => x.ou && x.part > .01 && x.part < .97).sort((a, b) => b.le - a.le).slice(0, 3);
   const zone = document.getElementById('reprendre');
   zone.hidden = !commences.length;
-  zone.querySelector('ul').replaceChildren(...commences.map(x => el('li', {}, el('a', { href: `${x.id}/${x.v}.html#${x.ou}` },
+  zone.querySelector('ul').replaceChildren(...commences.map(x => el('li', {}, el('a', { href: `${adresse(x.id, x.v)}#${x.ou}` },
     el('strong', {}, x.nom), el('span', {}, `${x.version}${x.ch ? `, chapitre ${x.ch.slice(2)}` : ''} · ${Math.round(x.part * 100)} %`), el('i', { style: `--part: ${x.part * 100}%` })))));
 }
 reprendre();

@@ -13,7 +13,7 @@ const CONFIG = {
 
 const RACINE = document.currentScript.src.replace(/compte\.js.*$/, '');
 const CLE = /^(notes|jeux):([a-z]+)\/(.+)$/; // notes:etat/cours, jeux:etat/records
-const notionIci = (decodeURI(location.pathname).match(/\/([a-z]+)\/[^/]*$/) || [])[1];
+const notionIci = document.body.dataset.garde?.split('/')[0] || (decodeURI(location.pathname).match(/\/([a-z]+)\/[^/]*$/) || [])[1]; // une œuvre est gardée avec une notion (site.js)
 
 /* ---------- Ce que contient le navigateur ---------- */
 const lire = cle => { try { return JSON.parse(localStorage.getItem(cle)); } catch { return null; } };

@@ -1,6 +1,6 @@
 // « Mon espace », la vue « Mes notes » : toutes les annotations des 17 notions, à filtrer, corriger, effacer et exporter.
 (() => {
-const { el, NOTIONS } = window.Site, { PAGES, STYLES, propre, abreger, enTexte, telecharger, imprimer } = window.Annotations;
+const { el, NOTIONS, adresse } = window.Site, { PAGES, STYLES, propre, abreger, enTexte, telecharger, imprimer } = window.Annotations;
 const { bouton, garder, relire } = window.Exercices;
 const zone = document.getElementById('jeu'), IDS = Object.keys(NOTIONS);
 const titre = (nom, sousTitre) => el('header', {}, el('h1', { tabindex: '-1' }, nom), el('p', { class: 'note' }, sousTitre));
@@ -37,7 +37,7 @@ function billet(x) {
     el('label', { class: 'type' }, el('span', { class: 'hors-vue' }, 'Sorte d’annotation'), el('select', { onchange: e => { boite.classList.replace(`carte-${x.a.style}`, `carte-${e.target.value}`); changer(x, { style: e.target.value }); compter(); } },
       Object.entries(STYLES).map(([s, { nom }]) => el('option', { value: s, selected: s === x.a.style }, nom)))),
     el('p', { class: 'extrait' }, abreger(x.a.texte, 420)), zoneNote,
-    el('p', { class: 'gestes' }, x.a.perdu ? el('span', {}, 'Ce passage du cours a changé.') : el('a', { href: `${x.n}/${x.p}.html#an-${x.a.id}` }, 'Voir dans le cours'), bouton('Effacer', () => effacer(x), '')));
+    el('p', { class: 'gestes' }, x.a.perdu ? el('span', {}, 'Ce passage du cours a changé.') : el('a', { href: `${adresse(x.n, x.p)}#an-${x.a.id}` }, 'Voir dans le cours'), bouton('Effacer', () => effacer(x), '')));
   return boite;
 }
 
