@@ -543,6 +543,57 @@ const GROUPES = {
     verifier('un fichier de sauvegarde rend les dates, sans rien d’abîmé', JSON.stringify(await lireCle('jeux:art/memoire', q)) === '{"q0":{"n":1,"d":20000,"v":19999}}');
     verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
   },
+
+  async design(nav) {
+    // Le menu de l'accueil, replié sur téléphone.
+    const q = await onglet(nav, 'telephone'); q.setDefaultTimeout(8000);
+    await q.aller('index.html');
+    verifier('téléphone : le menu de l’accueil est replié', await q.isHidden('.barre nav') && await q.evaluate(() => document.querySelector('.barre').offsetHeight < 80));
+    await q.tap('.ouvre-menu');
+    verifier('téléphone : il s’ouvre et montre tout', await q.locator('.barre nav a:visible').count() >= 12 && await q.getAttribute('.ouvre-menu', 'aria-expanded') === 'true');
+    await q.keyboard.press('Escape');
+    verifier('téléphone : Échap le referme et rend le bouton', await q.isHidden('.barre nav') && await q.evaluate(() => document.activeElement.className === 'ouvre-menu'));
+    await q.tap('.ouvre-menu'); await q.tap(`.barre nav a[href="#outils"]`);
+    verifier('téléphone : choisir une rubrique referme le menu', await q.isHidden('.barre nav') && /#outils/.test(q.url()));
+    const sans = await onglet(nav, 'telephone', { javaScriptEnabled: false });
+    await sans.goto(url('index.html'));
+    verifier('sans JavaScript, le menu reste ouvert', await sans.locator('.barre nav a').first().isVisible());
+
+    // L'en-tête d'une notion tient sur une ligne de liens à toutes les largeurs.
+    const hauts = [];
+    for (const l of [320, 360, 390, 430, 600, 701, 768, 820, 961, 1024, 1280]) {
+      await q.setViewportSize({ width: l, height: 800 }); await q.aller('inconscient/entrainement.html');
+      const r = await q.evaluate(() => { const y = [...document.querySelectorAll('.entete nav a')].map(a => a.getBoundingClientRect()); return { lignes: new Set(y.map(b => Math.round(b.top))).size, sort: Math.max(...y.map(b => b.right)) > innerWidth || document.documentElement.scrollWidth > innerWidth }; });
+      if (r.lignes > 1 || r.sort) hauts.push(`${l} px : ${JSON.stringify(r)}`);
+    }
+    verifier('l’en-tête tient sur une ligne, de 320 à 1280 px', !hauts.length, hauts.join(' | '));
+
+    // Les pages de méthode ont le même sommaire que les cours.
+    await q.setViewportSize({ width: 360, height: 740 });
+    await q.aller('dissertation.html');
+    verifier('téléphone : le sommaire de la méthode est rangé', await q.isHidden('.sommaire'));
+    await q.tap('.ouvre-sommaire');
+    verifier('téléphone : il s’ouvre sous sa barre', await q.evaluate(() => Math.abs(document.querySelector('.sommaire').getBoundingClientRect().top - document.querySelector('.fil').getBoundingClientRect().bottom) < 2));
+    await q.tap('.sommaire a >> nth=5'); await q.waitForTimeout(100);
+    verifier('téléphone : il mène à l’étape et se referme', await q.isHidden('.sommaire') && await q.evaluate(() => { const y = document.querySelector(location.hash).getBoundingClientRect().top; return y >= document.querySelector('.fil').getBoundingClientRect().bottom - 60 && y < 300; }));
+    await q.aller('etat/carte.html');
+    verifier('téléphone : la notion est en tête de sa carte mentale', await q.evaluate(() => document.querySelector('.mentale h1').getBoundingClientRect().top < document.querySelector('.branche').getBoundingClientRect().top));
+
+    // Au clavier, le premier lien mène au texte. Même largeur et même titre d'une page à l'autre.
+    const p = await onglet(nav, 'ordinateur');
+    await p.aller('etat/cours.html'); await p.keyboard.press('Tab');
+    verifier('clavier : « Aller au contenu » vient en premier', await p.evaluate(() => document.activeElement.textContent === 'Aller au contenu' && document.activeElement.getBoundingClientRect().top >= 0));
+    await p.keyboard.press('Enter');
+    verifier('clavier : il mène au texte', await p.evaluate(() => document.activeElement.tagName === 'MAIN'));
+    const bords = {};
+    for (const f of ['philosophes.html', 'philosophes/kant.html', 'croisements/art-etat.html', 'reviser.html', 'mon-espace.html', 'atelier-dissertation.html', 'compte.html', 'recherche.html']) {
+      await p.aller(f); bords[f] = await p.evaluate(() => { const h = [...document.querySelectorAll('h1')].find(x => x.offsetWidth); return `${Math.round(h.getBoundingClientRect().left)}, ${getComputedStyle(h).fontSize}`; });
+    }
+    verifier('mêmes marges et mêmes titres d’une page à l’autre', new Set(Object.values(bords)).size === 1, JSON.stringify(bords));
+    await p.aller('philosophes/kant.html');
+    verifier('chaque page a l’icône du site', await p.evaluate(() => /images\/icone\.svg$/.test(document.querySelector('link[rel=icon]').href)) && ['icone.svg', 'icone-180.png'].every(f => fs.existsSync(path.join(RACINE, 'images', f))));
+    verifier('aucune erreur', !p.soucis.length && !q.soucis.length, [...p.soucis, ...q.soucis].join(' | '));
+  },
 };
 
 (async () => {

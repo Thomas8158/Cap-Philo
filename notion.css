@@ -6,14 +6,15 @@ body.notion { display: block; }
 .justifie { --pos: var(--sauge); } .decrit { --pos: var(--ciel); } .critique { --pos: var(--brique); }
 
 .entete { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: .5rem 2.5rem; padding: .6rem clamp(1.25rem, 4vw, 4rem); background: var(--barre); color: #fff; }
-.entete .retour { font: 1.25rem var(--serif); text-decoration: none; }
-.entete nav { display: flex; gap: .25rem; }
+.entete .retour { display: flex; align-items: center; gap: .6rem; font: 1.25rem var(--serif); text-decoration: none; white-space: nowrap; }
+.entete .retour::before { content: ""; flex: none; width: 1.6rem; height: 1.6rem; background: var(--ocre); --temple: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='3 4 42 41' fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath fill='%23000' stroke-width='2.2' d='M6 18 24 7l18 11Z'/%3E%3Cpath stroke-width='4' d='M12 22.5v12M20 22.5v12M28 22.5v12M36 22.5v12'/%3E%3Cpath stroke-width='2.8' d='M8 37h32M5 42h38'/%3E%3C/svg%3E"); -webkit-mask: var(--temple) center / contain no-repeat; mask: var(--temple) center / contain no-repeat; }
+.entete nav { display: flex; flex-wrap: nowrap; gap: .25rem; }
 .entete nav a { padding: .5rem .9rem; white-space: nowrap; }
 .entete nav [aria-current] { background: #ffffff1f; color: #fff; font-weight: 600; }
 .entete #theme { margin: 0 0 0 auto; padding: .4rem 0; gap: .75rem; }
 
 /* Cours */
-.page-cours { display: grid; grid-template-columns: 13rem minmax(0, 47rem); gap: 4.5rem; padding: 3.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.page-cours { display: grid; grid-template-columns: 13rem minmax(0, 47rem); gap: 4.5rem; padding: 3.5rem var(--bord) 6rem; }
 .sommaire { position: sticky; top: 6rem; align-self: start; max-height: calc(100vh - 8rem); overflow: auto; gap: 0; font-size: .95rem; }
 .sommaire a { padding: .22rem 0; color: var(--gris); }
 .sommaire a:hover { background: none; color: var(--encre); text-decoration: underline; }
@@ -96,7 +97,8 @@ blockquote footer { padding: .4rem 0 0; color: var(--gris); font: .925rem/1.5 va
 .fiche > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
 .fiche h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; }
 .fiche p { margin: 0 0 .75rem; }
-mark:not(.r-citation) { background: var(--surligne); }
+/* Le cours souligne au marqueur, en bas du mot ; l'élève surligne tout le mot : on ne confond plus les deux. */
+mark { color: inherit; } mark:not(.r-citation) { background: linear-gradient(transparent 58%, var(--surligne) 58% 94%, transparent 94%); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 mark { color: inherit; padding: .1em 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .paires { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .paires strong { display: block; }
@@ -132,10 +134,10 @@ mark { color: inherit; padding: .1em 0; box-decoration-break: clone; -webkit-box
 @media print { .videos a::after { content: " (" attr(href) ")"; font-size: .8em; } }
 
 /* Choix de la version du cours */
-.versions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .4rem 0 1rem; font-size: .95rem; color: var(--gris); }
+.notion .versions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .8rem 0 1rem; font-size: .95rem; color: var(--gris); }
 .versions a { padding: .25rem .8rem; border: 1px solid var(--trait); border-radius: 999px; color: var(--encre); text-decoration: none; }
 .versions a[aria-current] { background: var(--bouton); border-color: var(--bouton); color: var(--bouton-texte); font-weight: 600; }
-@media print { .versions { display: none; } }
+@media print { .notion .versions { display: none; } }
 
 /* Carte mentale */
 .outils-carte { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem 1rem; padding: 1.5rem 1.25rem .5rem; }
@@ -178,9 +180,9 @@ mark { color: inherit; padding: .1em 0; box-decoration-break: clone; -webkit-box
 .mentale.large { width: 88rem; }
 /* .large : ajoutée par carte.js pendant l'impression, pour garder la vraie carte même depuis un téléphone */
 @media screen and (max-width: 1280px) {
-  .mentale:not(.large) { width: auto; max-width: 44rem; padding-inline: 1.25rem; display: block; }
+  .mentale:not(.large) { width: auto; max-width: 44rem; padding-inline: 1.25rem; display: flex; }
   .mentale:not(.large) .liens { display: none; }
-  .mentale:not(.large) h1 { margin-bottom: 1.5rem; }
+  .mentale:not(.large) { flex-direction: column; align-items: stretch; gap: 0; } .mentale:not(.large) h1 { order: -1; margin-bottom: 1.5rem; }
   .mentale:not(.large) .cote { display: block; }
   .mentale:not(.large) .branche { display: block; margin-bottom: 2rem; }
   .mentale:not(.large) .branche h2 { margin-bottom: .75rem; }
@@ -188,22 +190,28 @@ mark { color: inherit; padding: .1em 0; box-decoration-break: clone; -webkit-box
   .mentale:not(.large) .branche h2 button { justify-content: space-between; padding-inline: 1rem; }
   .mentale:not(.large) .feuilles { margin-left: .9rem; padding-left: 1rem; border-left: 3px solid var(--pos); }
 }
-@media screen and (max-width: 960px) {
-  .entete { gap: .5rem 1rem; }
+@media screen and (max-width: 1100px) {
+  .entete { gap: .5rem .8rem; }
   .entete nav a { padding-inline: .5rem; font-size: .95rem; }
-  .entete .retour, .entete #theme { white-space: nowrap; }
+  .entete .retour { gap: 0; justify-content: center; width: 2.5rem; height: 2.5rem; margin-left: -.5rem; font-size: 0; } /* l'icône suffit : le nom reste lu par les lecteurs d'écran */
+  .entete .retour::before { width: 1.75rem; height: 1.75rem; }
+}
+@media screen and (max-width: 960px) {
   .page-cours { display: block; padding-top: 2rem; }
   .sommaire { position: static; max-height: none; flex-wrap: wrap; gap: 0 1.1rem; margin-bottom: 2.5rem; }
   .sommaire .sous { display: none; }
   .paires, .temps, .duels { grid-template-columns: 1fr 1fr; }
   .fiche .etapes { margin-left: 0; width: 100%; order: 3; }
 }
-@media screen and (max-width: 700px) {
+@media screen and (max-width: 819px) {
   .entete { flex-wrap: wrap; position: static; }
-  .entete .retour { flex: 1; }
-  .entete nav { order: 3; width: 100%; gap: 0; }
-  .entete nav { justify-content: space-between; }
-  .entete nav a { padding-inline: .35rem; font-size: .875rem; white-space: nowrap; }
+  .entete .ouvre-notions { margin-right: auto !important; }
+  .entete nav { order: 3; width: 100%; gap: 0; justify-content: space-between; }
+}
+@media screen and (max-width: 819px) and (min-width: 561px) { .entete nav { justify-content: flex-start; gap: .5rem; } }
+@media screen and (max-width: 340px) { .entete :is(.lien-recherche, .lien-compte) { padding: .4rem !important; } .entete .ouvre-notions { padding-inline: .5rem !important; font-size: 1rem; } .entete nav a { padding-inline: .2rem !important; font-size: .78rem !important; } }
+@media screen and (max-width: 700px) {
+  .entete nav a { padding-inline: .35rem; font-size: clamp(.8rem, 3.85vw, .95rem); white-space: nowrap; }
   .entete nav a:first-child { margin-left: -.35rem; }
   .cours dl, .distinctions { grid-template-columns: 1fr !important; gap: .3rem; }
   .cours dd { margin-bottom: 1.25rem; }
@@ -322,19 +330,19 @@ html:has(.notion) { scroll-behavior: auto; } /* un saut de dix chapitres ne se f
   .fil .jauge-lecture { grid-column: 1 / -1; }
   .entete { position: static; }
   .cours [id] { scroll-margin-top: 4.25rem; }
-  .avec-lecture .sommaire { display: none; }
-  .avec-lecture .sommaire.ouvert { position: fixed; z-index: 4; inset: 3.1rem 0 auto; display: block; max-height: min(75vh, calc(100vh - 7.5rem)); margin: 0; padding: 1rem 1.25rem 1.25rem; border-bottom: 1px solid var(--trait); background: var(--carte); box-shadow: 0 18px 30px #0004; font-size: 1.05rem; }
+  /* data-theme est posé avant l'affichage : le sommaire ne s'ouvre pas pour se replier aussitôt, et la place de la barre est gardée */
+  [data-theme] .page-cours > .sommaire:not(.ouvert) { display: none; }
+  [data-theme] body:not(.avec-lecture) .page-cours { margin-top: calc(2.9rem + 3px); }
+  .avec-lecture .page-cours > .sommaire.ouvert { position: fixed; z-index: 4; inset: var(--sous-barre, 3.1rem) 0 auto; display: block; max-height: min(75vh, calc(100vh - var(--sous-barre, 3.1rem) - 4.4rem)); margin: 0; padding: 1rem 1.25rem 1.25rem; border-bottom: 1px solid var(--trait); background: var(--carte); box-shadow: 0 18px 30px #0004; font-size: 1.05rem; }
   .avec-lecture .sommaire.ouvert a { display: flex; padding: .55rem 0; }
   .avec-lecture .sommaire.ouvert .sous { padding-left: 1.1rem; }
   .sommaire .ouvre-reperes { display: none; }
-  .reperes-ch { top: 3.7rem; left: auto; right: .75rem; max-height: calc(100vh - 8.5rem); }
+  .reperes-ch { top: calc(var(--sous-barre, 3.1rem) + .6rem); left: auto; right: .75rem; max-height: calc(100vh - var(--sous-barre, 3.1rem) - 5.4rem); }
   .avec-lecture .page-cours { padding-top: 2rem; }
 }
-/* Sur téléphone, tout l'en-tête tient sur une ligne : le nom du site devient une maison. */
 @media screen and (max-width: 560px) {
   .entete { gap: .35rem .4rem; padding-inline: 1rem; }
-  .entete .retour { flex: none; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; font-size: 0; }
-  .entete .retour::before { content: ""; width: 1.5rem; height: 1.5rem; background: currentColor; --maison: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11 12 4l9 7M6 9.5V20h12V9.5M10 20v-5h4v5'/%3E%3C/svg%3E"); -webkit-mask: var(--maison) center / contain no-repeat; mask: var(--maison) center / contain no-repeat; }
+  .entete .retour { margin-left: -.4rem; }
   .entete .ouvre-notions { margin-right: auto; }
 }
 @media screen and (max-width: 560px) { .suite-chapitre { grid-template-columns: 1fr; } .suite-chapitre .apres { grid-column: 1; } }

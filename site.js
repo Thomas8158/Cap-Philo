@@ -16,7 +16,30 @@ const el = (balise, attributs = {}, ...enfants) => {
 };
 const lire = cle => { try { return JSON.parse(localStorage.getItem(cle)); } catch { return null; } };
 
-window.Site = { RACINE, NOTIONS, notion, page, el, lire };
+/* ---------- Sur téléphone et tablette, le sommaire d'une page longue se range derrière une barre ----------
+   lecture.js y ajoute l'avancement et les repères ; les pages de méthode s'en servent telle quelle. */
+function barreSommaire(cadre) {
+  const sommaire = cadre.querySelector('.sommaire'), panneaux = [];
+  const titreIci = el('span', { class: 'ou' }, 'Sommaire'), part = el('span', { class: 'part' });
+  const ouvreSommaire = el('button', { type: 'button', class: 'ouvre-sommaire', 'aria-expanded': 'false' }, titreIci, part);
+  const jauge = el('div', { class: 'jauge-lecture', 'aria-hidden': 'true' }, el('span')), barre = el('div', { class: 'fil' }, ouvreSommaire, jauge);
+  cadre.before(barre);
+  function panneau(bouton, cible, nom) {
+    cible.id ||= nom; bouton.setAttribute('aria-controls', cible.id);
+    const p = { ouvrir(oui) { if (oui) { panneaux.forEach(x => x !== p && x.ouvrir(false)); cadre.style.setProperty('--sous-barre', `${Math.max(0, barre.getBoundingClientRect().bottom)}px`); } cible.classList.toggle('ouvert', oui); bouton.setAttribute('aria-expanded', String(oui)); }, cible, bouton };
+    bouton.onclick = () => p.ouvrir(!cible.classList.contains('ouvert'));
+    panneaux.push(p);
+    return p;
+  }
+  const plan = panneau(ouvreSommaire, sommaire, 'sommaire');
+  sommaire.addEventListener('click', e => { if (e.target.closest('a')) plan.ouvrir(false); });
+  document.addEventListener('pointerdown', e => panneaux.forEach(p => { if (p.cible.classList.contains('ouvert') && !p.cible.contains(e.target) && !p.bouton.contains(e.target)) p.ouvrir(false); }));
+  addEventListener('keydown', e => { if (e.key === 'Escape') panneaux.forEach(p => { if (p.cible.classList.contains('ouvert')) { p.ouvrir(false); p.bouton.focus(); } }); });
+  document.body.classList.add('avec-lecture');
+  return { barre, titreIci, part, jauge, panneau };
+}
+
+window.Site = { RACINE, NOTIONS, notion, page, el, lire, barreSommaire };
 
 /* ---------- Un lien vers un passage ouvre ce qui le cache ---------- */
 function montrerCible() {
@@ -28,6 +51,17 @@ function montrerCible() {
 }
 addEventListener('hashchange', montrerCible);
 montrerCible();
+
+/* ---------- Au clavier : aller droit au texte, et faire défiler un tableau trop large ---------- */
+const contenu = document.querySelector('main');
+if (contenu) {
+  contenu.id ||= 'contenu'; contenu.tabIndex = -1; contenu.style.outline = 'none';
+  document.body.prepend(el('a', { class: 'vers-contenu', href: `#${contenu.id}`, onclick: e => { e.preventDefault(); contenu.focus(); } }, 'Aller au contenu'));
+}
+const larges = [...document.querySelectorAll('.defile')];
+const mesurer = () => larges.forEach(d => { d.scrollWidth > d.clientWidth + 1 ? d.setAttribute('tabindex', '0') : d.removeAttribute('tabindex'); });
+if (larges.length) { mesurer(); addEventListener('resize', mesurer); }
+if (!notion && document.querySelector('.page-cours > .sommaire')) barreSommaire(document.querySelector('.page-cours'));
 
 /* ---------- En haut des pages ---------- */
 const entete = document.querySelector('.entete');

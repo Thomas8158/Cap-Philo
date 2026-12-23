@@ -23,17 +23,18 @@
     <svg class="ico" aria-hidden="true"><use href="#temple"/></svg>
     <span><strong>Bac Philo</strong><em>Comprendre, réviser, réussir</em></span>
   </a>
-  <nav aria-label="Menu principal">
+  <button type="button" class="ouvre-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu principal">
     <a href="#accueil"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 23 24 8l18 15M11 19v21h26V19M20 40V29h8v11"/></svg>Accueil</a>
     <a href="#notions"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 13c-5-4-11-5-19-5v30c8 0 14 1 19 5 5-4 11-5 19-5V8c-8 0-14 1-19 5ZM24 13v30"/></svg>Les 17 notions</a>
+    <a href="reviser.html"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M39 14A18 18 0 1 0 42 26M40 6v9h-9M24 14v11l7 5"/></svg>Réviser</a>
+    <a href="#outils"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30v38H9ZM16 15h16M16 24h16M16 33h9"/></svg>S’entraîner</a>
+    <a href="#carte"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6"/><circle cx="9" cy="10" r="4"/><circle cx="39" cy="10" r="4"/><circle cx="9" cy="38" r="4"/><circle cx="39" cy="38" r="4"/><path d="m12 13 7.5 7M36 13l-7.5 7M12 35l7.5-7M36 35l-7.5-7"/></svg>Cartes mentales</a>
     <a href="bac.html"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 41h7l25-25-7-7L8 34ZM28 14l7 7M24 41h17"/></svg>Réussir l’épreuve</a>
-    <a href="recherche.html"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="m31 31 11 11"/></svg>Rechercher</a>
     <a href="croiser.html"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="24" r="13"/><circle cx="30" cy="24" r="13"/></svg>Croiser les notions</a>
     <a href="philosophes.html"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="9"/><path d="M7 42c1-11 8-16 17-16s16 5 17 16Z"/></svg>Les philosophes</a>
-    <a href="reviser.html"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M39 14A18 18 0 1 0 42 26M40 6v9h-9M24 14v11l7 5"/></svg>Réviser au bon moment</a>
     <a href="mon-espace.html"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h32M13 40V27M24 40V10M35 40V19"/></svg>Mon espace</a>
-    <a href="#outils"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30v38H9ZM16 15h16M16 24h16M16 33h9"/></svg>Réviser une notion</a>
-    <a href="#carte"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6"/><circle cx="9" cy="10" r="4"/><circle cx="39" cy="10" r="4"/><circle cx="9" cy="38" r="4"/><circle cx="39" cy="38" r="4"/><path d="m12 13 7.5 7M36 13l-7.5 7M12 35l7.5-7M36 35l-7.5-7"/></svg>Cartes mentales</a>
+    <a href="recherche.html"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="m31 31 11 11"/></svg>Rechercher</a>
     <a href="#apropos"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 22v12M24 14v.3"/></svg>À propos</a>
   </nav>
   <button id="theme" type="button" aria-pressed="false">Mode sombre</button>
@@ -41,7 +42,7 @@
 
 <main id="accueil">
   <section class="hero">
-    <img src="images/penseur.webp" alt="" width="842" height="362">
+    <img src="images/penseur.webp" fetchpriority="high" alt="" width="842" height="362">
     <div class="hero-texte">
       <form id="recherche" role="search" action="recherche.html">
         <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="m31 31 11 11"/></svg>
@@ -83,7 +84,16 @@
     </ul>
   </section>
 
-  <section id="bac">
+  <section id="memoriser" class="rubrique">
+    <h2>Mémoriser pour de bon</h2>
+    <p class="note" id="cartes-du-jour">Environ 50 cartes par notion, qui reviennent le jour où tu risques de les oublier.</p>
+    <ul class="croiser">
+      <li><a href="reviser.html"><strong>Réviser au bon moment</strong> Tes cartes du jour, toutes notions réunies</a></li>
+      <li><a href="reviser.html#quiz"><strong>Quiz mélangé</strong> Douze questions qui passent d’une notion à l’autre</a></li>
+    </ul>
+  </section>
+
+  <section id="bac" class="rubrique">
     <h2>Réussir l’épreuve</h2>
     <p class="note">La méthode, des copies comparées à trois niveaux et deux ateliers pour t’entraîner pas à pas. À jour des règles de la session 2027.</p>
     <ul class="croiser">
@@ -95,10 +105,10 @@
     <p class="entrees"><a class="bouton" href="bac.html">Comprendre l’épreuve</a></p>
   </section>
 
-  <section id="croiser">
+  <section id="croiser" class="rubrique">
     <h2>Croiser les notions</h2>
     <p class="note">Un sujet de bac nomme rarement une seule notion. 93 croisements, avec les sujets tombés au bac, au moins trois plans détaillés à chaque fois et les auteurs à citer.</p>
-    <ul class="croiser">
+    <ul class="croiser exemples">
       <li><a href="croisements/liberte-inconscient.html"><strong>La liberté et l’inconscient</strong> Suis-je libre si j’ignore ce qui me fait agir ?</a></li>
       <li><a href="croisements/devoir-verite.html"><strong>Le devoir et la vérité</strong> Un mensonge peut-il être un devoir ?</a></li>
       <li><a href="croisements/justice-nature.html"><strong>La justice et la nature</strong> Le juste est-il inscrit dans la nature ?</a></li>
@@ -107,10 +117,10 @@
     <p class="entrees"><a class="bouton" href="croiser.html">Voir la carte des croisements</a> <a class="bouton secondaire" href="croiser-exercices.html">M’exercer</a></p>
   </section>
 
-  <section id="philosophes">
+  <section id="philosophes" class="rubrique">
     <h2>Les philosophes</h2>
     <p class="note">98 auteurs, une page chacun : ses thèses dans chaque notion, ses œuvres, ses citations, et avec qui il discute.</p>
-    <ul class="croiser">
+    <ul class="croiser exemples">
       <li><a href="philosophes/platon.html"><strong>Platon</strong> Philosophe grec, disciple de Socrate, fondateur de l’Académie</a></li>
       <li><a href="philosophes/kant.html"><strong>Emmanuel Kant</strong> Philosophe allemand, auteur des trois Critiques</a></li>
       <li><a href="philosophes/arendt.html"><strong>Hannah Arendt</strong> Philosophe politique d’origine allemande, exilée aux États-Unis</a></li>
@@ -119,16 +129,7 @@
     <p class="entrees"><a class="bouton" href="philosophes.html">Voir tous les philosophes</a></p>
   </section>
 
-  <section id="memoriser">
-    <h2>Mémoriser pour de bon</h2>
-    <p class="note" id="cartes-du-jour">Environ 50 cartes par notion, qui reviennent le jour où tu risques de les oublier.</p>
-    <ul class="croiser">
-      <li><a href="reviser.html"><strong>Réviser au bon moment</strong> Tes cartes du jour, toutes notions réunies</a></li>
-      <li><a href="reviser.html#quiz"><strong>Quiz mélangé</strong> Douze questions qui passent d’une notion à l’autre</a></li>
-    </ul>
-  </section>
-
-  <section id="espace">
+  <section id="espace" class="rubrique">
     <h2>Mon espace</h2>
     <p class="note">Ce que tu as compris, ce que tu dois revoir, et tout ce que tu as écrit. Rien à remplir : la page se construit pendant que tu travailles.</p>
     <ul class="croiser">

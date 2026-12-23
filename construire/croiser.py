@@ -370,7 +370,7 @@ def page_centrale(fiches):
 </section>
 <section class="cote-liste" aria-labelledby="titre-liste">
   <div class="tete-liste">
-    <h2 id="titre-liste" role="status" tabindex="-1">Les {len(fiches)} croisements</h2>
+    <h2 id="titre-liste" aria-live="polite" tabindex="-1">Les {len(fiches)} croisements</h2>
     <label class="choix-notion" hidden>Notion <select id="choix-notion"><option value="">Toutes</option>{options}</select></label>
   </div>
   <ul id="croisements">

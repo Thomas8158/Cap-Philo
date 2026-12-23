@@ -20,3 +20,11 @@ Fichiers écrits à la main : `questions/` (exercices), `glossaire.txt` (défini
 La révision espacée : `memoire.js` décide quand une carte revient, `cartes.js` fabrique les cartes et les questions de quiz, `reviser.html` réunit les 17 notions. Le numéro d’une carte (`q0`, `c-platon`) ne change jamais de sens : les résultats des élèves y sont attachés. Une question ajoutée dans un cours va donc après les autres. La date de l’épreuve est dans `memoire.js` (`EPREUVE`) : la changer à chaque session.
 
 Les pages de méthode (`bac.html`, `dissertation.html`, `explication.html` et les deux `…-exemple.html`) s’écrivent à la main. L’introduction, le paragraphe et la conclusion « excellents » de `dissertation.html` et de `explication.html` sont repris de l’exemple entier : corriger les deux. Les ateliers (`atelier-*.html`) s’appuient sur `exercices.js`, partagé avec `croiser-exercices.js`. Avant chaque session, vérifier dans `bac.html` la date, le coefficient et la note de service.
+
+## Le style
+
+`style.css` contient ce qui vaut partout : les couleurs, la taille des titres (`--titre`), la largeur des pages (`--page`) et leurs marges (`--bord`, `--haut`). Une nouvelle page reprend ces variables au lieu de fixer ses propres mesures. `notion.css` ajoute l’en-tête et les cours, les autres feuilles une famille de pages chacune.
+
+Les couleurs ont un sens et ne servent pas de décor : jaune l’idée, bleu la citation ou la référence, vert l’exemple, rose le problème ou l’objection. Le cours souligne au marqueur ocre, en bas du mot ; l’élève surligne le mot entier.
+
+`site.js` pose sur chaque page le menu des notions, le lien « Aller au contenu » et la barre « Sommaire » des téléphones. `theme.js` pose l’icône (`images/icone.svg`, et `icone-180.png` pour l’écran d’accueil d’un téléphone).

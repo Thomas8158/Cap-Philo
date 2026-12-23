@@ -73,7 +73,7 @@ function progres() {
     el('ul', { class: 'competences' }, parCompetence.map(x => el('li', {},
       el('div', {}, el('strong', {}, x.nom), el('span', {}, x.quoi)),
       el('div', {}, jauge(x), el('span', { class: 'mesure' }, x.sur ? enMots(x) : 'Pas encore de texte sur cette notion')),
-      el('a', { href: x.aller(x.partout ? choisie : cible), 'aria-label': `M’entraîner : ${minuscule(x.nom)}${x.partout && !choisie ? '' : `, ${minuscule(NOTIONS[cible])}`}` }, x.partout || choisie ? 'M’entraîner' : `M’entraîner sur ${minuscule(NOTIONS[cible])}`)))));
+      el('a', { href: x.aller(x.partout ? choisie : cible), 'aria-label': `${x.partout || choisie ? 'M’entraîner' : `M’entraîner sur ${minuscule(NOTIONS[cible])}`} : ${minuscule(x.nom)}` }, x.partout || choisie ? 'M’entraîner' : `M’entraîner sur ${minuscule(NOTIONS[cible])}`)))));
 
   zone.replaceChildren(titre('Mes progrès', 'Chaque compétence est suivie à part, d’après tes réponses aux exercices.'), selection, resume, duJour, rappelSauvegarde(donnees) || '', competences, lacunes(parCompetence),
     ...(choisie ? [ecrits(donnees, choisie), chapitres(donnees, choisie)] : [parNotion(donnees, tout)]),
