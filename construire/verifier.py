@@ -11,6 +11,7 @@ import sys
 from collections import Counter
 from bs4 import BeautifulSoup
 from extraire import RACINE, NOTIONS
+import croiser
 import index
 import pages
 import reperes
@@ -32,7 +33,10 @@ def existe(base, lien, ou):
         if cible.name == 'entrainement.html':
             if re.sub(r'-\d$', '', ancre) not in EXERCICES:
                 erreurs.append(f'exercice inconnu dans {ou} : {lien}')
-        elif ancre not in ids[cible]:
+        elif cible.name == 'croiser-exercices.html':  # un exercice ou un croisement, choisi par la page elle-même
+            if not (RACINE / 'croisements' / f'{ancre}.html').exists():
+                erreurs.append(f'croisement inconnu dans {ou} : {lien}')
+        elif ancre not in ids[cible] and not (cible.name == 'croiser.html' and ancre in NOTIONS):
             erreurs.append(f'passage introuvable dans {ou} : {lien}')
 
 # 1. Liens et repères des pages
@@ -82,6 +86,13 @@ pareil = lambda a, b: json.loads(json.dumps(a, ensure_ascii=False)) == b
 if not pareil(d['index'], contenu(RACINE / 'donnees' / 'index.js')) or not pareil(d['textes'], contenu(RACINE / 'donnees' / 'textes.js')) \
         or any(not pareil(d['mots'][n], contenu(RACINE / n / 'mots.js')) for n in NOTIONS):
     erreurs.append('les données de recherche ne sont plus à jour (lancer index.py)')
+
+for chemin, attendu in croiser.fabriquer().items():
+    if not chemin.exists() or chemin.read_text('utf8') != attendu:
+        erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer croiser.py)')
+for f in croiser.donnees(croiser.lire())['croisements']:
+    for _, _, lien in f['auteurs']:
+        n_liens += 1; existe(RACINE / 'croiser-exercices.html', lien, 'donnees/croisements.js')
 
 # 4. Rien n'a disparu depuis la version en ligne
 def textes(source):

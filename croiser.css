@@ -1,0 +1,77 @@
+/* Croiser les notions : la carte, une page par croisement, les liens dans les cours */
+.fam-brique { --teinte: var(--brique); } .fam-ciel { --teinte: var(--ciel); } .fam-lilas { --teinte: var(--lilas); } .fam-sauge { --teinte: var(--sauge); }
+
+/* La carte et sa liste */
+.page-croiser { max-width: 88rem; margin: auto; padding: 3rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.page-croiser h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.page-croiser .chapeau { max-width: 44rem; margin-bottom: 1.5rem !important; }
+.carte-et-liste { display: grid; grid-template-columns: minmax(0, 44rem) minmax(20rem, 1fr); gap: 1rem 4rem; align-items: start; }
+.cote-carte { position: sticky; top: 4.5rem; }
+#carte-notions { display: block; width: 100%; max-height: calc(100vh - 9rem); font: 600 25px var(--sans); }
+#carte-notions text { fill: var(--encre); }
+.noeud { text-decoration: none; } .noeud rect { fill: transparent; } .noeud circle { fill: var(--teinte); }
+.noeud:hover text { text-decoration: underline; text-underline-offset: .2em; }
+.noeud:focus-visible { outline: none; } .noeud:focus-visible rect { stroke: var(--ocre); stroke-width: 4; }
+.noeud[aria-current] rect { fill: var(--bouton); } #carte-notions .noeud[aria-current] text { fill: var(--bouton-texte); }
+.trait path { fill: none; } .prise { stroke: transparent; stroke-width: 18; }
+.vu { stroke: var(--teinte, var(--gris)); stroke-width: 1.8; opacity: .32; } .trait[class*=fam-] .vu { stroke-width: 2.5; opacity: .75; }
+.choisie .trait .vu { stroke-width: 4; opacity: 1; }
+#carte-notions .trait:hover .vu { stroke: var(--ocre); stroke-width: 6; opacity: 1; }
+.trait.efface { display: none; } .noeud.efface { opacity: .38; }
+.legende-familles { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.5rem; margin-top: .75rem; color: var(--gris); font-size: .95rem; }
+.legende-familles li::before { content: ""; display: inline-block; width: .8rem; height: .8rem; margin-right: .5rem; border-radius: 50%; background: var(--teinte); }
+.tete-liste { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; margin-bottom: 1rem; }
+#titre-liste { outline: none; font-size: 1.6rem; scroll-margin-top: 5rem; }
+.choix-notion select { min-height: 2.6rem; margin-left: .4rem; padding: .4rem .7rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--carte); color: inherit; font: inherit; }
+#croisements li { border-top: 1px solid var(--trait); } #croisements li:last-child { border-bottom: 1px solid var(--trait); }
+#croisements a { display: block; padding: .8rem 0; text-decoration: none; }
+#croisements strong { display: block; font: 700 1.15rem/1.3 var(--serif); } #croisements span, #croisements small { color: var(--gris); } #croisements small { display: block; font-size: .9rem; }
+#croisements a:hover strong { text-decoration: underline; text-decoration-color: var(--ocre); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+.page-croiser .bande { margin-top: 4rem; padding: 2rem 0 0; border-top: 1px solid var(--trait); } .bande p { max-width: 44rem; }
+
+/* Une page par croisement */
+.croisement { max-width: 54rem; margin: auto; padding: 2.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.croisement h1 { font-size: clamp(2.2rem, 5vw, 3.4rem) !important; } .croisement .chapeau { margin-bottom: 0 !important; }
+.croisement .fil-croisement { margin-bottom: .75rem; color: var(--gris); }
+.croisement > section { margin-top: 3.25rem; } .croisement h2 { font-size: 1.75rem; margin-bottom: 1rem; }
+.regards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; margin: 1.5rem 0; }
+.regards > div { padding-top: 1rem; border-top: .35rem solid var(--teinte); }
+.croisement .regards h3 { margin: 0 0 .4rem; font-size: 1.2rem; }
+.appuis { display: grid; }
+.appuis > li { padding: 1.1rem 0; border-top: 1px solid var(--trait); scroll-margin-top: 5rem; } .appuis > li:target { background: var(--surligne); }
+.croisement .appuis h3 { margin: 0; font-size: 1.25rem; } .appuis h3 a { text-decoration-color: var(--ocre); text-underline-offset: .2em; } .appuis p { margin: .2rem 0 .4rem; }
+.lieux { font-size: .98rem; color: var(--gris); }
+/* D'où vient un sujet : tombé au bac (plein) ou écrit pour s'entraîner (contour) */
+.origine { display: inline-block; padding: .05rem .6rem; border: 1px solid var(--trait); border-radius: 1rem; color: var(--gris); font: 500 .82rem/1.5 var(--sans); white-space: nowrap; vertical-align: .12em; }
+.origine.tombe { border-color: transparent; background: var(--surligne); color: var(--encre); }
+.sujets li { padding: .35rem 0; } ol.sujets { padding-left: 1.4rem; font: 700 1.15rem/1.4 var(--serif); } ol.sujets a { text-decoration-color: var(--ocre); text-underline-offset: .2em; }
+.croisement #sujets h3, .croisement #auteurs > h3 { margin: 1.75rem 0 .4rem; font-size: 1.2rem; }
+.suite-sujets summary { padding: .5rem 0; cursor: pointer; font-weight: 600; }
+.provenance { margin-top: 1rem !important; color: var(--gris); font-size: .95rem; }
+.croisement .plan { margin-top: 1.75rem; scroll-margin-top: 5rem; } .croisement h2 + .plan { margin-top: 0; }
+.croisement .tete-plan { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem; margin-bottom: .5rem; color: var(--gris); font-weight: 600; }
+.croisement .plan h3 { font-size: 1.5rem; }
+.croisement .parties { gap: 1.4rem; margin-top: 1.25rem; } .croisement .parties > li > strong { font: 700 1.15rem/1.35 var(--serif); }
+.croisement .parties ol, .croisement .parties ul { margin: .5rem 0 0; display: grid; gap: .5rem; } .croisement .parties ul { padding: 0; list-style: none; }
+.parties li li a { font-weight: 600; text-decoration-color: var(--ocre); text-underline-offset: .2em; } .parties li li a::after { content: "."; }
+.croisement .transition { margin: .8rem 0 0; padding-left: 1rem; border-left: 3px solid var(--trait); color: var(--gris); } .transition strong { font-weight: 600; }
+.croisement .reference, .croisement .usages { font-size: .98rem; } .croisement .usages { margin: .3rem 0 0; color: var(--gris); }
+.autres-auteurs { display: grid; } .autres-auteurs li { padding: .8rem 0; border-top: 1px solid var(--trait); } .autres-auteurs > li > a { font-weight: 600; text-decoration-color: var(--ocre); text-underline-offset: .2em; } .autres-auteurs > li > a::after { content: "."; }
+.cours .outils-croisement { margin-top: 1.75rem; }
+.suite-croisement { margin-top: 1.75rem !important; }
+.plus-loin { display: grid; gap: .4rem; } .croisement #suite h3 { margin: 1.5rem 0 .6rem; font-size: 1.1rem; }
+
+@media (max-width: 1000px) { .carte-et-liste { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; } .cote-carte { position: static; } #carte-notions { max-height: none; max-width: 40rem; margin: auto; } }
+@media (max-width: 640px) { .regards { grid-template-columns: 1fr; } #carte-notions { font-size: 31px; } .page-croiser { padding-top: 2rem; } }
+@media print { .suite-croisement, .page-croiser .bande, .choix-notion { display: none; } .croisement { max-width: none; padding: 0; } .suite-sujets { display: none; } }
+
+/* Les exercices (avec jeux.css) */
+.page-exercices { max-width: 68rem; margin: auto; padding: 2.5rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.page-exercices .fil-croisement { margin: 0 0 .5rem; color: var(--gris); }
+.reponses { display: grid; gap: .7rem; max-width: 46rem; margin-bottom: 1.1rem; }
+.page-exercices .puce.bonne, .page-exercices .puce.mauvaise { box-shadow: inset 0 0 0 1px currentColor; }
+.page-exercices .puce.bonne { background: color-mix(in srgb, var(--juste) 18%, var(--carte)); color: inherit; } .page-exercices .puce.mauvaise { background: color-mix(in srgb, var(--faux) 18%, var(--carte)); color: inherit; }
+.page-exercices .retour > p { margin-top: .6rem; } .page-exercices .retour + .aide { margin-top: 1.5rem; }
+.raisons { margin: .6rem 0 0; } .raisons dt { margin-top: .7rem; font-weight: 600; } .raisons dd { margin: .1rem 0 0; }
+.page-exercices .puzzle { counter-reset: partie; } .page-exercices .puzzle li { counter-increment: partie; } .page-exercices .puzzle li::before { content: counter(partie, upper-roman); min-width: 1.6rem; font: 700 1.2rem var(--serif); }
+.piece small { display: block; margin-top: .25rem; color: var(--gris); font-size: .95rem; } .piece small strong { color: var(--encre); }

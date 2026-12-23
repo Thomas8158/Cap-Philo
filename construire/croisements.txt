@@ -1,0 +1,1956 @@
+# Les croisements entre notions. Une fiche commence par « == première seconde ». Après chaque modification : python3 construire/croiser.py
+# ? question commune   = pourquoi elles se rencontrent   > ce que la première éclaire dans la seconde   < l’inverse   ! différence à garder
+# @ auteur | ce qu’il montre ici | passage du cours (plusieurs passages séparés par des virgules)
+# S sujet   P problématique   X mauvaise problématique => pourquoi   1 2 3 thèse | auteur : argument   O pourquoi cet ordre   E exemple   T piège
+
+== liberte etat
+? L’État est-il l’ennemi ou la condition de la liberté ?
+= L’État commande et peut punir : il semble donc prendre ce que la liberté réclame. Mais sans lui, chacun dépend du plus fort. Le même pouvoir menace la liberté et la garantit.
+> La liberté sert à juger l’État : un pouvoir qui assure la sécurité mais interdit de penser et de critiquer manque l’essentiel.
+< L’État oblige à préciser de quelle liberté on parle : ne pas être empêché, ou ne dépendre de l’arbitraire de personne.
+! La liberté politique est garantie par des lois ; le libre arbitre est un pouvoir de la volonté. Un prisonnier peut perdre la première sans perdre le second.
+@ hobbes | La loi retire de la liberté : je suis libre là où elle se tait. | liberte#p-4x0kb, etat#p-f91zq
+@ rousseau | Obéir à une loi commune délivre de l’obéissance à un homme. | liberte#p-p1u2p, etat#p-rh5cx
+@ spinoza | L’État peut régler les actes, il ne peut pas commander les pensées. | etat#p-w9unb
+@ tocqueville | Un pouvoir doux et prévoyant peut ôter peu à peu l’envie d’être libre. | etat#p-gmdnn
+S L’État nous rend-il plus libres ?
+P Comment un pouvoir qui nous contraint peut-il nous rendre libres, et à quelle condition cesse-t-il de le faire ?
+X L’État a-t-il beaucoup de pouvoirs ? => C’est une question de fait. Elle ne met pas la liberté en jeu.
+X Faut-il supprimer l’État ? => Elle saute à une solution avant d’avoir compris le problème, et laisse de côté « plus libres ».
+1 L’État limite d’abord notre liberté d’agir | hobbes : La loi interdit des actes que je pourrais accomplir sans elle.
+2 Mais il nous délivre de la dépendance envers les plus forts | rousseau : Quand la loi vaut pour tous, personne n’est soumis à la volonté d’un autre.
+3 Il ne nous rend libres que si nous restons des citoyens actifs | tocqueville : Un pouvoir qui s’occupe de tout à notre place nous déshabitue de décider.
+O On part de l’impression commune, on la corrige en changeant de sens du mot « liberté », puis on demande à quelle condition cette correction reste vraie.
+E Le code de la route interdit beaucoup de choses. Sans lui, personne n’oserait traverser un carrefour.
+T Traiter « l’État » comme un bloc. Un État de droit et une tyrannie n’ont pas le même rapport à la liberté.
+
+== liberte devoir
+? Le devoir est-il le contraire de la liberté ?
+= Le devoir semble m’empêcher de faire ce que je veux. Pourtant on n’oblige pas une pierre : seul un être libre peut avoir des devoirs.
+> La liberté est la condition du devoir : une obligation suppose que je puisse m’y soustraire.
+< Le devoir révèle la liberté : en jugeant que je dois, je découvre que je peux, même contre mon désir.
+! La contrainte me force du dehors ; l’obligation s’adresse à quelqu’un qui peut refuser.
+@ kant | L’autonomie : agir par devoir, c’est obéir à une loi que ma raison se donne. | liberte#p-qs0re, devoir#p-m4hnv
+@ nietzsche | Le sentiment du devoir a une histoire : il peut être une contrainte devenue intérieure. | devoir#p-bi6s2
+@ rousseau | Renoncer à sa liberté, ce serait renoncer aussi à ses devoirs. | liberte#p-bjka2
+S Peut-on être libre et avoir des devoirs ?
+P Si le devoir commande, comment celui qui lui obéit peut-il encore agir de lui-même ?
+X Quels sont les devoirs d’un homme libre ? => Elle demande une liste et suppose l’accord des deux notions, qui est justement à examiner.
+X La liberté est-elle plus agréable que le devoir ? => Elle remplace le problème par une question de goût.
+1 Le devoir paraît s’imposer contre notre volonté | nietzsche : La mauvaise conscience vient d’une contrainte sociale tournée vers l’intérieur.
+2 Pourtant il n’y a de devoir que pour un être libre | rousseau : Ôter toute liberté à la volonté, c’est ôter toute moralité aux actions.
+3 Le devoir peut être l’expression la plus haute de la liberté | kant : Être autonome, c’est se donner à soi-même la loi que l’on suit.
+O La deuxième partie rend les deux notions compatibles ; la troisième va plus loin et montre qu’elles peuvent ne faire qu’un.
+E Tenir une promesse qui ne m’arrange plus : personne ne me force, et je me sens tenu.
+T Confondre le devoir et l’ordre. Exécuter un ordre injuste sans juger, ce n’est pas être autonome.
+
+== liberte justice
+? Peut-il y avoir une liberté juste sans limites ?
+= Si chacun fait tout ce qu’il peut, le plus fort est seul à être libre. La justice demande que la liberté soit la même pour tous. En retour, on ne juge que des êtres capables de choisir.
+> La liberté fonde la responsabilité : on ne punit pas celui qui n’a pas pu faire autrement.
+< La justice donne sa mesure à la liberté : elle la limite pour que chacun en ait autant.
+! Avoir les mêmes libertés en droit ne donne pas les mêmes moyens de s’en servir.
+@ montesquieu | La liberté n’est pas l’indépendance : elle s’arrête où commence le pouvoir de nuire à tous. | liberte#p-tyw18
+@ platon | Face à Calliclès, Socrate montre que la liberté sans mesure n’est ni juste ni heureuse. | justice#p-zmh0a, liberte#p-7rzpp
+@ rawls | Derrière un voile d’ignorance, on choisirait d’abord des libertés égales pour tous. | justice#p-40pna
+@ marx | L’égalité des droits peut laisser intactes de grandes inégalités réelles. | justice#p-9c5dj
+S Faut-il limiter la liberté au nom de la justice ?
+P La justice impose des bornes à la liberté : la diminue-t-elle, ou la rend-elle possible pour tous ?
+X Toutes les lois sont-elles justes ? => C’est un autre sujet : la liberté a disparu.
+X Peut-on limiter la liberté ? => La réponse est évidemment oui. Le problème est de savoir au nom de quoi et avec quel effet.
+1 Limiter la liberté, c’est empêcher chacun d’aller au bout de ce qu’il peut | platon : Calliclès voit dans la loi une invention des faibles pour retenir les forts.
+2 Mais une liberté sans justice est le privilège de quelques-uns | montesquieu : Si un citoyen pouvait nuire, les autres auraient le même pouvoir, et nul ne serait libre.
+3 La justice ne limite la liberté que pour la partager également | rawls : Des principes acceptables par tous garantissent d’abord les mêmes libertés à chacun.
+O La thèse du plus fort est posée puis renversée. La troisième partie dit ce que devient la limite : un partage, et non une perte.
+E Dans une cour de récréation sans règle, les plus grands prennent tout le terrain.
+T Réciter « ma liberté s’arrête où commence celle des autres » sans dire où elle commence.
+
+== liberte bonheur
+? Faut-il être libre pour être heureux ?
+= Nous voulons les deux, et nous pensons d’abord qu’ils vont ensemble. Pourtant la liberté inquiète, et une vie réglée par d’autres peut sembler plus douce.
+> La liberté rappelle qu’un bonheur reçu tout fait n’est plus tout à fait le mien.
+< Le bonheur demande à la liberté ce qu’elle vaut : à quoi bon choisir, si choisir rend malheureux ?
+! Le bonheur est un état ou une activité que l’on goûte ; la liberté est un pouvoir, et ce pouvoir peut coûter.
+@ epictete | Celui qui ne désire que ce qui dépend de lui est libre et tranquille à la fois. | liberte#p-6kqxh, bonheur#p-6kqxh
+@ sartre | La liberté nous rend responsables de tout ce que nous faisons de nous. | liberte#p-nav85, liberte#p-ebsj6
+@ kant | Un pouvoir qui ferait notre bonheur à notre place serait un despotisme. | bonheur#p-2pgef
+@ laboetie | On peut servir volontairement, par habitude, sans même s’en plaindre. | liberte#p-cu00g
+S Peut-on préférer le bonheur à la liberté ?
+P Si la liberté peut rendre malheureux, avons-nous raison d’y tenir plus qu’à notre tranquillité ?
+X Qu’est-ce que le bonheur ? => Elle ne garde qu’une notion : définir est une étape, ce n’est pas le problème.
+X Les gens libres sont-ils plus heureux ? => C’est une question d’enquête, à laquelle un sondage répondrait mieux qu’une réflexion.
+1 On peut échanger sa liberté contre la tranquillité | laboetie : La coutume rend la servitude supportable, et presque invisible.
+2 Mais un bonheur que d’autres décident pour nous nous traite en enfants | kant : Le gouvernement paternel est pour lui le plus grand despotisme.
+3 Le bonheur le plus solide suppose une forme de liberté | epictete : Est heureux celui qui ne fait pas dépendre sa vie de ce qui peut lui être ôté.
+O On prend au sérieux la tentation, on montre son prix, puis on demande si l’opposition de départ était bonne.
+E Un animal de compagnie bien nourri a tout ce qu’il lui faut. Peu de gens voudraient échanger leur vie contre la sienne.
+T Faire comme si les deux allaient de soi ensemble : le sujet demande ce qui arrive quand il faut choisir.
+
+== liberte inconscient
+? Suis-je libre si j’ignore ce qui me fait agir ?
+= Je me crois libre parce que je connais mes actes. Mais si une part de moi agit à mon insu, ce que je prends pour un choix est peut-être un effet.
+> La liberté demande à l’inconscient s’il supprime la responsabilité ou s’il l’élargit.
+< L’inconscient retire à la liberté sa preuve la plus facile : le sentiment de choisir.
+! Ignorer une cause n’est pas être forcé : le fait qu’un désir ait une histoire ne dit pas encore ce que j’en ferai.
+@ spinoza | Nous nous croyons libres parce que nous ignorons les causes qui nous déterminent. | liberte#p-yhy3x, inconscient#p-359wj, inconscient#p-7p6j8
+@ freud | Le moi n’est pas maître chez lui, mais il peut reprendre du terrain en comprenant. | inconscient#p-pnd2d, inconscient#p-j92f4
+@ sartre | Invoquer l’inconscient peut être une manière de fuir ce que l’on choisit. | inconscient#p-nvdia, liberte#p-ebsj6
+S L’inconscient est-il une menace pour notre liberté ?
+P Si nos actes ont des causes que nous ignorons, pouvons-nous encore en être les auteurs ?
+X L’inconscient existe-t-il ? => Le sujet le suppose. En rester là, c’est ne jamais arriver à la liberté.
+X Peut-on contrôler ses rêves ? => C’est un exemple pris pour le problème.
+1 L’inconscient ruine l’illusion d’un sujet maître de tout | freud : Des désirs refoulés agissent dans nos oublis, nos lapsus et nos symptômes.
+2 Mais il ne doit pas devenir une excuse | sartre : Dire « c’est mon inconscient » peut être une forme de mauvaise foi.
+3 Connaître ce qui nous détermine est une manière de se libérer | spinoza : On n’échappe pas aux causes, on cesse de les subir en les comprenant.
+O La troisième partie accepte les faits de la première et l’exigence de la deuxième : la liberté devient un travail.
+E Un homme qui choisit toujours les mêmes conflits croit décider à chaque fois. Le jour où il voit la répétition, un autre choix s’ouvre.
+T Conclure « donc nous ne sommes pas libres » dès la première partie : le sujet serait fini avant d’avoir commencé.
+
+== liberte conscience
+? Avoir conscience de ses actes, est-ce en être l’auteur ?
+= La conscience me donne le sentiment de choisir. Mais sentir que l’on choisit et choisir vraiment ne sont peut-être pas la même chose.
+> La liberté demande à la conscience autre chose qu’un témoin : le pouvoir d’arrêter, de juger et de reprendre un acte.
+< La conscience rend la liberté possible en me détachant de ce que je fais, et suspecte en la réduisant à une impression.
+! Être conscient de ce que je fais ne veut pas dire connaître pourquoi je le fais.
+@ descartes | La liberté de la volonté se connaît par une évidence intérieure. | liberte#p-2ctkg
+@ spinoza | Cette évidence ne prouve rien : nous sommes conscients de nos actes, pas de leurs causes. | liberte#p-yhy3x, conscience#p-dhzps
+@ bergson | Un acte est libre quand il exprime la personne tout entière. | liberte#p-qx93a, conscience#p-mtk10
+@ sartre | On peut se mentir à soi-même pour ne pas voir qu’on choisit. | conscience#p-qticx
+S Suffit-il de se sentir libre pour l’être ?
+P La conscience que j’ai de choisir est-elle la preuve de ma liberté, ou l’effet de mon ignorance ?
+X Est-on toujours conscient de ce que l’on fait ? => Elle ne parle plus de liberté.
+X Se sentir libre est-il agréable ? => Elle change le sens du sujet : on demande si le sentiment prouve, pas s’il plaît.
+1 Le sentiment de choisir est l’évidence la plus immédiate | descartes : Chacun éprouve en lui le pouvoir d’affirmer ou de refuser.
+2 Mais un sentiment n’est pas une preuve | spinoza : La pierre lancée, si elle pensait, croirait elle aussi voler de son plein gré.
+3 La liberté se mesure à ce que l’acte exprime, plus qu’à ce que l’on sent | bergson : L’acte libre ressemble à celui qui l’accomplit, comme une œuvre à son auteur.
+O On ne choisit pas entre le sentiment et le démenti : la troisième partie remplace la question « le sens-je ? » par « est-ce bien moi ? ».
+E Sous hypnose, un homme ouvre un parapluie et invente une bonne raison de l’avoir fait.
+T Prendre Descartes pour un naïf. Il distingue lui-même le choix éclairé du choix indifférent, qu’il juge le plus bas degré de la liberté.
+
+== liberte nature
+? Ma nature décide-t-elle de ce que je suis ?
+= Je suis né avec un corps, un tempérament, des besoins. Si ma nature me fait, je ne me fais pas. Si je peux la transformer, est-ce encore une nature ?
+> La liberté met en question l’idée de nature humaine : peut-être la nôtre est-elle de ne pas être fixée.
+< La nature rappelle que la liberté n’agit pas dans le vide : elle a un corps et des lois.
+! Les lois de la nature disent ce qui arrive ; les lois de la liberté disent ce que l’on se donne à faire.
+@ rousseau | L’animal suit la règle de la nature, l’homme peut s’en écarter et se perfectionner. | liberte#p-sud0s, nature#p-erwbf
+@ sartre | Il n’y a pas de nature humaine : l’homme existe d’abord, il se définit ensuite. | liberte#p-nav85, nature#p-nav85
+@ kant | Le même acte peut être vu comme un effet dans la nature et comme un acte de la volonté. | liberte#p-49cbt
+@ spinoza | L’homme fait partie de la nature : être libre, c’est agir selon sa propre nature et non hors d’elle. | liberte#p-jzizb
+S Peut-on se libérer de la nature ?
+P Être libre, est-ce échapper à la nature, ou trouver en elle le pouvoir d’agir par soi-même ?
+X La nature est-elle dangereuse pour l’homme ? => Elle ne prend « nature » qu’au sens d’environnement et oublie notre propre nature.
+X Les animaux sont-ils libres ? => C’est un point d’appui utile, trop étroit pour porter tout le sujet.
+1 Tout ce qui vit semble soumis à la nature | spinoza : L’homme n’est pas dans la nature comme un royaume à part.
+2 Mais l’homme peut s’écarter de ce que la nature lui dicte | rousseau : Il se reconnaît libre d’acquiescer ou de résister.
+3 Il ne quitte pas la nature, il lui donne un autre sens | kant : Une même action a des causes et peut pourtant m’être imputée.
+O La deuxième partie oppose l’homme au reste ; la troisième évite d’en faire un être hors du monde.
+E Avoir faim est naturel. Faire la grève de la faim ne l’est pas : c’est se servir de son corps pour dire quelque chose.
+T Passer du « naturel » au « normal ». Dire qu’un penchant est naturel ne dit pas s’il est bon de le suivre.
+
+== liberte travail
+? Le travail est-il ce qui m’empêche d’être libre, ou ce qui me permet de l’être ?
+= Travailler, c’est souvent faire ce que l’on n’a pas choisi, parce qu’il faut vivre. Mais celui qui ne sait rien faire dépend des autres pour tout. Le travail est à la fois une contrainte et un moyen d’échapper à la dépendance.
+> La liberté donne le critère : qui décide du but, du rythme et du produit ?
+< Le travail montre que la liberté n’est pas qu’un choix intérieur. Elle demande des moyens, un savoir-faire et une place parmi les autres.
+! Se libérer par le travail et se libérer du travail sont deux idées différentes, et Marx défend les deux.
+@ rousseau | L’artisan ne dépend que de son travail : personne ne peut lui prendre son savoir-faire. | travail#p-0myuw
+@ hegel | En transformant les choses, le serviteur prend conscience de ce qu’il vaut. | travail#p-wtjxp
+@ marx | Le travail aliène quand l’activité et son produit appartiennent à un autre. | travail#p-ueb4k, travail#p-8g6fz
+@ kant | Être libre, c’est suivre une loi que l’on se donne : ce critère permet de juger un travail. | liberte#p-qs0re
+S Peut-on être libre en travaillant ?
+P Le travail nous soumet à la nécessité : peut-il aussi nous en affranchir, et à quelles conditions ?
+X Faut-il travailler pour gagner de l’argent ? => Elle ne garde du travail que le salaire et ne parle plus de liberté.
+X Quels métiers rendent libre ? => Elle demande une liste d’exemples au lieu d’un critère.
+1 Le travail est d’abord une contrainte | marx : Le règne de la liberté commence où cesse le travail imposé par la nécessité.
+2 Pourtant il rend indépendant et forme celui qui travaille | rousseau : Le métier donne une indépendance qu’aucune fortune ne garantit.
+3 Il libère à condition que le travailleur reste l’auteur de ce qu’il fait | kant : Une activité dont je peux reconnaître la règle comme mienne n’est plus une servitude.
+O Contrainte, puis libération, puis condition : la troisième partie explique pourquoi les deux premières peuvent être vraies en même temps.
+E Un menuisier et un ouvrier à la chaîne fabriquent tous deux une chaise. Seul le premier peut dire pourquoi elle est ainsi.
+T Réciter Marx dès que le mot « travail » apparaît. Il répond à une question précise : que devient une activité dont le but appartient à un autre ?
+
+== liberte technique
+? Ce qui nous délivre peut-il nous asservir ?
+= La technique nous délivre de la faim, de la distance, de la fatigue. Mais nous ne savons plus vivre sans elle. Le même outil augmente notre pouvoir et notre dépendance.
+> La liberté distingue deux choses : être libéré d’un effort, et savoir quoi faire du temps gagné.
+< La technique montre qu’une liberté peut se perdre sans violence, par confort.
+! Pouvoir faire plus de choses, c’est la puissance. Choisir ce que l’on veut faire, c’est la liberté.
+@ descartes | Une science utile peut soulager la condition humaine. | technique#p-fp0i4
+@ rousseau | Les commodités deviennent des besoins, et l’on souffre de les perdre sans jouir de les avoir. | technique#p-dtunn
+@ ellul | La technique suit sa propre logique, et nous nous adaptons à elle. | technique#p-kq6r0
+@ simondon | Ce n’est pas la machine qui aliène, c’est de ne pas la comprendre. | technique#p-fz290
+S Sommes-nous esclaves de nos machines ?
+P Des objets que nous fabriquons pour nous servir peuvent-ils finir par nous commander ?
+X Les machines sont-elles utiles ? => Personne n’en doute : sans paradoxe, il n’y a pas de problème.
+X Les robots vont-ils prendre le pouvoir ? => Elle prend « esclaves » au sens d’un film et manque la dépendance ordinaire.
+1 Les machines sont faites pour nous servir | descartes : Connaître les forces de la nature permet de les employer à nos fins.
+2 Mais nous finissons par nous régler sur elles | rousseau : Ce qui était un confort devient un besoin, donc un lien.
+3 La servitude vient de notre ignorance plus que de l’objet | simondon : Comprendre une machine change le rapport que l’on a avec elle.
+O On va de l’usage prévu à l’effet imprévu, puis on cherche ce qui dépend encore de nous.
+E Le GPS nous mène partout, et beaucoup d’entre nous ne savent plus lire une carte.
+T Parler des « écrans » pendant trois pages. Le sujet porte sur un rapport, pas sur une génération.
+
+== devoir etat
+? Ai-je le devoir d’obéir à l’État ?
+= L’État obtient l’obéissance par la loi et par la force. Le devoir, lui, s’adresse à la conscience. Obéir aux lois peut donc être une obligation morale, une simple prudence, ou une faute.
+> Le devoir permet de juger les ordres de l’État, et parfois de les refuser.
+< L’État donne au devoir une forme commune : des règles qui valent pour tous, même quand la conscience hésite.
+! La légalité concerne les actes, la moralité concerne les motifs. L’État peut exiger la première, jamais la seconde.
+@ platon | Socrate refuse de s’évader, mais il avait refusé d’exécuter un ordre injuste. | etat#p-ffgm8, devoir#p-7u61z
+@ kant | Obéir dans sa fonction, critiquer en public : les deux peuvent aller ensemble. | devoir#p-5v9bx, etat#p-21xkb
+@ thoreau | Ne pas se faire l’instrument d’une injustice, même légale. | etat#p-at1q6
+@ arendt | Le mal peut être commis par des gens qui se contentent d’obéir. | devoir#p-vjamd
+S Est-ce toujours un devoir d’obéir aux lois ?
+P D’où vient l’obligation d’obéir aux lois, si une loi peut être injuste ?
+X Que risque-t-on si l’on désobéit ? => Elle parle de la peine, donc de la contrainte, et non du devoir.
+X Faut-il des lois ? => Le sujet ne demande pas s’il faut des lois, mais si leur obéir est une obligation.
+1 Obéir aux lois est un devoir envers ceux qui les partagent | platon : Dans le Criton, Socrate refuse de rendre injustice pour injustice à la cité.
+2 Mais l’obéissance n’est pas une excuse | arendt : Celui qui renonce à juger peut servir le pire.
+3 Le devoir d’obéir suppose le droit de juger | kant : Chacun doit pouvoir critiquer publiquement la loi qu’il respecte.
+O Le devoir d’obéir est posé, mis en défaut, puis rétabli avec sa condition.
+E Un fonctionnaire qui signe chaque jour des ordres de déportation « parce que c’est la loi ».
+T Mélanger désobéir par intérêt et désobéir par conscience. Le fraudeur se cache, l’objecteur s’explique.
+
+== devoir justice
+? Suffit-il d’être juste pour faire son devoir ?
+= La justice dit ce qui est dû à chacun ; le devoir dit ce que je dois faire. Les deux se recouvrent, mais on peut avoir payé toutes ses dettes et manquer de cœur.
+> Le devoir donne à la justice son fondement : chaque personne a une dignité, donc des choses lui sont dues.
+< La justice donne au devoir une mesure que les autres peuvent réclamer.
+! On peut me contraindre à être juste, pas à être généreux.
+@ kant | Traiter l’humanité comme une fin interdit de sacrifier un innocent au plus grand nombre. | devoir#p-swp0e, justice#p-v1b20
+@ aristote | L’amitié va plus loin que la justice : entre amis, on ne compte plus. | justice#p-k753g
+@ sophocle | Antigone obéit à une loi non écrite contre l’ordre du roi. | devoir#p-0my4x
+@ hume | La justice est une vertu utile, née du manque et de l’égoïsme. | justice#p-uwnzp
+S Être juste, est-ce faire tout son devoir ?
+P Si la justice se limite à ce qui est dû, que devient ce que nous devons sans que personne puisse l’exiger ?
+X Faut-il être juste ? => La réponse va de soi. Le problème est dans le mot « tout ».
+X Que dit la loi ? => Elle réduit la justice au droit, et le devoir disparaît.
+1 Être juste, c’est déjà rendre à chacun ce que l’on doit | kant : Respecter la personne comme une fin est un devoir strict.
+2 Mais la justice laisse de côté ce que l’on ne peut pas exiger | aristote : Le juste a encore besoin de l’amitié.
+3 Le devoir commence parfois où la justice établie s’arrête | sophocle : Antigone doit à son frère ce que la cité lui refuse.
+O On élargit pas à pas : le dû, puis le non-exigible, puis ce qui contredit la règle établie.
+E Le voisin âgé que personne n’est obligé d’aider à monter ses courses.
+T Prendre « juste » au seul sens de « légal ».
+
+== devoir bonheur
+? Faut-il choisir entre être heureux et faire son devoir ?
+= Le devoir coûte, le bonheur attire. Les Anciens pensaient que la vertu rend heureux ; Kant répond qu’elle rend seulement digne de l’être.
+> Le devoir interdit de faire du bonheur la seule mesure de nos actes.
+< Le bonheur demande si une morale qui ne tiendrait aucun compte de nos désirs serait encore humaine.
+! Chercher son bonheur est naturel ; un devoir serait inutile s’il ordonnait ce que nous voulons déjà.
+@ aristote | À force d’agir bien, on y prend plaisir : la vertu fait partie de la vie heureuse. | devoir#p-ybn3x
+@ kant | La morale n’enseigne pas à être heureux, mais à en être digne. | devoir#p-sqt1s, bonheur#p-3ixfk
+@ alain | Être heureux est aussi un devoir envers les autres. | bonheur#p-4xbnu
+@ mill | Une action est bonne si elle augmente le bonheur de tous. | devoir#p-u84ex
+S A-t-on le devoir d’être heureux ?
+P Peut-on commander ce que chacun désire déjà, et qui ne dépend pas seulement de nous ?
+X Le devoir rend-il triste ? => Elle ne parle que d’une humeur et n’attaque pas l’idée d’un devoir de bonheur.
+X Comment être heureux ? => Elle demande une recette ; « devoir » a disparu.
+1 Le bonheur est un désir, pas un devoir | kant : La morale commande de se rendre digne du bonheur, non de l’obtenir.
+2 Pourtant notre bonheur compte pour les autres | alain : La mauvaise humeur se transmet, et la joie est un cadeau.
+3 Le devoir est de cultiver ce qui rend une vie bonne | aristote : La vertu devient agréable à celui qui en a pris l’habitude.
+O On refuse d’abord le paradoxe, on lui trouve un sens, puis on déplace le devoir : du bonheur vers la manière de vivre.
+E Rendre visite à un ami malade un jour où l’on préférerait se reposer.
+T Faire de Kant un ennemi du bonheur. Il refuse d’y fonder la morale, il n’interdit pas d’être heureux.
+
+== devoir raison
+? Le devoir se démontre-t-il ou se ressent-il ?
+= Nous savons souvent ce qu’il faut faire avant d’avoir réfléchi. Mais nos sentiments varient. Faut-il chercher la source du devoir dans le cœur ou dans la raison ?
+> Le devoir montre à la raison qu’elle ne sert pas qu’à connaître : elle peut aussi commander.
+< La raison donne au devoir ce que le sentiment ne garantit pas : valoir pour tous.
+! Le rationnel choisit le moyen le plus efficace ; le raisonnable demande aussi si le but est bon.
+@ rousseau | La conscience est un sentiment qui parle avant le raisonnement. | devoir#p-kycbn
+@ hume | La raison ne peut ni produire une action ni condamner un désir. | devoir#p-9jcvw, raison#p-tvi55
+@ kant | L’impératif catégorique : agir selon une règle que je puisse vouloir pour tous. | devoir#p-fpp7c, raison#p-d8yj4
+S Suffit-il d’être raisonnable pour bien agir ?
+P La raison peut-elle à la fois nous montrer le bien et nous le faire vouloir ?
+X Les gens intelligents sont-ils meilleurs ? => Elle confond la raison et l’intelligence, et demande un constat.
+X Qu’est-ce que la raison ? => Définir est indispensable, mais ce n’est pas le problème du sujet.
+1 La raison permet de savoir ce que l’on doit faire | kant : Il suffit de se demander si ma règle pourrait valoir pour tous.
+2 Mais savoir ne suffit pas à vouloir | hume : Seules les passions mettent en mouvement.
+3 Bien agir demande une raison à laquelle on est sensible | rousseau : La raison fait connaître le bien, la conscience le fait aimer.
+O On passe de ce qui éclaire à ce qui meut, puis on cherche comment les deux s’unissent.
+E Un fumeur qui connaît parfaitement les dangers du tabac allume sa cigarette.
+T Opposer un Kant froid et un Rousseau tendre. Rousseau ne congédie pas la raison, et Kant fait une place au respect.
+
+== devoir conscience
+? Peut-on se fier à sa conscience pour savoir quoi faire ?
+= « Agis selon ta conscience » : le conseil semble sûr. Mais on a commis des horreurs en toute bonne conscience.
+> Le devoir fournit à la conscience ce qui lui manque : une règle que l’on peut examiner avec d’autres.
+< La conscience rappelle au devoir que personne ne peut juger à ma place.
+! La conscience psychologique me fait savoir ce que je fais ; la conscience morale juge ce que je fais.
+@ rousseau | La conscience, instinct divin, est le guide le plus sûr. | devoir#p-kycbn, conscience#p-a88yb
+@ nietzsche | La mauvaise conscience a une histoire : elle vient d’une violence retournée contre soi. | devoir#p-bi6s2, conscience#p-s3nfa
+@ kant | La conscience est un tribunal où l’on est à la fois juge et accusé. | conscience#p-bww1w
+@ arendt | Le plus grand mal peut naître de l’absence de pensée. | devoir#p-vjamd
+S Suffit-il d’écouter sa conscience pour bien agir ?
+P Comment ma conscience pourrait-elle me guider, si elle peut elle-même se tromper ?
+X A-t-on tous une conscience ? => Elle demande un fait et suppose que l’avoir suffit.
+X Faut-il avoir bonne conscience ? => La bonne conscience est un état agréable : elle peut accompagner une mauvaise action.
+1 La conscience semble un guide immédiat et sûr | rousseau : Elle juge du bien et du mal avant tout raisonnement.
+2 Mais elle répète souvent ce que la société y a mis | nietzsche : Ce que l’on prend pour une voix pure a une origine.
+3 Il faut l’écouter et l’examiner | kant : Le tribunal intérieur n’a de valeur que si la loi y est entendue.
+O Confiance, soupçon, puis usage réfléchi : la dernière partie garde la conscience et refuse l’obéissance aveugle.
+E Milgram : des gens ordinaires continuent d’envoyer des décharges parce qu’un expérimentateur le demande.
+T Glisser d’un sens de « conscience » à l’autre sans prévenir le lecteur.
+
+== devoir verite
+? Un mensonge peut-il être un devoir ?
+= Dire la vérité est un devoir, protéger autrui aussi. Que faire quand la vérité tue ?
+> Le devoir demande à la vérité à qui elle est due, et pourquoi.
+< La vérité est un cas d’épreuve pour toute morale : intention ou conséquences ?
+! Ne pas mentir n’oblige pas à tout dire : se taire n’est pas tromper.
+@ kant | Mentir, même par bonté, ruine la confiance sur laquelle repose toute parole. | devoir#p-pj6r2, verite#p-r6pwy
+@ constant | Dire la vérité n’est un devoir qu’envers ceux qui ont droit à la vérité. | verite#p-pj546
+@ weber | L’éthique de responsabilité répond des conséquences prévisibles de ses actes. | devoir#p-uf2wm
+@ arendt | En politique, le mensonge peut détruire le monde commun. | verite#p-rb2sj
+S Y a-t-il des mensonges justifiés ?
+P Si la vérité est un devoir, peut-elle céder devant un autre devoir sans perdre sa valeur ?
+X Tout le monde ment-il ? => Un constat ne dit pas ce qu’il est permis de faire.
+X Le mensonge est-il découvert tôt ou tard ? => Elle parle de prudence, pas de justification.
+1 Aucun mensonge ne semble justifiable | kant : Une règle qui permettrait de mentir rendrait toute promesse vide.
+2 Mais dire vrai à un assassin, c’est l’aider | constant : Nul homme n’a droit à la vérité qui nuit à autrui.
+3 Un mensonge peut être assumé sans devenir une règle | weber : Celui qui agit de façon responsable prend sur lui les suites de son acte.
+O L’interdit, l’exception, puis la manière d’assumer l’exception sans l’ériger en droit.
+E En 1943, on frappe à la porte : « Cachez-vous des Juifs ? »
+T Conclure « ça dépend des cas ». Il faut dire de quoi cela dépend, et pourquoi.
+
+== devoir nature
+? Avons-nous des devoirs envers ce qui n’en a pas envers nous ?
+= Un devoir lie d’ordinaire des personnes. La nature ne promet rien, ne réclame rien. Pourtant détruire une forêt nous paraît plus qu’une maladresse.
+> Le devoir oblige à dire ce qui, dans la nature, mérite le respect : la vie, la souffrance, l’avenir des hommes ?
+< La nature oblige la morale à sortir de la réciprocité.
+! Avoir un devoir envers la nature et avoir un devoir à propos de la nature ne sont pas la même chose.
+@ kant | Maltraiter un animal est une faute envers nous-mêmes : le devoir est indirect. | nature#p-87qjg, devoir#p-ba1qh
+@ bentham | La question n’est pas de savoir s’ils raisonnent, mais s’ils souffrent. | devoir#p-ba1qh
+@ jonas | Notre pouvoir nous rend responsables des générations futures. | nature#p-2gu24
+@ leopold | L’homme est membre d’une communauté qui comprend la terre et les vivants. | nature#p-hwmud
+S La nature a-t-elle des droits ?
+P Peut-on devoir quelque chose à ce qui ne peut ni vouloir, ni parler, ni nous rendre la pareille ?
+X Faut-il protéger l’environnement ? => Presque tout le monde répond oui. Le problème est de savoir à qui on le doit.
+X La nature est-elle belle ? => La beauté peut être une raison de respecter, mais le sujet parle de droits.
+1 Seules des personnes semblent pouvoir avoir des droits | kant : Nos devoirs à propos des animaux sont des devoirs envers nous-mêmes.
+2 Mais la souffrance d’un être ne compte pas moins parce qu’il se tait | bentham : La capacité de souffrir suffit à donner droit à notre attention.
+3 Parler de droits de la nature, c’est nommer notre responsabilité | jonas : Celui qui a le pouvoir de détruire répond de ce qui dépend de lui.
+O On part de la personne, on élargit au vivant sensible, puis on déplace la question du droit vers la responsabilité.
+E Un fleuve ne porte pas plainte, mais des tuteurs peuvent plaider en son nom.
+T Écrire un discours écologique. On attend une réflexion sur ce qui fonde un devoir.
+
+== justice etat
+? L’État rend-il la justice, ou décide-t-il de ce qu’on appelle juste ?
+= Sans État, chacun est juge de sa propre cause. Avec lui, celui qui fait la loi peut l’écrire à son avantage.
+> La justice juge l’État : une loi peut être légale et injuste.
+< L’État donne à la justice la force et l’impartialité qui lui manquent.
+! La légitimité n’est pas la légalité : l’une se justifie, l’autre se constate.
+@ platon | Thrasymaque soutient que le juste est l’intérêt de ceux qui gouvernent. | justice#p-4uqck, etat#p-mkhwq
+@ hobbes | Où il n’y a pas de pouvoir commun, il n’y a ni juste ni injuste. | justice#p-cbrqp
+@ pascal | La justice sans la force est impuissante ; la force sans la justice est tyrannique. | justice#p-gwfqh, etat#p-ptdyn
+@ locke | Sans juge commun, chacun punit selon sa passion. | justice#p-j6zq6, etat#p-ng592
+S Peut-on attendre de l’État qu’il soit juste ?
+P Comment celui qui fait les lois et détient la force pourrait-il être tenu par la justice ?
+X L’État est-il puissant ? => Elle ne parle que de force, et la justice disparaît.
+X Tous les hommes politiques sont-ils corrompus ? => Elle confond l’institution et ceux qui l’occupent.
+1 L’État est nécessaire pour qu’une justice s’exerce | locke : Il faut un tiers, une loi connue et une force pour l’appliquer.
+2 Mais il peut faire passer l’intérêt des forts pour la justice | platon : Thrasymaque remarque que chaque gouvernement fait des lois à son avantage.
+3 Il faut mettre la force au service de la justice, et la contrôler | pascal : N’ayant pu fortifier la justice, on a justifié la force : c’est ce danger qu’il faut surveiller.
+O Le besoin d’un État, le soupçon sur l’État, puis la condition qui permet de garder le premier sans oublier le second.
+E Un tribunal peut condamner l’État lui-même à réparer une faute.
+T Réduire le sujet à l’actualité politique.
+
+== justice bonheur
+? Le juste est-il plus heureux que l’injuste ?
+= Si l’injustice rapporte, pourquoi être juste ? La question vaut pour une vie, et aussi pour une société : faut-il viser le bonheur du plus grand nombre ou le droit de chacun ?
+> La justice met une limite au bonheur : on ne sacrifie pas quelqu’un au bien-être des autres.
+< Le bonheur demande à la justice à quoi elle sert, si elle laisse les hommes misérables.
+! Le bonheur se goûte, la justice se doit. On peut être heureux injustement, c’est tout le problème.
+@ platon | L’anneau de Gygès, puis l’âme en ordre : l’injuste est l’esclave de ses désirs. | justice#p-fqicz, justice#p-xb8xu
+@ mill | Le bien est le plus grand bonheur du plus grand nombre. | devoir#p-u84ex
+@ kant | La dignité ne se calcule pas : elle passe avant le bonheur général. | devoir#p-swp0e
+@ aristote | Une vie heureuse demande la vertu, et aussi des biens et des amis. | bonheur#p-u058g, justice#p-k753g
+S Peut-on être heureux en étant injuste ?
+P Si l’injustice peut apporter richesse et plaisir, que lui manque-t-il pour rendre heureux ?
+X L’injustice est-elle punie ? => Elle parle de la sanction, donc de la peur, et non du bonheur lui-même.
+X Faut-il être juste ? => Elle oublie le bonheur et appelle une leçon de morale.
+1 L’injuste qui ne se fait pas prendre semble gagner sur tous les plans | platon : Avec l’anneau de Gygès, qui résisterait à la tentation ?
+2 Mais il vit dans le désordre et sans véritables amis | aristote : Sans amitié, nul ne choisirait de vivre.
+3 Et le bonheur ne serait pas une excuse | kant : Un bonheur acquis en se servant des autres est indigne, même s’il est réel.
+O On accorde d’abord tout à l’injuste, on regarde ce qui lui manque, puis on refuse que le bonheur soit le seul juge.
+E Un tricheur réussit son concours. Il devra vivre avec un titre qu’il sait volé.
+T Répondre « non, car il aura des remords ». Certains n’en ont pas, et le problème commence là.
+
+== justice nature
+? Le juste est-il inscrit dans la nature ?
+= Les lois changent d’un pays à l’autre. S’il existe une justice qui vaut partout, on est tenté de la chercher dans la nature. Mais la nature montre aussi le fort qui mange le faible.
+> La justice oblige à préciser de quelle nature on parle : celle des forces, ou celle d’un être raisonnable.
+< La nature offre à la justice l’idée d’un juste qui ne dépend pas des décisions des hommes.
+! Dire comment les choses sont ne suffit pas à dire comment elles doivent être.
+@ platon | Calliclès invoque la nature pour donner raison au plus fort. | justice#p-zmh0a, nature#p-0ct77
+@ aristote | À côté du juste selon la loi, il y a un juste par nature. | nature#p-rvxv3
+@ pascal | Ce que l’on croit naturel n’est souvent qu’une coutume. | justice#p-ysbfd, nature#p-3uvn8
+@ hume | On ne tire pas un « doit » d’un « est ». | nature#p-t2v9t
+S Y a-t-il une justice naturelle ?
+P La nature peut-elle nous dire ce qui est juste, alors qu’elle ne connaît que des faits ?
+X Les animaux sont-ils justes ? => Un exemple possible en première partie, mais le sujet porte sur le fondement du juste.
+X La nature est-elle injuste ? => Elle suppose que la nature juge, ce qu’il faudrait justement montrer.
+1 Il faut bien un juste plus haut que les lois pour les juger | aristote : Le juste par nature a partout la même force.
+2 Mais la nature sert à tout justifier | platon : Calliclès y lit le droit du plus fort.
+3 Le juste dit « naturel » vient de notre raison, pas des faits de la nature | hume : D’un fait, on ne conclut pas une obligation.
+O Le besoin, l’ambiguïté, puis la clarification du mot « naturel », qui permet de garder ce que la première partie cherchait.
+E Au nom de la « nature », on a refusé le vote aux femmes.
+T Croire que « droit naturel » veut dire « loi de la jungle ». C’est presque toujours l’inverse.
+
+== etat bonheur
+? L’État doit-il nous rendre heureux ?
+= On attend de l’État qu’il améliore nos vies. Mais le bonheur n’est pas le même pour tous : celui qui veut le donner devra choisir lequel.
+> L’État rappelle que le bonheur a des conditions communes : paix, santé, instruction.
+< Le bonheur révèle une limite de l’État : il peut assurer des conditions, pas imposer un contenu.
+! Le bien-être peut être organisé et mesuré ; le bonheur dépend aussi de ce que chacun fait de sa vie.
+@ aristote | La cité existe pour permettre de bien vivre, et pas seulement de survivre. | etat#p-vdh0b
+@ kant | Un gouvernement paternel, même bienveillant, est un despotisme. | etat#p-w1r0j, bonheur#p-2pgef
+@ tocqueville | Un pouvoir qui s’occupe de tout peut nous maintenir en enfance. | etat#p-gmdnn
+@ huxley | Dans Le Meilleur des mondes, chacun est satisfait et personne n’est libre. | bonheur#p-4ip4i
+S Le bonheur est-il une affaire politique ?
+P Le bonheur est personnel : la politique peut-elle s’en occuper sans décider à notre place ?
+X L’État dépense-t-il assez ? => C’est un débat de budget, sans question philosophique.
+X Le bonheur existe-t-il ? => Elle efface « politique », qui fait toute la difficulté du sujet.
+1 On n’est guère heureux tout seul ni dans une cité en ruine | aristote : La cité permet la vie bonne.
+2 Mais un bonheur organisé d’en haut devient une tutelle | kant : Personne ne peut me contraindre à être heureux à sa manière.
+3 La politique assure des conditions et laisse à chacun le contenu | tocqueville : Il faut des citoyens actifs, et non des administrés satisfaits.
+O La dépendance réelle, le danger, puis le partage des rôles entre l’État et chacun.
+E Une école publique donne à tous des moyens. Elle ne dit pas à chacun quoi faire de sa vie.
+T Prendre Huxley pour un programme : c’est un roman qui met en garde.
+
+== etat nature
+? L’État corrige-t-il ou accomplit-il la nature humaine ?
+= Selon l’idée que l’on se fait de l’homme, l’État est un remède, un prolongement ou une perte. Toute théorie de l’État cache une théorie de la nature humaine.
+> L’État montre que l’« état de nature » est moins un souvenir qu’une hypothèse : que serions-nous sans lois ?
+< La nature humaine sert à justifier l’État, en disant ce qu’il doit protéger ou retenir.
+! Vivre en société nous est peut-être naturel ; vivre dans un État est une construction.
+@ aristote | L’homme est par nature un animal politique. | etat#p-cu1i1
+@ hobbes | Sans pouvoir commun, les hommes sont en guerre. | etat#p-iqctd, etat#p-x1pdm
+@ locke | Avant l’État, il y a déjà des droits, mais pas de juge. | etat#p-ng592, nature#p-0npwk
+@ rousseau | On prête à l’homme naturel des vices que la société lui a donnés. | etat#p-zbpu7
+S L’homme a-t-il besoin d’être gouverné par nature ?
+P Le besoin d’un pouvoir vient-il de ce que nous sommes, ou de ce que nous sommes devenus ?
+X Comment vivaient les premiers hommes ? => C’est une question d’histoire. L’état de nature est une hypothèse, pas une époque.
+X L’homme est-il bon ou mauvais ? => Elle appelle une opinion et oublie le gouvernement.
+1 La vie politique semble faire partie de notre nature | aristote : Celui qui vivrait sans cité serait une bête ou un dieu.
+2 Mais elle répond peut-être à un défaut plutôt qu’à une vocation | hobbes : Le pouvoir commun est un remède contre la peur et la rivalité.
+3 Ce que l’on appelle nature vient souvent de l’histoire | rousseau : Les passions qui rendent l’État nécessaire sont nées en société.
+O On passe de la nature qui unit à la nature qui divise, puis on interroge l’idée même de nature.
+E Des naufragés sur une île se donnent très vite des règles : par nature, ou par besoin ?
+T Raconter l’état de nature comme un épisode historique.
+
+== etat religion
+? L’État peut-il se mêler de ce que l’on croit ?
+= La religion unit une communauté, l’État aussi. Quand ils se confondent, le désaccord devient une faute ; quand ils se séparent, il faut trouver ce qui tient les citoyens ensemble.
+> L’État demande à la religion de ne pas utiliser la force.
+< La religion demande à l’État s’il peut unir les hommes par la loi seule.
+! La foi concerne l’intérieur, la loi règle l’extérieur : on peut obliger à se taire, pas à croire.
+@ locke | L’État s’occupe des biens civils, l’Église du salut : la force ne convertit personne. | religion#p-aua05
+@ spinoza | Dans un État libre, chacun peut penser ce qu’il veut et dire ce qu’il pense. | etat#p-w9unb, religion#p-aua05
+@ rousseau | Une religion civile donnerait aux citoyens l’amour de leurs devoirs. | religion#p-bts8n
+@ durkheim | En célébrant ses dieux, une société se célèbre elle-même. | religion#p-et10d
+S Une société peut-elle se passer de religion ?
+P Si la religion fait tenir les hommes ensemble, par quoi un État peut-il la remplacer sans contraindre les consciences ?
+X Dieu existe-t-il ? => Le sujet porte sur la société, pas sur la vérité de la croyance.
+X Les religions sont-elles nombreuses ? => C’est un fait. Il peut aider à poser le problème, il ne le pose pas.
+1 La religion est un lien puissant entre les hommes | durkheim : Le sacré unit ceux qui y adhèrent en une même communauté.
+2 Mais un lien imposé par l’État devient oppression | locke : La contrainte produit des hypocrites, jamais des croyants.
+3 Des lois justes et la liberté de penser peuvent fonder un autre lien | spinoza : La liberté de juger peut être accordée sans danger pour la paix.
+O La fonction, le danger, puis ce qui pourrait remplir la fonction sans le danger.
+E L’école publique accueille des élèves de toutes les croyances sous une même règle.
+T Confondre laïcité et refus des religions. La laïcité sépare des pouvoirs, elle ne juge pas des croyances.
+
+== bonheur temps
+? Peut-on être heureux au présent ?
+= Nous plaçons le bonheur plus tard, ou autrefois. Mais on n’est heureux que maintenant, et maintenant s’en va. Le bonheur voudrait durer dans un temps qui passe.
+> Le bonheur demande au temps autre chose qu’une mesure : des moments qui valent par eux-mêmes.
+< Le temps apprend au bonheur sa fragilité, et lui donne aussi la mémoire et l’attente.
+! L’instant est un point que l’on ne peut pas habiter ; le présent vécu a une épaisseur.
+@ pascal | Toujours occupés de l’avenir, nous espérons vivre et nous ne vivons jamais. | bonheur#p-dhepp, temps#p-2knbv
+@ rousseau | Un état où le présent dure suffit au bonheur, mais il est rare. | temps#p-i6vsq
+@ epicure | Craindre la mort gâche une vie que rien n’oblige à être éternelle. | temps#p-v5axd, bonheur#p-gs8dn
+@ seneque | La vie n’est pas courte : nous en perdons beaucoup. | temps#p-nxrn9
+S Le temps qui passe nous empêche-t-il d’être heureux ?
+P Le bonheur veut durer et tout passe : faut-il échapper au temps pour être heureux, ou apprendre à y vivre ?
+X Le bonheur dure-t-il longtemps ? => Elle demande une durée, comme on chronomètre une course.
+X Était-on plus heureux avant ? => Elle change de sujet : on compare des époques, on ne parle plus du temps vécu.
+1 Le temps semble nous voler le bonheur | pascal : Nous ne nous tenons jamais au temps présent.
+2 Mais c’est notre façon de l’employer qui le fait fuir | seneque : Le plus grand obstacle à la vie est l’attente.
+3 Le temps limité donne leur prix aux moments heureux | epicure : Savoir que la vie finit permet d’en jouir sans désirer l’immortalité.
+O On accuse le temps, puis soi-même ; la dernière partie fait de la limite une chance.
+E Photographier tout un concert, et s’apercevoir ensuite qu’on ne l’a pas écouté.
+T Résumer tout par « carpe diem ». Vivre au présent ne veut pas dire ne penser à rien.
+
+== bonheur travail
+? Peut-on s’épanouir dans ce qui nous coûte ?
+= Le travail fatigue, et l’on rêve de vacances. Mais une vie sans rien à faire devient vite pesante. Le travail prend du temps au bonheur et lui donne parfois un contenu.
+> Le bonheur demande au travail à quoi il sert, et ce qu’il laisse comme temps pour vivre.
+< Le travail rappelle au bonheur qu’il est peut-être une activité plutôt qu’un repos.
+! Le plaisir du repos suppose l’effort. Le bonheur dans l’effort est autre chose : on y aime ce que l’on fait.
+@ aristote | Le bonheur est dans le loisir : on travaille en vue d’autre chose. | travail#p-b90wc, bonheur#p-u058g
+@ kant | L’homme a besoin d’occupations : l’oisiveté serait un tourment. | travail#p-yxb8s
+@ weil | Un travail qui interdit de penser use l’âme autant que le corps. | travail#p-dnqgy, travail#p-yntgw
+@ spinoza | La joie accompagne l’augmentation de notre puissance d’agir. | bonheur#p-nb78h
+S Le bonheur est-il dans l’absence de travail ?
+P Pourquoi l’effort que nous voulons fuir peut-il manquer à celui qui en est privé ?
+X Faut-il travailler beaucoup ? => Elle demande une quantité, le sujet demande un rapport.
+X Quel métier rend heureux ? => Elle appelle des exemples et laisse de côté l’idée d’une vie sans travail.
+1 Le travail semble éloigner du bonheur | aristote : Ce que l’on fait par nécessité n’est pas ce qui rend la vie bonne.
+2 Mais l’oisiveté n’est pas le bonheur | kant : Le repos n’a de goût que pour celui qui agit.
+3 Ce qui rend heureux, c’est une activité où notre puissance grandit | spinoza : Faire quelque chose qui nous développe est une joie, payé ou non.
+O La troisième partie remplace le couple travail et repos par une autre question : cette activité me fait-elle grandir ?
+E Le retraité qui passe ses journées au potager : il ne travaille plus, et il n’arrête pas.
+T Oublier ceux qui n’ont pas le choix de leur travail.
+
+== raison verite
+? La raison suffit-elle à trouver la vérité ?
+= Nous raisonnons pour savoir ce qui est vrai. Mais on peut raisonner parfaitement à partir d’une erreur, et arriver à une conclusion fausse.
+> La raison donne à la vérité ses preuves et permet d’écarter les contradictions.
+< La vérité juge la raison : un raisonnement sans souci du vrai n’est plus qu’un jeu.
+! Un raisonnement est valide ou non ; une affirmation est vraie ou fausse.
+@ descartes | Conduire sa raison par ordre, en partant de ce qui est évident. | raison#p-nxb52, verite#p-vurvs
+@ aristote | Toute démonstration part de principes qui ne se démontrent pas. | raison#p-wtcg1
+@ kant | Sans l’expérience, la raison produit des idées, pas des connaissances. | raison#p-sknbw, raison#p-vchv4
+@ pascal | Deux excès : exclure la raison, n’admettre que la raison. | raison#p-ns9kj
+S La raison peut-elle se tromper ?
+P Si la raison est ce qui distingue le vrai du faux, d’où peut venir une erreur commise en raisonnant ?
+X Les gens se trompent-ils souvent ? => C’est un constat sur les hommes, pas une question sur la raison.
+X La raison est-elle utile ? => Elle oublie l’erreur, qui est le cœur du sujet.
+1 La raison paraît faite pour éviter l’erreur | descartes : Avec une bonne méthode, on ne prend jamais le faux pour vrai.
+2 Mais elle dépend de principes qu’elle ne prouve pas | aristote : On ne peut pas tout démontrer sans remonter à l’infini.
+3 Elle se trompe surtout quand elle oublie ses limites | kant : Hors de l’expérience, elle peut prouver une thèse et son contraire.
+O La confiance, la dépendance, puis l’usage : l’erreur vient moins de la raison que de ce qu’on lui demande.
+E « Tous les oiseaux volent, l’autruche est un oiseau, donc elle vole. » Le raisonnement est bon.
+T Employer « logique » et « vrai » comme des synonymes.
+
+== raison science
+? La science est-elle toute la raison ?
+= La science est la plus grande réussite de la raison. On en vient à croire qu’une question sans réponse scientifique n’a pas de réponse raisonnable.
+> La raison rappelle à la science les questions qu’elle ne pose pas : pourquoi, dans quel but, est-ce bien ?
+< La science apprend à la raison à se corriger : une idée belle peut être démentie par un fait.
+! Être scientifique est une manière d’être rationnel, pas la seule : on peut raisonner sur le juste ou le beau.
+@ kant | La raison interroge la nature comme un juge interroge des témoins. | science#p-kfaww, raison#p-sknbw
+@ hume | L’idée de cause vient de l’habitude, non d’une démonstration. | science#p-m39gq, raison#p-dasgf
+@ bachelard | L’esprit scientifique se forme en se réformant. | science#p-15yiv, science#p-ftwk9
+@ wittgenstein | Quand la science aurait répondu à tout, les problèmes de la vie resteraient entiers. | science#p-b6brn
+S N’y a-t-il de raison que scientifique ?
+P La réussite de la science permet-elle d’appeler déraisonnable tout ce qu’elle ne peut pas trancher ?
+X La science a-t-elle raison ? => Elle joue sur les mots : « avoir raison » n’est pas « la raison ».
+X La science est-elle difficile ? => Aucune des deux notions n’est mise en question.
+1 La science montre la raison à son plus haut degré | kant : Elle ne se laisse pas guider par la nature, elle l’oblige à répondre.
+2 Mais ses propres bases ne sont pas toutes démontrées | hume : Rien ne prouve que l’avenir ressemblera au passé.
+3 La raison s’exerce aussi là où l’on ne peut rien mesurer | wittgenstein : Les questions du sens ne sont pas du ressort de la science.
+O La réussite, ses limites internes, puis ce qui se trouve hors d’elle.
+E Une étude peut dire combien de vies une loi sauvera. Elle ne dit pas s’il faut la voter.
+T Attaquer la science pour défendre la raison : le sujet demande de ne pas les confondre, pas de les opposer.
+
+== raison religion
+? Croire, est-ce renoncer à sa raison ?
+= La religion demande une adhésion qui dépasse les preuves. La raison veut des preuves. Mais il faut peut-être de la raison pour savoir où elle s’arrête.
+> La raison protège la religion de la superstition et du fanatisme.
+< La religion oblige la raison à dire ce qu’elle ne peut pas savoir.
+! Contre la raison et au-delà de la raison ne veulent pas dire la même chose.
+@ pascal | Le pari : quand on ne peut pas savoir, il reste à choisir. | religion#p-bnqbw, raison#p-ns9kj
+@ kant | Limiter le savoir pour laisser une place à la croyance. | religion#p-65hhr
+@ spinoza | La foi vise l’obéissance et la justice, la philosophie vise la vérité. | religion#p-h5y3b
+@ kierkegaard | La foi est un saut, pas une conclusion. | religion#p-tafbk
+S Peut-on avoir de bonnes raisons de croire ?
+P Une croyance fondée sur des raisons est-elle encore une foi, et une foi sans raison est-elle encore permise ?
+X Faut-il croire en Dieu ? => Elle demande une position personnelle, pas une analyse.
+X Pourquoi y a-t-il plusieurs religions ? => Elle laisse de côté les raisons de croire.
+1 Croire semble commencer où les raisons s’arrêtent | kierkegaard : Aucune preuve ne remplace la décision.
+2 Pourtant on peut raisonner sur le fait de croire | pascal : Il faut parier, et l’on peut peser ce que l’on risque.
+3 La raison peut admettre ce qu’elle ne peut pas prouver | kant : On peut espérer sans prétendre savoir.
+O La troisième partie distingue une raison de croire et une preuve : c’est là que le sujet se dénoue.
+E On fait confiance à un ami sans preuve, mais pas sans raisons.
+T Réduire la religion à la naïveté. Pascal et Kant comptent parmi ceux qui ont le mieux raisonné.
+
+== verite science
+? La science dit-elle la vérité ?
+= Pour savoir si une chose est vraie, nous demandons si elle est « scientifiquement prouvée ». Mais les théories changent. Comment dire vraie une théorie que l’on corrigera ?
+> La vérité donne à la science son but, sans lequel elle ne serait qu’un outil efficace.
+< La science montre qu’une vérité peut être solide et provisoire à la fois.
+! Une théorie qui marche n’est pas forcément vraie ; une théorie corrigée n’était pas forcément absurde.
+@ popper | On ne prouve pas une théorie, on peut la réfuter. | science#p-nfyah
+@ bachelard | La vérité scientifique est une erreur rectifiée. | science#p-15yiv
+@ james | Une idée est vraie si elle se vérifie et nous guide. | verite#p-4dvzt
+@ platon | La science se distingue de l’opinion vraie parce qu’elle sait pourquoi. | science#p-ac0v1
+S N’y a-t-il de vérité que dans les sciences ?
+P La méthode qui donne nos connaissances les plus sûres peut-elle décider de tout ce qui est vrai ?
+X Les scientifiques mentent-ils ? => Elle parle de personnes malhonnêtes, pas de la vérité scientifique.
+X La science progresse-t-elle ? => Question voisine, qui n’aborde pas les autres vérités.
+1 La science est notre meilleur modèle de vérité | platon : Elle ne se contente pas d’avoir raison, elle rend raison.
+2 Mais ses vérités sont toujours révisables | popper : Une théorie n’est jamais que « pas encore réfutée ».
+3 Il y a du vrai hors d’elle, avec d’autres épreuves | james : Une idée se vérifie aussi dans l’expérience de la vie.
+O On reconnaît la force du modèle, on montre sa modestie, puis on lui ôte le monopole.
+E Newton suffit pour envoyer une fusée. Einstein a pourtant montré les limites de Newton.
+T Dire « la science change d’avis, donc tout se vaut ». Se corriger est le contraire de l’arbitraire.
+
+== verite religion
+? Y a-t-il une vérité de la religion ?
+= Les religions disent vrai, selon ceux qui croient. Mais elles se contredisent entre elles et ne donnent pas de preuve. Faut-il les juger comme des théories ?
+> La vérité oblige la religion à dire quel genre d’affirmation elle fait : un fait, un sens, une promesse ?
+< La religion rappelle qu’on peut tenir à une vérité sans pouvoir la démontrer.
+! Une croyance née d’un désir n’est pas fausse pour autant : une illusion peut tomber juste.
+@ freud | La croyance religieuse répond à un désir : c’est ce qu’il nomme illusion. | religion#p-tb6qs, verite#p-gndty
+@ pascal | Le cœur sent des vérités que la raison ne prouve pas. | religion#p-gzjwb
+@ kant | On ne peut démontrer ni l’existence ni l’inexistence de Dieu. | religion#p-0vzin, religion#p-65hhr
+@ feuerbach | En Dieu, l’homme adore ses propres qualités. | religion#p-y7k4b
+S Une croyance religieuse peut-elle être vraie ?
+P En quel sens dire « vraie » une croyance que l’on ne peut ni prouver ni réfuter ?
+X Les religions ont-elles fait du bien ? => L’utilité n’est pas la vérité.
+X Quelle est la vraie religion ? => Elle suppose résolu ce qu’il faut examiner.
+1 Une croyance qui ne se prouve pas semble hors du vrai et du faux | kant : L’existence de Dieu dépasse toute expérience possible.
+2 On peut alors la soupçonner de n’exprimer que nous-mêmes | feuerbach : L’homme projette au ciel ce qu’il a de meilleur.
+3 Mais expliquer une croyance n’est pas la réfuter | pascal : La foi parle d’une certitude d’un autre ordre.
+O L’impossibilité de prouver, le soupçon, puis la limite du soupçon.
+E Dire « je crois en toi » à un ami : ce n’est pas énoncer un fait, et ce n’est pas rien dire.
+T Écrire que Freud a prouvé que Dieu n’existe pas. Il parle de l’origine de la croyance.
+
+== verite art
+? Une fiction peut-elle dire vrai ?
+= Un roman raconte ce qui n’a pas eu lieu, un tableau n’est pas la chose. L’art semble du côté du faux. Pourtant certaines œuvres nous apprennent plus que bien des documents.
+> La vérité pose à l’art une question exigeante : montre-t-il quelque chose, ou ne fait-il que plaire ?
+< L’art oblige à élargir l’idée de vérité : dire vrai n’est pas toujours copier des faits.
+! Le mensonge veut être pris pour vrai ; la fiction s’annonce comme fiction.
+@ platon | L’imitation est loin du vrai : elle copie l’apparence d’une copie. | art#p-jfip3, art#p-u09t8
+@ aristote | On prend plaisir à imiter parce que l’on apprend. | art#p-0vjbt
+@ hegel | L’art ne copie pas : il dégage l’essentiel et rend sensible une vérité. | art#p-vyqin, art#p-yf13a
+@ proust | L’art nous fait voir ce que voit un autre. | art#p-g2mf1
+S Peut-on apprendre quelque chose d’une œuvre d’art ?
+P Comment une œuvre inventée peut-elle nous faire connaître ce qui est ?
+X Les artistes sont-ils sincères ? => La sincérité concerne la personne, pas ce que l’œuvre fait connaître.
+X L’art est-il beau ? => Elle oublie « apprendre ».
+1 L’art paraît nous éloigner du vrai | platon : Le peintre imite un lit sans savoir en faire un.
+2 Pourtant imiter est une façon de comprendre | aristote : Devant une image, on reconnaît et l’on raisonne.
+3 L’œuvre révèle ce que l’habitude cachait | proust : Sans l’art, le monde d’un autre nous resterait inconnu.
+O On passe de l’accusation à la défense, puis à une vérité que seul l’art peut donner.
+E Un roman sur la guerre peut faire comprendre la peur mieux qu’une carte des combats.
+T Chercher « le message » de l’œuvre. Si elle se résumait à une phrase, il suffirait de l’écrire.
+
+== verite langage
+? Peut-on convaincre sans dire vrai ?
+= Nous n’avons que les mots pour dire le vrai, et ce sont les mêmes qui servent à tromper. Un beau discours peut l’emporter sur un discours juste.
+> La vérité donne au langage une exigence : ne pas chercher seulement à plaire ou à gagner.
+< Le langage rappelle à la vérité qu’elle doit être dite, donc entendue, discutée et comprise.
+! Persuader, c’est obtenir l’accord ; convaincre, c’est le mériter par des raisons.
+@ platon | La rhétorique fait croire sans faire savoir. | langage#p-9piwr
+@ orwell | Réduire les mots, c’est réduire ce que l’on peut penser. | langage#p-dydxr
+@ nietzsche | Nos vérités sont des métaphores dont on a oublié l’origine. | verite#p-ia0cr
+@ aristote | Dire vrai, c’est dire de ce qui est qu’il est. | verite#p-rftms
+S Le langage peut-il nous éloigner de la vérité ?
+P Nous ne cherchons le vrai qu’avec des mots : comment nous fier à ce qui sert aussi à tromper ?
+X Les gens parlent-ils trop ? => C’est une remarque sur les mœurs, pas un problème.
+X Peut-on tout dire ? => Question voisine, qui porte sur les limites du langage et non sur la tromperie.
+1 Le langage est fait pour dire ce qui est | aristote : Le vrai et le faux n’existent que dans ce que l’on affirme ou nie.
+2 Mais il peut produire la croyance sans le savoir | platon : L’orateur l’emporte sur le médecin devant ceux qui n’y connaissent rien.
+3 On ne se défend des mots que par de meilleurs mots | orwell : Une langue riche permet de penser ce que le pouvoir voudrait effacer.
+O La vocation, le détournement, puis le remède, qui est encore dans le langage.
+E « Plan de sauvegarde de l’emploi » pour annoncer des licenciements.
+T Condamner toute rhétorique. Une vérité mal dite a peu de chances d’être entendue.
+
+== science religion
+? La science rend-elle la religion inutile ?
+= Quand on expliquait la foudre par la colère d’un dieu, science et religion répondaient à la même question. Se disputent-elles encore le même terrain ?
+> La science oblige la religion à renoncer à expliquer le monde physique.
+< La religion demande à la science si « comment » épuise tous les « pourquoi ».
+! La science cherche des causes ; la religion propose un sens.
+@ comte | La loi des trois états : l’explication par les dieux est l’enfance de l’esprit. | science#p-36v3j
+@ kant | Il faut limiter le savoir pour faire place à la croyance. | science#p-wtiyj, religion#p-65hhr
+@ wittgenstein | Les problèmes de la vie ne sont pas des problèmes de science. | science#p-b6brn
+@ weber | Le monde moderne est désenchanté : tout y paraît explicable. | religion#p-9hsmy
+S Le progrès des sciences fera-t-il disparaître la religion ?
+P La religion n’est-elle qu’une explication provisoire du monde, ou répond-elle à un autre besoin que celui d’expliquer ?
+X Les savants sont-ils athées ? => Une statistique ne dit rien du rapport entre les deux.
+X La science est-elle meilleure que la religion ? => On ne compare que ce qui joue le même rôle, et c’est justement la question.
+1 La science remplace les explications religieuses | comte : L’esprit positif cherche des lois et non des volontés cachées.
+2 Mais expliquer ne suffit pas à vivre | wittgenstein : Une réponse à toutes les questions de science laisserait la vie intacte.
+3 La religion peut durer si elle renonce à concurrencer le savoir | kant : À chacune son domaine, connaître ou espérer.
+O Le recul réel, le besoin qui reste, puis la condition d’une coexistence.
+E Un médecin explique de quoi une personne est morte. La famille demande encore pourquoi elle.
+T Raconter le procès de Galilée et s’arrêter là : un exemple n’est pas un argument.
+
+== science nature
+? Connaître la nature, est-ce déjà la dominer ?
+= Pour commander à la nature, il faut la connaître. Mais on peut aussi vouloir la comprendre sans rien en faire, et savoir beaucoup sans maîtriser les effets de son pouvoir.
+> La science change la nature en objet : des lois et des nombres au lieu d’un être vivant.
+< La nature rappelle à la science ses limites : elle répond aux questions posées, pas à celles qu’on oublie.
+! Comprendre des lois, utiliser ces lois et posséder la nature sont trois choses.
+@ bacon | On ne commande à la nature qu’en lui obéissant. | science#p-t27zu, nature#p-s007w
+@ galilee | La nature est écrite en langue mathématique. | science#p-tr1bw
+@ descartes | Se rendre « comme maîtres et possesseurs » : le « comme » compte. | science#p-5cg9a, nature#p-27853
+@ darwin | L’apparence d’un dessein s’explique sans intention. | nature#p-p9ye7
+S La science nous rapproche-t-elle de la nature ?
+P La science nous fait mieux connaître la nature : est-ce une manière de s’en approcher ou de la mettre à distance ?
+X La science est-elle dangereuse pour la nature ? => Elle ne retient que les effets et oublie la connaissance.
+X La nature est-elle compliquée ? => Aucune tension entre les deux notions.
+1 La science nous fait découvrir une nature que nos sens ignorent | darwin : Elle révèle la parenté de tous les vivants.
+2 Mais elle la transforme en objet de calcul | galilee : Qui ne connaît pas cette langue erre dans un labyrinthe.
+3 Le vrai rapprochement est de mesurer notre pouvoir | bacon : Pour lui commander, il faut d’abord obéir à la nature.
+O Découverte, distance, puis une proximité plus exigeante, faite de prudence.
+E Un botaniste et un promeneur traversent le même bois. Lequel le voit le mieux ?
+T Citer Descartes sans le « comme », et sans dire qu’il pense d’abord à la santé.
+
+== science technique
+? La science doit-elle être utile ?
+= Nous admirons la science pour ses applications. Mais beaucoup de découvertes n’avaient aucun but pratique, et beaucoup de techniques ont précédé leur théorie.
+> La science donne à la technique des raisons : on sait pourquoi cela marche.
+< La technique donne à la science des instruments, des problèmes, et une responsabilité.
+! La science cherche à savoir ce qui est ; la technique cherche à obtenir un résultat.
+@ aristote | Savoir et produire sont deux activités différentes. | technique#p-b01gv
+@ descartes | Une philosophie pratique, utile à la santé et à la vie. | technique#p-p1brk, science#p-5cg9a
+@ bacon | Savoir, c’est pouvoir. | science#p-s007w
+@ rabelais | Science sans conscience n’est que ruine de l’âme. | science#p-4ndp0, technique#p-4ndp0
+S La valeur de la science tient-elle à ses applications ?
+P Faut-il estimer un savoir à ce qu’il permet de faire, ou vaut-il déjà par ce qu’il fait comprendre ?
+X La science a-t-elle des applications ? => Bien sûr. Le sujet demande si sa valeur en dépend.
+X La technique est-elle bonne ou mauvaise ? => Elle ne parle plus de la science.
+1 La science vaut par le pouvoir qu’elle donne | descartes : Elle doit servir au bien général de tous les hommes.
+2 Mais on peut vouloir savoir pour savoir | aristote : Connaître est une activité qui a sa fin en elle-même.
+3 Son utilité ne vaut que jugée par autre chose qu’elle | rabelais : Sans conscience, la puissance devient ruine.
+O L’utilité, le désintéressement, puis la question que ni l’une ni l’autre ne règle : utile à quoi ?
+E Les nombres premiers ont longtemps passé pour inutiles. Ils protègent aujourd’hui les paiements en ligne.
+T Définir la technique comme de la « science appliquée ». La machine à vapeur tournait avant sa théorie.
+
+== science inconscient
+? Peut-on faire la science de ce qui se cache ?
+= Freud veut soigner et prouver, comme un savant. Mais son objet ne s’observe pas directement, et ses explications semblent avoir réponse à tout.
+> La science demande à la théorie de l’inconscient quel fait pourrait lui donner tort.
+< L’inconscient demande à la science si comprendre un sens est encore de la science.
+! Expliquer un fait par une cause et interpréter un récit ne sont pas le même travail.
+@ popper | Une théorie que rien ne peut réfuter n’est pas scientifique. | inconscient#p-7s42i, science#p-nfyah
+@ freud | L’inconscient est une hypothèse, justifiée par ce qu’elle rend compréhensible. | inconscient#p-tpnci, inconscient#p-h749y
+@ ricoeur | La psychanalyse interprète un sens plus qu’elle n’explique des faits. | inconscient#p-3ipfk
+@ dilthey | Nous expliquons la nature, nous comprenons la vie psychique. | science#p-1mjyj
+S L’homme peut-il être un objet de science comme un autre ?
+P Une science de l’homme doit-elle traiter ses conduites comme des faits, ou comme des paroles à comprendre ?
+X La psychologie est-elle utile ? => L’utilité ne dit rien du statut du savoir.
+X Freud avait-il raison ? => Le sujet ne porte pas sur un auteur : Freud est ici un exemple.
+1 On peut étudier l’homme en cherchant des causes | freud : Même les actes manqués ont une raison que l’on peut chercher.
+2 Mais une explication qui rend compte de tout ne se laisse plus vérifier | popper : Être irréfutable n’est pas une force, c’est un défaut.
+3 Il faut aussi comprendre le sens que l’homme donne à ce qu’il fait | dilthey : L’esprit ne se connaît pas comme une pierre.
+O L’ambition, l’objection, puis un autre modèle de savoir, qui a ses propres règles.
+E Un patient refuse une interprétation : est-ce une résistance, ou une erreur du médecin ?
+T Dire « Popper a prouvé que Freud a tort ». Il dit que l’on ne peut pas le mettre à l’épreuve.
+
+== conscience inconscient
+? Suis-je encore moi si une part de moi m’échappe ?
+= Dire « je », c’est se croire présent à soi-même. L’hypothèse de l’inconscient affirme que l’on peut avoir des pensées dont on ne sait rien.
+> La conscience est le seul point de départ : on ne connaît l’inconscient que par ce qui en arrive jusqu’à elle.
+< L’inconscient retire à la conscience son privilège : elle n’est qu’une partie de la vie de l’esprit.
+! Ce qui n’est pas remarqué peut l’être en faisant attention ; ce qui est refoulé résiste.
+@ descartes | Penser, c’est être conscient de penser. | conscience#p-jgykw, inconscient#p-vexz8
+@ leibniz | De petites perceptions agissent sans que nous les remarquions. | conscience#p-3hj83, inconscient#p-s1hpp
+@ freud | Le moi n’est pas maître dans sa propre maison. | inconscient#p-pnd2d, inconscient#p-08w16
+@ alain | Parler d’un autre moi caché, c’est se dédoubler sans raison. | inconscient#p-b989f
+S Suis-je le mieux placé pour savoir qui je suis ?
+P Moi seul ai accès à mes pensées, mais cet accès me montre-t-il ce que je suis, ou ce que je veux bien voir ?
+X Les autres me connaissent-ils ? => Une piste utile, mais le sujet demande si je suis le mieux placé.
+X Ai-je une bonne mémoire ? => Elle remplace la connaissance de soi par une capacité.
+1 Personne d’autre n’a accès à ce que je pense | descartes : Rien n’est plus facile à connaître que mon esprit.
+2 Mais une part de moi se dérobe à mon regard | freud : La conscience ne reçoit que des informations incomplètes sur la vie de l’esprit.
+3 Me connaître demande un détour, sans renoncer à dire « je » | alain : Ce que je découvre en moi, c’est encore à moi d’en répondre.
+O L’accès privilégié, son échec, puis une connaissance de soi qui reste ma tâche.
+E Relire à dix-huit ans le journal que l’on tenait à douze.
+T Parler de « subconscient ». Freud dit « inconscient », et distingue ce qui est refoulé de ce qui est seulement oublié.
+
+== conscience langage
+? A-t-on besoin des mots pour prendre conscience de soi ?
+= Mettre un mot sur ce que l’on ressent le rend plus clair. Mais ce mot est à tout le monde, et ce que je ressens n’est qu’à moi.
+> La conscience demande au langage s’il peut dire ce qui n’arrive qu’à moi.
+< Le langage donne à la conscience de quoi se saisir : dire « je », c’est déjà se distinguer.
+! Ressentir et savoir ce que l’on ressent sont deux choses, et les mots servent à la seconde.
+@ kant | L’enfant qui dit « je » devient une personne pour lui-même. | conscience#p-m7555
+@ nietzsche | La conscience est née du besoin de communiquer : elle parle la langue de tous. | conscience#p-dqst7, langage#p-nztd4
+@ bergson | Les mots sont des étiquettes collées sur des états uniques. | langage#p-9a9nf
+@ hegel | C’est dans les mots que nous pensons. | langage#p-3pv49, langage#p-t28wm
+S Les mots nous aident-ils à nous connaître ?
+P Les mots éclairent ce que nous sentons : le font-ils sans le remplacer par ce que tout le monde sent ?
+X Faut-il parler de soi ? => C’est une question de politesse ou de pudeur.
+X Connaît-on beaucoup de mots ? => Elle parle de vocabulaire, le sujet parle de soi.
+1 Nommer ce que l’on vit permet de le comprendre | hegel : Une pensée qui n’a pas trouvé ses mots est encore confuse.
+2 Mais les mots communs effacent ce qui m’est propre | bergson : Chacun aime et hait à sa manière, et la langue n’a qu’un mot.
+3 Il faut travailler la langue pour s’y retrouver | nietzsche : Se méfier du mot tout fait est le début d’une parole à soi.
+O L’aide, la trahison, puis l’effort qui permet de garder l’aide malgré la trahison.
+E « Je suis triste. » Triste comment ? La réponse prend parfois une page.
+T Conclure que « certaines choses ne se disent pas » sans avoir cherché à les dire.
+
+== conscience temps
+? Que serais-je sans passé ni avenir ?
+= Je me souviens, j’attends, je regrette. La conscience ne vit pas dans un point. Mais si tout change en moi, qu’est-ce qui reste le même ?
+> La conscience relie les moments : sans elle, il y aurait des changements, mais personne pour qui le temps passe.
+< Le temps empêche la conscience de se saisir d’un coup : je ne me connais qu’à travers une histoire.
+! Le temps mesuré est le même pour tous ; la durée vécue dépend de celui qui la vit.
+@ locke | L’identité d’une personne s’étend aussi loin que sa conscience du passé. | conscience#p-rbz8h
+@ bergson | La conscience retient ce qui n’est plus et anticipe ce qui n’est pas encore. | conscience#p-mtk10, temps#p-7t3cd
+@ augustin | Le présent du passé est la mémoire, celui de l’avenir est l’attente. | temps#p-gmmgc
+@ hume | En regardant en moi, je ne trouve que des perceptions qui se succèdent. | conscience#p-e9gcf
+S Suis-je la même personne en des temps différents ?
+P Tout change en moi, corps, idées, désirs : qu’est-ce qui me permet de dire encore « moi » ?
+X Vieillit-on vite ? => Elle parle du corps et oublie l’identité.
+X Peut-on changer de vie ? => Elle demande si le changement est possible, alors que le sujet part du changement.
+1 Je change sans cesse, au point de ne trouver aucun moi fixe | hume : L’esprit ressemble à un théâtre où les perceptions passent.
+2 Mais la mémoire fait de ces moments une seule vie | locke : Je suis le même que celui dont je reconnais les actes comme miens.
+3 Être soi, c’est se prolonger plutôt que rester identique | bergson : La conscience grandit de tout ce qu’elle garde.
+O La dispersion, le lien, puis une identité qui accepte le changement au lieu de le nier.
+E Tenir à trente ans une promesse faite à vingt.
+T Confondre rester identique, comme une pierre, et être la même personne.
+
+== conscience travail
+? A-t-on besoin d’agir sur le monde pour se connaître ?
+= Je peux m’observer longtemps sans savoir de quoi je suis capable. En faisant quelque chose, je vois hors de moi ce qui n’était que dans ma tête.
+> La conscience distingue le travail humain : le but existe dans l’idée avant d’exister dans la matière.
+< Le travail donne à la conscience un miroir : je me reconnais dans ce que j’ai fait.
+! Se regarder penser et se voir dans une œuvre sont deux chemins vers soi.
+@ hegel | L’homme se reconnaît dans ce qu’il transforme, et le serviteur y gagne la conscience de lui-même. | conscience#p-f7ic1, travail#p-wtjxp
+@ marx | L’architecte construit la cellule dans sa tête avant de la réaliser. | travail#p-4cedb, travail#p-ueb4k
+@ comte | L’œil ne peut pas se voir lui-même : l’introspection a ses limites. | conscience#p-44gi5
+@ weil | À l’usine, la fatigue et la cadence finissent par interdire de penser. | travail#p-dnqgy
+S Se connaît-on mieux en travaillant qu’en réfléchissant ?
+P Pour savoir qui je suis, faut-il rentrer en soi-même, ou se voir dans ce que l’on fait ?
+X Faut-il aimer son travail ? => Elle parle de goût, pas de connaissance.
+X Le travail prend-il trop de temps ? => Elle change de notion.
+1 Il est difficile de se connaître en s’observant | comte : Celui qui observe et celui qu’il observe sont le même.
+2 Le travail me montre ce dont je suis capable | hegel : Je retrouve ma marque dans la chose que j’ai transformée.
+3 À condition de pouvoir s’y reconnaître | marx : Dans un travail étranger, l’homme se perd au lieu de se trouver.
+O L’échec d’un chemin, l’intérêt de l’autre, puis la condition sans laquelle il échoue aussi.
+E On découvre sa patience en réparant un vélo, pas en se demandant si l’on est patient.
+T Oublier que réfléchir est aussi une activité, et parfois un travail.
+
+== conscience art
+? L’artiste sait-il ce qu’il fait ?
+= Une œuvre est voulue, préparée, corrigée. Mais beaucoup d’artistes disent que quelque chose leur a échappé. Faut-il être conscient de ce que l’on crée ?
+> La conscience distingue une œuvre d’un hasard : quelqu’un a choisi de garder cela.
+< L’art montre à la conscience ce qu’elle ignorait d’elle-même.
+! Avoir une intention et pouvoir expliquer ce que l’on a fait sont deux choses.
+@ kant | Le génie ne sait pas dire d’où lui viennent ses idées. | art#p-smiyr
+@ hegel | Dans l’art, l’homme se donne à voir ce qu’il est. | conscience#p-f7ic1, art#p-yw72c
+@ nietzsche | La conscience n’est qu’une surface. | conscience#p-h2g57
+@ duchamp | Choisir un objet et le signer peut suffire à en faire une œuvre. | art#p-32b8b
+S L’artiste est-il maître de son œuvre ?
+P L’artiste veut son œuvre : comprend-il pour autant tout ce qu’il y met ?
+X L’artiste est-il propriétaire de son œuvre ? => Elle prend « maître » au sens juridique.
+X Les artistes sont-ils célèbres ? => Elle ne parle ni de création ni de conscience.
+1 L’artiste choisit, corrige et décide | duchamp : Même sans fabriquer l’objet, il fait un choix.
+2 Mais une part de la création lui échappe | kant : Il ne pourrait pas donner la recette de son œuvre.
+3 L’œuvre lui apprend quelque chose sur lui-même | hegel : L’homme prend conscience de lui dans ce qu’il produit.
+O Le contrôle, ce qui le déborde, puis ce que ce débordement donne à connaître.
+E Un écrivain relit son roman et découvre qu’il n’a parlé que de son père.
+T Croire que l’intention de l’auteur est la seule bonne explication de l’œuvre.
+
+== inconscient langage
+? Parlons-nous toujours pour dire ce que nous voulons dire ?
+= Je choisis mes mots. Pourtant un lapsus dit autre chose, et tout le monde l’entend. Il arrive que la parole en sache plus que celui qui parle.
+> L’inconscient montre que le sens d’une parole peut dépasser l’intention de celui qui parle.
+< Le langage est la voie d’accès à l’inconscient : on le lit dans les rêves, les oublis et les mots.
+! Le lapsus dit ce que je ne voulais pas dire ; le mensonge cache ce que je sais.
+@ freud | Les actes manqués ont un sens, et la cure passe par la parole. | inconscient#p-s6pyq, inconscient#p-j92f4
+@ lacan | L’inconscient est structuré comme un langage. | inconscient#p-hga0s
+@ descartes | La parole est le signe le plus sûr de la pensée. | langage#p-sxvuc
+@ nietzsche | La langue commune ne laisse passer que ce qui est commun. | langage#p-nztd4
+S Sommes-nous maîtres de ce que nous disons ?
+P Parler, est-ce exprimer une pensée que l’on possède, ou découvrir en parlant ce que l’on pensait sans le savoir ?
+X Faut-il réfléchir avant de parler ? => C’est un conseil de prudence.
+X Les mots ont-ils un pouvoir ? => Question voisine : elle porte sur les effets, pas sur la maîtrise.
+1 La parole semble le signe d’une pensée qui se possède | descartes : Parler, c’est répondre au sens de ce qui se dit.
+2 Mais elle nous trahit | freud : Le mot qui échappe exprime un désir écarté.
+3 Parler devient une manière de se comprendre | lacan : Ce qui parle en nous peut être entendu et repris.
+O On perd la maîtrise en deuxième partie ; la troisième en propose une autre, qui passe par l’écoute.
+E Le président qui ouvre une séance en la déclarant close.
+T Voir un sens caché dans chaque faute de frappe.
+
+== inconscient temps
+? Le passé est-il jamais passé ?
+= Ce qui est fait est fait. Mais un souvenir que l’on croyait perdu peut décider d’une vie. Le passé oublié agit parfois plus que celui dont on se souvient.
+> L’inconscient montre un passé qui ne s’use pas : un désir d’enfance garde sa force.
+< Le temps donne à la cure son sens : raconter, pour que ce qui se répète devienne un souvenir.
+! Oublier, refouler et pardonner sont trois rapports différents au passé.
+@ freud | Ce que l’on refoule revient, sous une autre forme. | temps#p-mrcsm, inconscient#p-08w16
+@ nietzsche | Il faut savoir oublier pour agir. | temps#p-r0dp3
+@ bergson | Le passé se conserve et pèse sur le présent. | temps#p-7t3cd
+@ ricoeur | On se libère du passé en le reconnaissant. | temps#p-a8y7b
+S Peut-on tourner la page ?
+P Laisser le passé derrière soi, est-ce l’oublier, ou faire en sorte qu’il ne décide plus à notre place ?
+X A-t-on une bonne mémoire ? => Elle parle d’une capacité et non d’un rapport au passé.
+X Faut-il étudier l’histoire ? => Elle ne garde que le passé collectif.
+1 Il faut parfois oublier pour vivre | nietzsche : Sans oubli, ni bonheur ni action.
+2 Mais ce que l’on croit oublié peut revenir | freud : Le refoulé cherche à s’exprimer.
+3 On ne tourne la page qu’après l’avoir lue | ricoeur : Reconnaître ce qui a eu lieu permet de ne plus le subir.
+O L’oubli utile, l’oubli trompeur, puis un travail de mémoire qui libère.
+E Un enfant puni injustement devient un adulte qui ne supporte aucun reproche.
+T Tout expliquer par l’enfance. Dire que le passé pèse n’est pas dire qu’il décide de tout.
+
+== langage temps
+? Les mots peuvent-ils retenir ce qui passe ?
+= Une parole s’envole, un écrit reste. Le langage garde ce qui n’est plus et engage ce qui n’est pas encore. Mais il fige ce qui coule.
+> Le langage donne une forme au temps : le récit pour le passé, la promesse pour l’avenir.
+< Le temps change le langage : les mots naissent, s’usent et meurent.
+! Le temps des verbes range les événements ; il ne dit pas comment nous les avons vécus.
+@ augustin | Je sais ce qu’est le temps, sauf quand il faut l’expliquer. | temps#p-rjgfn
+@ bergson | Les mots découpent ce qui, dans la durée, est continu. | temps#p-faqwf, langage#p-9a9nf
+@ arendt | La promesse donne un point fixe dans l’avenir, le pardon délie du passé. | temps#p-iwdi6, temps#p-a8y7b
+@ austin | Promettre, ce n’est pas décrire : c’est faire quelque chose. | langage#p-cnbn6
+S À quoi bon raconter le passé ?
+P Le récit garde-t-il le passé tel qu’il fut, ou lui donne-t-il une forme dont nous avons besoin pour vivre ?
+X Le passé était-il mieux ? => Elle juge une époque et oublie l’acte de raconter.
+X Faut-il écrire ses mémoires ? => Un cas particulier ne fait pas le problème.
+1 Raconter semble sauver ce qui n’est plus | augustin : La mémoire est le présent des choses passées.
+2 Mais tout récit choisit et découpe | bergson : Ce qui était continu devient une suite d’épisodes.
+3 On raconte aussi pour pouvoir commencer autre chose | arendt : Dire et pardonner permettent de n’être plus enfermé dans ce qui fut.
+O Garder, transformer, puis ouvrir : le récit sert finalement l’avenir.
+E Deux frères racontent les mêmes vacances. On croirait deux étés différents.
+T Confondre l’histoire, qui cherche des preuves, et la mémoire, qui garde ce qui a compté.
+
+== temps travail
+? Que faire du temps que l’on ne travaille pas ?
+= Le travail se paie à l’heure : nous vendons du temps. On rêve d’en avoir davantage à soi. Mais ce temps libre, on le remplit souvent pour ne pas le sentir passer.
+> Le temps donne au travail sa mesure et sa limite : ce que l’on y met ne reviendra pas.
+< Le travail apprend que le temps n’est pas qu’une perte : il faut du temps pour faire mûrir une œuvre.
+! Le temps libre est du temps sans obligation ; le loisir, au sens des Grecs, est une activité choisie pour elle-même.
+@ aristote | On travaille pour avoir du loisir, et c’est là que se joue la vie bonne. | travail#p-b90wc
+@ marx | Le royaume de la liberté demande une journée de travail plus courte. | travail#p-8g6fz
+@ seneque | On garde son argent et l’on donne son temps au premier venu. | temps#p-nxrn9
+@ arendt | Une société de travailleurs sans travail ne saurait plus quoi faire d’elle-même. | travail#p-vps1n
+S Le temps libre est-il du temps perdu ?
+P Que vaut un temps que l’on n’emploie à rien d’utile ?
+X Travaille-t-on trop ? => Elle demande une quantité, pas une valeur.
+X Que faire pendant les vacances ? => Elle réclame une liste d’activités.
+1 À l’heure où tout se compte, ne rien produire semble du gaspillage | seneque : Notre temps est notre seul bien, et nous le dissipons.
+2 Mais le temps libre est celui où l’on vit pour soi | aristote : Les activités les plus hautes sont celles qui ne servent à rien d’autre.
+3 Encore faut-il savoir l’habiter | arendt : Être délivré du travail n’est rien si l’on ne sait plus faire autre chose.
+O Le reproche, son renversement, puis l’exigence : un temps n’est libre que si l’on sait en faire quelque chose.
+E Une heure à regarder défiler des vidéos, une heure à jouer de la guitare : deux heures libres.
+T Lire Sénèque comme un éloge de l’efficacité. Il reproche justement aux gens occupés de ne pas vivre.
+
+== nature technique
+? La technique s’oppose-t-elle à la nature ?
+= Est naturel ce qui se fait tout seul, est technique ce que l’homme fabrique. Mais la main qui fabrique est naturelle, et la nature que nous habitons est déjà transformée.
+> La nature a longtemps été le modèle de la technique, puis elle est devenue une réserve.
+< La technique brouille la frontière : un vaccin, un barrage, un blé sélectionné sont-ils naturels ?
+! « Artificiel » ne veut pas dire mauvais, et « naturel » ne veut pas dire bon.
+@ aristote | L’art imite la nature, ou achève ce qu’elle ne peut pas faire seule. | nature#p-ernew
+@ descartes | Connaître les forces de la nature pour s’en servir. | nature#p-27853, technique#p-fp0i4
+@ heidegger | La technique moderne regarde la nature comme un stock disponible. | technique#p-yjb7s
+@ jonas | Notre pouvoir a changé d’échelle, notre morale doit suivre. | nature#p-2gu24, technique#p-sxmp6
+S Faut-il craindre une nature devenue artificielle ?
+P En transformant la nature, y ajoutons-nous notre part, ou perdons-nous ce qui nous précédait ?
+X La nature est-elle plus belle que les villes ? => C’est une affaire de goût.
+X Peut-on revenir à la vie sauvage ? => Elle imagine une solution sans avoir dit où est le mal.
+1 L’homme a toujours transformé la nature | aristote : Le médecin aide le corps à faire ce qu’il cherche déjà.
+2 Mais la technique moderne ne la voit plus que comme une ressource | heidegger : Le fleuve devient ce qui fournit la centrale.
+3 Ce qu’il faut craindre, c’est un pouvoir sans responsabilité | jonas : Il faut agir de telle sorte qu’une vie humaine reste possible.
+O L’ancien accord, sa rupture, puis l’exigence qui en découle.
+E Le blé que nous mangeons n’existe pas à l’état sauvage : des paysans l’ont façonné pendant des millénaires.
+T Raconter Prométhée sans dire ce que le mythe apprend : l’homme est l’être que la nature a laissé nu.
+
+== nature travail
+? Le travail nous éloigne-t-il de la nature ?
+= La nature ne nous donne pas tout prêt ce qu’il nous faut : il faut labourer, bâtir, coudre. En la transformant, nous nous transformons.
+> La nature explique le travail : nos besoins nous y obligent, notre corps nous en rend capables.
+< Le travail fait de la nature un monde habitable, et de l’homme autre chose qu’un animal.
+! La terre est donnée à tous ; ce que l’on en tire par son effort fait naître la propriété.
+@ marx | En agissant sur la nature, l’homme modifie sa propre nature. | travail#p-s9g9v, travail#p-4cedb
+@ locke | Mêler son travail à une chose, c’est se l’approprier. | travail#p-tfi4f
+@ kant | L’homme est le seul animal qui doive travailler. | travail#p-yxb8s
+@ rousseau | L’homme se perfectionne, et ce pouvoir fait aussi ses malheurs. | nature#p-erwbf
+S Est-il naturel à l’homme de travailler ?
+P Le travail est-il un besoin inscrit en nous, ou ce par quoi nous cessons d’obéir à la nature ?
+X Les animaux travaillent-ils ? => Un bon détour, mais il ne traite pas le sujet à lui seul.
+X Aime-t-on travailler ? => Aimer n’est pas la question : on peut aimer ce qui n’est pas naturel.
+1 Nos besoins nous obligent à travailler | kant : Tout doit être tiré par l’homme de lui-même.
+2 Mais le travail humain dépasse l’instinct | marx : L’abeille construit sans plan, l’architecte a d’abord une idée.
+3 Travailler est la manière humaine d’être dans la nature | rousseau : La nature de l’homme est de pouvoir se changer lui-même.
+O La nécessité, la différence humaine, puis une définition de l’homme qui réunit les deux.
+E Le castor refait le même barrage depuis toujours. Les hommes ont inventé cent sortes de ponts.
+T Partir de la Genèse et y rester. La malédiction est un récit, pas une preuve.
+
+== nature art
+? L’art a-t-il quelque chose à apprendre de la nature ?
+= On a longtemps demandé à l’art de ressembler à la nature. Mais une copie parfaite n’apporte rien de plus que l’original. Pourquoi peindre ce que l’on peut voir ?
+> La nature offre à l’art des formes, des matières, et peut-être le talent lui-même.
+< L’art nous apprend à regarder la nature : on voit un paysage après l’avoir vu peint.
+! La beauté naturelle n’a pas d’auteur ; la beauté d’une œuvre a été voulue.
+@ aristote | L’art imite la nature, et achève ce qu’elle laisse incomplet. | nature#p-ernew, art#p-0vjbt
+@ pascal | Quelle vanité que la peinture, qui fait admirer ce que l’on n’admirait pas ! | art#p-zw1nc
+@ kant | Le génie est un don naturel qui donne à l’art sa règle. | art#p-smiyr
+@ hegel | L’imitation exacte n’est qu’un tour d’adresse. | art#p-vyqin
+S L’art peut-il embellir la nature ?
+P L’art peut-il ajouter quelque chose à la nature sans la trahir ?
+X La nature est-elle belle ? => Elle ne parle pas encore de l’art.
+X Les peintres aiment-ils la nature ? => C’est une question sur des personnes.
+1 L’art paraît toujours en retard sur la nature | pascal : La copie fait oublier que l’original suffit.
+2 Mais il en montre l’essentiel | hegel : L’artiste écarte ce qui est accidentel.
+3 Il apprend à la nature à être vue | kant : Une belle œuvre a l’air naturelle, et nous fait juger la nature belle comme de l’art.
+O L’infériorité, le choix, puis l’échange : l’art et la nature s’éclairent l’un l’autre.
+E Après avoir vu les Nymphéas de Monet, on ne regarde plus un étang de la même façon.
+T Prendre « imiter » au sens de « photocopier ». Chez Aristote, imiter, c’est aussi composer et comprendre.
+
+== technique travail
+? La machine nous délivre-t-elle du travail ?
+= L’outil allège l’effort. La machine devait en finir avec la peine. Pourtant on travaille toujours, et parfois au rythme de la machine.
+> La technique change le travail : l’artisan guidait l’outil, l’ouvrier suit la machine.
+< Le travail juge la technique : elle vaut par ce qu’elle fait de ceux qui s’en servent.
+! Alléger un travail, le rendre plus rapide et le supprimer sont trois effets différents.
+@ aristote | Si les navettes tissaient toutes seules, on n’aurait pas besoin d’esclaves. | technique#p-q0wtk, travail#p-dar6r
+@ marx | Dans l’atelier, l’ouvrier se sert de l’outil ; dans la fabrique, il sert la machine. | technique#p-ts9c0
+@ simondon | L’aliénation vient de ne pas connaître la machine. | technique#p-fz290
+@ arendt | Délivrée du travail, une société de travailleurs perdrait sa seule activité. | travail#p-vps1n
+S Faut-il laisser les machines travailler à notre place ?
+P La machine peut nous ôter une peine : ne risque-t-elle pas de nous ôter aussi ce qui nous formait ?
+X Les machines sont-elles plus rapides que nous ? => Oui, et cela ne dit pas s’il faut leur laisser la place.
+X Y aura-t-il du chômage ? => Une question d’économie, qui peut servir d’exemple.
+1 Ce serait la fin d’une vieille servitude | aristote : L’outil qui obéit seul rendrait inutile l’esclave.
+2 Mais la machine peut aussi soumettre celui qui la sert | marx : Le rythme et le savoir passent de l’homme à la machine.
+3 Il faut choisir ce que l’on délègue | arendt : Tout dépend de ce que nous saurions faire du temps rendu.
+O L’espoir, le démenti de l’histoire, puis une décision qui nous appartient.
+E Une machine à laver rend du temps. Un logiciel qui chronomètre un livreur en prend.
+T Opposer machines et humains en bloc. Demandez : quelle machine, dans quel travail, décidée par qui ?
+
+== technique art
+? Une machine peut-elle être artiste ?
+= Le même mot grec, technè, désignait l’art et la technique. Il faut un savoir-faire pour peindre. Mais le savoir-faire suffit-il ?
+> La technique donne à l’art ses moyens, et parfois de nouveaux arts : la photographie, le cinéma.
+< L’art rappelle à la technique que faire n’est pas seulement produire de l’utile.
+! L’objet technique vaut par son usage ; l’œuvre vaut par elle-même.
+@ kant | L’artisan suit une règle, le génie en invente une. | art#p-j7akr, art#p-smiyr
+@ benjamin | La reproduction technique change notre rapport à l’œuvre unique. | art#p-n9tqd
+@ duchamp | Un objet industriel choisi devient une œuvre. | art#p-32b8b
+@ aristote | La technique est une disposition à produire accompagnée de règle. | technique#p-b01gv
+S Suffit-il de maîtriser une technique pour être artiste ?
+P S’il n’y a pas d’art sans savoir-faire, que faut-il de plus pour faire une œuvre ?
+X La technique est-elle difficile ? => La difficulté ne fait pas l’art.
+X Les artistes utilisent-ils des ordinateurs ? => Un fait actuel, qui n’est pas encore un problème.
+1 Il n’y a pas d’art sans savoir-faire | aristote : Produire bien suppose de connaître des règles.
+2 Mais appliquer des règles ne fait pas une œuvre | kant : Le génie est opposé à l’esprit d’imitation.
+3 Ce qui compte est un geste qui donne un sens | duchamp : Avec le ready-made, le choix l’emporte sur la fabrication.
+O Nécessaire, insuffisant, puis ce qui manque : la troisième partie nomme le « plus ».
+E Un faussaire peint aussi bien que le maître. Ses tableaux ne sont pas des Vermeer.
+T Répondre vite que l’intelligence artificielle « n’a pas d’émotions ». Il faut d’abord dire ce qu’est créer.
+
+== travail art
+? Créer, est-ce travailler ?
+= Le peintre passe des mois sur sa toile, comme l’ébéniste sur son meuble. Pourtant on dit « œuvre » pour l’un, « ouvrage » pour l’autre. L’inspiration dispense-t-elle de l’effort ?
+> Le travail rappelle à l’art que le talent ne fait rien sans exercice.
+< L’art montre au travail ce qu’il pourrait être : une activité où l’on met quelque chose de soi.
+! Le travail vise un but extérieur, un salaire ou un usage ; l’art semble ne viser que l’œuvre.
+@ kant | Le métier se paie et peut être imposé, l’art est un jeu libre. | art#p-j7akr
+@ arendt | Le travail s’efface dans ce qu’il produit, l’œuvre dure. | travail#p-5f4ty, travail#p-jzteu
+@ hegel | L’homme se retrouve dans ce qu’il a transformé. | art#p-yw72c, travail#p-wtjxp
+@ gautier | Dès qu’une chose est utile, elle cesse d’être belle. | art#p-gg9be
+S L’artiste travaille-t-il ?
+P L’artiste fait un effort comme tout travailleur : pourquoi hésitons-nous à appeler cela un travail ?
+X Les artistes gagnent-ils bien leur vie ? => Une question d’argent, qui ne dit rien de l’activité.
+X Faut-il du talent ? => Elle ne garde que l’art.
+1 L’art semble échapper au travail | gautier : Il n’a pas à être utile.
+2 Mais une œuvre demande un long effort | kant : Même le génie a besoin d’école et d’exercice.
+3 L’art montre ce qu’un travail humain peut être | hegel : On y transforme une matière et l’on s’y reconnaît.
+O L’opposition, le démenti de l’atelier, puis un rapprochement qui change l’idée du travail.
+E Le pianiste joue deux heures en concert. Il a travaillé dix ans pour ces deux heures.
+T Croire que « l’art pour l’art » est une évidence. C’est une thèse, et l’artiste engagé la refuse.
+
+== art langage
+? L’art dit-il quelque chose ?
+= On demande souvent ce qu’une œuvre « veut dire ». Pourtant une mélodie ou un tableau n’affirment rien que l’on puisse traduire phrase par phrase.
+> L’art montre que l’on peut communiquer sans mots, et même sans message.
+< Le langage oblige l’art à préciser ce qu’il fait : dit-il, montre-t-il, ou fait-il sentir ?
+! Un mot renvoie à un sens que l’on peut dire autrement ; une œuvre ne se remplace pas par son résumé.
+@ bergson | Les mots sont des étiquettes : l’artiste nous fait voir et entendre ce qu’ils recouvrent. | langage#p-9a9nf, art#p-yqyr1
+@ proust | Par l’art seulement, nous savons ce que voit un autre. | art#p-g2mf1
+@ hegel | L’art rend une vérité sensible, mais la pensée a besoin de mots pour être claire. | art#p-yf13a, langage#p-t28wm
+@ danto | Une œuvre se distingue d’un objet par le sens qu’elle porte et qu’il faut interpréter. | art#p-vxxsp
+S L’art est-il un langage ?
+P Peut-on parler de langage là où il n’y a ni mots ni règles communes, sans perdre ce que l’art a de propre ?
+X Quels sont les différents arts ? => C’est une demande de liste : le langage a disparu.
+X Les artistes parlent-ils de leurs œuvres ? => Ce que l’artiste dit de l’œuvre n’est pas ce que l’œuvre dit.
+1 L’art semble s’adresser à nous comme un langage | danto : Une boîte devient une œuvre quand elle porte un sens à interpréter.
+2 Mais une œuvre ne se traduit pas comme une phrase | bergson : L’artiste écarte les mots tout faits pour atteindre ce qu’ils cachent.
+3 L’art est moins un langage qu’une manière de faire voir ce que le langage ne dit pas | proust : L’œuvre ouvre un monde qui, sans elle, resterait le secret de chacun.
+O On suit l’expression courante « ce que l’œuvre veut dire », on montre où elle échoue, puis on dit ce que l’art fait à la place.
+E On peut raconter l’histoire d’une chanson. On ne peut pas raconter sa mélodie.
+T Chercher « le message » de chaque œuvre. Si le message suffisait, une affiche ferait mieux l’affaire.
+
+== art liberte
+? L’artiste fait-il ce qu’il veut ?
+= L’artiste passe pour le plus libre des hommes : il invente ses règles. Mais il a des maîtres, une matière qui résiste, une époque, et parfois une inspiration qu’il ne commande pas.
+> L’art montre une liberté qui ne consiste pas à choisir entre des possibles, mais à en créer.
+< La liberté demande à l’art s’il échappe vraiment aux règles, à la société et à l’inconscient de l’artiste.
+! Ne suivre aucune règle, c’est faire n’importe quoi ; être libre dans son art, c’est se donner une règle.
+@ kant | Le génie donne à l’art sa règle, mais il ne sait pas dire d’où lui viennent ses idées. | art#p-smiyr, liberte#p-qs0re
+@ bergson | L’acte libre ressemble à la personne comme l’œuvre ressemble à l’artiste. | liberte#p-qx93a
+@ bourdieu | Le goût dépend du milieu : l’artiste et son public ne partent pas de zéro. | art#p-sasgp
+@ sartre | L’écrivain est engagé : sa liberté s’adresse à celle du lecteur. | art#p-n2a22
+S L’artiste est-il maître de son œuvre ?
+P Comment l’artiste peut-il être l’auteur de son œuvre si une part de ce qu’il fait lui échappe ?
+X L’artiste gagne-t-il bien sa vie ? => La question porte sur le métier, et laisse de côté la maîtrise de l’œuvre.
+X Tous les artistes sont-ils libres ? => Elle compte des cas au lieu d’examiner ce que veut dire « maître ».
+1 L’artiste décide de son œuvre plus qu’aucun autre travailleur | kant : Le métier peut être imposé, l’art est une activité libre qui plaît par elle-même.
+2 Mais une part de la création ne se commande pas | bourdieu : Les goûts que l’artiste croit personnels portent la marque de son milieu.
+3 Il en est l’auteur parce que l’œuvre l’exprime, et non parce qu’il contrôle tout | bergson : Un acte est libre quand il sort de la personne tout entière.
+O « Maître » veut d’abord dire « qui décide », puis « qui contrôle ». La troisième partie propose un autre sens : celui qui se reconnaît dans ce qu’il fait.
+E Un romancier dit souvent que ses personnages lui ont échappé. C’est pourtant bien son roman.
+T Décrire l’artiste comme un être inspiré ou comme un rebelle. Ce sont deux images, pas deux arguments.
+
+== art temps
+? L’œuvre d’art échappe-t-elle au temps ?
+= Une œuvre naît à une date, dans un style, et vieillit comme toute chose. Pourtant nous sommes encore touchés par des tragédies de deux mille cinq cents ans.
+> L’art retient quelque chose de ce que le temps emporte, et lui donne une forme durable.
+< Le temps juge les œuvres : beaucoup sont oubliées, et celles qui restent changent de sens.
+! Durer longtemps n’est pas être éternel : une œuvre dure tant que des hommes la regardent, la jouent ou la lisent.
+@ arendt | L’œuvre n’est pas consommée comme le produit du travail : elle reste et forme un monde commun. | travail#p-5f4ty, travail#p-jzteu
+@ proust | L’art fait partager un monde que le temps aurait emporté avec celui qui le voyait. | art#p-g2mf1
+@ bergson | Le temps n’est pas seulement ce qui détruit : il invente, et l’œuvre a besoin de durée pour naître. | temps#p-six6m, temps#p-pnu59
+@ benjamin | L’œuvre unique avait une présence liée à un lieu et à une histoire : la reproduction la transforme. | art#p-n9tqd
+S Les œuvres d’art sont-elles éternelles ?
+P Comment une chose faite par un homme, à un moment donné, peut-elle valoir encore pour des hommes qui ne partagent plus rien avec lui ?
+X Quelles sont les œuvres les plus anciennes ? => Elle appelle des dates. L’éternité n’est pas une longue durée.
+X Faut-il restaurer les tableaux ? => C’est une question technique, qui suppose déjà que les œuvres doivent durer.
+1 L’œuvre semble triompher du temps | arendt : Elle est faite pour rester, alors que les biens que l’on consomme disparaissent.
+2 Pourtant elle appartient à une époque et change avec nous | benjamin : Reproduite partout, l’œuvre n’est plus reçue comme elle l’était.
+3 Elle n’est pas hors du temps : elle donne une forme à ce qui passe | bergson : La durée qui emporte tout est aussi celle qui crée du nouveau.
+O On part de l’admiration pour les chefs-d’œuvre, on rappelle qu’ils ont une histoire, puis on remplace l’éternité par une autre idée : la durée partagée.
+E Une photographie de famille ne vaut presque rien pour un inconnu. Cent ans plus tard, il s’arrête devant elle.
+T Répéter que l’art est immortel. C’est justement ce qu’il faut expliquer ou contester.
+
+== art devoir
+? Peut-on juger une œuvre d’art au nom de la morale ?
+= L’art peut montrer le crime avec talent, et des œuvres ont été censurées pour cela. La morale demande ce qui doit être, l’art ce qui peut être montré.
+> L’art rappelle que montrer n’est pas approuver, et que comprendre le mal n’est pas le commettre.
+< Le devoir rappelle à l’art qu’une œuvre agit sur ceux qui la reçoivent, et que l’artiste reste une personne.
+! On peut juger l’artiste responsable de ses actes sans juger l’œuvre avec les mêmes critères.
+@ platon | L’art flatte les passions : la cité doit surveiller les poètes. | art#p-0gu34
+@ aristote | La tragédie, en représentant la pitié et la crainte, en opère l’épuration. | art#p-5mddw
+@ gautier | Une œuvre n’a pas à servir la morale : elle vaut par elle-même. | art#p-gg9be
+@ baudelaire | Le poète peut tirer la beauté du mal. | art#p-nxmm0
+S Une œuvre d’art peut-elle être immorale ?
+P Si une œuvre n’est faite que de formes et de fictions, en quel sens pourrait-elle être coupable ?
+X Faut-il interdire certaines œuvres ? => C’est une question de loi. Il faut d’abord savoir si une œuvre peut être immorale.
+X Les artistes sont-ils de bonnes personnes ? => Elle juge l’homme et oublie l’œuvre.
+1 L’art agit sur nos passions, il n’est donc pas innocent | platon : Le poète nous fait applaudir en spectacle ce dont nous aurions honte dans la vie.
+2 Mais juger une œuvre par la morale, c’est manquer ce qu’elle est | gautier : On n’attend pas d’un beau vers qu’il rende service.
+3 L’art peut avoir une portée morale sans donner de leçon | aristote : En vivant les passions sur la scène, nous apprenons à les connaître.
+O On prend au sérieux la crainte du censeur, on défend l’autonomie de l’œuvre, puis on montre que l’opposition était trop simple.
+E Un film dont le héros est un assassin peut nous rendre plus lucides sur la violence, et non plus violents.
+T Confondre l’auteur, le personnage et l’œuvre. Un narrateur odieux n’est pas un aveu.
+
+== art science
+? L’art nous apprend-il quelque chose que la science ignore ?
+= La science explique le réel par des lois. L’art en montre des visages uniques. Tous deux nous sortent de l’habitude, mais pas de la même manière.
+> L’art rappelle à la science qu’expliquer une chose n’épuise pas ce que nous en vivons.
+< La science demande à l’art de quelle connaissance il parle, puisqu’il ne prouve rien.
+! La science se corrige et se dépasse ; une œuvre n’est pas réfutée par la suivante.
+@ bergson | L’artiste nous met face à face avec la réalité que l’action nous cache. | art#p-yqyr1
+@ kant | La science s’enseigne pas à pas ; le génie ne sait pas dire d’où viennent ses idées. | art#p-j7akr, science#p-kfaww
+@ platon | L’art est loin de la vérité : il copie des apparences sans connaître ce qu’il montre. | art#p-jfip3, science#p-ac0v1
+@ wittgenstein | Ce qui ne se dit pas scientifiquement peut encore se montrer. | science#p-b6brn, langage#p-02htm
+S L’art est-il moins nécessaire que la science ?
+P La science nous donne la vérité et des moyens d’agir : que reste-t-il à l’art qui mérite d’être appelé nécessaire ?
+X L’art est-il plus beau que la science ? => Le beau n’est pas en question : le sujet parle de nécessité.
+X Faut-il plus d’heures d’art à l’école ? => Elle demande une mesure avant d’avoir trouvé une raison.
+1 La science paraît seule indispensable pour connaître et pour vivre | platon : Le peintre qui représente un artisan ne sait rien de son métier.
+2 Mais l’art fait voir ce que la science laisse de côté | bergson : Pour agir, nous ne lisons que l’étiquette des choses ; l’artiste nous les rend.
+3 Il y a deux nécessités : celle de savoir et celle de donner un sens | wittgenstein : La science pourrait répondre à tout sans toucher à nos problèmes de vie.
+O On accorde l’évidence, on montre une limite, puis on distingue deux sens de « nécessaire » au lieu de choisir un vainqueur.
+E On sait expliquer un coucher de soleil par la lumière et la poussière. On continue de le peindre.
+T Opposer une science froide à un art plein d’émotion. L’art demande un savoir, et la science de l’imagination.
+
+== art bonheur
+? L’art rend-il la vie meilleure ?
+= On va au concert ou au cinéma pour son plaisir. Mais des œuvres nous troublent ou nous attristent, et nous les cherchons quand même.
+> L’art montre un bonheur étrange, où l’on prend plaisir à ce qui ferait souffrir dans la vie.
+< Le bonheur demande à l’art s’il est une consolation, un divertissement ou autre chose.
+! Le plaisir pris à une œuvre peut être bref ; le bonheur concerne une vie entière.
+@ nietzsche | L’art permet de supporter l’existence, et même de l’aimer. | art#p-rv04m
+@ aristote | On prend plaisir à voir représenté ce qui serait pénible à vivre. | art#p-0vjbt, bonheur#p-u058g
+@ pascal | Le divertissement nous occupe pour nous empêcher de penser à nous. | bonheur#p-8b63q
+@ schopenhauer | Le désir satisfait laisse place à l’ennui : le bonheur n’est qu’une pause. | bonheur#p-hib87
+S L’art nous aide-t-il à vivre ?
+P L’art ne nourrit pas et ne soigne pas : en quel sens une œuvre inutile pourrait-elle aider quelqu’un à vivre ?
+X L’art est-il utile ? => « Aider à vivre » dit plus que « servir à quelque chose » : le sujet est appauvri.
+X Quelles œuvres rendent heureux ? => Elle demande un choix de goûts, pas une réflexion.
+1 L’art semble ne nous offrir qu’une distraction | pascal : Un spectacle occupe l’esprit et l’éloigne de sa condition.
+2 Pourtant il donne forme à ce qui nous dépasse | aristote : Devant la tragédie, la crainte et la pitié deviennent supportables et éclairantes.
+3 Il aide à vivre parce qu’il rend la vie digne d’être vécue, même difficile | nietzsche : L’art transfigure la souffrance au lieu de la cacher.
+O On commence par le reproche de futilité, on montre un effet réel, puis on va jusqu’à la question du sens de la vie.
+E Une chanson triste, un soir de tristesse, fait souvent plus de bien qu’une chanson gaie.
+T Réduire l’art à un médicament. Une œuvre qui dérange aide aussi à vivre.
+
+== art etat
+? La cité a-t-elle besoin des artistes ?
+= Une cité peut commander des œuvres, les protéger ou les interdire. L’art, de son côté, crée un monde commun et peut critiquer le pouvoir.
+> L’art donne à une communauté des images d’elle-même, et parfois des raisons de se contester.
+< L’État oblige l’art à dire ce qu’il doit à la cité, et jusqu’où va son indépendance.
+! Soutenir les artistes n’est pas diriger les œuvres : une œuvre commandée peut rester libre, une propagande non.
+@ platon | Les poètes doivent être surveillés, car ils forment l’âme des citoyens. | art#p-0gu34
+@ gautier | Une œuvre utile à une cause n’est plus tout à fait une œuvre. | art#p-gg9be
+@ sartre | Écrire, c’est dévoiler le monde et déjà vouloir le changer. | art#p-n2a22
+@ benjamin | La reproduction met les œuvres à la portée de tous, et de tous les usages. | art#p-n9tqd
+S L’art peut-il transformer la société ?
+P Une œuvre n’a ni force ni autorité : comment pourrait-elle changer ce que les lois et les intérêts tiennent en place ?
+X L’art est-il à la mode ? => La mode suit la société, la question demande si l’art la change.
+X Faut-il des artistes engagés ? => Elle demande une opinion et suppose que l’art a déjà un pouvoir.
+1 L’art paraît sans pouvoir sur le monde réel | gautier : Le beau ne sert à rien, et c’est ce qui fait sa valeur.
+2 Pourtant le pouvoir politique s’en méfie | platon : On ne surveille pas ce qui n’a aucun effet sur les âmes.
+3 L’art change la société en changeant ce qu’elle voit | sartre : Ce qui a été dévoilé ne peut plus être ignoré de la même façon.
+O L’impuissance affirmée d’abord est mise en doute par le comportement des pouvoirs. La fin précise de quel pouvoir il s’agit : agir sur les regards.
+E Un roman sur l’esclavage ne libère personne. Il peut rendre l’esclavage insupportable à ceux qui l’ont lu.
+T Raconter l’histoire de la censure. Un exemple suffit s’il est analysé.
+
+== bonheur conscience
+? Faut-il être inconscient pour être heureux ?
+= Celui qui réfléchit voit les malheurs possibles, la mort, ses propres fautes. On envie parfois l’animal ou l’enfant. Mais un bonheur que l’on ne sait pas avoir est-il encore un bonheur ?
+> Le bonheur demande si la lucidité est une chance ou un fardeau.
+< La conscience rappelle qu’il faut un « je » pour être heureux, et pas seulement un corps satisfait.
+! Le contentement se passe de réflexion ; le bonheur suppose un regard sur sa propre vie.
+@ pascal | L’homme fuit la pensée de sa condition, mais penser fait sa dignité. | bonheur#p-8b63q, conscience#p-yamzd
+@ mill | Tous les plaisirs ne se valent pas : ceux de l’esprit valent plus que ceux du corps. | bonheur#p-57z0d
+@ kant | La conscience morale est un tribunal auquel on n’échappe pas. | conscience#p-bww1w
+@ spinoza | Comprendre ce qui nous affecte augmente notre puissance et notre joie. | bonheur#p-nb78h
+S La conscience fait-elle obstacle à notre bonheur ?
+P La conscience nous montre tout ce qui menace le bonheur : faut-il s’en défaire, alors qu’elle seule permet d’en jouir ?
+X Les animaux sont-ils heureux ? => C’est un exemple utile, non le problème : il s’agit de notre bonheur.
+X Peut-on perdre conscience ? => Le mot est pris au sens médical.
+1 La conscience paraît troubler tous nos bonheurs | pascal : Dès que l’homme est sans occupation, il pense à sa condition et s’attriste.
+2 Mais sans elle, il n’y aurait que des satisfactions | mill : Un être capable de plus ne voudrait pas échanger sa place contre celle d’un être plus facilement satisfait.
+3 Bien conduite, elle peut devenir une source de joie | spinoza : Une tristesse comprise cesse peu à peu de nous dominer.
+O La première partie donne raison au sujet, la deuxième montre le prix de l’inconscience, la troisième change la conscience d’obstacle en moyen.
+E On ne sait souvent qu’après coup que l’on était heureux.
+T Oublier la conscience morale. Le remords aussi fait obstacle au bonheur, et peut-être à juste titre.
+
+== bonheur raison
+? Le bonheur se raisonne-t-il ?
+= Nous calculons pour être heureux : études, projets, prudence. Pourtant le bonheur arrive souvent sans avoir été prévu, et trop de calcul le gâte.
+> Le bonheur montre à la raison une fin que tous veulent et que personne ne sait définir.
+< La raison trie nos désirs et nous évite de courir après ce qui nous rendra malheureux.
+! Être raisonnable, c’est bien juger de ses fins ; être rationnel, c’est bien calculer ses moyens.
+@ epicure | Un raisonnement sobre examine quels désirs suivre et lesquels écarter. | bonheur#p-gs8dn
+@ aristote | Le bonheur est l’activité de l’âme conforme à la vertu, guidée par la prudence. | bonheur#p-u058g, raison#p-4bi4c
+@ kant | Le bonheur est un idéal de l’imagination, non de la raison. | bonheur#p-kw50c
+@ rousseau | On jouit moins de ce qu’on obtient que de ce qu’on espère. | bonheur#p-fziux
+S Le bonheur est-il affaire de raison ?
+P Si chacun sent son bonheur plus qu’il ne le démontre, à quoi la raison peut-elle bien servir pour être heureux ?
+X Faut-il être intelligent pour être heureux ? => La raison n’est pas l’intelligence mesurée par des tests.
+X Le bonheur existe-t-il ? => On change de sujet et la raison disparaît.
+1 La raison semble nécessaire pour ne pas se tromper de bonheur | epicure : Il faut renoncer à un plaisir s’il entraîne une peine plus grande.
+2 Mais elle ne sait pas dire ce qui nous rendrait heureux | kant : Personne ne peut dire avec certitude ce qu’il lui faudrait pour l’être.
+3 Elle ne fabrique pas le bonheur, elle rend capable d’une vie bonne | aristote : La prudence juge, à chaque fois, de ce qui convient à une vie accomplie.
+O On va d’une raison qui calcule à une raison qui échoue, puis à une raison qui juge : c’est le sens du mot qui progresse.
+E On peut choisir raisonnablement un métier et y être malheureux, ou être surpris par la joie d’une rencontre.
+T Opposer la raison au cœur sans jamais dire de quelle raison on parle.
+
+== bonheur technique
+? Le progrès technique nous rend-il heureux ?
+= La technique supprime des peines et multiplie les conforts. Mais elle crée aussi de nouveaux besoins, et nous ne sommes pas sûrs d’être plus heureux que nos ancêtres.
+> Le bonheur juge la technique sur ce qu’elle change dans une vie, et non sur ce qu’elle peut faire.
+< La technique oblige à distinguer le bien-être, qui se mesure, et le bonheur, qui ne se fabrique pas.
+! Le confort est une condition matérielle ; le bonheur dépend aussi de ce que l’on désire et de ce que l’on fait.
+@ descartes | La science appliquée doit conserver la santé, le premier bien de cette vie. | technique#p-fp0i4
+@ rousseau | On est malheureux de perdre les commodités, sans être heureux de les avoir. | technique#p-dtunn
+@ huxley | Une société peut fabriquer des gens satisfaits et supprimer ce qui fait une vie. | bonheur#p-4ip4i
+@ bergson | Le corps de l’humanité a grandi : il attend un supplément d’âme. | technique#p-kf4rq
+S Le progrès technique est-il la condition du bonheur ?
+P Si la technique écarte ce qui nous rend malheureux, suffit-elle pour autant à nous rendre heureux, et lui est-elle seulement nécessaire ?
+X Quels sont les progrès techniques récents ? => Elle demande un inventaire.
+X Faut-il revenir à la nature ? => Elle propose un remède sans avoir examiné le mal.
+1 La technique supprime des obstacles au bonheur | descartes : Soigner, se nourrir et se fatiguer moins libère l’esprit.
+2 Mais elle déplace nos désirs plus qu’elle ne les comble | rousseau : Un confort devenu habituel ne donne plus de plaisir, et son absence fait souffrir.
+3 Elle peut aider au bonheur si elle reste un moyen | bergson : La puissance ne dit pas à quoi elle doit servir.
+O On reconnaît le bienfait, on découvre le piège, puis on rend à l’homme le choix des fins.
+E Le téléphone rapproche ceux qui sont loin et éloigne parfois ceux qui sont à la même table.
+T Traiter « condition » comme « cause ». Une condition nécessaire ne suffit pas toujours.
+
+== bonheur verite
+? Faut-il préférer la vérité au bonheur ?
+= Une vérité peut détruire un bonheur : une maladie, une trahison. L’illusion console. Mais qui accepterait d’être heureux à condition de se tromper sur tout ?
+> Le bonheur demande à la vérité ce qu’elle vaut quand elle fait mal.
+< La vérité demande au bonheur s’il peut reposer sur du faux.
+! Ignorer une vérité, la refuser et la cacher à quelqu’un sont trois situations différentes.
+@ nozick | Peu de gens accepteraient de se brancher pour toujours à une machine à expériences agréables. | bonheur#p-57z0d
+@ freud | L’illusion naît du désir : elle console parce qu’elle répond à une attente. | verite#p-gndty
+@ platon | Celui qui sort de la caverne souffre d’abord, mais ne voudrait plus y retourner. | verite#p-8ha6b, verite#p-nm052
+@ nietzsche | Vouloir la vérité à tout prix est encore une croyance. | verite#p-54g33
+S Faut-il préférer la vérité au bonheur ?
+P Pourquoi choisir une vérité qui nous rend malheureux, si ce que nous cherchons tous est d’être heureux ?
+X La vérité existe-t-elle ? => Le sujet le suppose. La question est de savoir ce qu’elle vaut.
+X Le bonheur est-il un mensonge ? => Elle tranche déjà, et de façon provocante plus que réfléchie.
+1 L’illusion semble plus utile au bonheur que la vérité | freud : Une croyance peut rassurer précisément parce qu’elle répond à un vœu.
+2 Mais un bonheur trompé ne vaut pas ce que l’on cherchait | nozick : Nous voulons vivre des choses, et non avoir seulement l’impression de les vivre.
+3 La vérité mérite d’être préférée, sans être imposée à tout prix | nietzsche : Il faut encore demander à quoi sert la vérité pour ceux qui ont à vivre.
+O On donne sa chance à l’illusion, on montre ce qu’elle coûte, puis on refuse d’en faire une règle brutale.
+E Voudrais-tu savoir que ton meilleur ami dit du mal de toi ? La plupart répondent oui, et le redoutent.
+T Répondre « ça dépend des gens ». Il faut dire de quoi cela dépend.
+
+== bonheur religion
+? La religion promet-elle le bonheur ?
+= Beaucoup de religions promettent un salut, une paix ou une vie après la mort. Elles consolent des malheurs présents. Est-ce une aide ou une façon d’accepter ce qu’il faudrait changer ?
+> Le bonheur demande si l’on peut remettre à plus tard, ou ailleurs, ce que l’on attend de la vie.
+< La religion rappelle que l’homme désire plus que le confort : un sens, une espérance.
+! La consolation apaise un malheur ; elle ne le supprime pas.
+@ pascal | L’homme cherche hors de lui un bien que rien de fini ne peut combler. | bonheur#p-8b63q, religion#p-bnqbw
+@ marx | La religion console d’une misère réelle, et peut empêcher de la combattre. | religion#p-ue1du
+@ freud | Elle répond au désir d’un père qui protège. | religion#p-tb6qs
+@ epicure | Délivré de la crainte des dieux et de la mort, on peut vivre heureux. | bonheur#p-gs8dn, temps#p-v5axd
+S La religion a-t-elle pour but de consoler les hommes ?
+P Si la religion ne faisait que consoler, serait-elle encore une foi, ou seulement un remède inventé pour supporter la vie ?
+X Les croyants sont-ils plus heureux ? => C’est une enquête : aucun raisonnement n’y répond.
+X Dieu existe-t-il ? => La consolation peut exister que Dieu existe ou non.
+1 La religion apaise ce que rien d’autre n’apaise | freud : Elle répond à la détresse de l’homme devant la nature, le destin et la mort.
+2 Mais une consolation peut entretenir le malheur | marx : Ce qui fait supporter une condition injuste la fait aussi durer.
+3 Le croyant n’y cherche pas seulement un soulagement | pascal : L’inquiétude vient d’une grandeur de l’homme, et la foi répond à cette inquiétude.
+O On explique la religion par ses effets, on en fait la critique, puis on redonne la parole à ce que le croyant dit chercher.
+E Après une catastrophe, on se rassemble, croyant ou non, pour dire quelque chose ensemble.
+T Juger les croyants. Le sujet porte sur le but de la religion, et demande de prendre la foi au sérieux.
+
+== conscience etat
+? À qui obéir : à la loi ou à sa conscience ?
+= L’État demande l’obéissance de tous. Ma conscience parle à moi seul, et peut condamner ce que la loi ordonne. Si chacun suivait la sienne, y aurait-il encore des lois ?
+> La conscience rappelle à l’État que l’on peut commander des actes, mais non des jugements.
+< L’État rappelle à la conscience qu’elle peut se tromper, et que nous devons vivre avec d’autres.
+! Désobéir par conscience engage un devoir ; désobéir par intérêt est une simple infraction.
+@ platon | Socrate refuse un ordre injuste, mais n’échappe pas à la peine que la loi lui inflige. | etat#p-ffgm8, devoir#p-7u61z
+@ thoreau | Il ne faut pas se faire l’instrument de l’injustice que l’on condamne. | etat#p-at1q6
+@ hobbes | Si chacun juge des ordres du pouvoir, la guerre recommence. | etat#p-21xkb, etat#p-x1pdm
+@ rousseau | La conscience est un juge du bien et du mal présent en chaque homme. | conscience#p-a88yb
+S Le citoyen doit-il obéir à l’État ou à sa conscience ?
+P Obéir contre sa conscience, c’est se trahir ; lui obéir contre la loi, c’est se placer au-dessus des autres : comment un citoyen peut-il rester fidèle aux deux ?
+X Faut-il toujours obéir aux lois ? => La conscience a disparu, alors qu’elle est l’autre moitié du sujet.
+X L’État est-il méchant ? => Elle juge un État en général et n’examine pas l’obéissance.
+1 Le citoyen doit d’abord obéir à la loi commune | hobbes : On a renoncé à être chacun son propre juge pour sortir de la guerre.
+2 Mais aucune loi ne dispense d’avoir une conscience | thoreau : Exécuter une injustice, c’est en devenir l’agent.
+3 On peut refuser au nom de sa conscience sans nier la loi | platon : Socrate assume publiquement son refus et en accepte les conséquences.
+O La loi, puis la conscience, puis une manière d’obéir et de désobéir qui prend les deux au sérieux.
+E Un fonctionnaire à qui l’on demande de cacher un danger pour le public doit-il se taire ?
+T Présenter la conscience comme infaillible. Des fanatiques aussi agissent « en conscience ».
+
+== conscience justice
+? Sentons-nous ce qui est juste ?
+= Devant une injustice, nous nous indignons avant de savoir dire pourquoi. Ce sentiment paraît sûr. Pourtant nous sommes très sensibles aux injustices que nous subissons, et moins à celles dont nous profitons.
+> La conscience donne à la justice son point de départ : l’indignation.
+< La justice demande à la conscience de sortir d’elle-même et d’entendre un tiers.
+! Se sentir lésé n’est pas la même chose qu’être victime d’une injustice.
+@ rousseau | Il y a au fond des âmes un principe inné de justice. | conscience#p-a88yb, devoir#p-kycbn
+@ nietzsche | Ce que nous prenons pour la voix de la conscience a une histoire. | conscience#p-s3nfa
+@ aristote | Le juste est une égalité, qui se détermine selon les cas. | justice#p-zim6n
+@ rawls | Pour juger sans parti pris, il faut oublier la place que l’on occupe. | justice#p-40pna
+S Éprouver l’injustice, est-ce nécessaire pour savoir ce qui est juste ?
+P L’injustice se ressent tout de suite, alors que la justice se cherche : ce sentiment est-il une connaissance, ou seulement ce qui nous pousse à en chercher une ?
+X Pourquoi y a-t-il des injustices ? => Elle cherche des causes, alors que le sujet demande comment nous savons.
+X Faut-il avoir été victime ? => Elle réduit « éprouver » à « subir » : on peut éprouver l’injustice faite à un autre.
+1 Le sentiment de l’injustice semble nous ouvrir à la justice | rousseau : La conscience réagit au mal avant toute leçon.
+2 Mais un sentiment ne dit pas encore ce qui est juste | aristote : Il faut une mesure : l’égalité, et l’art de l’appliquer.
+3 La justice demande de juger au-delà de ce que l’on ressent | rawls : Derrière un voile d’ignorance, ma situation ne compte plus.
+O Le sentiment réveille, la règle mesure, l’impartialité corrige : chaque partie donne un rôle précis à ce qui précède.
+E « C’est pas juste ! » dit l’enfant qui a la plus petite part. Il le dit moins souvent quand il a la plus grosse.
+T Conclure que la justice est subjective parce que le sentiment l’est.
+
+== conscience raison
+? Penser, est-ce douter ?
+= Avoir conscience, c’est pouvoir revenir sur ce que l’on pense. La raison en fait une méthode : elle examine et demande des preuves. Le doute est leur rencontre.
+> La conscience donne à la raison un sujet : quelqu’un qui dit « je pense » et qui répond de ses idées.
+< La raison donne à la conscience des règles, pour ne pas confondre ce qu’elle sent avec ce qui est.
+! La conscience constate ce que je pense ; la raison demande si j’ai raison de le penser.
+@ descartes | Je peux douter de tout, sauf de ma pensée quand je doute. | conscience#p-jgykw, raison#p-nxb52
+@ montaigne | Mieux vaut un « que sais-je ? » qu’une certitude trop rapide. | raison#p-wqpxw
+@ nietzsche | La conscience et la raison ne sont que la surface d’une pensée plus profonde. | conscience#p-h2g57, raison#p-se2pq
+@ kant | Oser se servir de son propre entendement : personne ne peut penser à ma place. | raison#p-wvkqz
+S Peut-on penser sans douter ?
+P Le doute semble arrêter la pensée, et pourtant celui qui ne doute de rien pense-t-il encore ?
+X De quoi peut-on douter ? => Elle cherche des objets au lieu d’interroger l’acte de penser.
+X Le doute est-il une maladie ? => C’est un cas extrême, qui fait perdre le sens philosophique du mot.
+1 Penser, c’est affirmer : le doute paraît empêcher de penser | montaigne : À force de tout balancer, l’esprit peut rester sans rien décider.
+2 Mais une pensée qui n’a jamais douté n’est qu’une habitude | descartes : Il faut avoir mis ses opinions en question une fois dans sa vie.
+3 Le doute est un moment de la pensée, non son but | kant : Il sert à penser par soi-même, et non à ne plus rien juger.
+O Obstacle, condition, moment : la réponse vient de la place que l’on donne au doute.
+E Relire sa copie avant de la rendre, c’est douter pour mieux affirmer.
+T Mélanger le doute de méthode, qui cherche, et l’hésitation, qui n’ose pas.
+
+== conscience verite
+? Suis-je le mieux placé pour savoir la vérité sur moi ?
+= Nul n’est plus proche de moi que moi-même. Et pourtant je me trompe sur mes raisons, je m’arrange avec mes souvenirs, et les autres voient parfois mieux que moi ce que je fais.
+> La conscience demande si une vérité intérieure peut être fausse.
+< La vérité oblige la conscience à distinguer la sincérité et l’exactitude.
+! Être sincère, c’est dire ce que l’on croit ; dire vrai, c’est dire ce qui est.
+@ descartes | L’esprit est plus facile à connaître que le corps. | conscience#p-ge7mv
+@ sartre | Dans la mauvaise foi, je me cache une vérité que je sais. | conscience#p-qticx
+@ pascal | L’amour-propre nous fait fuir la vérité sur nous-mêmes. | verite#p-r4wqn
+@ freud | L’illusion naît d’un désir que l’on ne voit pas. | verite#p-gndty
+S Peut-on se mentir à soi-même ?
+P Pour mentir, il faut savoir le vrai et le cacher à quelqu’un : comment serais-je à la fois celui qui trompe et celui qui est trompé ?
+X Est-il mal de mentir ? => La question est morale. Ici, il s’agit d’abord de savoir si la chose est possible.
+X Pourquoi les gens mentent-ils ? => Elle oublie « à soi-même », qui fait tout le problème.
+1 Se mentir semble impossible | descartes : Je ne peux pas penser quelque chose sans savoir que je le pense.
+2 Pourtant nous détournons les yeux de ce qui nous blesse | pascal : L’homme ne veut ni entendre la vérité ni se la dire.
+3 On se ment en évitant de regarder, et l’on en reste responsable | sartre : La mauvaise foi est une conscience qui se cache ce qu’elle sait.
+O On part du paradoxe, on lui oppose l’expérience, puis on explique comment les deux sont vrais.
+E Celui qui répète « j’arrête quand je veux » sait très bien pourquoi il a besoin de le dire.
+T Remplacer « se mentir » par « se tromper ». Celui qui se trompe ne savait pas.
+
+== devoir religion
+? La morale a-t-elle besoin de Dieu ?
+= Les grandes religions donnent des commandements, et beaucoup ont appris le bien dans une foi. Mais des incroyants agissent bien, et des croyants font le mal.
+> Le devoir demande à la religion si l’on fait le bien par respect, ou par espoir et par crainte.
+< La religion demande au devoir ce qui le soutient quand agir bien ne rapporte rien.
+! Une règle peut avoir une origine religieuse sans avoir besoin d’un fondement religieux.
+@ kant | C’est la morale qui conduit à la religion, et non l’inverse. | devoir#p-fpp7c, religion#p-65hhr
+@ durkheim | Le sacré et le devoir viennent d’une même force : la société. | religion#p-et10d, devoir#p-3yk0g
+@ spinoza | La foi se reconnaît aux œuvres : elle demande la justice et la charité. | religion#p-h5y3b
+@ nietzsche | Quand Dieu meurt, nos valeurs perdent ce qui les tenait. | religion#p-88w0d
+S La morale peut-elle se passer d’un fondement religieux ?
+P Si rien n’est au-dessus des hommes, d’où le devoir tirerait-il une autorité que l’on ne puisse pas discuter ?
+X Les athées sont-ils moraux ? => C’est une question de fait, et l’expérience y répond. Le sujet porte sur le fondement.
+X Quelle religion a la meilleure morale ? => Elle compare des religions au lieu d’interroger leur rapport au devoir.
+1 La religion semble donner à la morale son autorité | nietzsche : Sans le Dieu qui les garantissait, les anciennes valeurs vacillent.
+2 Mais un devoir obéi par crainte ou par espoir n’est plus moral | kant : La raison suffit à dire ce que l’on doit faire, et le respect suffit à le faire.
+3 La morale n’a pas besoin de ce fondement, mais elle peut être soutenue par une foi | spinoza : Ce qui compte est la justice que l’on pratique, quelle que soit la croyance.
+O On mesure ce que l’on perdrait, on montre que le devoir se tient seul, puis on dit ce que la religion peut encore apporter.
+E Rendre un portefeuille trouvé : est-ce la peur d’être vu, l’idée de Dieu, ou celle de l’autre qui l’a perdu ?
+T Confondre l’origine et le fondement. Avoir appris une règle à l’église ne prouve pas qu’elle en dépend.
+
+== devoir science
+? La science peut-elle nous dire ce que nous devons faire ?
+= La science dit ce qui est et ce qui arrivera si nous agissons ainsi. Le devoir dit ce qu’il faut faire. L’un ne suffit pas à l’autre, mais il est difficile de bien agir sans savoir.
+> Le devoir rappelle à la science que tout ce qui est possible n’est pas permis.
+< La science apprend au devoir les effets réels de nos actes.
+! Un fait se constate ; une valeur se défend par des raisons, et aucune expérience ne la prouve.
+@ hume | On ne passe pas d’un « est » à un « doit ». | nature#p-t2v9t
+@ rabelais | Science sans conscience n’est que ruine de l’âme. | science#p-4ndp0
+@ weber | La science désenchante le monde, elle ne dit pas comment vivre. | science#p-58bt5, devoir#p-uf2wm
+@ jonas | Notre pouvoir oblige à prévoir, et à renoncer quand le risque est trop grand. | science#p-qauky, devoir#p-ba1qh
+S La morale doit-elle imposer des limites à la science ?
+P La science cherche librement la vérité : au nom de quoi pourrait-on lui interdire de chercher, et peut-on la laisser tout faire ?
+X La science est-elle dangereuse ? => On répond oui ou non selon les cas, sans parler de limite ni de morale.
+X Les savants sont-ils honnêtes ? => Elle remplace une question de principe par une question de personnes.
+1 La recherche du vrai semble devoir rester libre | weber : La science établit des faits, elle n’a pas à servir une morale.
+2 Mais ses effets ne sont pas neutres | rabelais : Un savoir sans conscience peut devenir une ruine.
+3 La limite porte sur ce que l’on fait, plus que sur ce que l’on cherche | jonas : Plus le pouvoir est grand, plus la prudence devient un devoir.
+O On défend la liberté de la science, on montre ce qu’elle oublie, puis on place la limite au bon endroit.
+E Connaître les gènes d’un embryon est un savoir. Choisir les enfants à naître est un acte.
+T Dire « la science va trop loin ». Il faut dire quelle recherche ou quel usage, et pourquoi.
+
+== devoir technique
+? Un nouveau pouvoir crée-t-il de nouveaux devoirs ?
+= Tant que l’homme pouvait peu, sa morale concernait ses proches. La technique agit loin et longtemps : elle étend nos actes, donc ce dont nous répondons.
+> Le devoir demande à la technique ce que l’on veut en faire, et pas seulement ce que l’on peut faire.
+< La technique agrandit nos responsabilités, parfois au-delà de ce que nous savons imaginer.
+! La technique dit comment ; le devoir dit s’il faut.
+@ jonas | L’avenir de l’humanité dépend de nous : c’est un devoir nouveau. | technique#p-sxmp6, devoir#p-ba1qh
+@ anders | Nous pouvons produire plus que nous ne pouvons nous représenter. | technique#p-ti5xg
+@ platon | Celui qui invente un art n’est pas celui qui juge le mieux de ses effets. | technique#p-smfu1
+@ arendt | Le mal peut être commis par des gens qui ne font que leur travail, sans penser. | devoir#p-vjamd
+S La technique est-elle moralement neutre ?
+P Un outil ne veut rien : comment pourrait-il être bon ou mauvais, et pourtant n’en sortons-nous pas toujours changés ?
+X La technique est-elle bonne ou mauvaise ? => La neutralité est justement une troisième possibilité : il faut l’examiner.
+X Faut-il interdire certaines machines ? => C’est une conséquence possible, non le problème.
+1 La technique n’est qu’un moyen, donc elle semble neutre | platon : Seul celui qui s’en sert peut en faire un bon ou un mauvais usage.
+2 Mais certains moyens changent ceux qui les emploient | anders : À distance, on peut détruire sans rien ressentir.
+3 Elle n’est pas neutre, et c’est pourquoi elle nous oblige | jonas : Un pouvoir sans précédent demande une responsabilité sans précédent.
+O L’argument du marteau est présenté, puis dépassé par la taille de nos moyens, et la fin en tire un devoir.
+E Un couteau attend une main. Une application conçue pour retenir l’attention agit déjà sur celui qui l’ouvre.
+T S’en tenir à « tout dépend de l’usage ». Il faut demander si l’objet n’oriente pas déjà l’usage.
+
+== devoir travail
+? Faut-il travailler par devoir ?
+= On félicite celui qui travaille et l’on soupçonne l’oisif. Mais le travail répond d’abord à un besoin. Comment ce que l’on fait par nécessité deviendrait-il une vertu ?
+> Le devoir demande si le travail est seulement utile ou s’il a une valeur morale.
+< Le travail rappelle que nos devoirs envers les autres passent aussi par ce que nous produisons pour eux.
+! Avoir besoin de travailler, y être forcé et devoir travailler sont trois choses différentes.
+@ rousseau | Travailler est un devoir de l’homme social : il rend à tous ce qu’il en reçoit. | travail#p-kr9i9
+@ kant | L’homme doit développer ses facultés : la paresse trahit ce qu’il peut devenir. | travail#p-yxb8s, devoir#p-fk4a9
+@ nietzsche | L’éloge du travail cache la peur de tout ce qui est individuel. | travail#p-thuxx
+@ lafargue | Contre la religion du travail, il réclame un droit à la paresse. | travail#p-6ykxp
+S Est-ce un devoir de travailler ?
+P Si nous travaillons parce que nous y sommes obligés pour vivre, y a-t-il encore un sens à dire que nous le devons ?
+X Le travail est-il pénible ? => La peine ne dit rien du devoir.
+X Tout le monde a-t-il un travail ? => C’est une question sociale importante, mais ce n’est pas celle-ci.
+1 Travailler est d’abord une nécessité, qui est devenue une morale | nietzsche : On vante le travail parce qu’il occupe et tient tranquille.
+2 Pourtant vivre du travail des autres sans rien rendre paraît injuste | rousseau : Hors de la société, chacun vit comme il lui plaît ; dans la société, il a une dette.
+3 Le devoir est de se rendre capable et utile, plus que d’avoir un emploi | kant : Laisser ses talents rouiller, c’est manquer à ce que l’on se doit.
+O On démasque la morale du travail, on retrouve une obligation réelle, puis on dit exactement sur quoi elle porte.
+E Une personne qui s’occupe d’un parent malade n’a pas toujours d’emploi. Manque-t-elle à un devoir ?
+T Réduire le travail au salaire.
+
+== devoir inconscient
+? Répond-on de ce que l’on n’a pas voulu ?
+= Le devoir s’adresse à quelqu’un qui sait ce qu’il fait. Si des désirs inconscients nous mènent, que devient la responsabilité ?
+> Le devoir rappelle que comprendre un acte ne suffit pas à l’excuser.
+< L’inconscient oblige la morale à se méfier de ses bonnes intentions.
+! Expliquer dit d’où vient un acte ; excuser dit qu’on n’a pas à en répondre.
+@ freud | Le surmoi commande avec une force qui dépasse notre volonté, et l’on reste responsable de ses rêves. | inconscient#p-yg9be, inconscient#p-1vta8
+@ sartre | L’inconscient peut servir d’alibi : c’est une mauvaise foi. | inconscient#p-nvdia
+@ nietzsche | La mauvaise conscience est un instinct retourné contre soi. | devoir#p-bi6s2
+@ alain | Il n’y a pas d’autre moi à qui laisser la faute. | inconscient#p-b989f
+S Puis-je invoquer l’inconscient sans ruiner la morale ?
+P Si mes actes viennent d’un lieu que j’ignore, puis-je encore dire que je les dois, ou que je les ai voulus ?
+X L’inconscient existe-t-il ? => Le sujet demande ce que devient la morale si l’on s’en réclame.
+X Les criminels sont-ils malades ? => Elle ne retient qu’un cas, et le traite en médecin.
+1 Invoquer l’inconscient semble retirer toute faute | freud : Le moi n’est pas maître de tout ce qui se passe en lui.
+2 Mais ce peut être une façon commode de ne pas répondre de soi | sartre : Celui qui se dit mené par ses pulsions choisit encore de le dire.
+3 L’inconscient complique la morale sans la détruire | alain : Quoi qu’il se passe en moi, c’est moi qui dois en faire quelque chose.
+O L’excuse, le soupçon contre l’excuse, puis une responsabilité plus modeste et plus honnête.
+E « Je ne sais pas ce qui m’a pris. » Cette phrase demande pardon autant qu’elle explique.
+T Faire dire à Freud que personne n’est responsable de rien. Il dit le contraire à propos des rêves.
+
+== devoir langage
+? Parler nous engage-t-il ?
+= Dire « je te promets », ce n’est pas décrire une promesse : c’est la faire. Nos paroles créent des obligations, et elles peuvent aussi blesser.
+> Le devoir demande ce que l’on doit à celui à qui l’on parle : la vérité, le respect, parfois le silence.
+< Le langage montre que beaucoup d’obligations naissent d’une parole donnée.
+! Une parole peut être vraie et déplacée, ou fausse et bienveillante.
+@ austin | Certaines paroles sont des actes : promettre, jurer, pardonner. | langage#p-cnbn6
+@ kant | Mentir détruit la confiance qui rend toute parole possible. | devoir#p-pj6r2, verite#p-r6pwy
+@ arendt | La promesse donne un point fixe dans l’avenir. | temps#p-iwdi6
+@ platon | L’orateur peut persuader du faux : savoir parler ne suffit pas. | langage#p-9piwr
+S Parler, n’est-ce pas toujours en un sens donner sa parole ?
+P Comment une simple phrase sur le temps qu’il fait pourrait-elle nous engager comme le fait une promesse ?
+X Faut-il tenir ses promesses ? => Elle ne parle que d’un acte de langage, alors que le sujet dit « toujours ».
+X Pourquoi parle-t-on ? => Trop large : l’idée d’engagement est perdue.
+1 Toutes nos paroles ne sont pas des promesses | austin : Constater un fait et promettre sont deux actes différents.
+2 Mais toute parole demande à être crue | kant : Celui qui ment profite d’une confiance qu’il est en train de trahir.
+3 Parler, c’est se rendre présent et responsable devant quelqu’un | arendt : La parole donnée rend possible un monde où l’on peut compter les uns sur les autres.
+O On commence par distinguer, on trouve un engagement commun à toutes les paroles, puis on dit ce qu’il rend possible.
+E Dire « ça va » à quelqu’un qui s’inquiète pour nous n’est pas un simple renseignement.
+T Réduire le sujet au mensonge.
+
+== etat travail
+? L’État doit-il s’occuper du travail ?
+= Le travail relie les hommes et permet de vivre, il touche donc à l’intérêt de tous. Mais choisir son métier est aussi une liberté.
+> L’État demande au travail s’il est une affaire privée ou une affaire commune.
+< Le travail rappelle à l’État que des citoyens épuisés ou sans ressources ne sont libres qu’en droit.
+! Obliger chacun à travailler et garantir à chacun un travail sont deux politiques opposées.
+@ rousseau | Dans la société, travailler est un devoir envers les autres. | travail#p-kr9i9
+@ marx | L’État sert les intérêts de ceux qui dominent le travail des autres. | etat#p-ntjci, travail#p-ueb4k
+@ smith | L’échange libre organise le travail sans que personne l’ait voulu. | travail#p-2pef9
+@ mill | On ne peut contraindre quelqu’un que pour l’empêcher de nuire aux autres. | etat#p-4uapt
+S L’État peut-il exiger de chacun qu’il travaille ?
+P Le travail de chacun profite à tous : cela donne-t-il à l’État le droit de l’exiger, ou fait-il alors de nous de simples moyens ?
+X Y a-t-il du travail pour tout le monde ? => Elle demande si c’est réalisable, et non si c’est légitime.
+X Le travail est-il un devoir ? => L’État a disparu : un devoir moral n’est pas toujours exigible par la force.
+1 La vie commune repose sur le travail de tous | rousseau : Celui qui consomme sans rien produire prend sur le travail d’un autre.
+2 Mais une obligation légale de travailler menace la liberté | mill : Ne pas travailler peut déplaire, sans nuire directement à autrui.
+3 L’État peut demander une contribution s’il garantit un travail digne | marx : Tant que certains vivent du travail des autres, exiger de tous n’est pas égal pour tous.
+O On part de la solidarité, on lui oppose la liberté, puis on soumet l’exigence à une condition de justice.
+E L’impôt demande à chacun une part de son travail, sans lui dire quel métier faire.
+T Transformer la copie en débat sur le chômage. L’actualité peut servir d’exemple, pas de plan.
+
+== etat science
+? Faut-il être savant pour gouverner ?
+= Gouverner demande de connaître l’économie, la santé, le climat. Pourtant voter ne demande aucun diplôme, et les experts ne sont pas d’accord sur ce qu’il faut vouloir.
+> L’État rappelle à la science que décider n’est pas seulement savoir.
+< La science rappelle à l’État que l’on ne commande ni aux faits ni aux lois de la nature.
+! Le savant dit ce qui arrivera si l’on agit ainsi ; le citoyen dit ce qui est souhaitable.
+@ platon | Il faut distinguer celui qui sait de celui qui croit savoir : pour Platon, c’est au premier de gouverner. | science#p-ac0v1, etat#p-dfh01
+@ aristote | Réunis, des hommes ordinaires peuvent juger mieux que quelques hommes supérieurs. | etat#p-dfh01
+@ protagoras | La politique appartient à tous : chacun a reçu une part de justice. | technique#p-5q09n
+@ weber | Le savant établit des faits, le politique choisit des valeurs. | science#p-58bt5, devoir#p-uf2wm
+@ comte | L’esprit positif cherche les lois de la société pour prévoir et agir. | science#p-36v3j
+S La politique est-elle une science ou un art ?
+P Si gouverner était une science, il faudrait obéir aux experts ; si c’est un art, à quoi reconnaît-on que l’on gouverne bien ?
+X Les hommes politiques sont-ils compétents ? => Elle juge des personnes, pas la nature de la politique.
+X Qu’est-ce que la science politique ? => Elle attend une définition de cours, sans tension.
+1 Gouverner semble demander un savoir | platon : On ne confie pas un navire à un passager tiré au sort.
+2 Mais aucune science ne dit ce que nous devons vouloir ensemble | weber : Les faits éclairent les moyens, ils ne choisissent pas les fins.
+3 La politique est un art de décider en commun, éclairé par des savoirs | protagoras : Sur le juste, chacun doit pouvoir donner son avis.
+O On rend hommage au savoir, on montre ce qu’il laisse ouvert, puis on définit un art qui a besoin de lui.
+E Pendant une épidémie, les médecins estiment les risques. Fermer les écoles reste une décision politique.
+T Opposer un peuple ignorant à des experts froids. C’est une image, et elle dispense de réfléchir.
+
+== etat technique
+? Qui doit gouverner les techniques ?
+= Une technique change la vie de tous sans avoir été votée. L’État peut la financer, la limiter, ou s’en servir pour surveiller.
+> L’État demande que ce qui engage tout le monde soit discuté par tout le monde.
+< La technique donne à l’État des moyens de contrôle qu’aucun roi n’a jamais eus.
+! Savoir fabriquer un outil ne donne pas le droit de décider de son usage.
+@ platon | L’inventeur d’un art n’est pas le meilleur juge de ses effets. | technique#p-smfu1
+@ ellul | La technique suit sa propre logique, et la politique court derrière elle. | technique#p-kq6r0, technique#p-3irwq
+@ protagoras | Sur les affaires de la cité, chacun peut donner son avis. | technique#p-5q09n
+@ jonas | Celui qui peut agir sur l’avenir doit en répondre. | technique#p-sxmp6
+S La maîtrise de la technique donne-t-elle le pouvoir de gouverner les hommes ?
+P Celui qui maîtrise les moyens dont nous dépendons tous nous gouverne-t-il déjà, sans que personne l’ait choisi ?
+X La technique est-elle utile à l’État ? => Oui, évidemment. La question est celle du pouvoir sur les hommes.
+X Les ingénieurs doivent-ils diriger ? => Elle demande si c’est souhaitable avant de demander si c’est déjà le cas.
+1 Celui qui maîtrise les techniques dispose d’un pouvoir réel | ellul : Les choix passent des citoyens aux nécessités du système.
+2 Mais agir sur les choses n’est pas gouverner des hommes | protagoras : La vie commune demande la justice et le respect, que nul outil ne donne.
+3 C’est à la cité de gouverner la technique | platon : Celui qui juge de l’usage doit commander à celui qui fabrique.
+O Le pouvoir de fait, puis ce qui lui manque pour être légitime, puis l’ordre à rétablir.
+E Celui qui règle l’ordre des vidéos que nous voyons n’est pas élu. Il influence pourtant ce dont nous parlons.
+T Annoncer la fin de l’humanité. Il faut montrer un mécanisme précis.
+
+== etat langage
+? Gouverner, est-ce savoir parler ?
+= Dans une cité libre, on se dispute avec des mots et non avec des armes. Mais les mots servent aussi à flatter, à mentir et à faire taire.
+> L’État montre que la parole a des effets : une loi est une phrase qui oblige.
+< Le langage rappelle que le pouvoir commence dans les mots que l’on impose.
+! Convaincre s’adresse au jugement ; persuader peut se contenter des émotions.
+@ aristote | L’homme a la parole pour dire le juste et l’injuste : c’est ce qui fait la cité. | langage#p-qs5mf, etat#p-cu1i1
+@ platon | La rhétorique fait croire sans faire savoir. | langage#p-9piwr
+@ orwell | En réduisant les mots, un pouvoir réduit ce que l’on peut penser. | langage#p-dydxr
+@ austin | Dire, dans certaines conditions, c’est faire : déclarer, condamner, nommer. | langage#p-cnbn6
+S Le langage est-il un instrument de pouvoir ?
+P La parole nous permet de vivre ensemble sans violence : comment peut-elle être en même temps un moyen de dominer ?
+X Les hommes politiques parlent-ils bien ? => Elle s’arrête au style et manque la question du pouvoir.
+X Peut-on vivre sans parler ? => Le pouvoir est oublié.
+1 Celui qui maîtrise les mots a prise sur les autres | platon : Devant la foule, l’orateur l’emporte sur celui qui sait.
+2 Un pouvoir peut même gouverner par les mots qu’il interdit | orwell : Sans mot pour la révolte, la révolte devient difficile à penser.
+3 Mais c’est encore par la parole que l’on résiste et que l’on délibère | aristote : Dire le juste et l’injuste est ce qui fait de nous des citoyens.
+O Le danger est présenté deux fois, de plus en plus grave, puis la parole apparaît aussi comme le remède.
+E Appeler « réorganisation » un licenciement ne change pas le fait, mais change la façon de le recevoir.
+T Oublier que « instrument » suppose un usage. Un instrument peut changer de mains.
+
+== etat verite
+? Un État peut-il se passer de dire la vérité ?
+= On admet parfois qu’un gouvernement cache une information pour protéger les citoyens. Mais des citoyens trompés ne décident plus de rien.
+> L’État montre que la vérité a des effets, et qu’elle dérange ceux qui gouvernent.
+< La vérité rappelle à l’État qu’un accord obtenu par le mensonge n’est pas un accord.
+! Se taire, garder un secret et mentir ne sont pas la même chose.
+@ arendt | Le mensonge organisé détruit les faits sur lesquels nous pouvons nous entendre. | verite#p-rb2sj, verite#p-ab5di
+@ platon | Dans la caverne, celui qui dit vrai est moqué et menacé. | verite#p-nm052
+@ weber | Le politique doit répondre des conséquences de ce qu’il dit. | devoir#p-uf2wm
+@ spinoza | Un État sûr laisse chacun penser et dire ce qu’il pense. | etat#p-w9unb
+S La politique échappe-t-elle à une exigence de vérité ?
+P Gouverner demande parfois de se taire ou de rassurer : cela suffit-il à dispenser la politique de dire vrai ?
+X Les hommes politiques mentent-ils ? => C’est un constat. Le sujet demande s’ils y sont autorisés.
+X Peut-on connaître la vérité en politique ? => Question voisine : elle porte sur le savoir, non sur l’exigence de dire vrai.
+1 La politique semble avoir d’autres règles que la vérité | weber : Celui qui gouverne doit penser aux effets de ses paroles.
+2 Mais le mensonge politique détruit ce qui rend la politique possible | arendt : Sans faits reconnus par tous, il n’y a plus de discussion, seulement des camps.
+3 Un État libre a besoin de citoyens qui peuvent dire vrai | spinoza : Interdire de parler ne fait que rendre les hommes faux.
+O On comprend la tentation, on montre ce qu’elle détruit, puis on déplace l’exigence vers les citoyens et leurs droits.
+E Cacher un accident industriel évite la panique un jour, et ruine la confiance pour vingt ans.
+T Écrire « tous menteurs ». C’est une opinion, et elle supprime le problème.
+
+== justice travail
+? Que mérite celui qui travaille ?
+= Le salaire doit-il suivre l’effort, le talent, le résultat ou le besoin ? Le travail est l’endroit où la question du juste partage se pose chaque jour.
+> La justice demande si l’échange entre un travail et un salaire est vraiment égal.
+< Le travail oblige la justice à dire ce qu’elle récompense.
+! Exploiter, ce n’est pas seulement mal payer : c’est tirer profit de quelqu’un qui n’a pas le choix.
+@ aristote | Le partage juste donne à chacun en proportion de ce qu’il apporte. | justice#p-bp843
+@ marx | À travail égal, des besoins inégaux ; et le salaire peut cacher une exploitation. | justice#p-9c5dj, travail#p-ueb4k
+@ locke | Celui qui mêle son travail à une chose y acquiert un droit. | travail#p-tfi4f
+@ rawls | Des inégalités ne sont justes que si elles profitent aux plus défavorisés. | justice#p-40pna
+S Est-il injuste d’exploiter le travail d’autrui ?
+P Si celui qui travaille a accepté son contrat, au nom de quoi peut-on dire que ce qu’il subit est injuste ?
+X Les salaires sont-ils trop bas ? => C’est une question économique, qui n’explique pas ce qu’est une injustice.
+X L’esclavage est-il injuste ? => La réponse est oui et ne se discute plus. Le travail salarié est plus difficile à juger.
+1 Employer le travail d’un autre peut être un échange équitable | aristote : Chacun reçoit une part proportionnée à ce qu’il apporte.
+2 Mais un accord libre en apparence peut cacher une contrainte | marx : Celui qui n’a que ses bras à vendre ne discute pas d’égal à égal.
+3 L’injustice commence quand l’un est seulement un moyen pour l’autre | rawls : Personne ne choisirait d’avance une règle qui pourrait le sacrifier.
+O On défend l’échange, on regarde ses conditions réelles, puis on donne un critère pour juger.
+E Un stage non payé apprend parfois beaucoup. À partir de quand devient-il une exploitation ?
+T Employer « exploiter » comme une insulte. Il faut définir le mot avant de juger.
+
+== langage liberte
+? Parlons-nous librement ?
+= Personne n’a choisi sa langue maternelle, et chacun doit en respecter les règles pour être compris. C’est pourtant avec elle que l’on dit non, que l’on plaide et que l’on invente.
+> Le langage donne à la liberté le moyen de se dire, donc de se défendre.
+< La liberté demande au langage si celui qui parle est vraiment l’auteur de ce qu’il dit.
+! Pouvoir tout dire n’est pas savoir ce que l’on dit : la liberté d’expression n’est pas encore la liberté de penser.
+@ nietzsche | Les mots communs font passer nos expériences dans la langue du troupeau. | langage#p-nztd4
+@ hegel | Une pensée ne devient claire et réelle que dans les mots. | langage#p-3pv49
+@ orwell | Celui qui appauvrit la langue appauvrit ce que l’on peut vouloir. | langage#p-dydxr
+@ kant | Penser par soi-même demande de pouvoir s’adresser à un public. | liberte#p-wz379, liberte#p-dudm9
+S Est-on prisonnier de la langue dans laquelle on parle ?
+P Une langue nous précède et nous impose ses mots : est-elle un mur autour de la pensée, ou ce qui lui permet de se construire ?
+X Faut-il apprendre des langues étrangères ? => C’est une solution possible, pas encore le problème.
+X A-t-on le droit de tout dire ? => Elle porte sur la loi, alors que le sujet porte sur la langue elle-même.
+1 La langue semble enfermer la pensée dans des mots déjà faits | nietzsche : Pour être compris, je dis ce que tout le monde peut comprendre.
+2 Mais sans langue la pensée resterait confuse | hegel : Ce que l’on ne peut pas dire est souvent ce que l’on n’a pas encore pensé.
+3 On se libère en maîtrisant sa langue, non en la quittant | orwell : Garder des mots nombreux et précis, c’est garder des pensées possibles.
+O La prison, l’appui, puis l’effort : la réponse passe de la langue subie à la langue apprise.
+E Un poète se sert des mots de tout le monde, et dit ce que personne n’avait dit.
+T Traiter seulement la censure. Une langue libre peut aussi penser à notre place, par ses clichés.
+
+== langage raison
+? Bien parler, est-ce bien penser ?
+= Un seul mot grec, logos, désignait la parole et la raison. Raisonner demande des mots, mais les mots servent aussi à dire des sottises avec élégance.
+> Le langage permet à la raison de s’exposer aux autres, donc d’être corrigée.
+< La raison demande au langage de ne pas se contredire et de rendre des comptes.
+! Une phrase peut être correcte pour la grammaire et n’avoir aucun sens pour la raison.
+@ descartes | Répondre à propos est le signe certain que l’on pense. | langage#p-sxvuc
+@ platon | Penser, c’est dialoguer avec soi-même. | langage#p-t57x6
+@ aristote | L’animal exprime le plaisir et la douleur ; l’homme discute du juste et de l’injuste. | langage#p-qs5mf
+@ hegel | C’est dans les mots que nous pensons. | langage#p-3pv49
+@ bergson | Les mots sont des étiquettes collées sur les choses. | langage#p-9a9nf
+S Le langage trahit-il la pensée ?
+P Nous disons souvent « ce n’est pas ce que je voulais dire » : la pensée était-elle déjà là, ou attendait-elle les mots justes ?
+X Les gens parlent-ils mal ? => Elle critique des personnes au lieu d’examiner le rapport entre le mot et l’idée.
+X Pourquoi ment-on ? => Le menteur se sert bien du langage : ici, c’est le langage lui-même qui est accusé.
+1 Les mots semblent déformer ce que nous pensons | bergson : Ils ne retiennent des choses que leur étiquette commune.
+2 Mais une pensée sans mots reste à l’état d’ébauche | hegel : L’indicible est souvent une pensée qui n’est pas encore formée.
+3 Trahir peut aussi vouloir dire révéler | platon : En dialoguant, on découvre ce que l’on pense vraiment.
+O On accuse les mots, on les défend, puis on joue sur le double sens de « trahir », qui donne la troisième partie.
+E Chercher longtemps le mot juste dans une copie, c’est souvent découvrir que l’idée n’était pas claire.
+T Oublier que « trahir » a deux sens : déformer, ou laisser voir malgré soi.
+
+== langage technique
+? Les mots sont-ils des outils ?
+= On dit qu’un mot « sert » à communiquer, comme un marteau sert à enfoncer un clou. Mais un outil se pose quand on a fini. Peut-on poser sa langue ?
+> Le langage rappelle à la technique que tout n’est pas un moyen que l’on prend et que l’on laisse.
+< La technique donne au langage des supports, comme l’écriture, qui changent notre manière de penser.
+! L’outil agit sur des choses ; la parole s’adresse à quelqu’un.
+@ platon | L’écriture est une invention technique qui peut affaiblir la mémoire. | technique#p-1maxp
+@ austin | Parler, c’est agir : la parole n’est pas seulement un moyen de transmettre. | langage#p-cnbn6
+@ rousseau | La première parole n’est pas née des besoins, mais des passions. | langage#p-cvfta
+@ hegel | Le mot n’habille pas une pensée toute faite : il la fait exister. | langage#p-3pv49
+S Le langage n’est-il qu’un outil ?
+P Nous nous servons des mots pour obtenir, expliquer, commander : cela suffit-il à en faire un outil, alors que nous pensons déjà avec eux ?
+X À quoi sert le langage ? => Elle accorde d’avance qu’il est un outil et fait une liste de ses usages.
+X Les machines parlent-elles ? => C’est un exemple utile, mais ce n’est pas la question.
+1 Le langage paraît être le plus utile des outils | austin : On fait des choses avec des mots : on ordonne, on promet, on nomme.
+2 Mais un outil est extérieur à celui qui s’en sert, et la langue ne l’est pas | hegel : Nous ne pensons pas d’abord pour chercher ensuite des mots.
+3 Parler, c’est aussi se rapporter à quelqu’un | rousseau : La parole naît du besoin d’émouvoir, et non de fabriquer.
+O On fait la liste de ce qu’il rend possible, on cherche ce qui résiste au mot « outil », puis on dit ce que ce mot oubliait.
+E « Bonjour » n’apprend rien et n’obtient rien. Celui qui ne le dit pas se fait pourtant remarquer.
+T Garder « ne… que » sans l’expliquer. Le sujet accorde que le langage est utile, et demande s’il n’est que cela.
+
+== liberte raison
+? Être libre, est-ce être raisonnable ?
+= La raison pose des règles, et l’on rêve souvent d’une liberté sans règles. Mais celui qui suit chaque envie sans réfléchir décide-t-il encore quelque chose ?
+> La liberté rappelle à la raison qu’elle doit être exercée par chacun, et non imposée au nom de tous.
+< La raison donne à la liberté le moyen de choisir et non de subir.
+! Une règle que l’on se donne n’est pas une contrainte que l’on reçoit.
+@ kant | Être libre, c’est obéir à la loi que l’on se donne par raison. | liberte#p-qs0re, raison#p-d8yj4
+@ spinoza | Comprendre ses passions, c’est commencer à s’en libérer. | raison#p-7vsca, liberte#p-8615m
+@ hume | La raison est l’esclave des passions : seule, elle ne fait rien vouloir. | raison#p-tvi55
+@ descartes | Plus je vois clairement ce qui est vrai et bon, plus je le choisis librement. | liberte#p-ea75m
+S Faut-il être raisonnable pour être libre ?
+P La raison limite nos désirs : est-ce ce qui nous retient, ou ce qui nous empêche d’être menés par eux ?
+X Faut-il toujours être raisonnable ? => La liberté a disparu : il ne reste qu’un conseil de prudence.
+X Les fous sont-ils libres ? => Un cas extrême ne remplace pas l’analyse de « raisonnable ».
+1 Être raisonnable semble d’abord nous limiter | hume : Ce qui nous met en mouvement n’est pas la raison, ce sont nos passions.
+2 Mais celui que ses passions entraînent ne se gouverne pas | spinoza : Il voit parfois le meilleur, et il fait le pire.
+3 La raison nous rend libres quand elle vient de nous | kant : L’autonomie est l’obéissance à une loi que l’on s’est donnée.
+O L’obstacle, le renversement, puis une condition : la raison doit être la mienne, non celle qu’on me dicte.
+E Refuser une cigarette parce qu’on a décidé d’arrêter, et non parce qu’elle est interdite.
+T Confondre raisonnable et obéissant.
+
+== liberte science
+? La science nous explique-t-elle au point de nous enlever la liberté ?
+= Les sciences cherchent des lois, et ce qui suit une loi se prévoit. Si elles expliquent un jour toute la conduite humaine, que restera-t-il de nos choix ?
+> La liberté demande à la science si expliquer un homme suffit à le comprendre.
+< La science donne à la liberté la connaissance des causes, donc un moyen d’agir sur elles.
+! Une cause qui influence n’est pas une cause qui rend tout autre choix impossible.
+@ spinoza | Nous nous croyons libres parce que nous ignorons les causes qui nous déterminent. | liberte#p-yhy3x
+@ kant | La même action peut être vue comme un fait expliqué et comme un acte libre. | liberte#p-49cbt
+@ dilthey | On explique la nature, on comprend l’homme. | science#p-1mjyj
+@ descartes | Connaître les lois de la nature nous permet d’agir sur elle. | science#p-5cg9a
+S L’explication scientifique des conduites humaines est-elle incompatible avec l’affirmation de la liberté ?
+P Si l’on peut dire pourquoi j’ai agi ainsi, puis-je encore dire que j’aurais pu agir autrement ?
+X La science peut-elle tout expliquer ? => Trop large : le sujet parle des conduites humaines et de la liberté.
+X Sommes-nous libres ? => La science a disparu, et avec elle la difficulté.
+1 Expliquer par des causes semble supprimer la liberté | spinoza : Celui qui connaît les causes ne parle plus de libre choix.
+2 Mais une conduite humaine a aussi un sens | dilthey : Il faut comprendre des intentions, et pas seulement constater des régularités.
+3 Les deux points de vue peuvent être tenus ensemble | kant : Le savant explique l’acte ; celui qui agit se sait responsable.
+O L’opposition paraît totale, on montre ce qu’elle laisse de côté, puis on distingue deux manières de regarder le même acte.
+E Une statistique annonce combien d’accidents auront lieu dimanche. Elle ne dit pas qui conduira trop vite.
+T Écrire que la science « prouve » que nous ne sommes pas libres. Elle étudie des causes, elle ne démontre pas une thèse sur la liberté.
+
+== liberte temps
+? Le passé décide-t-il de ce que je suis ?
+= On ne change pas ce qui a eu lieu. L’avenir, lui, semble ouvert. Entre les deux, la liberté est peut-être une manière de reprendre l’un pour inventer l’autre.
+> La liberté transforme le temps : elle fait d’un moment une décision.
+< Le temps rappelle à la liberté qu’elle ne recommence jamais de zéro.
+! Un passé qui pèse n’est pas un passé qui décide.
+@ bergson | Le temps est création : il fait naître ce qui n’était pas prévu. | temps#p-six6m, liberte#p-qx93a
+@ sartre | Je ne suis pas enfermé dans ce que j’ai été : j’ai encore à me faire. | liberte#p-nav85
+@ nietzsche | Celui qui ne sait pas oublier ne peut pas agir. | temps#p-r0dp3
+@ arendt | Le pardon délie du passé, et la promesse engage l’avenir. | temps#p-a8y7b, temps#p-iwdi6
+S Peut-on se libérer du passé ?
+P Le passé ne peut plus être changé : comment pourrait-on se libérer de ce sur quoi on ne peut plus rien ?
+X Faut-il oublier le passé ? => L’oubli n’est qu’un moyen possible. Le sujet demande si cette libération existe.
+X Peut-on voyager dans le temps ? => La question est amusante, mais elle prend « se libérer » au pied de la lettre.
+1 Le passé semble nous tenir | nietzsche : L’homme traîne une chaîne : il se souvient.
+2 Mais c’est au présent que nous lui donnons son sens | sartre : Ce que j’ai vécu ne dit pas ce que j’en ferai.
+3 On se libère en le reprenant, non en l’effaçant | arendt : Le pardon n’oublie pas l’acte, il empêche qu’il décide de tout.
+O On mesure le poids, on cherche où il s’exerce, puis on propose une manière d’en sortir.
+E Une élève que l’on disait « nulle en maths » peut continuer à le croire, ou découvrir que ce n’était qu’une phrase.
+T Répondre qu’il suffit d’oublier. Ce que l’on oublie mal continue souvent d’agir.
+
+== liberte verite
+? La vérité nous rend-elle libres ?
+= Devant une vérité démontrée, je n’ai pas le choix : je dois l’admettre. Et pourtant, celui que l’on trompe est mené par d’autres.
+> La liberté demande que la vérité soit reconnue par chacun, et non reçue d’une autorité.
+< La vérité délivre la liberté de ses illusions, y compris de l’illusion d’être libre.
+! Être obligé par une raison n’est pas être forcé par quelqu’un.
+@ platon | Le prisonnier libéré de la caverne souffre d’abord de la lumière. | verite#p-8ha6b, verite#p-nm052
+@ spinoza | Se croire libre peut n’être qu’ignorer ses causes. | liberte#p-yhy3x
+@ descartes | L’indifférence est le plus bas degré de la liberté : l’évidence me rend plus libre. | liberte#p-ea75m
+@ kant | Il faut du courage pour se servir de son entendement. | liberte#p-wz379
+S Reconnaître la vérité, est-ce renoncer à sa liberté de penser ?
+P Quand une preuve me convainc, je ne peux plus penser autrement : est-ce ma liberté qui cède, ou est-ce elle qui a trouvé ce qu’elle cherchait ?
+X A-t-on le droit de penser ce que l’on veut ? => La question est juridique. Ici, personne n’interdit : c’est la vérité qui s’impose.
+X Existe-t-il une vérité ? => Le sujet le suppose. En douter tout le devoir, c’est l’éviter.
+1 La vérité s’impose, et ne me laisse pas le choix | platon : Celui qui a vu le soleil ne peut plus croire aux ombres.
+2 Mais celui qui ignore le vrai n’est libre qu’en apparence | spinoza : Il prend pour un choix ce dont il ne voit pas la cause.
+3 Penser librement, c’est reconnaître le vrai par soi-même | descartes : Plus je comprends une raison, plus je suis libre en la suivant.
+O On part de la contrainte ressentie, on examine la liberté de l’ignorant, puis on redéfinit la liberté de penser.
+E Admettre que l’on avait tort dans une discussion coûte à l’orgueil, et rien à la liberté.
+T Dire « à chacun sa vérité » pour sauver la liberté : on perd alors la vérité, et le sujet avec elle.
+
+== nature raison
+? La raison nous sépare-t-elle de la nature ?
+= L’homme est un vivant parmi d’autres, et il se demande ce qu’il est. La raison lui vient-elle de la nature, ou commence-t-elle quand il s’en éloigne ?
+> La nature rappelle à la raison qu’elle appartient à un corps.
+< La raison découvre un ordre dans la nature, ou bien elle l’y met.
+! Une capacité donnée à la naissance n’est pas encore une capacité exercée.
+@ descartes | La raison est naturellement égale en tous, mais il faut bien la conduire. | raison#p-u776m
+@ kant | L’homme naît capable de raison, et ne le devient que par l’éducation. | nature#p-kgf73
+@ nietzsche | Le corps est une plus grande raison que la raison. | raison#p-se2pq
+@ epictete | Pour un stoïcien, vivre selon la nature, c’est vivre selon la raison. | nature#p-2he2p
+S L’homme est-il raisonnable par nature ?
+P On définit l’homme par la raison, et il agit si souvent sans elle : est-elle ce qu’il est, ou ce qu’il doit devenir ?
+X Les hommes sont-ils bêtes ? => Elle attend une plainte, pas une réflexion sur ce que veut dire « par nature ».
+X Les animaux raisonnent-ils ? => C’est une comparaison utile, mais le sujet porte sur l’homme.
+1 La raison semble être le propre de l’homme | descartes : Le bon sens est partagé entre tous.
+2 Mais l’homme suit d’abord son corps et ses instincts | nietzsche : Ce qu’il appelle raison n’est souvent que leur porte-parole.
+3 L’homme est capable de raison, et il doit la cultiver | kant : La nature lui donne une disposition, l’éducation en fait quelque chose.
+O On donne la définition, on lui oppose les faits, puis on distingue être raisonnable et pouvoir le devenir.
+E Un enfant de deux ans n’attend pas son tour. Il l’apprend, et cela suppose qu’il en était capable.
+T Confondre « rationnel », qui calcule bien, et « raisonnable », qui choisit bien.
+
+== nature religion
+? Croit-on naturellement ?
+= On trouve des religions dans presque toutes les sociétés connues, et l’on a vu des dieux dans la foudre, les sources et les astres. Est-ce un besoin de notre nature, ou une réponse à notre ignorance ?
+> La nature a donné à la religion ses premières peurs et ses premiers émerveillements.
+< La religion donne à la nature un sens que la science ne lui cherche plus.
+! Un fait très répandu n’est pas pour autant un fait naturel.
+@ hume | La religion naît de l’espoir et de la crainte devant les événements. | religion#p-9u1nn
+@ spinoza | On prête des fins à la nature quand on ignore ses causes. | nature#p-i4x8s, religion#p-8izyf
+@ durkheim | Ce que l’homme adore est la force de la société. | religion#p-et10d
+@ freud | Dieu répond au désir d’être protégé par un père. | religion#p-tb6qs
+S L’homme est-il par nature un être religieux ?
+P Presque tous les peuples ont eu une religion, et des hommes vivent sans : est-ce assez pour dire qu’elle appartient à notre nature ?
+X Quelle est la première religion ? => Elle demande une date, et l’histoire seule y répond.
+X Faut-il croire en Dieu ? => Elle demande de choisir. Le sujet demande d’expliquer.
+1 La religion semble répondre à un besoin de tout homme | freud : L’être fragile cherche une protection.
+2 Mais ce besoin vient peut-être de l’ignorance et de la peur | hume : Des événements dont on ne voit pas la cause font imaginer des volontés cachées.
+3 La religion est un fait social plus qu’un instinct | durkheim : En adorant ses dieux, un groupe prend conscience de lui-même.
+O Le besoin, ses causes, puis une autre origine : on passe de la nature à la société.
+E Toucher du bois avant un examen n’est pas une religion. Le geste montre pourtant une vieille habitude.
+T Écrire « toutes les sociétés sont religieuses » sans nuance, ou en tirer que la religion est vraie.
+
+== raison technique
+? Ce qui est efficace est-il raisonnable ?
+= La technique vient de la raison : elle calcule et prévoit. Mais on peut organiser parfaitement une chose absurde ou un crime.
+> La raison demande à la technique quel but elle sert.
+< La technique montre à la raison qu’elle peut se réduire au calcul des moyens.
+! Rationnel se dit de moyens bien ajustés ; raisonnable se dit aussi des fins.
+@ aristote | L’art est une capacité de produire guidée par une raison vraie. | technique#p-b01gv
+@ heidegger | La technique est une façon de dévoiler le monde, comme un stock disponible. | technique#p-yjb7s
+@ adorno | Une raison qui ne sait que calculer peut servir la domination. | raison#p-dn3ru
+@ jonas | La peur, quand elle est réfléchie, peut éclairer notre responsabilité. | technique#p-sxmp6
+S La technique échappe-t-elle à la raison ?
+P La technique est l’œuvre de la raison : comment pourrait-elle aller contre ce qui l’a produite ?
+X La technique est-elle dangereuse ? => La raison a disparu, il ne reste qu’une liste de dangers.
+X Les machines pensent-elles ? => Question intéressante, mais « échapper » parle de maîtrise.
+1 La technique est l’œuvre de la raison | aristote : L’artisan connaît la cause, et ne réussit pas par hasard.
+2 Mais une raison réduite au calcul ne maîtrise plus ses fins | adorno : Les moyens grandissent, et l’on oublie pourquoi.
+3 Il faut une raison qui juge, et pas seulement une raison qui calcule | jonas : Prévoir les effets lointains fait partie d’un usage raisonnable.
+O L’origine rationnelle, la perte des fins, puis deux sens de « raison » qui donnent la réponse.
+E Remplir un avion à 104 % est un excellent calcul. Le client laissé à la porte n’y voit pas une bonne raison.
+T Garder un seul sens du mot raison.
+
+== raison temps
+? L’histoire a-t-elle une raison ?
+= La raison cherche ce qui ne change pas, et le temps change tout. Peut-elle trouver un ordre dans ce qui passe ?
+> La raison cherche dans le temps des lois, des causes, parfois un but.
+< Le temps rappelle à la raison qu’elle a elle-même une histoire.
+! Une suite d’événements expliquée après coup n’était pas pour autant prévisible.
+@ hegel | Ce qui est rationnel est effectif : la raison est à l’œuvre dans l’histoire. | raison#p-n3trz
+@ bergson | Le temps invente : on ne peut pas déduire l’avenir. | temps#p-six6m
+@ kant | Le temps est la forme de notre sensibilité : toute expérience est déjà ordonnée par lui. | temps#p-jguic
+@ aristote | Le temps est plutôt cause de ruine : ce qui change se défait. | temps#p-37pfg
+S Y a-t-il une connaissance rationnelle de ce qui change ?
+P Connaître demande quelque chose de stable, et ce qui change ne l’est pas : la raison doit-elle renoncer au temps ou le penser ?
+X Pourquoi les choses changent-elles ? => Elle demande une cause, et non si une connaissance est possible.
+X Le temps existe-t-il ? => Autre sujet : ici, on accorde que les choses changent.
+1 Ce qui change semble échapper à la raison | aristote : Dans le temps, les choses se défont et l’on oublie.
+2 Pourtant le changement a un ordre que l’on peut connaître | kant : Nous plaçons tous les événements dans un même temps, avant et après.
+3 Mais la raison ne prévoit pas tout ce qui naît | bergson : Le nouveau s’explique quand il est là, non avant.
+O Une difficulté, une solution, puis une limite : la troisième partie ne détruit pas la deuxième, elle la rend modeste.
+E La médecine connaît les étapes d’une guérison. Elle ne dit pas le jour exact où l’on se sentira mieux.
+T Croire qu’expliquer et prévoir sont toujours la même chose.
+
+== science temps
+? Peut-on connaître l’avenir ?
+= La science prévoit les éclipses des siècles à l’avance et se trompe sur la pluie de la semaine prochaine. Elle a elle-même une histoire : ses vérités d’hier ont été corrigées.
+> La science fait du temps une grandeur que l’on mesure.
+< Le temps rappelle à la science que ses vérités sont provisoires, et que l’avenir n’est pas écrit.
+! Prévoir à partir d’une loi n’est pas prédire comme un devin.
+@ hume | Rien ne prouve que l’avenir ressemblera au passé. | science#p-m39gq
+@ laplace | Une intelligence qui connaîtrait tout verrait l’avenir comme le passé. | liberte#p-250ah
+@ bergson | Le temps de la science est mesuré, celui de la vie est créateur. | temps#p-rwjqt, temps#p-six6m
+@ pascal | Les savants de tous les siècles sont comme un même homme qui apprend toujours. | science#p-9fvvh
+S L’avenir peut-il être objet de connaissances ?
+P On ne connaît que ce qui est, et l’avenir n’est pas encore : que connaît donc celui qui prévoit ?
+X Les voyants disent-ils vrai ? => Le sujet demande une connaissance, non une croyance.
+X Que se passera-t-il en 2100 ? => On répondrait par des prévisions, sans se demander ce qu’elles valent.
+1 La science semble rendre l’avenir connaissable | laplace : Si l’on savait toutes les causes, on calculerait tous les effets.
+2 Mais prévoir repose sur une confiance que rien ne prouve | hume : Cent matins ne démontrent pas le suivant.
+3 On connaît des lois et des possibles, jamais l’avenir lui-même | bergson : Une création ne se lit pas d’avance.
+O Le pouvoir de prévoir, sa fragilité, puis ce que l’on connaît exactement quand on prévoit.
+E Une météo qui annonce « 70 % de pluie » dit quelque chose de vrai, même s’il ne pleut pas.
+T Oublier que certaines prévisions changent l’avenir, parce que les hommes les écoutent.
+
+== technique verite
+? Ce qui marche est-il vrai ?
+= Un avion vole : cela semble prouver que nos théories sont vraies. Mais on a construit des ponts bien avant de savoir calculer leur résistance.
+> La technique met nos idées à l’épreuve des choses.
+< La vérité rappelle à la technique que réussir n’est pas comprendre.
+! L’efficace se juge au résultat ; le vrai se juge à l’accord avec ce qui est.
+@ james | Le vrai est ce qui se montre avantageux pour notre pensée. | verite#p-4dvzt
+@ aristote | L’homme d’art connaît le pourquoi, et pas seulement le fait. | technique#p-b01gv
+@ heidegger | La technique est une manière de faire apparaître ce qui est. | technique#p-yjb7s
+@ descartes | Des connaissances vraies peuvent rendre la vie meilleure. | technique#p-p1brk
+S La recherche de l’efficacité technique exclut-elle le souci de la vérité ?
+P Celui qui veut que cela marche a-t-il encore besoin que ce soit vrai ?
+X La technique est-elle utile ? => Personne ne le nie. Il faut parler du vrai.
+X Les scientifiques disent-ils la vérité ? => Elle parle de la science et oublie l’efficacité.
+1 L’efficacité semble se passer de la vérité | james : Une idée se juge à ce qu’elle permet de faire.
+2 Mais une technique durable demande de comprendre | aristote : Celui qui connaît la cause peut enseigner et corriger.
+3 Le danger commence quand l’efficace remplace le vrai | heidegger : On ne voit plus dans les choses que ce que l’on peut en tirer.
+O Elles paraissent séparées, on montre leur lien, puis le risque de prendre l’une pour l’autre.
+E Une appli qui trouve la bonne réponse sans dire comment aide pour un devoir, pas pour le bac.
+T Présenter James comme s’il disait « est vrai tout ce qui m’arrange ».
+
+== temps verite
+? Une vérité peut-elle vieillir ?
+= On a cru que le Soleil tournait autour de la Terre. A-t-on changé de vérité, ou découvert que l’on se trompait ?
+> Le temps demande à la vérité pourquoi tant d’idées certaines ont été abandonnées.
+< La vérité demande au temps s’il change les choses, ou seulement ce que nous en savons.
+! Une croyance qui change n’est pas une vérité qui change.
+@ platon | Le vrai est du côté de ce qui ne change pas ; le temps n’est qu’une image mobile de l’éternité. | temps#p-ruaut, verite#p-dmx8w
+@ leibniz | Certaines vérités sont nécessaires, d’autres dépendent des faits. | verite#p-ydhtx
+@ bachelard | La science avance en rectifiant ses erreurs. | science#p-15yiv
+@ nietzsche | Une vérité peut être une illusion dont on a oublié qu’elle en est une. | verite#p-ia0cr
+S Toute vérité est-elle définitive ?
+P Une vérité que l’on corrige était-elle une vérité ? Et si aucune n’est à l’abri d’une correction, peut-on encore employer ce mot ?
+X Pourquoi les savants changent-ils d’avis ? => Elle s’en tient à la science et n’interroge pas l’idée de vérité.
+X Peut-on être sûr de quelque chose ? => Elle porte sur la certitude, non sur la durée du vrai.
+1 Le vrai semble ne pas dépendre du temps | platon : Ce qui est vrai l’était avant nous et le restera.
+2 Pourtant nos connaissances ne cessent d’être corrigées | bachelard : Le savoir progresse contre ce que l’on croyait savoir.
+3 Il faut distinguer la vérité et la connaissance que nous en avons | leibniz : Deux et deux font quatre et « il pleut » ne sont pas vrais de la même façon.
+O On pose l’idée, on lui oppose l’histoire, puis on trie : toutes les vérités n’ont pas le même rapport au temps.
+E « Il est midi » était vrai tout à l’heure. « Il était midi à cet instant » le restera toujours.
+T Conclure que rien n’est vrai puisque la science change.
+
+== technique temps
+? La technique nous fait-elle gagner du temps ?
+= Train, machine à laver, téléphone : chaque invention promet du temps libre, et nous disons sans cesse que nous n’en avons plus.
+> La technique découpe le temps, l’accélère et le remplit.
+< Le temps demande à la technique ce que l’on fait des heures gagnées.
+! Le temps de l’horloge se gagne ou se perd ; le temps vécu s’emploie.
+@ bergson | Mesurer le temps, c’est le remplacer par de l’espace. | temps#p-rwjqt, temps#p-snrqj
+@ rousseau | Les commodités deviennent des besoins. | technique#p-dtunn
+@ seneque | La vie est assez longue pour qui sait en user. | temps#p-nxrn9
+@ jonas | Nos moyens décident de l’avenir de ceux qui ne sont pas nés. | technique#p-sxmp6
+S Notre avenir dépend-il de la technique ?
+P La technique peut tout changer autour de nous : cela veut-il dire que c’est elle qui décide de ce que nous deviendrons ?
+X Quelles seront les inventions de demain ? => Le sujet demande une dépendance, pas des prévisions.
+X La technique est-elle un progrès ? => L’avenir a disparu : on juge un passé.
+1 La technique semble commander l’avenir | rousseau : Ce que l’on invente devient vite ce dont on ne peut plus se passer.
+2 Mais un moyen ne dit pas ce qu’il faut vouloir | seneque : Gagner du temps ne sert à rien à celui qui ne sait pas qu’en faire.
+3 Notre avenir dépend de ce que nous décidons de faire d’elle | jonas : Pouvoir beaucoup, c’est devoir répondre de ce qui viendra.
+O Une dépendance réelle, ce qu’elle n’explique pas, puis la part qui nous revient.
+E Une voiture plus rapide a permis d’habiter plus loin. Le trajet dure toujours aussi longtemps.
+T Raconter un film de science-fiction. L’avenir dont parle le sujet se prépare maintenant.

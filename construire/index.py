@@ -12,6 +12,7 @@ import json
 import re
 import unicodedata
 from extraire import RACINE, NOTIONS, page, t, sans
+import croiser
 
 ICI = RACINE / 'construire'
 DONNEES = RACINE / 'donnees'
@@ -170,7 +171,7 @@ def fabriquer():
 
         textes[n] = []
         for section in cours.select('main > section'):
-            if section['id'] in ('plans', 'videos', 'sources'):
+            if section['id'] in ('croisements', 'plans', 'videos', 'sources'):
                 continue
             for e in section.select('p[id], dl dd[id], .retenir li[id], details[id]'):
                 if e.name == 'p' and e.find_parent(['details', 'blockquote', 'li', 'dd']) or 'rang' in e.get('class', []) or 'À savoir définir' in t(e)[:20]:
@@ -178,6 +179,9 @@ def fabriquer():
                 c = e.find_parent('article', class_='chapitre')
                 textes[n].append([e['id'], int(c['id'][2:]) if c else 0, t(e) if e.name != 'details' else f'{t(e.summary)} {sans(e, "summary")}'])
 
+    fiches = croiser.lire()
+    for n, liens in croiser.par_chapitre(fiches).items():
+        mots[n]['liens'] = liens
     liste_auteurs = [[a, nom, autres, auteurs[a]] for a, (nom, autres) in PHILOSOPHES.items()]
     return {
         'index': {
@@ -185,6 +189,7 @@ def fabriquer():
             'oeuvres': [[titre, PHILOSOPHES[a][0], liens] for (a, _), (titre, liens) in oeuvres.items()],
             'concepts': list(concepts.values()), 'citations': list(citations.values()),
             'chapitres': chapitres, 'plans': plans, 'videos': videos,
+            'croisements': [[f['id'], croiser.titre(f), f['question'], [[x['sujet'], x['probleme'], x['annee']] for x in f['sujets']], f['bac']] for f in croiser.ordonner(fiches)],
         }, 'textes': textes, 'mots': mots, 'manquants': sans_definition,
     }
 
