@@ -1081,7 +1081,7 @@ T Chercher « le message » de chaque œuvre. Si le message suffisait, une affic
 @ bergson | L’acte libre ressemble à la personne comme l’œuvre ressemble à l’artiste. | liberte#p-qx93a
 @ bourdieu | Le goût dépend du milieu : l’artiste et son public ne partent pas de zéro. | art#p-sasgp
 @ sartre | L’écrivain est engagé : sa liberté s’adresse à celle du lecteur. | art#p-n2a22
-S L’artiste est-il maître de son travail ?
+S L’artiste est-il maître de son œuvre ?
 P Comment l’artiste peut-il être l’auteur de son œuvre si une part de ce qu’il fait lui échappe ?
 X L’artiste gagne-t-il bien sa vie ? => La question porte sur le métier, et laisse de côté la maîtrise de l’œuvre.
 X Tous les artistes sont-ils libres ? => Elle compte des cas au lieu d’examiner ce que veut dire « maître ».

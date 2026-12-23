@@ -241,7 +241,7 @@ def liste_sujets(f):
         s += f'\n  <details class="suite-sujets"><summary>{"Voir un autre sujet" if len(restants) == 7 else f"Voir {len(restants) - 6} autres sujets"}</summary><ul class="sujets">{puces(restants[6:])}\n  </ul></details>'
     if not f['bac'] and all(x['annee'] is None for x in f['sujets']):
         return s + '\n  <p class="provenance">Nous n’avons trouvé aucun sujet du bac qui réunisse ces deux notions. Ceux-ci sont écrits sur le même modèle.</p>'
-    return s + f'\n  <p class="provenance">« Annales du bac » : sujet donné ou prévu pour une session de remplacement entre 1996 et 2021, dont nous n’avons pas retrouvé l’année (<a href="{RECUEIL}">recueil des annales, PDF</a>).</p>'
+    return s + f'\n  <p class="provenance">« Annales du bac » : sujet donné ou prévu pour une session de remplacement entre 1996 et 2021, dont nous n’avons pas retrouvé l’année (<a href="{RECUEIL}">recueil des annales, PDF</a>). Ce recueil réunit les voies générale et technologique sans préciser laquelle ; toutes les notions sont au programme de la voie générale.</p>'
 def plan_detaille(x, i):
     s = [f'''  <article class="plan" id="sujet-{i}">
     <p class="tete-plan">Sujet {i} {etiquette(x['annee'])}</p>

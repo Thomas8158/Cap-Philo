@@ -238,12 +238,12 @@ C On n’a pas à choisir une fois pour toutes. Dans un conflit réel, le bien p
 ~ Il faut donc plus que la raison. Doit-on alors la remplacer par le cœur ?
 3 kant : Le respect est un sentiment produit par la raison elle-même : il nous fait vouloir ce qu’elle montre.
 C Être raisonnable est nécessaire pour ne pas se tromper sur le bien. Pour le faire, il faut encore y être attaché, et s’y être exercé.
-+ Y a-t-il un mauvais usage de la raison ?
-P La raison sert à éviter les erreurs et les fautes : comment pourrait-on mal s’en servir ?
-1 La raison bien conduite ne peut pas être mauvaise | descartes : Nos erreurs viennent de la façon dont nous conduisons nos pensées, non de la raison elle-même.
++ La raison peut-elle être mise au service du mal ?
+P La raison nous aide à distinguer le bien du mal : comment pourrait-elle servir à mal faire ?
+1 La raison bien conduite semble nous détourner du mal | descartes : Nos erreurs viennent de la façon dont nous conduisons nos pensées, non de la raison elle-même.
 2 Mais on peut raisonner parfaitement pour le pire | adorno : Une raison qui calcule sans juger ses fins peut organiser la domination. | hume : La raison trouve les moyens, et ne dit rien des buts que nos passions choisissent.
-3 L’usage est mauvais quand la raison oublie ses limites ou ses fins | kant : Elle se perd quand elle veut connaître ce qui dépasse l’expérience, et quand elle traite l’autre comme un moyen.
-C Il y a un mauvais usage de la raison : s’en servir seulement pour calculer. Un usage complet se demande aussi ce qui mérite d’être voulu.
+3 Elle ne sert le mal que si l’on oublie de juger les fins | kant : La raison pratique interdit de traiter l’autre comme un simple moyen, même quand le calcul y invite.
+C Oui, si on la réduit au calcul : elle devient alors un outil prêt à tout. Mais un usage complet de la raison se demande aussi ce qui mérite d’être voulu, et c’est lui qui nous permet de condamner le mal.
 + Quelles raisons avons-nous d’agir moralement ?
 P Agir bien coûte souvent et rapporte peu : a-t-on besoin d’une raison pour le faire, et laquelle ne serait pas un calcul ?
 1 Nous y avons souvent intérêt | mill : Une société où l’on se respecte rend plus de gens heureux. | hobbes : Tenir parole est la condition de la paix.
@@ -314,12 +314,12 @@ C L’homme a le droit de vivre de la nature, comme tout vivant. Il n’a pas ce
 ~ L’État n’est donc pas juste par miracle. Il peut le devenir, si quelque chose l’y oblige.
 3 locke : Un pouvoir qui trahit sa mission perd son autorité, et le peuple peut le lui reprendre.
 C On ne peut pas attendre passivement que l’État soit juste. On peut l’exiger, à condition d’avoir des lois au-dessus des gouvernants et des citoyens qui les surveillent.
-+ Pour être juste, suffit-il d’obéir aux lois ?
-P Celui qui respecte la loi n’a rien à craindre du juge : est-il pour autant un homme juste ?
++ La loi suffit-elle à définir le juste ?
+P Le juge appelle juste ce que la loi permet : n’avons-nous alors aucun moyen de dire qu’une loi est injuste ?
 1 Obéir aux lois est le premier sens du mot « juste » | aristote : En un sens, le juste est ce qui est conforme à la loi. | hobbes : Là où il y a une loi commune, l’injustice est de la violer.
 2 Mais des lois peuvent être injustes | sophocle : Antigone enterre son frère malgré l’ordre du roi. | thoreau : La loi n’a jamais rendu les hommes plus justes.
-3 Être juste demande de juger aussi les lois | aristote : L’équité corrige la loi, trop générale pour chaque cas. | rawls : Une règle est juste si on l’accepterait sans savoir quelle place on aura.
-C Obéir aux lois est nécessaire à la vie commune, et ne suffit pas à être juste. Il faut encore se demander si la loi l’est, et ce que l’on doit au-delà d’elle.
+3 Définir le juste demande de juger aussi les lois | aristote : L’équité corrige la loi, trop générale pour chaque cas. | rawls : Une règle est juste si on l’accepterait sans savoir quelle place on aura.
+C La loi donne au juste une définition commune, dont la vie en société a besoin. Elle ne suffit pas : il faut encore se demander si la loi est juste, et ce que l’on doit au-delà d’elle.
 + Revient-il à l’État de décider de ce qui est juste ?
 P Si chacun décide du juste, c’est la guerre ; si l’État en décide seul, qui pourra dire qu’il se trompe ?
 1 Il faut une décision commune | hobbes : Sans un arbitre reconnu, les disputes sur le juste se règlent par la force. | locke : Nul ne peut être juge dans sa propre cause.
@@ -592,12 +592,12 @@ P Ce qui est vrai devrait s’imposer à tous : pourquoi tant de vérités sont-
 2 Mais on ne croit pas toujours ce qui est vrai | platon : Celui qui revient dans la caverne fait rire de lui. | pascal : La vérité qui nous déplaît, nous la fuyons.
 3 Il faut l’expliquer, et la faire vouloir | aristote : La rhétorique est utile, car le vrai a besoin d’être bien défendu. | arendt : Les faits sont fragiles et demandent des témoins.
 C La vérité n’est pas toujours convaincante, parce que nous ne sommes pas de purs esprits. Celui qui la connaît a donc encore un travail à faire : la rendre audible sans la déformer.
-+ Débattre, est-ce chercher la vérité ?
-P Dans un débat, chacun veut avoir raison : cherche-t-on la même chose quand on veut gagner et quand on veut savoir ?
-1 Débattre ressemble souvent à un combat | platon : Les rhéteurs apprennent à vaincre, et non à savoir. | schopenhauer : La vanité nous fait défendre notre thèse même quand nous la sentons fausse.
++ La discussion est-elle source de vérité ?
+P Dans une discussion, chacun veut avoir raison : cherche-t-on la même chose quand on veut gagner et quand on veut savoir ?
+1 La discussion ressemble souvent à un combat | platon : Les rhéteurs apprennent à vaincre, et non à savoir. | schopenhauer : La vanité nous fait défendre notre thèse même quand nous la sentons fausse.
 2 Mais on ne peut pas chercher seul | platon : Le dialogue véritable avance grâce à celui qui objecte. | mill : Celui qui ne connaît que son avis connaît mal son avis.
-3 Tout débat ne cherche pas le vrai, et c’est normal | aristote : Sur ce qu’il faut faire, on délibère : on cherche le préférable, non une démonstration.
-C Débattre n’est chercher la vérité que si l’on accepte de changer d’avis. En politique, on débat aussi pour décider, et il ne faut pas confondre une bonne décision avec une démonstration.
+3 Toute discussion ne cherche pas le vrai, et c’est normal | aristote : Sur ce qu’il faut faire, on délibère : on cherche le préférable, non une démonstration.
+C La discussion ne mène à la vérité que si l’on accepte de changer d’avis. En politique, on discute aussi pour décider, et il ne faut pas confondre une bonne décision avec une démonstration.
 == science religion
 1 bachelard : Pour devenir scientifique, l’esprit doit abandonner les images et les croyances premières.
 ~ Si la religion n’était qu’une science d’avant la science, elle aurait déjà disparu. Pourquoi est-elle encore là ?
@@ -611,12 +611,12 @@ P On dit « croire en la science » comme on dit « croire en Dieu » : est-ce l
 2 Mais la science demande qu’on la critique | popper : On y cherche ce qui pourrait donner tort à la théorie. | bernard : Le doute est le premier devoir du savant.
 3 Il faut distinguer la confiance et le culte | kant : Savoir, croire et avoir une opinion sont trois manières différentes de tenir pour vrai. | wittgenstein : Attendre de la science le sens de la vie, c’est lui demander ce qu’elle ne donne pas.
 C Faire confiance à la science n’est pas une religion, car cette confiance peut être vérifiée et retirée. En faire la réponse à toutes nos questions, c’est en revanche lui demander d’en être une.
-+ Savoir, est-ce ne rien croire ?
-P Plus on sait, moins on a besoin de croire : peut-on imaginer un savoir où il n’y aurait plus aucune croyance ?
-1 Le savoir commence quand la croyance cesse | platon : Savoir, c’est pouvoir donner la raison de ce que l’on affirme. | descartes : Il faut se défaire des opinions reçues.
++ La connaissance scientifique abolit-elle toute croyance ?
+P Plus la science avance, moins on a besoin de croire : peut-on imaginer un savoir où il n’y aurait plus aucune croyance ?
+1 La science commence quand la croyance cesse | platon : Savoir, c’est pouvoir donner la raison de ce que l’on affirme. | descartes : Il faut se défaire des opinions reçues.
 2 Mais tout savoir repose sur une confiance | hume : La science suppose que la nature continuera comme avant, et ne peut pas le prouver. | pascal : Les premiers principes se sentent et ne se démontrent pas.
-3 Savoir, c’est savoir ce que l’on croit | kant : Il faut connaître le degré de certitude de ses jugements. | wittgenstein : Nos doutes eux-mêmes supposent des choses que nous ne mettons pas en doute.
-C Savoir n’est pas ne rien croire, mais ne plus croire sans le savoir. Le savant croit aussi certaines choses ; la différence est qu’il peut dire lesquelles et pourquoi.
+3 Connaître, c’est savoir ce que l’on croit | kant : Il faut connaître le degré de certitude de ses jugements. | wittgenstein : Nos doutes eux-mêmes supposent des choses que nous ne mettons pas en doute.
+C La science n’abolit pas toute croyance, elle apprend à ne plus croire sans le savoir. Le savant croit aussi certaines choses ; la différence est qu’il peut dire lesquelles et pourquoi.
 == science nature
 1 bernard : L’expérience nous fait voir des lois là où l’œil ne voit que des événements.
 ~ On connaît mieux la nature. Est-on plus près de celui qui la regarde, ou de celui qui la calcule ?

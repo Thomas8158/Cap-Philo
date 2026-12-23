@@ -2,12 +2,12 @@
 # == a b           le croisement
 # sujet            relevé dans les annales de 1996 à 2021 (sujets donnés au bac ou prévus pour une session de remplacement)
 # sujet | année    année et série connues par une autre source
+# Le site s'adresse à la voie générale : ne pas ajouter les sujets donnés dans la voie technologique.
+# Le recueil mêle les deux voies sans dire laquelle, sujet par sujet : la page le signale.
 # Sources : recueil de Marc Anglaret et Paul Hamel, https://philosophie.dis.ac-guyane.fr/IMG/pdf/sujets-bac-philo_dissertations_1996-2021.pdf ;
 # pour les années : education.gouv.fr, eduscol, diplomeo.com, cidj.com, letudiant.fr.
 == art bonheur
 Y a-t-il un art d’être heureux ?
-L’art nous aide-t-il à vivre ? | 2023, technologique
-Avons-nous besoin d’art ? | 2025, technologique
 == conscience art
 L’art transforme-t-il notre conscience du réel ?
 L’expérience de l’œuvre d’art modifie-t-elle la conscience que nous avons du monde ?
@@ -31,7 +31,7 @@ De quelle liberté l’art témoigne-t-il ?
 Est-on totalement libre dans l’interprétation d’une œuvre d’art ?
 L’artiste fait-il ce qu’il veut ?
 La liberté de l’artiste rend-elle impossible toute définition de l’art ?
-L’artiste est-il maître de son œuvre ? | 2014
+L’artiste est-il maître de son œuvre ? | 2014, série S
 == art devoir
 Peut-on reprocher à une œuvre d’art d’être choquante ?
 Peut-on reprocher à une œuvre d’art d’être immorale ?
@@ -84,7 +84,6 @@ En quel sens peut-on parler d’un travail de l’artiste ?
 L’artiste travaille-t-il ?
 La création artistique est-elle un travail ?
 Y a-t-il du travail dans les œuvres d’art ?
-L’artiste est-il maître de son travail ? | 2024, technologique
 == verite art
 Faut-il séparer la beauté et la vérité ?
 L’art est-il indifférent à la vérité ?
@@ -98,7 +97,6 @@ Peut-on convaincre autrui qu’une œuvre d’art est belle ?
 Peut-on reprocher à l’art d’être mensonger ?
 Une œuvre d’art peut-elle être plus vraie que son modèle ?
 Y a-t-il une vérité dans l’art ?
-L’art nous apprend-il quelque chose ? | 2023, technologique
 == bonheur conscience
 La conscience de ce que nous sommes peut-elle faire obstacle à notre bonheur ?
 La conscience fait-elle le malheur de l’homme ?
@@ -122,7 +120,6 @@ L’État doit-il garantir le bonheur des citoyens ?
 L’État doit-il viser le bonheur des individus ?
 La politique doit-elle viser le bonheur du peuple ?
 Le bonheur est-il le but de la politique ?
-Les lois peuvent-elles faire notre bonheur ? | 2019, technologique
 == justice bonheur
 L’homme injuste peut-il être heureux ?
 Le malheur donne-t-il le droit d’être injuste ?
@@ -257,7 +254,6 @@ La technique est-elle moralement neutre ?
 La technique ôte-t-elle à l’homme sa responsabilité ?
 La technique peut-elle mettre en péril la morale ?
 Le progrès technique génère-t-il de nouveaux devoirs moraux ?
-La technique peut-elle être mauvaise ? | 2026, technologique
 == devoir travail
 Est-ce un devoir de travailler ?
 Travailler est-il un devoir ?
@@ -269,13 +265,12 @@ Le travail a-t-il une valeur morale ?
 == devoir verite
 A-t-on le droit de se taire quand on connaît la vérité ?
 Peut-on avoir de bonnes raisons de ne pas dire la vérité ?
-Avons-nous le devoir de chercher la vérité ? | 2012
+Avons-nous le devoir de chercher la vérité ? | 2012, générale
 == devoir raison
 L’existence du mal met-elle en échec la raison ?
 La raison peut-elle être mise au service du mal ?
 Quelles raisons avons-nous d’agir moralement ?
 Suffit-il d’être rationnel pour être raisonnable ?
-Y a-t-il un mauvais usage de la raison ? | 2017, technologique
 == devoir religion
 La morale peut-elle se passer d’un fondement religieux ?
 La religion et la morale ont-elles la même finalité ?
@@ -324,8 +319,6 @@ La loi suffit-elle à définir le juste ?
 Peut-il y avoir des lois injustes ?
 Peut-il être juste de désobéir à la loi ?
 Pourquoi n’a-t-on pas le droit de se faire justice soi-même ?
-Pour être juste, suffit-il d’obéir aux lois ? | 2016, technologique
-Est-il injuste de désobéir aux lois ? | 2021, technologique
 Revient-il à l’État de décider de ce qui est juste ? | 2022, générale
 Vouloir la paix, est-ce vouloir la justice ? | 2023, générale
 La justice a-t-elle besoin de la force ? | 2025, générale, Asie
@@ -343,7 +336,7 @@ Qu’est-ce qu’un État libre ?
 Obéir aux lois, est-ce perdre sa liberté ?
 Serions-nous plus libres sans les lois ?
 Les lois sont-elles une garantie pour notre liberté ?
-Serions-nous plus libres sans l’État ? | 2012
+Serions-nous plus libres sans l’État ? | 2012, générale
 == etat nature
 Les hommes ont-ils besoin d’être gouvernés ?
 Peut-on concevoir une société sans État ?
@@ -391,7 +384,7 @@ Peut-on dire de la nature qu’elle est injuste ?
 Peut-on parler d’injustices naturelles ?
 Le droit doit-il être fondé sur la nature ?
 Le droit peut-il être naturel ?
-La nature est-elle injuste ? | 2021, Amérique du Nord
+La nature est-elle injuste ? | 2021, générale, Amérique du Nord
 == justice travail
 Est-il injuste d’exploiter le travail d’autrui ?
 == langage liberte
@@ -417,7 +410,6 @@ Le langage peut-il être un obstacle à la recherche de la vérité ?
 Peut-on toujours dire la vérité ?
 Qu’est-ce qu’une parole vraie ?
 La vérité est-elle toujours convaincante ? | 2025, générale
-Débattre, est-ce chercher la vérité ? | 2026, technologique
 == liberte nature
 L’homme est-il libre par nature ?
 L’homme est-il un animal dénaturé ?
@@ -467,7 +459,6 @@ La vérité est-elle contraignante ou libératrice ?
 La vérité est-elle libératrice ?
 Reconnaître la vérité, est-ce renoncer à sa liberté de penser ?
 Reconnaître le vrai, est-ce perdre sa liberté ?
-La recherche de la vérité nous rend-elle plus libre ? | 2023, technologique
 == nature raison
 L’homme est-il raisonnable par nature ?
 Le projet de maîtriser la nature est-il raisonnable ?
@@ -488,8 +479,6 @@ Peut-on protéger la nature sans faire appel à la technique ?
 Pourquoi l’homme transforme-t-il la nature ?
 Respecter la nature, est-ce renoncer à la transformer ?
 Le développement technique transforme-t-il les hommes ? | 2009, série ES
-La technique nous libère-t-elle de la nature ? | 2021, technologique
-Transformer la nature, est-ce gagner en liberté ? | 2023, technologique
 == nature travail
 Est-il naturel à l’homme de travailler ?
 Le travail n’est-il qu’une lutte avec la nature ?
@@ -504,7 +493,7 @@ Les croyances religieuses sont-elles irrationnelles ?
 Une religion peut-elle se fonder sur la raison ?
 Croire, est-ce renoncer à la raison ?
 La croyance est-elle un échec de la raison ?
-Toute croyance est-elle contraire à la raison ? | 2012
+Toute croyance est-elle contraire à la raison ? | 2012, générale
 == raison science
 Faut-il renoncer à s’interroger sur ce qui est hors de portée de la connaissance scientifique ?
 La rationalité scientifique satisfait-elle tous les besoins de la raison ?
@@ -539,11 +528,9 @@ Science et religion s’opposent-elles ?
 La connaissance scientifique abolit-elle toute croyance ?
 La science peut-elle faire disparaître la religion ?
 Le savoir scientifique s’établit-il contre la croyance ?
-Savoir, est-ce ne rien croire ? | 2021, technologique
 == verite religion
 N’y a-t-il de foi que religieuse ?
 Peut-on expliquer la croyance religieuse sans la détruire ?
-Peut-on opposer le respect des opinions à la recherche de la vérité ? | 2023, technologique
 == science technique
 L’efficacité technique suppose-t-elle nécessairement la connaissance scientifique ?
 La technique n’est-elle qu’une application de la science ?
@@ -567,7 +554,7 @@ Peut-on dire des vérités scientifiques qu’elles sont provisoires ?
 Peut-on remettre en question une vérité établie scientifiquement ?
 Une vérité scientifique peut-elle être approximative ?
 Peut-on prouver une hypothèse scientifique ? | 2011, série L
-Les vérités scientifiques sont-elles définitives ? | 2021, Amérique du Nord
+Les vérités scientifiques sont-elles définitives ? | 2021, générale, Amérique du Nord
 La science peut-elle satisfaire notre besoin de vérité ? | 2024, générale
 La science nous éloigne-t-elle de la réalité ? | 2025, générale, Asie
 == technique travail
