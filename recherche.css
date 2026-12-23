@@ -1,0 +1,34 @@
+/* Page « Rechercher » */
+.page-recherche { max-width: 60rem; margin: 0 auto; padding: 3rem clamp(1.25rem, 4vw, 4rem) 6rem; }
+.page-recherche > section { padding: 0; }
+.page-recherche h1 { margin-bottom: 1.25rem; font-size: clamp(2.1rem, 4.5vw, 3.1rem); }
+.page-recherche #recherche { max-width: none; margin-bottom: .75rem; }
+.page-recherche #recherche input { padding-block: .95rem; font-size: 1.125rem; }
+.page-recherche .note { min-height: 1.6em; }
+.filtres { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
+.puce { min-height: 2.4rem; padding: .35rem .95rem; border: 1px solid var(--trait); border-radius: 1.3rem; background: var(--carte); color: inherit; font: .95rem/1.3 var(--sans); cursor: pointer; }
+.puce:hover { border-color: var(--gris); }
+.puce[aria-pressed=true] { border-color: var(--bouton); background: var(--bouton); color: var(--bouton-texte); font-weight: 600; }
+
+.groupe-resultats { margin-top: 2.5rem; }
+.groupe-resultats h2 { margin-bottom: .5rem; font-size: 1.5rem; }
+.trouve { padding: .9rem 0; border-top: 1px solid var(--trait); }
+.trouve > a { display: block; text-decoration: none; }
+.trouve strong { font: 700 1.1875rem/1.4 var(--serif); }
+.trouve > a:hover strong { text-decoration: underline; text-decoration-color: var(--ocre); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+.trouve small { display: block; color: var(--gris); font-size: .9rem; }
+.trouve p { margin: .25rem 0 0; color: var(--gris); }
+.t-citation strong { font-weight: 400; font-style: italic; }
+.t-passage { display: flex; flex-direction: column-reverse; }
+.t-passage p { margin: 0; color: var(--encre); } .t-passage strong { color: var(--gris); font: .95rem/1.5 var(--sans); text-decoration: underline; text-underline-offset: .2em; }
+.trouve mark { padding: 0 .1em; border-radius: .15em; background: color-mix(in srgb, var(--ocre) 45%, transparent); }
+.trouve .aussi { display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
+.trouve .aussi a { padding: .2rem 0; color: var(--encre); font-size: .95rem; text-underline-offset: .2em; }
+.plus { padding: .7rem 0; border: 0; background: none; color: inherit; font: 600 1rem var(--sans); text-decoration: underline; text-decoration-color: var(--ocre); text-underline-offset: .25em; cursor: pointer; }
+
+#idees { margin-top: 2rem; }
+#idees h2 { font-size: 1.5rem; }
+#idees dt { margin-top: 1.25rem; color: var(--gris); }
+#idees dd { display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0 0; }
+#idees a { padding: .4rem .9rem; border: 1px solid var(--trait); border-radius: 1.3rem; background: var(--carte); text-decoration: none; }
+#idees a:hover { border-color: var(--ocre); }

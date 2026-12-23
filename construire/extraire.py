@@ -115,7 +115,7 @@ def extraire(notion):
         'definition': re.sub(r'^Définition\.\s*', '', t(f.select('.tete .definition')[0])),
         'probleme': re.sub(r'^Problème central\.\s*', '', t(f.select('.tete .definition')[1])),
         'distinctions': [paire(li) for li in f.select('.paires li')],
-        'definitions': [[t(d.summary), sans(d, 'summary')] for d in k.select('.b-def details')],
+        'definitions': [[t(d.summary), sans(d, 'summary', '.extrait')] for d in k.select('.b-def details')],
         'auteurs': aut, 'legende': legende, 'duels': duels, 'sujets': sujets,
         'pieges': [t(li) for li in f.select('ul.pieges')[0].select('li')],
         'erreurs': [[t(a), t(b)] for a, b in zip(c.select('#erreurs dt'), c.select('#erreurs dd'))],

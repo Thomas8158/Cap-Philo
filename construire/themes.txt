@@ -1,0 +1,18 @@
+# Mots qu'un élève peut taper sans connaître le nom de la notion. Ils servent seulement à la recherche.
+art: artiste, artistique, beau, beauté, esthétique, peinture, tableau, musique, cinéma, film, roman, littérature, poésie, théâtre, sculpture, musée, œuvre, création, créativité, inspiration, génie, goût, laid, culture, photographie, imagination, chef-d’œuvre
+bonheur: heureux, heureuse, joie, plaisir, désir, envie, malheur, malheureux, souffrance, tristesse, satisfaction, bien-être, argent, richesse, sagesse, hédonisme, ennui, amour, amitié
+conscience: moi, soi, identité, ego, sujet, pensée, penser, esprit, âme, corps, autrui, regard, personne, personnalité, subjectivité, intériorité, animal, animaux, connaissance de soi, cogito
+devoir: morale, moral, éthique, bien, mal, obligation, règle, valeur, vertu, faute, culpabilité, interdit, responsabilité, conscience morale, mensonge, mentir, égoïsme, altruisme, respect, obéir, conséquences
+etat: politique, gouvernement, gouverner, pouvoir, loi, lois, démocratie, république, roi, monarchie, citoyen, citoyenneté, nation, peuple, société, police, armée, impôt, révolution, désobéir, désobéissance, dictature, totalitarisme, anarchie, tyrannie, guerre, souveraineté, obéir
+inconscient: psychanalyse, psychologie, rêve, rêves, cauchemar, lapsus, pulsion, refoulement, névrose, folie, enfance, sexualité, ça, surmoi, divan, traumatisme, hypnose, habitude
+justice: juste, injuste, injustice, égalité, inégalité, droit, droits, droits de l’homme, tribunal, juge, procès, prison, punition, punir, peine, peine de mort, vengeance, équité, mérite, crime, partage, pauvreté
+langage: parler, parole, mot, mots, langue, langues, communication, communiquer, signe, dialogue, discours, écriture, écrire, silence, traduction, rhétorique, persuader, convaincre, insulte, promesse
+liberte: libre, choix, choisir, libre arbitre, déterminisme, destin, fatalité, hasard, contrainte, esclavage, esclave, indépendance, autonomie, volonté, responsabilité, prison, consentement, addiction, emprise
+nature: écologie, environnement, animal, animaux, planète, climat, terre, corps, inné, acquis, culture, sauvage, instinct, vivant, vie, évolution, naturel, artificiel, biologie, genre, viande
+raison: raisonner, raisonnement, logique, rationnel, irrationnel, réfléchir, réflexion, intelligence, passion, passions, émotion, sentiment, folie, connaissance, connaître, preuve, démonstration, savoir, croire, superstition, Lumières
+religion: dieu, dieux, foi, croire, croyance, athée, athéisme, sacré, église, christianisme, islam, judaïsme, bouddhisme, laïcité, fanatisme, secte, miracle, prière, rite, mort, au-delà, tolérance, superstition
+science: scientifique, savant, expérience, expérimentation, théorie, hypothèse, physique, biologie, mathématiques, preuve, laboratoire, connaissance, progrès, recherche, médecine, fait, loi scientifique, vaccin, paradigme
+technique: technologie, machine, machines, outil, outils, robot, robots, intelligence artificielle, ia, ordinateur, internet, numérique, téléphone, portable, écran, réseaux sociaux, industrie, nucléaire, progrès, invention, algorithme, transhumanisme
+temps: durée, passé, présent, futur, avenir, mémoire, souvenir, oubli, mort, mourir, vieillir, vieillesse, histoire, instant, éternité, horloge, attente, nostalgie, regret, projet, finitude
+travail: métier, emploi, salaire, chômage, ouvrier, patron, usine, loisir, loisirs, repos, retraite, argent, exploitation, aliénation, capitalisme, effort, paresse, entreprise, propriété, grève, burn-out
+verite: vrai, faux, erreur, mensonge, mentir, illusion, opinion, certitude, doute, douter, réalité, réel, preuve, fake news, désinformation, complot, complotisme, sincérité, relativisme, apparence, croire, savoir, évidence

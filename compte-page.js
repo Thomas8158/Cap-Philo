@@ -1,7 +1,7 @@
 // Page « Mon compte » : créer un compte, se connecter, voir sa progression, tout supprimer.
 (() => {
 const C = window.Compte, $ = id => document.getElementById(id);
-const NOMS = { art: 'L’art', bonheur: 'Le bonheur', conscience: 'La conscience', devoir: 'Le devoir', etat: 'L’État', inconscient: 'L’inconscient', justice: 'La justice', langage: 'Le langage', liberte: 'La liberté', nature: 'La nature', raison: 'La raison', religion: 'La religion', science: 'La science', technique: 'La technique', temps: 'Le temps', travail: 'Le travail', verite: 'La vérité' };
+const NOMS = window.Site.NOTIONS;
 const nombre = (n, mot, fin = '') => `${n} ${mot}${n > 1 ? 's' : ''}${fin && ` ${fin}${n > 1 ? 's' : ''}`}`;
 const RESEAU = 'Pas de connexion à Internet pour l’instant. Réessaie dans un moment.';
 const ERREURS = {
@@ -26,8 +26,9 @@ async function pendant(bouton, faire, message) {
 function progression() {
   const lignes = Object.entries(C.progres()).filter(([n]) => NOMS[n]).sort(([a], [b]) => a.localeCompare(b)).map(([n, { notes, jeux }]) => {
     const passages = Object.values(notes).flat().length, exercices = Object.keys(jeux.records || {}).length;
-    const cartes = Object.values(jeux.cartes || {}).filter(x => x === 'su').length, textes = Object.keys(jeux).filter(k => !['records', 'cartes'].includes(k)).length;
-    const faits = [passages && nombre(passages, 'passage', 'annoté'), exercices && nombre(exercices, 'exercice', 'fait'), cartes && nombre(cartes, 'flashcard', 'acquise'), textes && nombre(textes, 'texte', 'écrit')].filter(Boolean);
+    const cartes = Object.values(jeux.cartes || {}).filter(x => x === 'su').length, textes = Object.values(jeux).filter(v => typeof v === 'string').length;
+    const lus = Object.keys(jeux.lecture || {}).filter(k => k.includes('/')).length;
+    const faits = [lus && nombre(lus, 'chapitre', 'lu'), passages && nombre(passages, 'passage', 'annoté'), exercices && nombre(exercices, 'exercice', 'fait'), cartes && nombre(cartes, 'flashcard', 'acquise'), textes && nombre(textes, 'texte', 'écrit')].filter(Boolean);
     const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('span');
     a.href = n + '/cours.html'; a.textContent = NOMS[n]; s.textContent = faits.join(', ');
     li.append(a, s);

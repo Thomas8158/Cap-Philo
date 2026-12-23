@@ -1,0 +1,99 @@
+# identifiant dans les fiches | nom affiché | autres façons de le chercher
+adorno|Horkheimer et Adorno|Theodor Adorno, Max Horkheimer, école de Francfort
+alain|Alain|Émile Chartier
+anders|Günther Anders|
+anselme|Anselme de Cantorbéry|saint Anselme
+arendt|Hannah Arendt|
+aristote|Aristote|
+augustin|Augustin|saint Augustin
+austin|John L. Austin|
+bachelard|Gaston Bachelard|
+bacon|Francis Bacon|
+baudelaire|Charles Baudelaire|
+beauvoir|Simone de Beauvoir|
+beccaria|Cesare Beccaria|
+benjamin|Walter Benjamin|
+bentham|Jeremy Bentham|
+benveniste|Émile Benveniste|
+bergson|Henri Bergson|
+bernard|Claude Bernard|
+laboetie|Étienne de La Boétie|
+bourdieu|Pierre Bourdieu|
+camus|Albert Camus|
+clastres|Pierre Clastres|
+comte|Auguste Comte|
+constant|Benjamin Constant|
+danto|Arthur Danto|
+darwin|Charles Darwin|évolution
+descartes|René Descartes|cartésien, cogito
+descola|Philippe Descola|
+dilthey|Wilhelm Dilthey|
+duchamp|Marcel Duchamp|
+durkheim|Émile Durkheim|
+ellul|Jacques Ellul|
+epictete|Épictète|stoïcien
+epicure|Épicure|épicurien
+eschyle|Eschyle|
+feuerbach|Ludwig Feuerbach|
+foucault|Michel Foucault|
+freud|Sigmund Freud|psychanalyse
+galilee|Galilée|Galileo Galilei
+gautier|Théophile Gautier|
+gorz|André Gorz|
+hegel|Hegel|Georg Wilhelm Friedrich
+heidegger|Martin Heidegger|
+hobbes|Thomas Hobbes|
+hume|David Hume|
+husserl|Edmund Husserl|
+huxley|Aldous Huxley|
+james|William James|
+jonas|Hans Jonas|
+jung|Carl Gustav Jung|
+kant|Emmanuel Kant|Immanuel, kantien
+kierkegaard|Søren Kierkegaard|
+klee|Paul Klee|
+kuhn|Thomas Kuhn|
+lacan|Jacques Lacan|
+lafargue|Paul Lafargue|
+laplace|Pierre-Simon de Laplace|démon de Laplace
+leibniz|Leibniz|Gottfried Wilhelm
+leopold|Aldo Leopold|
+leroi-gourhan|André Leroi-Gourhan|
+levi-strauss|Claude Lévi-Strauss|
+levinas|Emmanuel Levinas|
+locke|John Locke|
+lucrece|Lucrèce|
+marx|Karl Marx|marxisme, communisme
+merleau-ponty|Maurice Merleau-Ponty|
+mill|John Stuart Mill|
+montaigne|Montaigne|Michel de
+montesquieu|Montesquieu|
+nietzsche|Friedrich Nietzsche|Nitche, Nietsche, Nietzche
+nozick|Robert Nozick|
+orwell|George Orwell|
+pascal|Blaise Pascal|
+platon|Platon|Socrate, platonicien
+poincare|Henri Poincaré|
+popper|Karl Popper|
+protagoras|Protagoras|sophiste
+proust|Marcel Proust|
+rabelais|François Rabelais|
+rawls|John Rawls|
+ricoeur|Paul Ricœur|
+rousseau|Jean-Jacques Rousseau|
+saint-exupery|Antoine de Saint-Exupéry|
+sartre|Jean-Paul Sartre|existentialisme
+saussure|Ferdinand de Saussure|
+sceptiques|Les sceptiques|Sextus Empiricus, Pyrrhon
+schopenhauer|Arthur Schopenhauer|Chopenhauer
+seneque|Sénèque|stoïcien
+simondon|Gilbert Simondon|
+smith|Adam Smith|
+sophocle|Sophocle|Antigone
+spinoza|Baruch Spinoza|
+thoreau|Henry David Thoreau|
+tocqueville|Alexis de Tocqueville|
+voltaire|Voltaire|
+weber|Max Weber|
+weil|Simone Weil|
+wittgenstein|Ludwig Wittgenstein|

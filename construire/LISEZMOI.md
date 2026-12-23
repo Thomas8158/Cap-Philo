@@ -1,0 +1,12 @@
+# Fabriquer et contrôler le site
+
+Les cours, les auteurs, les fiches et les cartes s'écrivent à la main dans `<notion>/`. Le reste est calculé. Après une modification, dans l'ordre :
+
+1. `python3 construire/reperes.py` : donne un repère stable (`id="p-…"`) aux nouveaux paragraphes. Ne jamais changer un repère existant : les notes des élèves, la recherche et la reprise de lecture s'y accrochent.
+2. `python3 construire/pages.py` : range les scripts communs de chaque page.
+3. `python3 construire/generer.py` : refait `donnees.js` et `entrainement.html` de chaque notion.
+4. `python3 construire/index.py` : refait la recherche (`donnees/`) et les définitions des cours (`<notion>/mots.js`).
+5. `python3 construire/verifier.py` : liens, repères, fraîcheur des données, et texte de cours perdu par rapport à `origin/main`.
+6. `node construire/essais.js` : ouvre toutes les pages en trois largeurs et rejoue les gestes d'un élève (demande Playwright).
+
+Fichiers écrits à la main : `questions/` (exercices), `glossaire.txt` (définitions absentes des fiches), `philosophes.txt` (noms et autres écritures), `themes.txt` (mots qui mènent à une notion).

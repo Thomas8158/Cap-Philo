@@ -1,0 +1,157 @@
+// Essais dans un vrai navigateur : node construire/essais.js   (demande Playwright et Chromium)
+// Ouvre toutes les pages en trois largeurs, puis rejoue les gestes d'un élève. Les fichiers sont ouverts depuis le dossier, sans serveur.
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path');
+const RACINE = path.resolve(__dirname, '..'), url = p => `file://${RACINE}/${p}`;
+const seul = process.argv[2]; // node construire/essais.js recherche : un seul groupe
+const erreurs = []; let faits = 0;
+const verifier = (nom, ok, detail = '') => { faits++; if (!ok) erreurs.push(`${nom} ${detail}`); console.log(ok ? '  ok  ' : 'ÉCHEC ', nom, ok ? '' : detail); };
+
+const pages = fs.readdirSync(RACINE, { recursive: true }).filter(f => f.endsWith('.html') && !f.startsWith('construire') && !f.startsWith('.git')).sort();
+const TAILLES = { telephone: [360, 740], tablette: [820, 1100], ordinateur: [1440, 900] };
+
+async function onglet(nav, taille, options = {}) {
+  const [width, height] = TAILLES[taille];
+  const contexte = await nav.newContext({ viewport: { width, height }, reducedMotion: 'reduce', hasTouch: taille === 'telephone', ...options });
+  const p = await contexte.newPage();
+  p.soucis = [];
+  p.on('pageerror', e => p.soucis.push(e.message));
+  p.on('console', m => m.type() === 'error' && p.soucis.push(m.text()));
+  p.aller = async (adresse) => { await p.goto('about:blank'); await p.goto(url(adresse)); };
+  return p;
+}
+
+const GROUPES = {
+  async pages(nav) {
+    for (const taille of Object.keys(TAILLES)) {
+      const mauvaises = [], reste = [...pages];
+      await Promise.all(Array.from({ length: 3 }, async () => {
+        const p = await onglet(nav, taille);
+        for (let f; (f = reste.shift());) {
+          p.soucis.length = 0;
+          await p.goto(url(f));
+          const deborde = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+          if (deborde > 0) mauvaises.push(`${f} déborde de ${deborde} px`);
+          if (p.soucis.length) mauvaises.push(`${f} : ${p.soucis[0]}`);
+        }
+        await p.context().close();
+      }));
+      verifier(`${pages.length} pages sur ${taille} : aucune erreur, rien ne déborde`, !mauvaises.length, mauvaises.slice(0, 5).join(' | '));
+    }
+  },
+
+  async recherche(nav) {
+    const p = await onglet(nav, 'ordinateur');
+    const premier = async (q, type) => {
+      await p.aller(`recherche.html?q=${encodeURIComponent(q)}`);
+      await p.waitForFunction(() => /résultat|proches|Rien/.test(document.getElementById('etat-recherche').textContent) && !/arrive/.test(document.getElementById('etat-recherche').textContent));
+      return p.evaluate(t => [...document.querySelectorAll(`.t-${t} > a`)].map(a => a.textContent), type);
+    };
+    for (const [q, type, attendu] of [
+      ['Kant', 'auteur', 'Emmanuel Kant'], ['rouseau', 'auteur', 'Jean-Jacques Rousseau'], ['nietsche', 'auteur', 'Friedrich Nietzsche'], ['l’etat', 'notion', 'L’État'],
+      ['robots', 'notion', 'La technique'], ['mort', 'notion', 'Le temps'], ['contrat social', 'oeuvre', 'Du contrat social'], ['libre arbitre', 'concept', 'Libre arbitre'],
+      ['animal politique', 'citation', 'animal politique'], ['peut-on désobéir', 'chapitre', 'désobéir'], ['mensonge', 'plan', 'vérité'], ['flashcards travail', 'outil', 'Flashcards'], ['anneau de Gygès', 'passage', 'La justice']]) {
+      const r = await premier(q, type);
+      verifier(`« ${q} » trouve ${attendu}`, r.some(x => x.includes(attendu)), JSON.stringify(r.slice(0, 3)));
+    }
+    await premier('zzxqkw', 'notion');
+    verifier('une recherche vaine le dit', /Rien pour/.test(await p.textContent('#etat-recherche')));
+    await premier('<img src=x onerror=alert(1)>', 'notion');
+    verifier('le texte tapé n’est jamais exécuté', !(await p.$('#resultats img, #etat-recherche img')));
+    await premier('liberté', 'notion');
+    const n = await p.locator('.puce').count();
+    await p.locator('.puce', { hasText: 'Citations' }).click();
+    verifier('le filtre ne garde qu’un type', n > 4 && await p.locator('.groupe-resultats').count() === 1 && /type=citation/.test(p.url()));
+    await p.locator('.trouve > a').first().click(); await p.waitForURL(/html#p-/);
+    verifier('un résultat mène à un passage visible', await p.evaluate(() => { const r = document.querySelector(':target').getBoundingClientRect(); return r.top >= 50 && r.top < innerHeight; }));
+    await p.goBack(); await p.waitForSelector('.groupe-resultats');
+    verifier('le retour garde la recherche', await p.inputValue('#recherche input') === 'liberté');
+
+    await p.aller('index.html');
+    await p.fill('#recherche input', 'spino'); await p.waitForSelector('#suggestions a');
+    await p.keyboard.press('ArrowDown');
+    verifier('suggestions de l’accueil au clavier', /Spinoza/.test(await p.evaluate(() => document.activeElement.textContent)));
+    await p.keyboard.press('Escape');
+    verifier('Échap ferme les suggestions', await p.isHidden('#suggestions'));
+    await p.press('#recherche input', 'Enter'); await p.waitForURL(/recherche\.html\?q=spino/);
+    verifier('Entrée ouvre tous les résultats', true);
+    verifier('aucune erreur', !p.soucis.length, p.soucis[0]);
+  },
+
+  async lecture(nav) {
+    let p = await onglet(nav, 'ordinateur');
+    await p.aller('etat/cours.html');
+    verifier('sept liens « chapitre suivant » et un vers la suite', await p.locator('.suite-chapitre .apres').count() === 8);
+    await p.evaluate(() => document.getElementById('ch4').scrollIntoView());
+    await p.waitForTimeout(150);
+    verifier('le sommaire suit la lecture', /^4\./.test(await p.textContent('.sommaire [aria-current]')) && /Chapitre 4 sur 8/.test(await p.textContent('.sommaire .avancement')));
+    verifier('les repères sont ceux du chapitre', /Chapitre 4/.test(await p.textContent('.reperes-ch h2')) && await p.locator('.reperes-ch details').count() >= 4);
+    await p.waitForTimeout(4200);
+    const garde = await p.evaluate(() => JSON.parse(localStorage.getItem('jeux:etat/lecture')));
+    verifier('la place est retenue', garde?.cours?.ch === 'ch4' && /^p-/.test(garde.cours.ou), JSON.stringify(garde));
+    await p.aller('etat/cours.html');
+    verifier('la reprise est proposée', /chapitre 4/.test(await p.textContent('.reprise')));
+    await p.evaluate(() => scrollTo(0, 700)); await p.waitForTimeout(4500);
+    verifier('un coup d’œil au début ne fait pas perdre la place', await p.evaluate(() => JSON.parse(localStorage.getItem('jeux:etat/lecture')).cours.ch) === 'ch4');
+    await p.click('.reprise .bouton'); await p.waitForTimeout(100);
+    verifier('« Reprendre ici » ramène au passage', await p.evaluate(id => Math.abs(document.getElementById(id).getBoundingClientRect().top) < innerHeight, garde.cours.ou) && !(await p.$('.reprise')));
+    await p.aller('index.html');
+    verifier('l’accueil propose de reprendre', /L’État/.test(await p.textContent('#reprendre')) && await p.isVisible('#reprendre'));
+    await p.selectOption('#notion-outils', 'temps');
+    verifier('la carte et les outils suivent la notion', await p.textContent('#centre') === 'Le temps' && await p.evaluate(() => [...document.querySelectorAll('#outils a')].every(a => a.getAttribute('href').startsWith('temps/'))));
+    await p.aller('liberte/fiche.html'); await p.click('.ouvre-notions'); await p.click('.menu-notions >> text=Le travail'); await p.waitForURL(/travail\/fiche\.html/);
+    verifier('d’une fiche à l’autre par le menu', true);
+    await p.aller('etat/cours.html');
+    const test = await p.evaluate(() => document.querySelector('#ch5 .retenir details').id);
+    await p.aller(`etat/cours.html#${test}`);
+    verifier('un lien vers une question l’ouvre', await p.evaluate(id => document.getElementById(id).open, test));
+    verifier('aucune erreur sur ordinateur', !p.soucis.length, p.soucis[0]);
+
+    p = await onglet(nav, 'telephone');
+    await p.aller('justice/cours.html');
+    await p.tap('.ouvre-sommaire');
+    verifier('téléphone : les huit chapitres sont dans le sommaire', await p.locator('.sommaire .sous:visible').count() >= 8);
+    await p.tap('.sommaire a[href="#ch6"]'); await p.waitForTimeout(150);
+    verifier('téléphone : le sommaire mène au chapitre et se referme', await p.isHidden('.sommaire') && /^6\./.test(await p.textContent('.fil .ou')));
+    verifier('téléphone : le titre n’est pas caché par la barre', await p.evaluate(() => document.querySelector('#ch6 h3').getBoundingClientRect().top > document.querySelector('.fil').getBoundingClientRect().bottom - 1));
+    await p.tap('.fil .ouvre-reperes');
+    verifier('téléphone : les repères s’ouvrent', await p.isVisible('.reperes-ch'));
+    verifier('aucune erreur sur téléphone', !p.soucis.length, p.soucis[0]);
+  },
+
+  async notes(nav) {
+    const p = await onglet(nav, 'ordinateur');
+    await p.aller('etat/cours.html');
+    // Une note prise avant l'arrivée des repères : attachée au chapitre et à une position.
+    await p.evaluate(() => {
+      const c = document.getElementById('ch3'), texte = 'Regardons l’État sans illusion', debut = c.textContent.indexOf(texte);
+      localStorage.setItem('notes:etat/cours', JSON.stringify([{ id: 'ancienne', style: 'idee', ancre: 'ch3', debut, fin: debut + texte.length, texte, note: 'ma note', titre: 'x' }]));
+    });
+    await p.reload();
+    verifier('une ancienne note retrouve sa place', await p.textContent('[data-an="ancienne"]') === 'Regardons l’État sans illusion');
+    await p.evaluate(() => { const n = document.querySelector('#ch2 p'); n.scrollIntoView({ block: 'center' }); const r = document.createRange(); r.setStart(n.firstChild, 0); r.setEnd(n.firstChild, 24); getSelection().removeAllRanges(); getSelection().addRange(r); });
+    await p.click('.barre-notes [data-style=citation]');
+    const liste = await p.evaluate(() => JSON.parse(localStorage.getItem('notes:etat/cours')));
+    verifier('un nouveau surlignage s’attache au repère du paragraphe', liste.length === 2 && /^p-/.test(liste[1].ancre), JSON.stringify(liste[1]));
+    await p.reload();
+    verifier('les deux sont encore là après rechargement', await p.locator('[data-an].an-debut').count() === 2);
+    await p.click('text=À trous'); await p.waitForTimeout(100);
+    verifier('le mode à trous marche toujours', await p.locator('.trou').count() > 50);
+    verifier('aucune erreur', !p.soucis.length, p.soucis[0]);
+    const q = await onglet(nav, 'ordinateur');
+    await q.aller('etat/entrainement.html#flashcards'); await q.click('.carte-memo'); await q.click('.bouton.su');
+    verifier('les flashcards marchent toujours', await q.evaluate(() => Object.values(JSON.parse(localStorage.getItem('jeux:etat/cartes'))).includes('su')) && !q.soucis.length, q.soucis[0]);
+    await q.aller('compte.html');
+    verifier('la page du compte voit la progression', /L’État/.test(await q.textContent('#progres')) && !q.soucis.length, q.soucis[0]);
+  },
+};
+
+(async () => {
+  const nav = await chromium.launch();
+  await Promise.all(Object.entries(GROUPES).filter(([n]) => !seul || n === seul).map(async ([nom, f]) => {
+    try { await f(nav); } catch (e) { verifier(`${nom} : essai interrompu`, false, e.message.split('\n').slice(0, 3).join(' ')); }
+  }));
+  await nav.close();
+  console.log(`\n${faits - erreurs.length} essais réussis sur ${faits}.`);
+  process.exit(erreurs.length ? 1 : 0);
+})();

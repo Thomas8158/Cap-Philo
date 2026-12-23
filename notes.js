@@ -370,7 +370,7 @@ function pageEnTexte(format) {
     return t;
   };
   const bloc = (e, retrait = '') => {
-    if (e.matches('.imprimer, .versions, .etapes, #videos, #sources')) return;
+    if (e.matches('.imprimer, .versions, .etapes, .suite-chapitre, #videos, #sources')) return;
     const h = /^H([1-6])$/.exec(e.tagName);
     if (h) sortie.push('', md ? '#'.repeat(h[1]) + ' ' + propre(ligne(e)) : propre(ligne(e)).toUpperCase(), '');
     else if (e.matches('tr')) sortie.push('- ' + [...e.cells].map(c => propre(ligne(c))).filter(Boolean).join(' | '));
