@@ -94,14 +94,15 @@ function comparer() {
 }
 
 /* ---------- Se tester ---------- */
-function flashcards() {
+// #flashcards-1 ouvre les cartes « à revoir », #flashcards-2 à 5 un seul paquet (liens de « Mon espace »).
+function flashcards(option) {
   const cartes = [
     ...N.tests.map((x, i) => ({ id: `q${i}`, type: 'Questions', recto: x.q, verso: [el('p', {}, x.r)], lien: [`cours.html#${x.chapitre}`, 'Relire le chapitre'] })),
     ...AUTEURS.filter(a => a.citation).map(a => ({ id: `c-${a.id}`, type: 'Citations', recto: a.citation, cite: true, verso: [el('p', {}, el('strong', {}, a.nom), a.source || a.oeuvre ? ` (${a.source || a.oeuvre})` : ''), el('p', {}, 'Ce qui est en jeu : ' + a.these)], lien: [`auteurs.html#${a.id}`, 'Voir sa fiche'] })),
     ...CENTRAUX.map(a => ({ id: `a-${a.id}`, type: 'Auteurs', recto: `Que soutient ${a.court} dans ce cours ?`, verso: [el('p', {}, el('strong', {}, a.resume), ' ', a.fiche.argument), el('p', {}, 'À discuter : ' + a.limite)], lien: [`auteurs.html#${a.id}`, 'Voir sa fiche'] })),
     ...N.distinctions.map(([t, d], i) => { const m = t.split(' / '), r = d.split(' / '); return { id: `d${i}`, type: 'Distinctions', recto: `${m.join(' / ')} : quelle différence ?`, verso: m.length === r.length ? m.map((x, j) => el('p', {}, el('strong', {}, x + ' : '), r[j])) : [el('p', {}, d)], lien: ['fiche.html', 'Voir la fiche'] }; }),
   ];
-  let tri = lire('cartes') || {}, type = 'Toutes', seulement = false, pile = [], total = 0;
+  let tri = lire('cartes') || {}, type = { 2: 'Questions', 3: 'Citations', 4: 'Auteurs', 5: 'Distinctions' }[option] || 'Toutes', seulement = option === '1' && Object.values(tri).includes('revoir'), pile = [], total = 0;
   const lot = () => cartes.filter(c => (type === 'Toutes' || c.type === type));
   function relancer() { pile = melanger(lot().filter(c => seulement ? tri[c.id] === 'revoir' : tri[c.id] !== 'su')); total = pile.length; rendre(); }
   function classer(c, etat) { tri = { ...lire('cartes'), [c.id]: etat }; ecrire('cartes', tri); pile.shift(); rendre(); corps.querySelector('.carte-memo')?.focus(); }
@@ -541,7 +542,7 @@ function accueil() {
   zone.replaceChildren(el('header', {}, el('h1', {}, 'S’entraîner'), el('p', { class: 'chapeau' }, `${N.nom}. On comprend mieux en essayant de formuler soi-même qu’en relisant. Choisis selon ta façon de retenir.`)),
     ...GROUPES.map(g => el('section', { class: `groupe-jeux g-${g.couleur}` }, el('h2', {}, g.nom), el('ul', {}, g.jeux.map(([id, nom, texte, f]) => el('li', {}, el('a', { href: f ? `#${id}` : id }, el('strong', {}, nom), el('span', {}, texte),
       id === 'flashcards' && acquis ? el('em', {}, `${acquis} acquise${acquis > 1 ? 's' : ''}`) : r[id] && !['problematiser'].includes(id) ? el('em', {}, `Meilleur score : ${r[id][0]} / ${r[id][1]}`) : r[id] ? el('em', {}, 'Déjà fait') : null)))))),
-    el('p', { class: 'aide' }, window.Compte.phrase('Tes scores et tes textes')));
+    el('p', { class: 'aide' }, window.Compte.phrase('Tes scores et tes textes'), ' ', lien('../mon-espace.html', 'Voir tous mes progrès')));
 }
 function aller() {
   nettoyer?.(); nettoyer = null;

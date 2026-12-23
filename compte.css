@@ -29,11 +29,7 @@
 .raisons strong { display: block; font: 700 1.2rem/1.35 var(--serif); }
 .raisons span { color: var(--gris); }
 
-.progres { margin-top: 3rem !important; }
-.progres ul { margin-top: 1rem; }
-.progres li { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(0, 3fr); gap: .1rem 1.5rem; padding: .8rem 0; border-bottom: 1px solid var(--trait); }
-.progres a { font: 700 1.2rem/1.4 var(--serif); }
-.progres span { color: var(--gris); }
+.progres { margin-top: 3rem !important; } .progres p { margin: .4rem 0 1rem; }
 .reglages { display: grid; gap: 2.5rem; margin-top: 3.5rem !important; }
 .reglages p { max-width: 40rem; margin: .4rem 0 1rem; }
 .reglages form { max-width: 27rem; margin-top: 1rem; }
@@ -45,5 +41,4 @@
 .texte li { margin-bottom: .45rem; }
 
 @media (max-width: 820px) { .acces { grid-template-columns: 1fr; } }
-@media (max-width: 560px) { .progres li { grid-template-columns: 1fr; } }
 .reglages .message { margin: 1.1rem 0 0; } .reglages .message:empty { display: none; }

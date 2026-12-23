@@ -9,11 +9,11 @@ def scripts(notion, page):
     """Ce que chaque page doit charger, en plus de theme.js qui vient en premier et sans attendre."""
     commun = ['../compte.js', '../site.js']
     if page in ('cours', 'cours-allege'):
-        return [*commun, 'mots.js', '../lecture.js', '../notes.js', '../trous.js', '../ecoute.js']
+        return [*commun, 'mots.js', '../lecture.js', '../annotations.js', '../notes.js', '../trous.js', '../ecoute.js']
     if page == 'auteurs':
-        return [*commun, '../lecture.js', '../notes.js', '../trous.js', '../ecoute.js']
+        return [*commun, '../lecture.js', '../annotations.js', '../notes.js', '../trous.js', '../ecoute.js']
     if page == 'fiche':
-        return [*commun, '../notes.js', '../trous.js', '../ecoute.js']
+        return [*commun, '../annotations.js', '../notes.js', '../trous.js', '../ecoute.js']
     if page == 'entrainement':
         return [*commun, 'donnees.js', '../jeux.js']
     return [*commun, '../carte.js']

@@ -17,6 +17,7 @@ import index
 import pages
 import repertoire
 import reperes
+import suivi
 
 REFERENCE = sys.argv[1] if len(sys.argv) > 1 else 'origin/main'
 erreurs = []
@@ -40,6 +41,9 @@ def existe(base, lien, ou):
         elif cible.name == 'croiser-exercices.html':  # un exercice ou un croisement, choisi par la page elle-même
             if not (RACINE / 'croisements' / f'{ancre}.html').exists():
                 erreurs.append(f'croisement inconnu dans {ou} : {lien}')
+        elif cible.name == 'mon-espace.html':  # quatre vues, dessinées par espace.js
+            if ancre not in ('progres', 'notes', 'textes', 'sauvegarde'):
+                erreurs.append(f'vue inconnue dans {ou} : {lien}')
         elif cible.name == 'atelier-explication.html':
             if ancre not in TEXTES:
                 erreurs.append(f'texte inconnu dans {ou} : {lien}')
@@ -106,6 +110,12 @@ for chemin, attendu in repertoire.fabriquer().items():
 for chemin, attendu in bac.fabriquer().items():
     if not chemin.exists() or chemin.read_text('utf8') != attendu:
         erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer bac.py)')
+for chemin, attendu in suivi.fabriquer().items():
+    if not chemin.exists() or chemin.read_text('utf8') != attendu:
+        erreurs.append(f'{chemin.relative_to(RACINE)} n’est plus à jour (lancer suivi.py)')
+for n, x in contenu(suivi.SORTIE)['notions'].items():
+    for _, lien in x['cartes'].values():
+        n_liens += 1; existe(RACINE / n / 'cours.html', lien, 'donnees/suivi.js')
 for x in bac.lire():
     n_liens += 1; existe(RACINE / 'atelier-explication.html', x['cours'], 'construire/textes-bac.txt')
     existe(RACINE / 'atelier-explication.html', f"philosophes/{x['id']}.html", 'construire/textes-bac.txt')

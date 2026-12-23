@@ -199,6 +199,18 @@ const Compte = window.Compte = {
     catch (e) { eleve = u; throw e; }
     partir(); vider(); dire('arret');
   },
+  // Reprend une sauvegarde : l'ajoute à ce qui est ici, ou remplace tout. Rend false si le navigateur a refusé d'en écrire une partie.
+  restaurer(donnees, remplacer) {
+    const avant = etatLocal();
+    let complet = true;
+    for (const n of new Set([...Object.keys(avant), ...Object.keys(donnees)])) {
+      const voulu = remplacer ? donnees[n] || RIEN : reunir(RIEN, avant[n] || RIEN, donnees[n] || RIEN);
+      poser(n, voulu);
+      complet = pareil(local(n), voulu) && complet;
+    }
+    document.dispatchEvent(new Event('sauvegarde'));
+    return complet;
+  },
   // Où sont gardées les notes, à afficher sous les listes de notes et de scores.
   phrase(quoi) {
     const s = document.createElement('span');
